@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T17:32:19.699675+00:00",
+ "atualizado": "2026-11-28T23:40:22.278634+00:00",
  "ibovespa": {
   "pontos": 176573,
   "variacao": -0.13,
@@ -149,18 +149,12 @@
   ]
  },
  "rio": {
-  "nivel": 3.16,
-  "leitura": "2026-11-28 14:00",
-  "estagio": "Observação",
+  "nivel": 2.87,
+  "leitura": "2026-11-28 20:00",
+  "estagio": "Normalidade",
   "tendencia": "descendo",
-  "variacao3h": -0.2,
+  "variacao3h": -0.09,
   "historico": [
-   3.54,
-   3.51,
-   3.52,
-   3.54,
-   3.55,
-   3.56,
    3.56,
    3.55,
    3.53,
@@ -178,7 +172,13 @@
    3.36,
    3.3,
    3.25,
-   3.16
+   3.16,
+   3.11,
+   3.03,
+   2.96,
+   2.91,
+   2.89,
+   2.87
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
@@ -1586,60 +1586,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
-     "resumo": "Autodeclarado comunista radical, Jones Manoel critica ajuste nas contas feito por governo Lula e faz alerta sobre risco de repetir \"erros\" do governo de Dilma Rousseff.",
-     "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Eleição na Espanha: o que muda para brasileiros se direita radical entrar no governo pela primeira vez?",
+     "resumo": "A Espanha realizará eleições gerais neste domingo (29/11). O Vox, partido de direita radical com forte discurso anti-imigração, tem chances de integrar o governo nacional pela primeira vez, o que pode ter repercussões…",
+     "link": "https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-11-28T13:31:27+00:00"
+     "data": "2026-11-28T18:01:24+00:00"
     },
     {
-     "titulo": "Relatora da ONU que denunciou genocídio em Gaza é proibida de entrar na Costa Rica",
-     "resumo": "A relatora da ONU para os Territórios Palestinos, Francesca Albanese, deixou neste sábado (28) a Costa Rica após ter sua entrada barrada e ficar retida no aeroporto por dois dias.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/relatora-da-onu-que-denunciou-genocidio-em-gaza-e-proibida-de-entrar-na-costa-rica.ghtml",
+     "titulo": "Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal",
+     "resumo": "Irã exibe arsenal militar em exposição em Teerã O Irã utilizou a rede de internet via satélite Starlink, controlada pelo bilionário Elon Musk, em operações militares contra forças dos Estados Unidos no Oriente Médio…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-11-28T17:15:18+00:00"
+     "data": "2026-11-28T22:36:43+00:00"
     },
     {
-     "titulo": "Novo ativismo digital de esquerda agita a política alemã",
-     "resumo": "Grupo The Goodforces quer promover uma guinada à esquerda nas eleições alemãs de 2029, inspirado nos democratas americanos Zohran Mamdani e Bernie Sanders. Mas, será mesmo possível transformar o cenário político do país?",
-     "link": "https://www.dw.com/pt-br/novo-ativismo-digital-de-esquerda-agita-a-política-alemã/a-80086910?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Disputa acirrada na Espanha pode enfraquecer principal voz da centro-esquerda na União Europeia",
+     "resumo": "Eventual derrota do primeiro-ministro espanhol pode alterar posições sobre imigração, defesa e Oriente Médio, além de reduzir a influência da centro-esquerda entre os maiores países da União Europeia.",
+     "link": "https://www.dw.com/pt-br/disputa-acirrada-na-espanha-pode-enfraquecer-principal-voz-da-centro-esquerda-na-união-europeia/a-80078100?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-11-28T17:19:00+00:00"
+     "data": "2026-11-28T21:19:00+00:00"
     },
     {
-     "titulo": "Tragédia da Chapecoense, 10 anos depois: 'Não deixo nada para amanhã. Perdoo hoje, abraço hoje'",
-     "resumo": "Como o time de futebol de Santa Catarina se reergueu após o acidente de avião que matou a maioria de seus jogadores e membros da comissão técnica a caminho daquela que deveria ter sido a partida mais importante de suas…",
-     "link": "https://www.bbc.com/portuguese/articles/ckge32nj5zvxo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Netanyahu propõe governo rotativo com Eisenkot de primeiro-ministro no início",
+     "resumo": "Eisenkot, incumbido no início deste mês de formar um governo em 28 dias, respondeu convidando Netanyahu para \"negociações genuínas e aceleradas\".",
+     "link": "https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-11-28T14:44:46+00:00"
+     "data": "2026-11-28T22:32:15+00:00"
     },
     {
-     "titulo": "Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
-     "resumo": "O departamento do governo britânico responsável pelo pagamento de pensões e benefícios sociais informou neste sábado (28) que tirou seus serviços do ar após sofrer um ataque cibernético.",
-     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/28/ataque-hacker-tira-do-ar-servicos-de-previdencia-e-beneficios-do-governo-britanico.ghtml",
+     "titulo": "O jihadismo global falhou ou está apenas mudando de forma?",
+     "resumo": "Arroz, macarrão, açúcar, óleo de cozinha e feijão. São produtos que dificilmente esperaríamos ver na propaganda jihadista.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/o-jihadismo-global-falhou-ou-esta-apenas-mudando-de-forma.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-11-28T17:04:45+00:00"
+     "data": "2026-11-28T20:53:42+00:00"
     },
     {
-     "titulo": "Venda de carros elétricos dispara na Alemanha",
-     "resumo": "Associação prevê que novas vendas de veículos elétricos no país deve cruzar marca de 1 milhão em 2027, enquanto mercado carros com motor a combustão perdem espaço.",
-     "link": "https://www.dw.com/pt-br/venda-de-carros-elétricos-dispara-na-alemanha/a-80086671?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Fabricante europeia de tanques atrai número recorde de candidatos a emprego",
+     "resumo": "Grupo franco-alemão KNDS aponta que número anual de candidatos a uma vaga saltou de 4 mil para 100 mil em meio à expansão da empresa, que ganhou impulso com aumento de gastos com defesa no continente.",
+     "link": "https://www.dw.com/pt-br/fabricante-europeia-de-tanques-atrai-número-recorde-de-candidatos-a-emprego/a-80088452?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-11-28T15:25:00+00:00"
+     "data": "2026-11-28T21:18:00+00:00"
     },
     {
-     "titulo": "Erika Cheung, a jovem que cresceu na pobreza e expôs a fraude milionária de Elizabeth Holmes na Theranos",
-     "resumo": "Recém-formada, ela começou a trabalhar na Theranos, que prometia revolucionar a medicina. Mas descobriu algo sombrio e teve a coragem de denunciar o que viu.",
-     "link": "https://www.bbc.com/portuguese/articles/cwg7ld5z0g8go?at_medium=RSS&at_campaign=rss",
+     "titulo": "Por que clínica dedicada a reavaliar diagnósticos de TDAH e autismo está gerando controvérsias",
+     "resumo": "Embora muitas pessoas considerem permanentes os diagnósticos de TDAH ou autismo, uma clínica financiada pelo governo na Suécia está reavaliando pessoas que sentem que as condições não as representam.",
+     "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-11-28T16:02:15+00:00"
+     "data": "2026-11-28T21:18:11+00:00"
     },
     {
-     "titulo": "Bombardeio atinge casamento em Mianmar e deixa cerca de 20 mortos, dizem testemunhas",
-     "resumo": "Um ataque aéreo do Exército de Mianmar atingiu, neste sábado (28), uma residência onde ocorria uma cerimônia de casamento, de acordo com a agência de notícias AFP. Cerca de 20 pessoas morreram, afirmam testemunhas.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/bombardeio-casamento-em-mianmar.ghtml",
+     "titulo": "Copiloto de helicóptero que transportou papa Leão XIV morre em acidente aéreo no Peru",
+     "resumo": "Um militar que participou do transporte do papa Leão XIV durante a visita do pontífice ao Peru morreu na queda de um helicóptero da Força Aérea peruana, na quinta-feira (26).",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/copiloto-de-helicoptero-que-transportou-papa-leao-xiv-morre-em-acidente-aereo-no-peru.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-11-28T17:02:49+00:00"
+     "data": "2026-11-28T20:24:05+00:00"
     }
    ]
   },
@@ -1648,60 +1648,60 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "'Preciso trazer um top', diz Lula sobre escolha de Trabuco para Fazenda",
-     "resumo": "Saiba como a indicação de Trabuco para o Ministério da Fazenda foi recebida na política O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado que Luiz Carlos Trabuco, presidente do Conselho de Administração…",
-     "link": "https://g1.globo.com/politica/noticia/2026/11/28/preciso-trazer-um-top-diz-lula-sobre-escolha-de-trabuco-para-fazenda.ghtml",
+     "titulo": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
+     "resumo": "PF prende Augusto Lima, ex-CEO do Banco Master O ex-banqueiro Augusto Lima, que voltou a ser preso neste sábado (28) pela Polícia Federal (PF) por descumprimento de medida cautelar que o proibia de \"gerir, dirigir ou…",
+     "link": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-11-28T15:58:04+00:00"
+     "data": "2026-11-28T22:58:51+00:00"
     },
     {
-     "titulo": "Brasil tem maior carga tributária e juro real da América Latina",
-     "resumo": "País também tem a 2ª maior dívida pública da região; combinação de indicadores pressiona investimentos e limita espaço fiscal",
-     "link": "https://www.poder360.com.br/poder-economia/brasil-tem-maior-carga-tributaria-e-juro-real-da-america-latina/",
+     "titulo": "Caixa restabelece sistemas e aplicativos depois de instabilidade",
+     "resumo": "A instituição financeira confirmou que houve instabilidade pela manhã; pico de reclamações registrou 1.134 relatos de falhas técnicas",
+     "link": "https://www.poder360.com.br/poder-economia/caixa-restabelece-sistemas-e-aplicativos-depois-de-instabilidade/",
      "fonte": "Poder360",
-     "data": "2026-11-28T17:00:57+00:00"
+     "data": "2026-11-28T23:26:49+00:00"
     },
     {
-     "titulo": "Ministro da Educação diz que Pé-de-Meia Universitário começa em março",
-     "resumo": "O ministro da Educação, Leonardo Barchini, afirmou neste sábado (28) que o programa Pé-de-Meia Universitário vai começar em março, por estudantes de universidades públicas inscritos no Cadastro Único para Programas…",
-     "link": "https://g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml",
+     "titulo": "Trabuco e Durigan se reúnem na terça; futuro ministro ainda não definiu nomes de sua equipe para transição",
+     "resumo": "O novo ministro da Fazenda, Luiz Carlos Trabuco, se reunirá pela primeira vez com o atual chefe da pasta, Dario Durigan, na próxima terça-feira (1º).",
+     "link": "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-11-28T15:01:40+00:00"
+     "data": "2026-11-28T22:05:17+00:00"
     },
     {
-     "titulo": "Lula diz que moscas da Granja do Torto são “bolsonaristas”",
-     "resumo": "Presidente reclamou dos insetos que estavam incomodando durante live com Janones e Leonardo Barchini neste sábado",
-     "link": "https://www.poder360.com.br/poder-governo/lula-diz-que-moscas-da-granja-do-torto-sao-bolsonaristas/",
+     "titulo": "Desfile de Ação de Graças é realizado fora da data pela 1ª vez nos EUA",
+     "resumo": "Previsão de ventos fortes levou ao adiamento da 100ª edição do evento da Macy’s, que reuniu multidões em Nova York",
+     "link": "https://www.poder360.com.br/poder-internacional/desfile-de-acao-de-gracas-e-realizado-fora-da-data-pela-1a-vez-nos-eua/",
      "fonte": "Poder360",
-     "data": "2026-11-28T16:49:23+00:00"
+     "data": "2026-11-28T23:15:23+00:00"
     },
     {
-     "titulo": "Lula se desculpa por fala sobre estado de saúde de FHC: 'Cometi uma gafe muito ruim'",
-     "resumo": "",
-     "link": "https://g1.globo.com/politica/noticia/2026/11/28/lula-se-desculpa-por-fala-sobre-fhc-cometi-uma-gafe-muito-ruim.ghtml",
+     "titulo": "Javier Milei diz não ter interesse em ser convidado para a cerimônia de posse de Lula",
+     "resumo": "O presidente da Argentina, Javier Milei, discursa durante a inauguração da exposição “Belgrano, a revolução das ideias”, no Museu da Casa Rosada, em Buenos Aires, em 14 de novembro de 2026. Presidência da Argentina.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/javier-milei-diz-nao-ter-interesse-em-ser-convidado-para-a-cerimonia-de-posse-de-lula.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-11-28T14:27:47+00:00"
+     "data": "2026-11-28T19:15:51+00:00"
     },
     {
-     "titulo": "Cleitinho não ia dar certo como artista, brinca Lula",
-     "resumo": "Presidente elogiou a trajetória do governador eleito de MInas e fez piada com a tentativa de seguir carreira artística",
-     "link": "https://www.poder360.com.br/poder-governo/cleitinho-nao-ia-dar-certo-como-artista-brinca-lula/",
+     "titulo": "Bolsonaro tem melhora clínica e avança para dieta cremosa, diz boletim",
+     "resumo": "Ex-presidente continua em tratamento contra suboclusão intestinal e broncopneumonia; internado desde 20 de novembro, segue sem previsão de alta",
+     "link": "https://www.poder360.com.br/poder-saude/bolsonaro-tem-melhora-clinica-e-avanca-para-dieta-cremosa-diz-boletim/",
      "fonte": "Poder360",
-     "data": "2026-11-28T16:23:48+00:00"
+     "data": "2026-11-28T22:53:07+00:00"
     },
     {
-     "titulo": "Fundação FHC lamenta declaração de Lula, que chamou ex-presidente de 'morto-vivo'",
-     "resumo": "Lula comenta saúde de FHC e chama de 'morto-vivo' A Fundação Fernando Henrique Cardoso (FHC) publicou uma nota em que lamenta a declaração do presidente Luiz Inácio Lula da Silva (PT) sobre o estado de saúde do…",
-     "link": "https://g1.globo.com/politica/noticia/2026/11/28/fundacao-fhc-lamenta-fala-de-lula-que-chamou-ex-presidente-de-morto-vivo.ghtml",
+     "titulo": "Presidente do PL diz que vai se reunir com Lula na terça-feira",
+     "resumo": "O presidente do PL, Valdemar Costa Neto, disse ao blog neste sábado (28) que vai se reunir com o presidente Luiz Inácio Lula da Silva (PT) na próxima terça-feira (1º), às 16h, no Palácio do Planalto.",
+     "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-11-28T11:08:48+00:00"
+     "data": "2026-11-28T19:06:54+00:00"
     },
     {
-     "titulo": "Época de alimentar aves com cloroquina “já foi”, diz Janones",
-     "resumo": "Comentário foi durante live de Lula neste sábado, em que Janja mostrou ovos produzidos na Granja do Torto",
-     "link": "https://www.poder360.com.br/poder-governo/epoca-de-alimentar-aves-com-cloroquina-ja-foi-diz-janones/",
+     "titulo": "PF prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
+     "resumo": "Medida foi determinada pelo presidente do STF, Edson Fachin; mandado de prisão integra a 11ª fase da operação Compliance Zero",
+     "link": "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
      "fonte": "Poder360",
-     "data": "2026-11-28T15:54:08+00:00"
+     "data": "2026-11-28T22:40:36+00:00"
     }
    ]
   },
@@ -1710,11 +1710,11 @@
    "nome": "TI e Segurança",
    "noticias": [
     {
-     "titulo": "Sorveteiras e fones ultraleves: os lançamentos de produtos da semana",
+     "titulo": "GTA 6 tem easter egg de Jogos Mortais e Jigsaw que rende arma rara no jogo! Veja como conseguir",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/sorveteiras-e-fones-ultraleves-os-lancamentos-de-produtos-da-semana/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-tem-easter-egg-de-jogos-mortais-e-jigsaw-que-rende-arma-rara-no-jogo-veja-como-conseguir/",
      "fonte": "TecMundo",
-     "data": "2026-11-28T17:00:00+00:00"
+     "data": "2026-11-28T23:15:00+00:00"
     },
     {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
@@ -1724,11 +1724,18 @@
      "data": "2022-05-16T12:00:00+00:00"
     },
     {
-     "titulo": "Xbox Game Pass recebe novos jogos esta semana! Veja os lançamentos (28)",
+     "titulo": "Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
+     "resumo": "O departamento do governo britânico responsável pelo pagamento de pensões e benefícios sociais informou neste sábado (28) que tirou seus serviços do ar após sofrer um ataque cibernético.",
+     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/28/ataque-hacker-tira-do-ar-servicos-de-previdencia-e-beneficios-do-governo-britanico.ghtml",
+     "fonte": "g1 Tecnologia",
+     "data": "2026-11-28T17:04:45+00:00"
+    },
+    {
+     "titulo": "Como mudar o volume do rádio em GTA 6? Confira o tutorial",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/xbox-game-pass-recebe-novos-jogos-esta-semana-veja-os-lancamentos-28/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/como-mudar-o-volume-do-radio-em-gta-6-confira-o-tutorial/",
      "fonte": "TecMundo",
-     "data": "2026-11-28T16:15:00+00:00"
+     "data": "2026-11-28T20:15:00+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1738,18 +1745,18 @@
      "data": "2022-05-09T12:00:00+00:00"
     },
     {
-     "titulo": "Nas redes sociais, usuários relatam falha nos sistemas da Caixa",
+     "titulo": "Usuários relatam falha em sistemas da Caixa; banco disse que identificou instabilidades e resolveu problema",
      "resumo": "om disso, serviços como Nas redes sociais, usuários relataram que estão com dificuldades de acessar os sistemas da Caixa na manhã deste sábado (28).",
      "link": "https://g1.globo.com/tecnologia/noticia/2026/11/28/nas-redes-sociais-usuarios-relatam-falha-nos-sistemas-da-caixa.ghtml",
      "fonte": "g1 Tecnologia",
      "data": "2026-11-28T14:30:30+00:00"
     },
     {
-     "titulo": "ChatGPT para Android pode ficar quase tão útil quanto o Gemini, indica vazamento",
+     "titulo": "GTA 6 usa história de amor para entregar o ápice da Rockstar no mundo dos games",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/chatgpt-para-android-pode-ficar-quase-tao-util-quanto-o-gemini-indica-vazamento/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-e-o-apice-de-30-anos-de-evolucao-da-rockstar-no-mundo-dos-games/",
      "fonte": "TecMundo",
-     "data": "2026-11-28T13:00:00+00:00"
+     "data": "2026-11-18T11:00:00+00:00"
     },
     {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
@@ -1766,18 +1773,11 @@
      "data": "2026-11-28T10:42:35+00:00"
     },
     {
-     "titulo": "5 jogos grátis para curtir o fim de semana no PC e consoles! (28)",
+     "titulo": "GTA 6 permite viajar de ônibus e metrô; veja como funciona",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/5-jogos-gratis-para-curtir-o-fim-de-semana-no-pc-e-consoles-28/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-permite-viajar-de-onibus-e-metro-veja-como-funciona/",
      "fonte": "TecMundo",
-     "data": "2026-11-28T11:00:00+00:00"
-    },
-    {
-     "titulo": "SE Labs elege a plataforma Falcon, da CrowdStrike, como melhor proteção de endpoint de 2021",
-     "resumo": "Conceituado laboratório independente também concedeu a classificação AAA, mais alta possível, em seu recente relatório sobre ferramentas corporativas de defesa.",
-     "link": "https://www.thehack.com.br/se-labs-elege-a-plataforma-falcon-da-crowdstrike-como-melhor-protecao-de-endpoint-de-2021/",
-     "fonte": "The Hack",
-     "data": "2022-02-24T12:02:52+00:00"
+     "data": "2026-11-28T18:15:00+00:00"
     }
    ]
   },
@@ -1793,18 +1793,18 @@
      "data": "2026-11-28T14:51:45+00:00"
     },
     {
-     "titulo": "+157%: As ações selecionadas por nossa IA para dezembro chegam em breve — agora com 60% de desconto",
+     "titulo": "Rússia - Ações fecharam o pregão em queda e o Índice MOEX Russia Index terminou sem alterações",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/157-nossas-acoes-selecionadas-por-ia-para-dezembro-chegam-em-breve--com-60-de-desconto-2139557",
+     "link": "https://br.investing.com/news/stock-market-news/russia--acoes-fecharam-o-pregao-em-queda-e-o-indice-moex-russia-index-terminou-sem-alteracoes-2139609",
      "fonte": "Investing.com",
-     "data": "2026-11-28T16:33:12+00:00"
+     "data": "2026-11-28T21:20:20+00:00"
     },
     {
-     "titulo": "‘Nanocoins’: Saiba mais sobre as criptomoedas de menor valor de mercado e como buscar lucros explosivos nesse segmento",
-     "resumo": "Sistema automatizado busca rastrear oportunidades entre moedas menores no mercado cripto, com potencial de alta de até 214 vezes The post ‘Nanocoins’: Saiba mais sobre as criptomoedas de menor valor de mercado e como…",
-     "link": "https://www.seudinheiro.com/2026/criptomoedas/nanocoins-saiba-mais-sobre-as-criptomoedas-de-menor-valor-de-mercado-e-como-buscar-lucros-explosivos-nesse-segmento-lbrdgm111/",
+     "titulo": "Lula defende Trabuco na Fazenda, critica escolha de Levy e diz que futuro ministro é de confiança",
+     "resumo": "Em transmissão ao vivo, presidente relembrou tentativa de levar executivo do Bradesco ao governo Dilma e afirmou que não convidaria Joaquim Levy para comandar a equipe econômica The post Lula defende Trabuco na Fazenda…",
+     "link": "https://www.seudinheiro.com/2026/politica/lula-defende-trabuco-na-fazenda-critica-escolha-de-levy-e-diz-que-futuro-ministro-e-de-confianca-sama/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-11-28T17:00:00+00:00"
+     "data": "2026-11-28T17:30:00+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1821,18 +1821,18 @@
      "data": "2026-11-28T14:50:00+00:00"
     },
     {
-     "titulo": "Cyber Monday do InvestingPro: acesso completo PELO MENOR PREÇO DO ANO",
+     "titulo": "Partido governante de Taiwan avança nas eleições locais monitoradas pela China",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/cyber-monday-do-investingpro-acesso-completo-por-menos-de-us-750-por-mes-2139540",
+     "link": "https://br.investing.com/news/stock-market-news/partido-governante-de-taiwan-avanca-nas-eleicoes-locais-monitoradas-pela-china-93CH-2139607",
      "fonte": "Investing.com",
-     "data": "2026-11-28T16:31:55+00:00"
+     "data": "2026-11-28T21:03:03+00:00"
     },
     {
-     "titulo": "França preocupa investidores com queda do PIB e perspectiva negativa das três maiores agências de risco",
-     "resumo": "S&P, Fitch e Moody’s mantêm perspectivas negativas para o país, que enfrenta baixo crescimento, dívida elevada e dificuldades para equilibrar as contas públicas The post França preocupa investidores com queda do PIB e…",
-     "link": "https://www.seudinheiro.com/2026/economia/franca-preocupa-investidores-com-queda-do-pib-e-avaliacao-negativa-das-tres-maiores-agencias-de-risco-sama/",
+     "titulo": "‘Nanocoins’: Saiba mais sobre as criptomoedas de menor valor de mercado e como buscar lucros explosivos nesse segmento",
+     "resumo": "Sistema automatizado busca rastrear oportunidades entre moedas menores no mercado cripto, com potencial de alta de até 214 vezes The post ‘Nanocoins’: Saiba mais sobre as criptomoedas de menor valor de mercado e como…",
+     "link": "https://www.seudinheiro.com/2026/criptomoedas/nanocoins-saiba-mais-sobre-as-criptomoedas-de-menor-valor-de-mercado-e-como-buscar-lucros-explosivos-nesse-segmento-lbrdgm111/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-11-28T15:01:19+00:00"
+     "data": "2026-11-28T17:00:00+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1849,11 +1849,11 @@
      "data": "2026-11-28T14:18:18+00:00"
     },
     {
-     "titulo": "Saab, da Suécia, recebe pedido de US$492 mi da Ucrânia para seus radares",
+     "titulo": "Fundo do Mubadala faz oferta para elevar participação na Kepler Weber a até 45%",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/saab-da-suecia-recebe-pedido-de-us492-mi-da-ucrania-para-seus-radares-2139580",
+     "link": "https://br.investing.com/news/stock-market-news/fundo-do-mubadala-faz-oferta-para-elevar-participacao-na-kepler-weber-a-ate-45-2139604",
      "fonte": "Investing.com",
-     "data": "2026-11-28T16:07:03+00:00"
+     "data": "2026-11-28T20:35:21+00:00"
     }
    ]
   },
@@ -1862,18 +1862,25 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "VEJA A PROGRAMAÇÃO DO NATAL EM BLUMENAU 2026. DESFILES E LUZES NO PARQUE VILA GERMÂNICA E NA RUA XV.",
+     "titulo": "Blumenau Open fecha a temporada de challengers no Brasil em 2026",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMG00NHpGTk45Ym5uQ0hfZWEzNF9WbEo1VDVlcE1QRy1odnozbFg4U3dXTU9jN3pWRzVHak11ZnZLUE5RN0oyMkVxMVdJaTdaX2NRWnE1ZmFDejNMc3RWTXV5Tm1UTFBzM1V3VU9BRHlRRTFiVU1xTUVETDdKTnZ1ZmlSYXFsREtJSC1vVVcwMGhBbGVxVmsyLW95T2kzR1JDTFVIa2JtZW5xR3JySWZqNnZXaVRzWlBUOGZ6d0FCOTZ0Rmdp?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-11-28T17:20:16+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUZJbk1PdFRIcWFaaDY0a05ka0V3NzA1RmNiYUwwVG1TWTA0MEdBZUVEbEt3RnI4dE9ObjBMTklWXzNiVlJuM0xjUGdsQjJXVkhzZlRPNlhOQXoxdldyemtqTTAtY2FkZUlTdUpISVItanBQYkxTNlllT2piVHdNREpxVS0tTUg5YmZzSFczQkhfTi1jZWZFOEJOU3dVZTRkdEE?oc=5",
+     "fonte": "TenisBrasil",
+     "data": "2026-11-28T22:20:00+00:00"
     },
     {
-     "titulo": "Natal, música e cultura movimentam Blumenau neste fim de semana.",
+     "titulo": "Blumenau Futsal vence Rio do Sul e está na grande final do JASC 2026.",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObFlCVE1CSGZwbHVQazY5VHlNLUxWd0Jsa1NwLUg2aVJtSk1pS1BESDNhVEpCTldMMHJNZmF4NWx5Nzk5VmIyTjA1ZUloVFFlU01VWnFiU0dHdEt2YkVmWktuQXphRFFhWjFnMFdYUTVDY0FMNU5JcjlpbGthWmV1OUFaUWtZYVQxck5IMTVqbnVUSk0zSUw0?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc19lZDZjRENpVmpJOFUxV09OMWpKS3Y4WlB2cmNUZTE3MTN4V1czdGtYNkNiWHZkNEJ5TFpMc3BVR2RWdHltbkg4Ul8wYy14S2ZhNWt6Rm5vc24zYVdJN3dPemF2ckt1X2tUa2VjWmlTSTBzNXpCa0FUUklrRzhOOHltSXloaFY5MzJFLW00RFJJeDFoWi10Tzh4QXg?oc=5",
      "fonte": "Blog do Jaime",
-     "data": "2026-11-28T17:00:00+00:00"
+     "data": "2026-11-28T18:15:00+00:00"
+    },
+    {
+     "titulo": "Professor de jiu-jitsu de Blumenau Jean Feijó é vice campeão da Europe Cup, um dos maiores campeonatos da Espanha!",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQanh6T3dKQk1XT1RXQ0lmUWpUVkVJZ2JMTDhLS0Q1NFJNazB1ZnpkVENPTFFlSWQwUzIwSm5BSVczQTlCQ3NEMFVadEd4ZUg4Wkd4Q00ya2w5MFVqQXpZRTE5a3RrWnpWR1dBTVpIUmt1cXhJMVlxNUliSklWeDZlbHN2WlpON01XeHJaRmRWS3ZjM0xLUjl6RGgzZzZoNFo3RzhoZjd6NjFjcmlwR205ZFJqTFNDR1BZVnpKQ1FYaDVreE01SXlQX3RwQkJiYnNZaXNZV0NQVQ?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-11-28T18:00:00+00:00"
     },
     {
      "titulo": "Soco na cabeça, ameaças de morte e resistência à prisão marcam ocorrências em Blumenau",
@@ -1909,13 +1916,6 @@
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUDdFSXRpSzNnOGsxc3RQanI2N2tLX0dYaGkxcS0tLXozaFdRT09sRFRwT21kTWQ0YU5nMGp6QVVvZGlBZ2pyM3JlNEJtZzFyX09hWFZ6YklKWWtOYjN5Zi1zeWJUS3NzVEFxdVpPcFNudUgxRk9BS0FqZmlWa0Rvc3BmQ2Y2ZUdIRkdoUTBXcUIxY2tmcEVTQVBBdjVlTEhFVmJjUlZSNzNjLWVnSDc2VkotMDRXcktiR1JLcThlS3VSc1c5MmZrUW9Nb2xXejF6ak1Tc3Rsak1na1lkVkdJ?oc=5",
      "fonte": "Jornal de Pomerode",
      "data": "2026-11-28T11:56:18+00:00"
-    },
-    {
-     "titulo": "Blumenau realiza mutirão contra a dengue neste sábado",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV0lpRDlUbnJIM3UyRGQ2czdIc2xjUng5a0tpcFZtQnFkRExlajVRR3g3Skpoa3cxT3FWcUpwZmYzMGZVLWNuU3ZWYV9VMEpMTERXRHl3MlQ4RTNQWGF6eWZGZDdHaWNTT0JyTjA4dHoyd05HdlFFNkMtVmVJcXRSWVEzSHJOSktyMEZkcXZ1SjhPSkE5M1NuUHNvS09NQXl6YWdiWlJwRGM?oc=5",
-     "fonte": "Santa Catarina em Pauta",
-     "data": "2026-11-28T11:30:00+00:00"
     }
    ]
   },
@@ -1924,74 +1924,60 @@
    "nome": "Balneário Camboriú",
    "noticias": [
     {
-     "titulo": "Grávida com tornozeleira eletrônica é presa por tráfico com filho de 5 meses ao lado em BC",
-     "resumo": "Mulher usava tornozeleira eletrônica e foi presa; Conselho Tutelar encaminhou o filho de cinco meses ao acolhimento Leia no Camboriú News",
-     "link": "https://camboriu.news/gravida-com-tornozeleira-eletronica-e-presa-por-trafico-com-filho-de-5-meses-ao-lado-em-bc/",
-     "fonte": "Camboriú News",
-     "data": "2026-11-28T03:57:47+00:00"
-    },
-    {
-     "titulo": "Operação Choque de Ordem aborda 65 veículos e lacra estabelecimento em Itajaí",
+     "titulo": "Sindicalista de BC denuncia ter sido atingida por porta empurrada por dono de escola durante reunião",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS3ZzbExDOEktRVExYk1SaFJiNDJ6Wld4Q3JwZXZNVmVXUEFSQlo1WlFaRVY1Y1ctVHRGa0NqbDZPYVRfZmJfOGdlWWpnV25CNVFYTjVVcEJiLWIyYW9oVV9ndTRONjBpZDB5TDJ6SzlTUHFGYUJtYTdpQXdpaUxtcXFHSXZhTllaZFVjeDcxTjJBT1dTYmRNQWRzWjdSckxBOEttakVsTllXRXprNEg1UThDMmE0MS1IWmc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzhEc0JEZjBRNC0tenNHbWtIbkRVOHlJRHFMaVFzUENaX2NDSnhHNTdsWlpQMHhCYzZYQk5pX1laYzVlTkNWVFRTdUdaTG9zMVlrTjhDQjRCbWNkal9ldHhqa1A2SHp6UElQOVFNZGh4VDc0emhXNEJNTy1BWFk0eGU2UWh4b3NyNThfV2tmZzZtMmhsUDRpaWZWUDlBLTU0cXpWbGdPUFh3VkRCZi1JZUYwXzAwUl9hOTNtdzU1LVBLTVRoaFJBYkVJMzNEMmNaUkxWWkZ3?oc=5",
      "fonte": "TopElegance",
-     "data": "2026-11-28T17:13:00+00:00"
+     "data": "2026-11-28T22:33:41+00:00"
     },
     {
-     "titulo": "Idoso de 83 anos é atropelado ao atravessar rua para pegar ônibus em BC",
-     "resumo": "Vítima atravessava fora da faixa quando foi atingida por motocicleta e sofreu suspeita de fratura na perna Leia no Camboriú News",
-     "link": "https://camboriu.news/idoso-de-83-anos-e-atropelado-ao-atravessar-rua-para-pegar-onibus-em-bc/",
-     "fonte": "Camboriú News",
-     "data": "2026-11-28T03:45:24+00:00"
-    },
-    {
-     "titulo": "Hemosc encerra semana de homenagens aos doadores de sangue com Ponte Hercílio Luz iluminada de vermelho",
+     "titulo": "Mutirão do Novembro Azul faz 180 atendimentos em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeUtRRXBOQXhsUE9YWXYtNklJZ3BVRTMxNWdndkhNUUtnekI2S0NsVlVOaXNibERaUU9kOVdYd2JnTW13MEJuU0ZnZjJiZkNjZ25Za2V6cFZ4ZEJXdkhPR1AydGhJcmVzRy1pYXZzb2RWUWhfVVkzeHlCaHpPbWNOSjF2eFU3UDRVdUhzdU8wZkkzanFBVnZFdmlDaE13SFU0NXh2QzZ0Y2tZOEVxd2VQVURSUEhnYnhrMnY0ZGVuWHZIVkFkNlNaMkl0VlQxODJSTGp3OG9XUQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQllnaURxb0ItZjdIMHNUaXRyak95TnpwVkFZbDgxYWtiWUFIVlFjV0JIeVNnNDNWcWhUNWdITWFTaHBtXzJVT1UxMHZ0UGdoZG9RQVBQbFNnVGNWREZab1NXckM4aFJPbjZuaExjQWgtNWhHaEhncmlPYnlzdGxlZzdDcU8yWmN0bEh4Z2xVOXNOSVExMm5yanlEcjRNVjhZV1FQSjFrdw?oc=5",
      "fonte": "TopElegance",
-     "data": "2026-11-28T17:04:00+00:00"
+     "data": "2026-11-28T22:08:00+00:00"
     },
     {
-     "titulo": "Caminhão da coleta de lixo perde os freios, atinge casa, poste e rompe tubulação de água em BC",
-     "resumo": "Acidente atingiu poste, rompeu tubulação de água e mobilizou Celesc, Emasa, Defesa Civil e Polícia Militar Leia no Camboriú News",
-     "link": "https://camboriu.news/caminhao-da-coleta-de-lixo-perde-os-freios-atinge-casa-poste-e-rompe-tubulacao-de-agua-em-bc/",
-     "fonte": "Camboriú News",
-     "data": "2026-11-28T03:40:51+00:00"
-    },
-    {
-     "titulo": "Estados fazem Dia D contra dengue, zika e chikungunya",
+     "titulo": "PM prende homem procurado por tráfico de drogas no Centro de Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbXNYclp3UDlFTDVMUUM1TnN3dTk4RXptVUNvYlNvTElxTFc2bDRGMVRwS2RxTWppbTA3al9PWl8zVnliT2hCUUtpUzNIaGNHTGNQUGtPZ0xPVE5NSEd2S3R4UHpkaFNvbWZhc2VUdWNsa3Ewd2lJODU4Z1dmaF8xNHFwbmpfdVpsVmRidFBLQQ?oc=5",
-     "fonte": "Notícia Já",
-     "data": "2026-11-28T16:58:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYWFFakk4aElZS3F6WlhMQkxpZ2oxN2xrOWpvMHd0LTJqTm9XY0poSmNWaUZjRlFMUUotY1V0WVZpZEVkR2c2ejlwZ004TnFTbFYwbE5WVmk3cDNMSlZ3MzJxOTlXYnJuaUFodGh3Qm1kWXhzNUdva3R5UWpxeWN1OHZOcllrdGltbHJvR2YyQk5jcF9MU0U0aVI3OW4yMlNvcGlwRUNYcjFRNVJhYzQteS0tZmNiREE?oc=5",
+     "fonte": "nopontosc.com.br",
+     "data": "2026-11-28T20:52:06+00:00"
     },
     {
-     "titulo": "Prefeitura é condenada a recuperar área degradada por extração de pedras em SC",
-     "resumo": "Perícia apontou alterações no solo, interrupção de curso d’água e danos à mata ciliar em cerca de 155 metros Leia no Camboriú News",
-     "link": "https://camboriu.news/prefeitura-e-condenada-a-recuperar-area-degradada-por-extracao-de-pedras-em-sc/",
-     "fonte": "Camboriú News",
-     "data": "2026-11-28T03:33:12+00:00"
-    },
-    {
-     "titulo": "STF marca para 11 de dezembro análise de súmula sobre pautas-bomba",
+     "titulo": "PM prende casal e apreende drogas e mais de R$ 4 mil em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSk1SQW91UjQwWnE5SjF2ZkJOT3o1S1pUYUQzYVhYWHp6eEhaWXNkbE9lQmdobXM2SzZ4c0ZMZUxPTnVHZFZDaGJmR1ZxUVB3ZXZCVHhsWDNTTGN5cHBjdEVVYVo5V2JaSWVjUFk3RmdnQUdVS29NQ2VZLWs5Rmo1UHJUY2lXaHFfQVI2Q2xSM3Z3SnRWWnQ5V3hMX0xNVzRRMkE?oc=5",
-     "fonte": "Notícia Já",
-     "data": "2026-11-28T15:58:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDE3Q0xTZnJUNVdkalc0SDdTSDRyemg5ZG44d1pobzVMOWFONVUtdHQ1UmtoT21lNUxTU1RMUDNHSmQ5bWkyU3VQY1hjNW54TTFYeDZyWi1seTZYb3BudnJMLUFGdlhKNjN6NFpTOHBIQXpQR2IxRFBYdkFBVm1scEJ0SENrbDExTXN2MnRmMHlWcUhMMHEzUlUzRDhGVF9BTU84bU1DNG14MjBvZDU0?oc=5",
+     "fonte": "nopontosc.com.br",
+     "data": "2026-11-28T20:52:06+00:00"
     },
     {
-     "titulo": "Contrapartidas e autorizações: o que o MP quer saber ao investigar show da Shakira em Balneário Camboriú",
+     "titulo": "ROMU de Balneário Camboriú promove treinamento integrado com equipes de outras cidades",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSHNXUENObWN6ek9jbTFwTmd5aFUxVm1rT0oxbGI5NlVkaHdmUE11NUoyUHJESWstaXV5a1pMQkVqVlQ1TXpmcGc1RFFWQ09TRHFoT3BYY2JzNFdMVkx5OC15UC1ZOERFaWVwYkZ2cFBrS25iQ2RPN1VhZ29tLTBJVkdzdVVOaW8tTmY1cXp0M3JfeVBSZGtsSzVIQk8wZmF6bC1iQWxRRUhsMUFoeHNMT3A0cmFEdUhVU1BnNHVRdnltc0lxUXV0UDdtaTNBS0I3c2hSRE9n0gHkAUFVX3lxTE51b0Q3b3BMbVAtOXBLTEJUdGJNTWJfQVA5Wk9MUTd1TldLNkFKaWNSckVyYm9zcERCRy10eHdnNWRwQ1NUYTlKaHlQMF94cXJGSUdvNnpXc2c2OXEzVFprb25uWm01TnFyWVRyTEtHRXB4R1ZqV3RuaFNnN0VLX1d1OGNDcGJNRVNCSDhJTUFJZGtydmFOU0JuZmxwZXBKUFNKeFBPUDNHa05SeUc3OXdRcVFXck4yTWtnNUhrVVVoVUNTSlAteU9JdGZIV2o0dVRWdmk5VG5wcUtQM25hS0lPaGE5MQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTdDMkhFeTktb3NwWEJ1RmxuSC1zQmRLanN0LU14RVJ5RG1EMVc5U3hqaE81SWZHRm8yMDJpR3h4U2M1TEtfNWVWQU1BV3M3a0luS1hKQ3pEdEZrYWxEQ2E1VkJNcmI4OXdjb3ZvVnRUemZhY2tjdmpmRloySGh0Ujc3VG9jbW5WN1k2WVdUdUpjSkY3WUdUSHN1eHNSQ09NOHZhaXplNE5nYnJlY2tvVEVJQ3BPSnJwcjVsdWxn?oc=5",
+     "fonte": "Jornal Folha do Litoral",
+     "data": "2026-11-28T19:23:00+00:00"
+    },
+    {
+     "titulo": "Vídeo: Ministério Público investiga show de Shakira em Balneário Camboriú | Vídeos - Jornal do Almoço",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS1FPLVFzSU9qdHF5bDNsSEd4ZjBXd0d0eExucnRHV0FlMHJLOTF1X09ONk53c0xDWnJLVWxsQjBldko5RS1UNnlkZWc2M0Y4UUhTZVFtZmFQQVRma21jQTk5OEtBRy1INy1xRmwyQ3NySV9jVzdTekFoQVBWREJ5RTFxbkx2TV9vV1hkeXBtMkZWQUYzdnRiazlqdnUxbVlTb0g3ZFZMSTg1VG9TalF1SDh6cGhmNnFxMUQwTnNaNy14NHY0bXJ2YXJXcUQ2eURTYmxEaUJ2eXFYbnppZ2J0VHN4cm8?oc=5",
      "fonte": "G1",
-     "data": "2026-11-28T14:40:27+00:00"
+     "data": "2026-11-28T19:00:10+00:00"
     },
     {
-     "titulo": "Festival da Canção de Balneário Camboriú define os dez finalistas para a disputa deste sábado",
+     "titulo": "Balneário Camboriú cumpre pela primeira vez critérios para receber verba extra do Fundeb",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMXoySzd6WnhDdEhvRG1EMDcxSWN2cWR6OFZvTHNua1RhWi1hUThlRTRkOTMtelc0aXo1ZHdlY2pUVmZQOEd2RGxaeHpfUVZjYjlURjNvTHFmWlhCY3V3QU9Ic0EzLXNaQlEyeVJuY2NPN0Y4M1ljOWpqRlRMRmRjMWdicDFTSHJyZGphNEpnbnpTdklGRHVtSVQxRmxxY0R0YlFtMzV6X3d2anBaV3JQcGhiT2ZtWGV2Y0tPVWM2bWlDeGc?oc=5",
-     "fonte": "Página 3",
-     "data": "2026-11-28T14:27:28+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeEtJMTBwUUtSRnRnUGs5WUZ1eFdFNUcxX1JzNVZ6MWFNSVdLUUdFcWVNN091clpSZVN0Q0RXaW1tS09MMVpqdXgtZW9XaGFzVWdwTHRlNDhha0F5Sk5LNjJQdTdxRUZDX1NJV3hJQ0FwaXdYeXd6UFBzOFVpZTNPQTFFYmpMS3JFMlNsRWdsVzNqVElOaFpyRjRBNDhzcFQ3dFoyb1ZIODYxRkZaR2JaX1VnYTMtUEFETHdtSXB4ZkdnUVBLdGF4U0R5OTJMbU5OSFRHRUVDRQ?oc=5",
+     "fonte": "Santa Catarina em Pauta",
+     "data": "2026-11-28T18:05:00+00:00"
+    },
+    {
+     "titulo": "Área reservada de 50 mil m² na areia e mais: porque show de Shakira no réveillon 2027 de Balneário Camboriú (SC) virou polêmica; MP dá 5 dias para prefeitura se posicionar",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNckVRaDBVTkI3dV8tTFA2dlo2b0hKZ1B3Ukl3eUIwQWZiNEI5RExheDhQTEJKQ0NlNU9MOXFJX0JhSTNPQklMTmRVUVJFYWxraGdHV3Q1MTJ0Tl9VVGF5dGtha1o5dzU1LXZNNVVmbDMzQU5TNmEzQjh2aTlTMEhpd0FTVndCNVJwWkJVZlJTaUZDSVN0VlE1OGVyaFNLckd5TmhBNC01a29xQnphRFJ1VHFqZDYtQUpxMFZERmd5NGFhWnZnUXFxekQwVzVpWmJkekpzS1VjankteS01Z3E2cEtwYl8wWEZDRk1TNTNmMzhKVUN3RXBIRXJYVGtVN1dUUWpHdjk0Y3JwbzQzTG0tX2cwamJ3bldSSU1yMUlOOC1rQklocUVMOU9TQ3otVjNwYUQ3c1VSb0JTR1RVWmhuenk5aERwRkdtVDZ5ejBSejN5bXdPV1pGcTRlbVB3LS1YMFV6NQ?oc=5",
+     "fonte": "Terra",
+     "data": "2026-11-28T17:45:00+00:00"
     }
    ]
   }

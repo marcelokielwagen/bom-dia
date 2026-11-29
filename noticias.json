@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T23:40:22.278634+00:00",
+ "atualizado": "2026-11-29T07:25:18.055382+00:00",
  "ibovespa": {
   "pontos": 176573,
   "variacao": -0.13,
@@ -9,11 +9,6 @@
   "nome": "Quem Ama Cuida",
   "canal": "TV Globo",
   "exibicoes": [
-   {
-    "data": "2026-11-26",
-    "inicio": "21:30",
-    "duracao": 70
-   },
    {
     "data": "2026-11-27",
     "inicio": "21:30",
@@ -123,46 +118,16 @@
   }
  ],
  "alertas": {
-  "blumenau": [
-   {
-    "tipo": "Chuvas Intensas",
-    "severidade": "Perigo Potencial",
-    "cor": "#FFFE00",
-    "inicio": "2026-11-28 00:00",
-    "fim": "2026-11-28 23:59",
-    "riscos": [
-     "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h). Baixo risco de corte de energia elétrica, queda de galhos de árvores, alagamentos e de descargas elétricas."
-    ]
-   }
-  ],
-  "bc": [
-   {
-    "tipo": "Chuvas Intensas",
-    "severidade": "Perigo Potencial",
-    "cor": "#FFFE00",
-    "inicio": "2026-11-28 00:00",
-    "fim": "2026-11-28 23:59",
-    "riscos": [
-     "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h). Baixo risco de corte de energia elétrica, queda de galhos de árvores, alagamentos e de descargas elétricas."
-    ]
-   }
-  ]
+  "blumenau": [],
+  "bc": []
  },
  "rio": {
-  "nivel": 2.87,
-  "leitura": "2026-11-28 20:00",
+  "nivel": 2.51,
+  "leitura": "2026-11-29 04:00",
   "estagio": "Normalidade",
   "tendencia": "descendo",
-  "variacao3h": -0.09,
+  "variacao3h": -0.19,
   "historico": [
-   3.56,
-   3.55,
-   3.53,
-   3.51,
-   3.51,
-   3.49,
-   3.46,
-   3.43,
    3.42,
    3.44,
    3.47,
@@ -178,7 +143,15 @@
    2.96,
    2.91,
    2.89,
-   2.87
+   2.87,
+   2.82,
+   2.79,
+   2.78,
+   2.75,
+   2.7,
+   2.63,
+   2.57,
+   2.51
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
@@ -1593,11 +1566,11 @@
      "data": "2026-11-28T18:01:24+00:00"
     },
     {
-     "titulo": "Irã usou Starlink em ataques contra forças dos EUA e deixou Musk furioso, diz jornal",
-     "resumo": "Irã exibe arsenal militar em exposição em Teerã O Irã utilizou a rede de internet via satélite Starlink, controlada pelo bilionário Elon Musk, em operações militares contra forças dos Estados Unidos no Oriente Médio…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/ira-usou-starlink-em-ataques-contra-forcas-dos-eua-e-deixou-musk-furioso-diz-jornal.ghtml",
+     "titulo": "Espanha: direita ganha força entre jovens nas eleições legislativas antecipadas",
+     "resumo": "Espanha vai às urnas neste domingo (29) nas eleições gerais antecipadas O voto jovem na Espanha está mais voltado para a direita do que nunca.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-legislativas-antecipadas.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-11-28T22:36:43+00:00"
+     "data": "2026-11-29T05:10:34+00:00"
     },
     {
      "titulo": "Disputa acirrada na Espanha pode enfraquecer principal voz da centro-esquerda na União Europeia",
@@ -1614,11 +1587,11 @@
      "data": "2026-11-28T22:32:15+00:00"
     },
     {
-     "titulo": "O jihadismo global falhou ou está apenas mudando de forma?",
-     "resumo": "Arroz, macarrão, açúcar, óleo de cozinha e feijão. São produtos que dificilmente esperaríamos ver na propaganda jihadista.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/o-jihadismo-global-falhou-ou-esta-apenas-mudando-de-forma.ghtml",
+     "titulo": "'Guerra híbrida': sabotagem russa na Europa aumentou 16% e se tornou mais complexa, diz instituto",
+     "resumo": "Incidentes de sabotagem na Europa atribuídos à Rússia tiveram um aumento de 16% no último ano e se tornaram mais complexos, segundo um levantamento do Instituto Internacional de Estudos Estratégicos (IISS, na sigla em…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/29/guerra-hibrida-sabotagem-russa-europa-aumentou-16percent-diz-instituto.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-11-28T20:53:42+00:00"
+     "data": "2026-11-29T05:10:27+00:00"
     },
     {
      "titulo": "Fabricante europeia de tanques atrai número recorde de candidatos a emprego",
@@ -1635,11 +1608,11 @@
      "data": "2026-11-28T21:18:11+00:00"
     },
     {
-     "titulo": "Copiloto de helicóptero que transportou papa Leão XIV morre em acidente aéreo no Peru",
-     "resumo": "Um militar que participou do transporte do papa Leão XIV durante a visita do pontífice ao Peru morreu na queda de um helicóptero da Força Aérea peruana, na quinta-feira (26).",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/copiloto-de-helicoptero-que-transportou-papa-leao-xiv-morre-em-acidente-aereo-no-peru.ghtml",
+     "titulo": "Taiwan abre caminho para retomada da energia nuclear após referendo",
+     "resumo": "Wally Santana / AP A maioria dos moradores de Taiwan que votaram nas eleições locais deste sábado (28) decidiu abandonar uma política que previa a desativação gradual das usinas nucleares da ilha, uma mudança que o…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/29/taiwan-abre-caminho-para-retomada-da-energia-nuclear-apos-referendo.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-11-28T20:24:05+00:00"
+     "data": "2026-11-29T04:25:27+00:00"
     }
    ]
   },
@@ -1648,60 +1621,60 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
-     "resumo": "PF prende Augusto Lima, ex-CEO do Banco Master O ex-banqueiro Augusto Lima, que voltou a ser preso neste sábado (28) pela Polícia Federal (PF) por descumprimento de medida cautelar que o proibia de \"gerir, dirigir ou…",
-     "link": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
+     "titulo": "Atrasos, contratos em risco e até falha de segurança: entenda crise do BRB com tribunais",
+     "resumo": "Sede do Banco de Brasília (BRB), na capital TV Globo Além da crise envolvendo as operações com o Banco Master, o Banco de Brasília (BRB) enfrenta questionamentos sobre contratos para administrar depósitos judiciais de…",
+     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-11-28T22:58:51+00:00"
+     "data": "2026-11-29T04:06:52+00:00"
     },
     {
-     "titulo": "Caixa restabelece sistemas e aplicativos depois de instabilidade",
-     "resumo": "A instituição financeira confirmou que houve instabilidade pela manhã; pico de reclamações registrou 1.134 relatos de falhas técnicas",
-     "link": "https://www.poder360.com.br/poder-economia/caixa-restabelece-sistemas-e-aplicativos-depois-de-instabilidade/",
+     "titulo": "Netanyahu aceita ceder cargo de premiê a Eisenkot por acordo",
+     "resumo": "Líder do Likud propõe alternância no comando do governo israelense e defende a retomada imediata das negociações para formar uma coalizão",
+     "link": "https://www.poder360.com.br/poder-internacional/netanyahu-aceita-ceder-cargo-de-premie-a-eisenkot-por-acordo/",
      "fonte": "Poder360",
-     "data": "2026-11-28T23:26:49+00:00"
+     "data": "2026-11-29T02:42:07+00:00"
     },
     {
-     "titulo": "Trabuco e Durigan se reúnem na terça; futuro ministro ainda não definiu nomes de sua equipe para transição",
-     "resumo": "O novo ministro da Fazenda, Luiz Carlos Trabuco, se reunirá pela primeira vez com o atual chefe da pasta, Dario Durigan, na próxima terça-feira (1º).",
-     "link": "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml",
+     "titulo": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
+     "resumo": "Uma nova reforma do Judiciário deve entrar na agenda do novo governo Lula. A implementação das mudanças, porém, dependerá de um cenário político complexo.",
+     "link": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-11-28T22:05:17+00:00"
+     "data": "2026-11-29T03:00:00+00:00"
     },
     {
-     "titulo": "Desfile de Ação de Graças é realizado fora da data pela 1ª vez nos EUA",
-     "resumo": "Previsão de ventos fortes levou ao adiamento da 100ª edição do evento da Macy’s, que reuniu multidões em Nova York",
-     "link": "https://www.poder360.com.br/poder-internacional/desfile-de-acao-de-gracas-e-realizado-fora-da-data-pela-1a-vez-nos-eua/",
+     "titulo": "Zema critica Lula por chamar FHC de “morto-vivo” e pede respeito",
+     "resumo": "Ex-governador de Minas Gerais afirma que seu pai tem a mesma doença do tucano e faz reflexão sobre a dignidade humana; petista pediu desculpas pelo o que chamou de \"gafe muito ruim\"",
+     "link": "https://www.poder360.com.br/poder-gente/zema-critica-lula-por-chamar-fhc-de-morto-vivo-e-pede-respeito/",
      "fonte": "Poder360",
-     "data": "2026-11-28T23:15:23+00:00"
+     "data": "2026-11-29T02:27:38+00:00"
     },
     {
-     "titulo": "Javier Milei diz não ter interesse em ser convidado para a cerimônia de posse de Lula",
-     "resumo": "O presidente da Argentina, Javier Milei, discursa durante a inauguração da exposição “Belgrano, a revolução das ideias”, no Museu da Casa Rosada, em Buenos Aires, em 14 de novembro de 2026. Presidência da Argentina.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/28/javier-milei-diz-nao-ter-interesse-em-ser-convidado-para-a-cerimonia-de-posse-de-lula.ghtml",
+     "titulo": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
+     "resumo": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, que pode abrir caminho para a redução das penas do ex-presidente Jair Bolsonaro e de condenados pelos ataques de…",
+     "link": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-11-28T19:15:51+00:00"
+     "data": "2026-11-29T03:00:00+00:00"
     },
     {
-     "titulo": "Bolsonaro tem melhora clínica e avança para dieta cremosa, diz boletim",
-     "resumo": "Ex-presidente continua em tratamento contra suboclusão intestinal e broncopneumonia; internado desde 20 de novembro, segue sem previsão de alta",
-     "link": "https://www.poder360.com.br/poder-saude/bolsonaro-tem-melhora-clinica-e-avanca-para-dieta-cremosa-diz-boletim/",
+     "titulo": "Sergio Janikian é eleito presidente do Corinthians",
+     "resumo": "Empresário comandará o clube até 2029 e terá como uma das prioridades a recuperação financeira do Timão",
+     "link": "https://www.poder360.com.br/poder-sportsmkt/sergio-janikian-e-eleito-presidente-do-corinthians/",
      "fonte": "Poder360",
-     "data": "2026-11-28T22:53:07+00:00"
+     "data": "2026-11-29T02:22:39+00:00"
     },
     {
-     "titulo": "Presidente do PL diz que vai se reunir com Lula na terça-feira",
-     "resumo": "O presidente do PL, Valdemar Costa Neto, disse ao blog neste sábado (28) que vai se reunir com o presidente Luiz Inácio Lula da Silva (PT) na próxima terça-feira (1º), às 16h, no Palácio do Planalto.",
-     "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml",
+     "titulo": "Congresso tem 150 propostas sobre mudanças do judiciário",
+     "resumo": "O Congresso Nacional tem em tramitação pelo menos 150 propostas de emenda à Constituição (PECs) que preveem mudanças no Judiciário, segundo levantamento do g1.",
+     "link": "https://g1.globo.com/politica/noticia/2026/11/29/congresso-pecs-judiciario-levantamento.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-11-28T19:06:54+00:00"
+     "data": "2026-11-29T03:00:00+00:00"
     },
     {
-     "titulo": "PF prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
-     "resumo": "Medida foi determinada pelo presidente do STF, Edson Fachin; mandado de prisão integra a 11ª fase da operação Compliance Zero",
-     "link": "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
+     "titulo": "Michelle divulga declaração de Bolsonaro assinada como “Jonny Bravo”",
+     "resumo": "Senadora eleita celebrou 19 anos de casamento com o ex-presidente, internado desde 20 de novembro no Hospital DF Star",
+     "link": "https://www.poder360.com.br/poder-gente/michelle-divulga-declaracao-de-bolsonaro-assinada-como-jonny-bravo/",
      "fonte": "Poder360",
-     "data": "2026-11-28T22:40:36+00:00"
+     "data": "2026-11-29T02:14:10+00:00"
     }
    ]
   },
@@ -1724,11 +1697,11 @@
      "data": "2022-05-16T12:00:00+00:00"
     },
     {
-     "titulo": "Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
-     "resumo": "O departamento do governo britânico responsável pelo pagamento de pensões e benefícios sociais informou neste sábado (28) que tirou seus serviços do ar após sofrer um ataque cibernético.",
-     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/28/ataque-hacker-tira-do-ar-servicos-de-previdencia-e-beneficios-do-governo-britanico.ghtml",
+     "titulo": "Minha semana usando o Muse, a grande aposta da Meta na corrida de IA: 'Útil, mas atrapalhado'",
+     "resumo": "Acabei de passar uma semana usando o Muse, o agente de inteligência artificial da Meta que será lançado nesta terça-feira (24/11) no Reino Unido. Ainda não há data para lançamento no Brasil.",
+     "link": "https://g1.globo.com/inovacao/noticia/2026/11/29/minha-semana-usando-o-muse-a-grande-aposta-da-meta-na-corrida-de-ia-util-mas-atrapalhado.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-11-28T17:04:45+00:00"
+     "data": "2026-11-29T05:10:29+00:00"
     },
     {
      "titulo": "Como mudar o volume do rádio em GTA 6? Confira o tutorial",
@@ -1745,11 +1718,11 @@
      "data": "2022-05-09T12:00:00+00:00"
     },
     {
-     "titulo": "Usuários relatam falha em sistemas da Caixa; banco disse que identificou instabilidades e resolveu problema",
-     "resumo": "om disso, serviços como Nas redes sociais, usuários relataram que estão com dificuldades de acessar os sistemas da Caixa na manhã deste sábado (28).",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/11/28/nas-redes-sociais-usuarios-relatam-falha-nos-sistemas-da-caixa.ghtml",
+     "titulo": "Ataque hacker tira do ar serviços de previdência e benefícios do governo britânico",
+     "resumo": "O departamento do governo britânico responsável pelo pagamento de pensões e benefícios sociais informou neste sábado (28) que tirou seus serviços do ar após sofrer um ataque cibernético.",
+     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/28/ataque-hacker-tira-do-ar-servicos-de-previdencia-e-beneficios-do-governo-britanico.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-11-28T14:30:30+00:00"
+     "data": "2026-11-28T17:04:45+00:00"
     },
     {
      "titulo": "GTA 6 usa história de amor para entregar o ápice da Rockstar no mundo dos games",
@@ -1766,11 +1739,11 @@
      "data": "2022-05-04T12:00:00+00:00"
     },
     {
-     "titulo": "Nas escolas, 1 em cada 8 meninos admite ter criado nudes com IA; alunas e professoras são as vítimas",
-     "resumo": "Um levantamento inédito divulgado nesta semana pela ONG SaferNet Brasil mostra que 12,4% dos meninos adolescentes ouvidos (um em cada oito) admitem já ter criado ao menos um deepfake sexual.",
-     "link": "https://g1.globo.com/educacao/noticia/2026/11/28/safernet-estudo-deepfake-escola.ghtml",
+     "titulo": "Usuários relatam falha em sistemas da Caixa",
+     "resumo": "om disso, serviços como Clientes relataram que estão com dificuldades de acessar os sistemas da Caixa Econômica Federal ao longo deste sábado (28).",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/11/28/nas-redes-sociais-usuarios-relatam-falha-nos-sistemas-da-caixa.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-11-28T10:42:35+00:00"
+     "data": "2026-11-28T14:30:30+00:00"
     },
     {
      "titulo": "GTA 6 permite viajar de ônibus e metrô; veja como funciona",
@@ -1793,11 +1766,11 @@
      "data": "2026-11-28T14:51:45+00:00"
     },
     {
-     "titulo": "Rússia - Ações fecharam o pregão em queda e o Índice MOEX Russia Index terminou sem alterações",
+     "titulo": "Gastos online na Black Friday nos EUA sobem 11% e batem recorde de US$ 13,1 bilhões",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/russia--acoes-fecharam-o-pregao-em-queda-e-o-indice-moex-russia-index-terminou-sem-alteracoes-2139609",
+     "link": "https://br.investing.com/news/stock-market-news/gastos-online-na-black-friday-nos-eua-sobem-11-e-batem-recorde-de-us-131-bilhoes-2139640",
      "fonte": "Investing.com",
-     "data": "2026-11-28T21:20:20+00:00"
+     "data": "2026-11-29T05:54:56+00:00"
     },
     {
      "titulo": "Lula defende Trabuco na Fazenda, critica escolha de Levy e diz que futuro ministro é de confiança",
@@ -1821,11 +1794,11 @@
      "data": "2026-11-28T14:50:00+00:00"
     },
     {
-     "titulo": "Partido governante de Taiwan avança nas eleições locais monitoradas pela China",
+     "titulo": "Cyber Monday: última chance de obter 60% de desconto no InvestingPro",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/partido-governante-de-taiwan-avanca-nas-eleicoes-locais-monitoradas-pela-china-93CH-2139607",
+     "link": "https://br.investing.com/news/stock-market-news/cyber-monday-ultima-chance-de-obter-60-de-desconto-no-investingpro-2139637",
      "fonte": "Investing.com",
-     "data": "2026-11-28T21:03:03+00:00"
+     "data": "2026-11-29T04:56:10+00:00"
     },
     {
      "titulo": "‘Nanocoins’: Saiba mais sobre as criptomoedas de menor valor de mercado e como buscar lucros explosivos nesse segmento",
@@ -1849,11 +1822,11 @@
      "data": "2026-11-28T14:18:18+00:00"
     },
     {
-     "titulo": "Fundo do Mubadala faz oferta para elevar participação na Kepler Weber a até 45%",
+     "titulo": "Última chance: desbloqueie o menor preço do InvestingPro de 2026 antes do fim da Cyber Monday",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/fundo-do-mubadala-faz-oferta-para-elevar-participacao-na-kepler-weber-a-ate-45-2139604",
+     "link": "https://br.investing.com/news/stock-market-news/so-ate-amanha-acesse-as-melhores-pechinchas-de-tecnologia-de-wall-street-por-menos-de-us-750-por-mes-2139636",
      "fonte": "Investing.com",
-     "data": "2026-11-28T20:35:21+00:00"
+     "data": "2026-11-29T04:47:06+00:00"
     }
    ]
   },
@@ -1862,11 +1835,11 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "Blumenau Open fecha a temporada de challengers no Brasil em 2026",
+     "titulo": "Vestidos feitos por detentos de Chapecó encantam em desfile em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUZJbk1PdFRIcWFaaDY0a05ka0V3NzA1RmNiYUwwVG1TWTA0MEdBZUVEbEt3RnI4dE9ObjBMTklWXzNiVlJuM0xjUGdsQjJXVkhzZlRPNlhOQXoxdldyemtqTTAtY2FkZUlTdUpISVItanBQYkxTNlllT2piVHdNREpxVS0tTUg5YmZzSFczQkhfTi1jZWZFOEJOU3dVZTRkdEE?oc=5",
-     "fonte": "TenisBrasil",
-     "data": "2026-11-28T22:20:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmtsYXNtcmIzNF9SWWs4cTVxd2N6UWVqZFhDR0dKMGNQUzRVOVdBa1dadDlWT2hGdlVKZ1poV0VqZE02eWZoX1B4bVk5WjhnaU16aURNd0JRM0hXUkNKYndWWFN0NDg5SlE2RW9rYmxDTHpDYkI2ZjNhQjZGcFItRkpTYm9ZMGxHN3VmaWt1VjVBX0tCVWpxOGdWVTAyWDg?oc=5",
+     "fonte": "Click Xaxim",
+     "data": "2026-11-28T19:27:06+00:00"
     },
     {
      "titulo": "Blumenau Futsal vence Rio do Sul e está na grande final do JASC 2026.",
@@ -1874,6 +1847,20 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc19lZDZjRENpVmpJOFUxV09OMWpKS3Y4WlB2cmNUZTE3MTN4V1czdGtYNkNiWHZkNEJ5TFpMc3BVR2RWdHltbkg4Ul8wYy14S2ZhNWt6Rm5vc24zYVdJN3dPemF2ckt1X2tUa2VjWmlTSTBzNXpCa0FUUklrRzhOOHltSXloaFY5MzJFLW00RFJJeDFoWi10Tzh4QXg?oc=5",
      "fonte": "Blog do Jaime",
      "data": "2026-11-28T18:15:00+00:00"
+    },
+    {
+     "titulo": "Torcida do Palmeiras em Blumenau se reúne para acompanhar a decisão final",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdUpWYmltVWIycEdLSTg3d0JGNnVKV3ZoeWpudFNRdFZsTVZ1YTRaRjZJOGVPY0dldjJuWmF4elZRZUxXYV9scXdLcnhFb1NHSjJrY0FYS0l4dlZ0X3BxbGkzMURrdm1EUU94MlhnbjFMdXhiNTNQM1ZrNW1BV1IxcFhUdXEwcUhfRkF6bGVEblhuMVhDZWszUTBoQzBnTjA3Sll1Rw?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-11-28T18:10:40+00:00"
+    },
+    {
+     "titulo": "Jasc: Chapecó perde final do futsal para Blumenau, é campeão geral no tênis de mesa e termina em 6º lugar",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdG54Z3pMVjZoM1pCakJtWHc5Yy1IVDg5S3g2TXVrOTE1WWJIWGZfN2VNQjY0ZzZRMGZEVV9OZ2VqdV9OY0ZwbWlfTVhWQzBzTm40U0V0UzN2bjl1WXV5WnotMTdGVVRnT2xhU2ZsRWE5N2pBRWNodmRiOVJtS0VHSFROcWdWby03b29xUE9USUl6SmFjOUtzZFVaSQ?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-11-28T18:10:25+00:00"
     },
     {
      "titulo": "Professor de jiu-jitsu de Blumenau Jean Feijó é vice campeão da Europe Cup, um dos maiores campeonatos da Espanha!",
@@ -1897,25 +1884,11 @@
      "data": "2026-11-28T16:37:38+00:00"
     },
     {
-     "titulo": "Câmeras flagram suspeita de furto em supermercado e jovem acaba presa em Blumenau",
+     "titulo": "Rally da Inclusão reúne aventura e solidariedade em evento especial em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd2p2WGZ6bldQUjF3MU1OWlhjSU85QU9RM01CZFNfM0FwY3BXM3J0cDItRWd0Zy02RlVVc1Q0NUV4Rmp4dFhxRWtNS3ZMZmRRcF9IcTVsZFdzczJHX2VHQUZfempXNWd2NURmWXZNZXlzYjQxd0ZBOHBaZzQ0U1dLN0tqWE9HUQ?oc=5",
-     "fonte": "Testo Notícias",
-     "data": "2026-11-28T13:56:41+00:00"
-    },
-    {
-     "titulo": "“Vocês PM de SC estão atrasando nosso lado”: jovem de 18 anos é presa suspeita de furto em supermercado em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZnhCZnhBeG9CQzFLcmJuamxFLWlOZUpDWVBWeHhaUEtpRzdEN3F5WVZhaVhJcFJ2T0x5YzZDZFZJYmNXdXFzbFBwamU4TktYRVdNQUJfdVVQdTl2OE1VdTE3by1PaXpJNTMzT1cyNlFkSm94Wlo4R0lfTjZpcUpEWGNDZS1HRXlwSVZ5SmttVm4tMDJjb2RxZXRHMDBEa1FJeVlYNUVsbnBmUm4zVHNRcnk4WUJxQWE4WWRQd3U0aDVXZ1FVTWtQZWs1MnpjNXZDQ1duUlFB?oc=5",
-     "fonte": "OCP News",
-     "data": "2026-11-28T12:09:25+00:00"
-    },
-    {
-     "titulo": "Jovem de 18 anos é presa suspeita de furtar supermercado em Blumenau e diz que PM de SC está “atrasando o lado”",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUDdFSXRpSzNnOGsxc3RQanI2N2tLX0dYaGkxcS0tLXozaFdRT09sRFRwT21kTWQ0YU5nMGp6QVVvZGlBZ2pyM3JlNEJtZzFyX09hWFZ6YklKWWtOYjN5Zi1zeWJUS3NzVEFxdVpPcFNudUgxRk9BS0FqZmlWa0Rvc3BmQ2Y2ZUdIRkdoUTBXcUIxY2tmcEVTQVBBdjVlTEhFVmJjUlZSNzNjLWVnSDc2VkotMDRXcktiR1JLcThlS3VSc1c5MmZrUW9Nb2xXejF6ak1Tc3Rsak1na1lkVkdJ?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-11-28T11:56:18+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOFFmNlZwelBaVEtiVHkxV2xCTjBlZUs5SmlULWdWUVRPTHFxdzhpYUJGZ0JYdEF2eDdwQUV5MklMMFluYmJtNHhRM0lFSUdoSng3WUFVT2ZYTmVzZkZ5VEJmbDRGZ05fNzh0NHNjNkFHYWtfcElYSGZiYkpXRG1vaU0xMTNGQ2RIYmROaFhQOTdwa2NMTzdlVFZIaXJWeXM1ZVpQVnk1VXZySFp5?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-11-28T15:14:00+00:00"
     }
    ]
   },
@@ -1924,18 +1897,46 @@
    "nome": "Balneário Camboriú",
    "noticias": [
     {
-     "titulo": "Sindicalista de BC denuncia ter sido atingida por porta empurrada por dono de escola durante reunião",
+     "titulo": "Balneário Camboriú: Obra na Ponte do Barranco é concluída",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzhEc0JEZjBRNC0tenNHbWtIbkRVOHlJRHFMaVFzUENaX2NDSnhHNTdsWlpQMHhCYzZYQk5pX1laYzVlTkNWVFRTdUdaTG9zMVlrTjhDQjRCbWNkal9ldHhqa1A2SHp6UElQOVFNZGh4VDc0emhXNEJNTy1BWFk0eGU2UWh4b3NyNThfV2tmZzZtMmhsUDRpaWZWUDlBLTU0cXpWbGdPUFh3VkRCZi1JZUYwXzAwUl9hOTNtdzU1LVBLTVRoaFJBYkVJMzNEMmNaUkxWWkZ3?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-11-28T22:33:41+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3RUcGRYYWxNRXpkTmE3RUZZZXdSeDZVYm1YZy1nLVJqTk95QlVGR0h5NzRDMnpvd1duYm9wTnVFVzBhM0lkYllDVktXZWdXOHQzQ2RIUXBXSS12b0hRRjdzTkQ3N1VMb2JBVDkxQmNSTV9UejFZbG5hd1ZXMTBpS3ZFWVpmMzBGSzBmOFBwdEhWRGlQ?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-11-29T04:47:00+00:00"
     },
     {
-     "titulo": "Mutirão do Novembro Azul faz 180 atendimentos em Balneário Camboriú",
+     "titulo": "Viva o Natal BC: Centenas de pessoas trabalham para realizar os desfiles natalinos",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQllnaURxb0ItZjdIMHNUaXRyak95TnpwVkFZbDgxYWtiWUFIVlFjV0JIeVNnNDNWcWhUNWdITWFTaHBtXzJVT1UxMHZ0UGdoZG9RQVBQbFNnVGNWREZab1NXckM4aFJPbjZuaExjQWgtNWhHaEhncmlPYnlzdGxlZzdDcU8yWmN0bEh4Z2xVOXNOSVExMm5yanlEcjRNVjhZV1FQSjFrdw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0ZvaVRiMWtVMHl5Q2lpeGM1N3pYOE1SSjUwZHA4dGwzODk1YjRGbi1qel9hUl9KR0tZWjNTZkgtUHMtVGRTVm94Vm9BNWVXdG5pMUNmb2JXalBqdzdWZldJdmhMbG52YURtY3FLd2JPV0NfTmJ3am9uY21SOGp3WXIwOTZob3VFM3ZtaVlVR0tfYmZiQVlCbE40cTR4TmxDT3VpTHZzelEwd3pBZVllT3hZVWdOQQ?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-11-29T04:28:00+00:00"
+    },
+    {
+     "titulo": "Bastidores do desfile de Natal de Balneário Camboriú envolvem centenas de pessoas, de artistas a agentes de trânsito",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObVlqVjQ2dFQ0U3VqNUY4dHY0eWFsNHhPMVY5SldleWNmSDhuLUdKUXZnVkJGNW52NnE1OEE5UFd1Ri0xSnZ1dktvcHV1SWlseTZIWlpEY1MyQVNiQW1LZUt0VHR1MWlzY1BmYWdGcG9QVDlsaUxvdXlmNTljR1Y5M0g4UlZlelZhRHJ5dElwSHNUckI3SEtCVTJNelZSNDJ2SEVqQW9mbWhBd1ZWQ1NvMVhJU1BIdEUyZkREU25kVWs3aXdteGp3VVdyazRhaGx6WmY0UDJGT1BKWjlwQ09VOGZ4bkhzeFk?oc=5",
      "fonte": "TopElegance",
-     "data": "2026-11-28T22:08:00+00:00"
+     "data": "2026-11-29T02:47:00+00:00"
+    },
+    {
+     "titulo": "Três pessoas são mortas a tiros no Canto do Lamim, em Florianópolis; dois suspeitos são presos na SC-401",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNGdvRXdERXpoU3FHbFdTWXFtRjk0c3c1VnM4c0Z6M1RabWxyTGl6LWRaRHhxRjVWTHd6bFp2S3ZWbVZXU09WamJoelVOOXpuMkF3UGU5cW15TUtYWm03eWlnOFBud0Zfd2lSbS1NY05QSHVWNjlRQm1ZNVhXbVF2Y000WTdPTHhnZTJhS2stT1Vjb1k2ZzFpNU14dDNrZ1BJSzIyaERiUlpiM2FmYy03b1E5amFzaDV6N0ppalduYjNmRGJIbjQ3dzBzMFc4eUNERFRDOHg2RERtS0U?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-11-29T01:41:00+00:00"
+    },
+    {
+     "titulo": "MP apura uso da Praia Central para show de Shakira no Réveillon em Balneário Camboriú",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObkUxTjBNNWVSUi1SR3puUTBuMUJ2azdHU0VzdC1VUEVlRE12dVZYbnBZb0hDOC04N213SFd0bzZ6RUlMSEJqakNHREUtS1J4YkhhbVlLaGZ2eVBlUW8zZ0pLOVNtaHhTLTdJbU9ja0Iyd0o0RUg4SDdPQnNvSWI3WTdxQ1RyYkEzSGxXVkZmSWxicmdHVFViUmdlWDhOQTNvdlpzQmpCR1U1YzE2YWtSYlJmdFhhdWVoQUJDaWs4WFpGZ9IBxwFBVV95cUxQMWJtbEZfaU43SUVKaE1KNE5Od0sxQjdCZVFSNHM4emVlalN6UVpRQ1RmZlY1Q09vRTJpZmVwSVlOOTEyWTFneHJWZkxWdHZKRFlaLVAxQlR5OEpSdF9jNEVZWlFtRkRxSHZjTnZja1Rib0xhNEdxQlY3aUs5UFprQUhkZmJDaXo5cXNSSGJBbzljV3dvU243cVRGTi1wRUwtV2IyaWRQaUJfSFFaSURTa0p3R2otWG5QTUc2ZXEyNFVra1dJU1dj?oc=5",
+     "fonte": "OBemdito",
+     "data": "2026-11-29T00:30:00+00:00"
+    },
+    {
+     "titulo": "Uso da praia de Balneário Camboriú para show de Shakira é investigado pelo Ministério Público",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWVVSlZJU1VjbVFuVklvNWx5RExleURKa0xfOFNRZ05YWFk0NE5keFBZVWtfM01jVmZOemRGdU1UaXN2OUhnSTdxQ0RHVDRuZjdBVVJDZFpCdkI1eGRSRXU4SmNTbWhUanhTTUxCb1lyd29pYUpXMzl4QkFvTXFBeExZc3N6U1BoUThYWWwzOWxJT1NKQ21YXzM0VkJPb2VsbEFmSUNQVXZGYU9TS2dPb1dpOE9ULUVNQkHSAb8BQVVfeXFMUDlRajkySDk3RlhjaFNyVjdtMHJ6YkJ1VVdTQUMwMV9nWE1ucm11SHBsMU5BLUR5eHVzUmFzTmZoalcxc256TC1saW5yV0haM2ZZVVhNcUU0QVRicEhVRkVZOU1Jbl9QT1BwMG16dGJvajFWdmxOWXlKeHlvYjBzZElFek9HUnhCWjhsWmFySjdTalB5T1dzVkhQQkJoMlBoS3Z0NWQxZzVaYV9kSDJQVjg0RC0wM0NLSzhMN3hOS2s?oc=5",
+     "fonte": "Jornal O Sul",
+     "data": "2026-11-29T00:19:56+00:00"
     },
     {
      "titulo": "PM prende homem procurado por tráfico de drogas no Centro de Balneário Camboriú",
@@ -1950,34 +1951,6 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDE3Q0xTZnJUNVdkalc0SDdTSDRyemg5ZG44d1pobzVMOWFONVUtdHQ1UmtoT21lNUxTU1RMUDNHSmQ5bWkyU3VQY1hjNW54TTFYeDZyWi1seTZYb3BudnJMLUFGdlhKNjN6NFpTOHBIQXpQR2IxRFBYdkFBVm1scEJ0SENrbDExTXN2MnRmMHlWcUhMMHEzUlUzRDhGVF9BTU84bU1DNG14MjBvZDU0?oc=5",
      "fonte": "nopontosc.com.br",
      "data": "2026-11-28T20:52:06+00:00"
-    },
-    {
-     "titulo": "ROMU de Balneário Camboriú promove treinamento integrado com equipes de outras cidades",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTdDMkhFeTktb3NwWEJ1RmxuSC1zQmRLanN0LU14RVJ5RG1EMVc5U3hqaE81SWZHRm8yMDJpR3h4U2M1TEtfNWVWQU1BV3M3a0luS1hKQ3pEdEZrYWxEQ2E1VkJNcmI4OXdjb3ZvVnRUemZhY2tjdmpmRloySGh0Ujc3VG9jbW5WN1k2WVdUdUpjSkY3WUdUSHN1eHNSQ09NOHZhaXplNE5nYnJlY2tvVEVJQ3BPSnJwcjVsdWxn?oc=5",
-     "fonte": "Jornal Folha do Litoral",
-     "data": "2026-11-28T19:23:00+00:00"
-    },
-    {
-     "titulo": "Vídeo: Ministério Público investiga show de Shakira em Balneário Camboriú | Vídeos - Jornal do Almoço",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS1FPLVFzSU9qdHF5bDNsSEd4ZjBXd0d0eExucnRHV0FlMHJLOTF1X09ONk53c0xDWnJLVWxsQjBldko5RS1UNnlkZWc2M0Y4UUhTZVFtZmFQQVRma21jQTk5OEtBRy1INy1xRmwyQ3NySV9jVzdTekFoQVBWREJ5RTFxbkx2TV9vV1hkeXBtMkZWQUYzdnRiazlqdnUxbVlTb0g3ZFZMSTg1VG9TalF1SDh6cGhmNnFxMUQwTnNaNy14NHY0bXJ2YXJXcUQ2eURTYmxEaUJ2eXFYbnppZ2J0VHN4cm8?oc=5",
-     "fonte": "G1",
-     "data": "2026-11-28T19:00:10+00:00"
-    },
-    {
-     "titulo": "Balneário Camboriú cumpre pela primeira vez critérios para receber verba extra do Fundeb",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeEtJMTBwUUtSRnRnUGs5WUZ1eFdFNUcxX1JzNVZ6MWFNSVdLUUdFcWVNN091clpSZVN0Q0RXaW1tS09MMVpqdXgtZW9XaGFzVWdwTHRlNDhha0F5Sk5LNjJQdTdxRUZDX1NJV3hJQ0FwaXdYeXd6UFBzOFVpZTNPQTFFYmpMS3JFMlNsRWdsVzNqVElOaFpyRjRBNDhzcFQ3dFoyb1ZIODYxRkZaR2JaX1VnYTMtUEFETHdtSXB4ZkdnUVBLdGF4U0R5OTJMbU5OSFRHRUVDRQ?oc=5",
-     "fonte": "Santa Catarina em Pauta",
-     "data": "2026-11-28T18:05:00+00:00"
-    },
-    {
-     "titulo": "Área reservada de 50 mil m² na areia e mais: porque show de Shakira no réveillon 2027 de Balneário Camboriú (SC) virou polêmica; MP dá 5 dias para prefeitura se posicionar",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNckVRaDBVTkI3dV8tTFA2dlo2b0hKZ1B3Ukl3eUIwQWZiNEI5RExheDhQTEJKQ0NlNU9MOXFJX0JhSTNPQklMTmRVUVJFYWxraGdHV3Q1MTJ0Tl9VVGF5dGtha1o5dzU1LXZNNVVmbDMzQU5TNmEzQjh2aTlTMEhpd0FTVndCNVJwWkJVZlJTaUZDSVN0VlE1OGVyaFNLckd5TmhBNC01a29xQnphRFJ1VHFqZDYtQUpxMFZERmd5NGFhWnZnUXFxekQwVzVpWmJkekpzS1VjankteS01Z3E2cEtwYl8wWEZDRk1TNTNmMzhKVUN3RXBIRXJYVGtVN1dUUWpHdjk0Y3JwbzQzTG0tX2cwamJ3bldSSU1yMUlOOC1rQklocUVMOU9TQ3otVjNwYUQ3c1VSb0JTR1RVWmhuenk5aERwRkdtVDZ5ejBSejN5bXdPV1pGcTRlbVB3LS1YMFV6NQ?oc=5",
-     "fonte": "Terra",
-     "data": "2026-11-28T17:45:00+00:00"
     }
    ]
   }

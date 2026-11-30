@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T17:49:35.155949+00:00",
+ "atualizado": "2026-11-30T00:12:13.640469+00:00",
  "ibovespa": {
   "pontos": 176573,
   "variacao": -0.13,
@@ -82,7 +82,7 @@
    "grupo": "indices",
    "simbolo": "^N225",
    "preco": 58711.11,
-   "variacao": 2.11
+   "variacao": 0.0
   },
   {
    "id": "dax",
@@ -144,19 +144,12 @@
   ]
  },
  "rio": {
-  "nivel": 2.65,
-  "leitura": "2026-11-29 14:00",
+  "nivel": 2.74,
+  "leitura": "2026-11-29 21:00",
   "estagio": "Normalidade",
   "tendencia": "subindo",
-  "variacao3h": 0.05,
+  "variacao3h": 0.1,
   "historico": [
-   3.11,
-   3.03,
-   2.96,
-   2.91,
-   2.89,
-   2.87,
-   2.82,
    2.79,
    2.78,
    2.75,
@@ -173,7 +166,14 @@
    2.6,
    2.64,
    2.64,
-   2.65
+   2.65,
+   2.64,
+   2.61,
+   2.62,
+   2.64,
+   2.69,
+   2.71,
+   2.74
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
@@ -1581,60 +1581,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha",
+     "titulo": "Conservadores vencem na Espanha e podem governar com direita radical pela primeira vez",
+     "resumo": "Partido Popular (PP), liderado por Alberto Núñez Feijóo, será a principal força do Parlamento e poderá alcançar maioria com Vox, da direita radical; pleito teve participação recorde e era acompanhado com grande…",
+     "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-11-30T00:08:19+00:00"
+    },
+    {
+     "titulo": "Quem é Alberto Núñez Feijóo, líder de centro-direita que pode assumir o governo da Espanha",
+     "resumo": "O Partido Popular (PP), de centro-direita, venceu as eleições parlamentares realizadas neste domingo (29) na Espanha.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/29/quem-e-alberto-nunez-feijoo.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-11-29T23:07:49+00:00"
+    },
+    {
+     "titulo": "Direita vence eleição na Espanha e deve decretar fim do governo do socialista Pedro Sánchez",
+     "resumo": "Conservadores do PP lideram contagem e ultradireitista Vox amplia bancada. Juntos, partidos têm cadeiras suficientes para eleger o próximo primeiro-ministro e encerrar governo de esquerda de Sánchez, no poder desde 2018.",
+     "link": "https://www.dw.com/pt-br/direita-vence-eleição-na-espanha-e-deve-decretar-fim-do-governo-do-socialista-pedro-sánchez/a-80092874?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-11-29T22:34:00+00:00"
+    },
+    {
+     "titulo": "O paradoxo de Alberto Núñez Feijóo, o político moderado que precisa da direita radical para virar primeiro-ministro",
+     "resumo": "Feijóo construiu toda a sua trajetória política apresentando-se como um gestor moderado, mas, para obter os votos necessários no Parlamento e ser confirmado como primeiro-ministro, terá de negociar com o Vox, de direita…",
+     "link": "https://www.bbc.com/portuguese/articles/c8wy5k3n2n4zo?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-11-29T23:38:29+00:00"
+    },
+    {
+     "titulo": "PP vence na Espanha, e aliança com o Vox pode levar a extrema direita ao governo pela primeira vez desde Franco",
+     "resumo": "O Partido Popular (PP), de direita, venceu as eleições parlamentares da Espanha neste domingo (29) e consquistou a maior bancada do Congresso dos Deputados.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/29/vitoria-do-pp-nas-eleicoes-gerais-na-espanha-e-possivel-alianca-com-vox-pode-levar-extrema-direita-ao-governo-pela-primeira-vez-desde-franco.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-11-29T22:02:07+00:00"
+    },
+    {
+     "titulo": "Pela 1ª vez, promotoria de Israel pedirá pena de morte para um palestino com base nova lei",
+     "resumo": "Com base em nova lei criticada por grupos de direitos humanos, promotoria militar informou que pedirá pena capital para palestino acusado de matar colono israelense na Cisjordânia ocupada.",
+     "link": "https://www.dw.com/pt-br/pela-1ª-vez-promotoria-de-israel-pedirá-pena-de-morte-para-um-palestino-com-base-nova-lei/a-80092640?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-11-29T18:31:00+00:00"
+    },
+    {
+     "titulo": "'Últimos na fila': os brasileiros afetados pela crise habitacional espanhola que levou às eleições antecipadas",
      "resumo": "Problema atinge desproporcionalmente imigrantes e foi agravado por quebra de empresas do setor em 2007 e pelo boom do turismo e da imigração. Em cinco anos, os preços dos aluguéis no país subiram 45%.",
      "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
      "data": "2026-11-29T12:31:39+00:00"
     },
     {
-     "titulo": "'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha",
-     "resumo": "Depois de 35 anos vivendo na Espanha, a brasileira Rosemeire Jorge recebeu, em fevereiro, uma carta que lhe tiraria o sono pelo resto do ano.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/29/ultimos-na-fila-da-moradia-os-brasileiros-afetados-pela-crise-habitacional-que-levou-as-eleicoes-antecipadas-na-espanha.ghtml",
+     "titulo": "Como a imprensa sensacionalista do século 19 transformou em mito Jack, o Estripador",
+     "resumo": "Em 9 de novembro de 1888, a quinta e última vítima de Jack, o Estripador, foi assassinada no leste de Londres. Naquela época, o Lyceum Theatre, em Londres, apresentava uma produção americana de \"O Estranho Caso do Dr.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/11/29/como-a-imprensa-sensacionalista-do-seculo-19-transformou-em-mito-jack-o-estripador.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-11-29T12:52:10+00:00"
-    },
-    {
-     "titulo": "Varejistas alemães se frustram com vendas da Black Friday",
-     "resumo": "Pesquisa aponta que maioria dos varejistas da Alemanha ficaram insatisfeitos com volume de vendas da Black Friday e da Black Week. Apenas 23% celebraram resultados.",
-     "link": "https://www.dw.com/pt-br/varejistas-alemães-se-frustram-com-vendas-da-black-friday/a-80092054?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-11-29T16:59:00+00:00"
-    },
-    {
-     "titulo": "Espanha vai às urnas sob disputa entre visões opostas de país",
-     "resumo": "As eleições de domingo podem marcar a entrada de um partido de extrema direita no governo espanhol pela primeira vez desde a redemocratização.",
-     "link": "https://www.bbc.com/portuguese/articles/cqwy4wm4n377o?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-11-29T10:15:03+00:00"
-    },
-    {
-     "titulo": "Primeiro-ministro pede votação 'em massa' para conter o avanço da direita na Espanha",
-     "resumo": "Espanha vai às urnas com eleições acirradas, protestos e 'inspiração' no Brasil O primeiro-ministro da Espanha, Pedro Sánchez convocou os espanhóis a votarem \"em massa\" neste domingo (29) para contrariar as previsões…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/29/primeiro-ministro-pede-votacao-em-massa-para-conter-o-avanco-da-direita-na-espanha.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-11-29T12:15:34+00:00"
-    },
-    {
-     "titulo": "Ex-coronel é preso por massacre de indígenas na Guatemala nos anos 1980",
-     "resumo": "Militar reformado foi detido por envolvimento na morte de cerca de 400 indígenas guatemaltecos em 1982, durante a longa guerra civil do país.",
-     "link": "https://www.dw.com/pt-br/ex-coronel-é-preso-por-massacre-de-indígenas-na-guatemala-nos-anos-1980/a-80091411?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-11-29T16:25:00+00:00"
-    },
-    {
-     "titulo": "Dois homens em minha vida: como um acidente de carro me ensinou novas formas de amor",
-     "resumo": "Brandon era o amor da adolescência de Kris e seu \"Príncipe Encantado\", mas, quando ele sofreu um acidente automobilístico catastrófico, ela teve que encontrar uma nova forma de amá-lo.",
-     "link": "https://www.bbc.com/portuguese/articles/cqwy4nr40wvvo?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-11-29T11:44:18+00:00"
-    },
-    {
-     "titulo": "Espanha: direita ganha força entre jovens nas eleições legislativas antecipadas",
-     "resumo": "Espanha vai às urnas neste domingo (29) nas eleições gerais antecipadas O voto jovem na Espanha está mais voltado para a direita do que nunca.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/11/29/espanha-direita-ganha-forca-entre-jovens-nas-eleicoes-legislativas-antecipadas.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-11-29T05:10:34+00:00"
+     "data": "2026-11-29T19:32:21+00:00"
     }
    ]
   },
@@ -1643,6 +1643,34 @@
    "nome": "Política",
    "noticias": [
     {
+     "titulo": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
+     "resumo": "O presidente nacional do PL, Valdemar Costa Neto, anunciou ao blog neste domingo (29) o cancelamento da reunião com o presidente Luiz Inácio Lula da Silva, prevista para terça-feira (1º), às 16h, no Palácio do Planalto.",
+     "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-11-29T22:09:26+00:00"
+    },
+    {
+     "titulo": "Bolsonaro segue internado, mas já progrediu para dieta pastosa",
+     "resumo": "Novo boletim médico afirma que ex-presidente segue em tratamento, sem previsão de alta hospitalar",
+     "link": "https://www.poder360.com.br/poder-gente/bolsonaro-segue-internado-mas-ja-progrediu-para-dieta-pastosa/",
+     "fonte": "Poder360",
+     "data": "2026-11-29T23:48:31+00:00"
+    },
+    {
+     "titulo": "Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF",
+     "resumo": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, afirmou neste domingo (29) que considera inadequada a participação do presidente da Corte na escolha de nomes para indicação ao STF pelo presidente da…",
+     "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-11-29T18:33:54+00:00"
+    },
+    {
+     "titulo": "Sánchez reconhece derrota e diz que está no “lado certo da história”",
+     "resumo": "Com maioria de direita no Parlamento, atual primeiro-ministro da Espanha deve dar lugar a Alberto Núñez Feijóo",
+     "link": "https://www.poder360.com.br/poder-internacional/sanchez-reconhece-derrota-e-diz-que-esta-no-lado-certo-da-historia/",
+     "fonte": "Poder360",
+     "data": "2026-11-29T23:21:53+00:00"
+    },
+    {
      "titulo": "Edinho diz que Lula dialoga com todos, mas que anistia a golpistas é inegociável para o PT",
      "resumo": "Um dia depois de o presidente do PL, Valdemar Costa Neto, confirmar que vai se reunir com o presidente Lula na próxima terça-feira, revelado pelo blog, e afirmar que o principal assunto do encontro será a anistia aos…",
      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/edinho-diz-que-lula-dialoga-com-todos-mas-que-anistia-a-golpistas-e-inegociavel-para-o-pt.ghtml",
@@ -1650,11 +1678,11 @@
      "data": "2026-11-29T13:33:28+00:00"
     },
     {
-     "titulo": "Não dá para acreditar em Papai Noel, diz Carlos após PT rejeitar anistia",
-     "resumo": "Senador eleito reage à declaração de Edinho Silva a 2 dias do encontro de Lula com Valdemar Costa Neto, marcado para 3ª feira (1º.dez)",
-     "link": "https://www.poder360.com.br/poder-partidos-politicos/nao-da-para-acreditar-em-papai-noel-diz-carlos-apos-pt-rejeitar-anistia/",
+     "titulo": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
+     "resumo": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro",
+     "link": "https://www.poder360.com.br/poder-congresso/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula/",
      "fonte": "Poder360",
-     "data": "2026-11-29T17:38:48+00:00"
+     "data": "2026-11-29T22:57:45+00:00"
     },
     {
      "titulo": "Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto mandato: 'Será o mandato da minha vida'",
@@ -1664,39 +1692,11 @@
      "data": "2026-11-29T13:10:14+00:00"
     },
     {
-     "titulo": "“BBC” é investigada por suspeita de antissemitismo contra funcionários",
-     "resumo": "Inquérito fala em “crescente desconforto” entre judeus; emissora diz que trata “toda e qualquer alegação de discriminação com a máxima seriedade”",
-     "link": "https://www.poder360.com.br/poder-midia/bbc-e-investigada-por-suspeita-de-antissemitismo-contra-funcionarios/",
+     "titulo": "Lindbergh critica “silenciamento” de divergências sobre ajuste fiscal",
+     "resumo": "Deputado do PT afirma ser preciso defender o direito ao debate e que passará a fazer vídeos sobre economia",
+     "link": "https://www.poder360.com.br/poder-economia/lindbergh-critica-silenciamento-de-divergencias-sobre-ajuste-fiscal/",
      "fonte": "Poder360",
-     "data": "2026-11-29T17:05:01+00:00"
-    },
-    {
-     "titulo": "Associação Brasileira de Alzheimer reage à fala de Lula sobre FHC: 'Pessoa com demência vive e merece viver com dignidade'",
-     "resumo": "Lula comenta saúde de FHC e chama de 'morto-vivo' A Associação Brasileira de Alzheimer (ABRAz) reagiu à declaração do presidente Luiz Inácio Lula da Silva (PT) sobre o estado de saúde do ex-presidente Fernando Henrique…",
-     "link": "https://g1.globo.com/saude/noticia/2026/11/29/associacao-brasileira-de-alzheimer-reage-a-fala-de-lula-sobre-fhc.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-11-29T11:04:24+00:00"
-    },
-    {
-     "titulo": "Big techs chegam a valer até 39 vezes o próprio lucro no 3º trimestre",
-     "resumo": "Apple lidera o ranking da Elos Ayta; prêmio pago por investidores se baseia nas expectativas de crescimento no futuro",
-     "link": "https://www.poder360.com.br/poder-economia/big-techs-chegam-a-valer-ate-39-vezes-o-proprio-lucro-no-3o-trimestre/",
-     "fonte": "Poder360",
-     "data": "2026-11-29T17:00:52+00:00"
-    },
-    {
-     "titulo": "Atrasos, contratos em risco e até falha de segurança: entenda crise do BRB com tribunais",
-     "resumo": "Sede do Banco de Brasília (BRB), na capital TV Globo Além da crise envolvendo as operações com o Banco Master, o Banco de Brasília (BRB) enfrenta questionamentos sobre contratos para administrar depósitos judiciais de…",
-     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-11-29T04:06:52+00:00"
-    },
-    {
-     "titulo": "Europa deve ceder espaço ao Brics no FMI, diz economista britânico",
-     "resumo": "Criador do termo Bric, Jim O’Neill defende maior representação de Brasil, China e Índia nas instituições multilaterais",
-     "link": "https://www.poder360.com.br/poder-internacional/europa-deve-ceder-espaco-ao-brics-no-fmi-diz-economista-britanico/",
-     "fonte": "Poder360",
-     "data": "2026-11-29T16:43:03+00:00"
+     "data": "2026-11-29T22:46:08+00:00"
     }
    ]
   },
@@ -1705,11 +1705,11 @@
    "nome": "TI e Segurança",
    "noticias": [
     {
-     "titulo": "Após falha em agosto, foguete sul-coreano terá nova tentativa de lançamento no Maranhão",
+     "titulo": "Rayman Legends Retold, Dragon Quest Monsters e mais! Veja os lançamentos de games da semana",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/stem/apos-falha-em-agosto-foguete-sul-coreano-tera-nova-tentativa-de-lancamento-no-maranhao/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/rayman-legends-retold-dragon-quest-monsters-e-mais-veja-os-lancamentos-de-games-da-semana/",
      "fonte": "TecMundo",
-     "data": "2026-11-29T16:50:00+00:00"
+     "data": "2026-11-29T22:30:00+00:00"
     },
     {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
@@ -1726,11 +1726,11 @@
      "data": "2026-11-29T05:10:29+00:00"
     },
     {
-     "titulo": "Você pode ser assaltado em GTA 6, mas jogo também permite roubar ladrões",
+     "titulo": "Conheça todos os aplicativos de GTA 6 e suas inspirações reais",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/voce-pode-ser-assaltado-em-gta-6-mas-jogo-tambem-permite-roubar-ladroes/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/conheca-todos-os-aplicativos-de-gta-6-e-suas-inspiracoes-reais/",
      "fonte": "TecMundo",
-     "data": "2026-11-29T16:15:00+00:00"
+     "data": "2026-11-29T20:15:00+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1747,11 +1747,11 @@
      "data": "2026-11-28T17:04:45+00:00"
     },
     {
-     "titulo": "5 apps pagos estão de graça na Play Store por tempo limitado; confira lista",
+     "titulo": "Após falha em agosto, foguete sul-coreano terá nova tentativa de lançamento no Maranhão",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/5-apps-pagos-estao-de-graca-na-play-store-por-tempo-limitado-confira-lista/",
+     "link": "https://www.estadao.com.br/tecmundo/stem/apos-falha-em-agosto-foguete-sul-coreano-tera-nova-tentativa-de-lancamento-no-maranhao/",
      "fonte": "TecMundo",
-     "data": "2026-11-29T12:00:00+00:00"
+     "data": "2026-11-29T16:50:00+00:00"
     },
     {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
@@ -1768,11 +1768,11 @@
      "data": "2026-11-28T14:30:30+00:00"
     },
     {
-     "titulo": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (29)",
+     "titulo": "Você pode ser assaltado em GTA 6, mas jogo também permite roubar ladrões",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/epic-games-libera-novo-jogo-gratis-no-celular-resgate-agora-no-android-29/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/voce-pode-ser-assaltado-em-gta-6-mas-jogo-tambem-permite-roubar-ladroes/",
      "fonte": "TecMundo",
-     "data": "2026-11-29T11:15:00+00:00"
+     "data": "2026-11-29T16:15:00+00:00"
     }
    ]
   },
@@ -1788,18 +1788,18 @@
      "data": "2026-11-29T14:45:00+00:00"
     },
     {
-     "titulo": "Líder supremo do Irã ordena reforma no Ministério da Inteligência",
+     "titulo": "Microchip Technology planeja separar unidade de data center e abrir capital",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/lider-supremo-do-ira-ordena-reforma-no-ministerio-da-inteligencia-2139687",
+     "link": "https://br.investing.com/news/stock-market-news/microchip-technology-planeja-separar-unidade-de-data-center-e-abrir-capital-2139733",
      "fonte": "Investing.com",
-     "data": "2026-11-29T17:28:02+00:00"
+     "data": "2026-11-29T23:20:04+00:00"
     },
     {
-     "titulo": "Ceias menores, forno mais air fryer, churrasco e kits da firma: as tendências deste Natal, segundo duas gigantes frigoríficas",
-     "resumo": "A mudança nos hábitos de consumo leva MBRF e JBS a apostar em porções menores, produtos para airfryer, churrascos nas festas de fim de ano e kits natalinos para empresas.",
-     "link": "https://www.seudinheiro.com/2026/empresas/ceias-menores-forno-mais-air-fryer-churrasco-e-kits-da-firma-as-tendencias-deste-natal-segundo-duas-gigantes-frigorificas-mabe/",
+     "titulo": "Faria Lima vai fazer as pazes com o Lula? Rogério Xavier, da SPX, diz o que pode reprecificar os ativos brasileiros",
+     "resumo": "Sócio-fundador da SPX defende que prefere dar o \"direito da dúvida\" para a condução econômica do governo Lula The post Faria Lima vai fazer as pazes com o Lula? Rogério Xavier, da SPX, diz o que pode reprecificar os…",
+     "link": "https://www.seudinheiro.com/2026/economia/faria-lima-vai-fazer-as-pazes-com-o-lula-rogerio-xavier-da-spx-diz-o-que-pode-reprecificar-os-ativos-brasileiros-giov/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-11-29T17:30:00+00:00"
+     "data": "2026-11-29T20:40:00+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1816,18 +1816,18 @@
      "data": "2026-11-29T14:33:56+00:00"
     },
     {
-     "titulo": "Suíça, país neutro, aprova medidas para flexibilizar exportações de armas",
+     "titulo": "Rússia - Ações fecharam o pregão em queda e o Índice MOEX Russia Index terminou sem alterações",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/suica-pais-neutro-aprova-medidas-para-flexibilizar-exportacoes-de-armas-2139683",
+     "link": "https://br.investing.com/news/stock-market-news/russia--acoes-fecharam-o-pregao-em-queda-e-o-indice-moex-russia-index-terminou-sem-alteracoes-2139726",
      "fonte": "Investing.com",
-     "data": "2026-11-29T17:07:03+00:00"
+     "data": "2026-11-29T21:20:20+00:00"
     },
     {
-     "titulo": "Bom humor na bolsa leva Vamos (VAMO3) a disparar 33% nesta semana. Embraer (EMBJ3) fica na lanterna – quais foram os destaques?",
-     "resumo": "Efeito Trabuco e dados de inflação geram otimismo no Ibovespa; entenda o que aconteceu e quais são as ações beneficiadas The post Bom humor na bolsa leva Vamos (VAMO3) a disparar 33% nesta semana.",
-     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/bom-humor-na-bolsa-leva-vamos-vamo3-a-disparar-33-nesta-semana-embraer-embj3-fica-na-lanterna-quais-foram-os-destaques-giov/",
+     "titulo": "Black Friday: pedidos crescem 10%, ‘boom’ vai além da sexta-feira e itens de beleza disparam; veja o balanço",
+     "resumo": "Antes conhecida pelos descontos gigantes na sexta-feira, Black Friday agora se estende por todo o mês de novembro, mostram os dados The post Black Friday: pedidos crescem 10%, ‘boom’ vai além da sexta-feira e itens de…",
+     "link": "https://www.seudinheiro.com/2026/seu-negocio/black-friday-pedidos-crescem-10-boom-vai-alem-da-sexta-feira-e-itens-de-beleza-disparam-veja-o-balanco-giov/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-11-29T16:05:00+00:00"
+     "data": "2026-11-29T19:01:00+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1844,11 +1844,11 @@
      "data": "2026-11-29T13:26:05+00:00"
     },
     {
-     "titulo": "Rússia afirma ter atacado fábrica de cigarros da Philip Morris em Kharkiv",
+     "titulo": "ÚLTIMAS HORAS: acesse a lista de ações da IA para dezembro ao menor preço do ano",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/russia-afirma-ter-atacado-fabrica-de-cigarros-da-philip-morris-em-kharkiv-2139682",
+     "link": "https://br.investing.com/news/stock-market-news/ultimas-horas-acesse-a-lista-de-acoes-da-ia-para-dezembro-ao-menor-preco-do-ano-2139398",
      "fonte": "Investing.com",
-     "data": "2026-11-29T17:00:04+00:00"
+     "data": "2026-11-29T20:41:51+00:00"
     }
    ]
   },
@@ -1856,6 +1856,20 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Novo ministro da Fazenda, Trabuco batia ponto em Blumenau e já desfilou em atração clássica da Oktoberfest",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRHF5UUo3WjU0NmVfSHlnbmRDWDBEVnVoUjViSkNzMGpyZXJfLVY0LU1VTllWYlluYkpZeWhKRXZMM3otV25hZ1V0cE80OFdsUG51VXcwOEQxZGROY0s1OGd0WWFiSkRReFFtYUFsd3JwaFhHMWwxOTQxdlJSbzNwM1FaaUF5OEpxY3dWOUVWYllKNlMyNW4yZEU3TG1RSG9Ick4yamZkbmg4eUlQTlJfRGhvNEJIa2FvRFRXd3pKR1pzbWtUd3d1ZkZiMkZmOGktOEpEdVpJdUFJVExFdjUtRS1tNDE4NTNxSFprTEhiOA?oc=5",
+     "fonte": "NSC Total",
+     "data": "2026-11-29T20:28:01+00:00"
+    },
+    {
+     "titulo": "Escola da Vila Itoupava ganha quadra fechada e novo espaço esportivo",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iREdVLTNiX1BYdXdXS0VUWGJWNjJIeFg1ZlJuUEtoN0cxTkxPNFdDM2JLVFMxUmtBOVB6QWQyZlhLUGhOcl9oLXkyYVJLSzRHenE2VHloV3BtckpTS282YWRB?oc=5",
+     "fonte": "Prefeitura de Blumenau",
+     "data": "2026-11-29T20:10:09+00:00"
+    },
     {
      "titulo": "Ventos de até 60 km/h e granizo: Inmet põe Blumenau e mais 1 cidade de SC em alerta amarelo de tempestade",
      "resumo": "",
@@ -1892,25 +1906,11 @@
      "data": "2026-11-29T10:30:00+00:00"
     },
     {
-     "titulo": "Domingo será de céu encoberto e chuva fraca em Blumenau e região",
+     "titulo": "Caravana de Natal da Coca-Cola vai passar por Blumenau e Pomerode; veja roteiro completo",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmlOcVNYWjVaUk5HQ2QwWHN4QlFhajJvWWFPUXRSY1FLMkZJYjFuUHFDSlduRURTS3N4NVBLMmt5OUVhb3hsRVU2Qk45V0tuWlNaSFFFbHdXMXV0M1d5NHZkLTBUeWZBMUNUYlh5Zm5Ya0FjM2hJNHBxRGpBcjR2UV9TLTUtLXY1Vk51OGtuYi1zTWttb20wVTFHd0szcVFLWnRMcWdNdw?oc=5",
-     "fonte": "AJ Notícias",
-     "data": "2026-11-29T10:07:07+00:00"
-    },
-    {
-     "titulo": "Blumenau Open fecha a temporada de challengers no Brasil em 2026",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUZJbk1PdFRIcWFaaDY0a05ka0V3NzA1RmNiYUwwVG1TWTA0MEdBZUVEbEt3RnI4dE9ObjBMTklWXzNiVlJuM0xjUGdsQjJXVkhzZlRPNlhOQXoxdldyemtqTTAtY2FkZUlTdUpISVItanBQYkxTNlllT2piVHdNREpxVS0tTUg5YmZzSFczQkhfTi1jZWZFOEJOU3dVZTRkdEE?oc=5",
-     "fonte": "TenisBrasil",
-     "data": "2026-11-28T22:20:00+00:00"
-    },
-    {
-     "titulo": "PM localiza suspeitos de roubo a residência em Blumenau e recupera celulares em Indaial",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX2F1aHF3enNBWkxGRHRMczFaQTZrTjloMlNDVkRocnVPQ3JxUFk1dEdsOWJzQ2NtWUVKVnUzWGJEd25hc3k2a2pYSUxPdG1vdmFuWHN0c1pmUUYxMUN4VHhpYmpyMldGR3c0QUJXdVpZMVBZa2VwUjlRcm5jR2ZEdTFUQnhJSFRMMGtSVDlVdGdwX0ZaTmNlVzFoV3ZCRnZ5d2pUR3VWSUc1UlpiX1JKTndsOW9idks4aXpTUDBkZjlVaHFwRGJTdVVrWGlXN0ZMZ2VpZA?oc=5",
-     "fonte": "O Auditório",
-     "data": "2026-11-28T20:58:51+00:00"
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYXlhcVVBRmhVd0JqclhTc3ZwNEhYa3V0UEdxLVQyTXFqaXpSZjI1dG9la2Nxa3VOeTY1dzJVczE0SHhsdVhucmJETllUc2d5am5QcDFsbW9oS0RmUFM2VEhlY2NYSkJ4RWxHQ1VwSFVCMlJiVC1FbjdvSlRCdVBCQkNmRlNfR3BLN001V3VEY1lsYmZLWWNGaWRkWUhQZFJEaERxeUtMNUV4MWNzeTVxalUzdWZQY1MwTUlDMw?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-11-29T10:15:10+00:00"
     }
    ]
   },
@@ -1919,74 +1919,60 @@
    "nome": "Balneário Camboriú",
    "noticias": [
     {
-     "titulo": "Turistas americanos perdem bolsa com celular em BC e a recuperam após casal de estrangeiros encontrá-la",
-     "resumo": "Casal de estrangeiros encontrou a bolsa na Avenida Atlântica e entregou o objeto aos agentes, que conseguiram localizar os donos Leia no Camboriú News",
-     "link": "https://camboriu.news/turistas-americanos-perdem-bolsa-com-celular-em-bc-e-a-recuperam-apos-casal-de-estrangeiros-encontra-la/",
-     "fonte": "Camboriú News",
-     "data": "2026-11-29T17:38:21+00:00"
-    },
-    {
-     "titulo": "Turistas americanos perdem bolsa com celular em BC e a recuperam após casal de estrangeiros encontrá-la",
+     "titulo": "Voto Distrital em debate na Alesc nesta semana",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaF9iQnhPT2tuRmp0YWd4SGRUTlQ0RnhvdnpoNl9veGh6SlVFa3laaFNOc2RDNXJTZ1hCMzM5OTcweG9EWjJ6ekJHNEZlR2FMY3pNZHdOWnU1Rnh2UlliSV9kRG9xV2U3TGhIU3NUcFZjVWQxRy1zOXFFamdiUXFVOTFkaWVibF91b2d5ZnNuWGYyWHpHZWZSNWp0SFA3OUlGV2oyd1c1Q0ZNRDVHRDhCUjJDeklzNW4xUEdIUHRGWXkwdTNh?oc=5",
-     "fonte": "Camboriú News",
-     "data": "2026-11-29T17:38:21+00:00"
-    },
-    {
-     "titulo": "Grávida com tornozeleira eletrônica é presa por tráfico com filho de 5 meses ao lado em BC",
-     "resumo": "Mulher usava tornozeleira eletrônica e foi presa; Conselho Tutelar encaminhou o filho de cinco meses ao acolhimento Leia no Camboriú News",
-     "link": "https://camboriu.news/gravida-com-tornozeleira-eletronica-e-presa-por-trafico-com-filho-de-5-meses-ao-lado-em-bc/",
-     "fonte": "Camboriú News",
-     "data": "2026-11-28T03:57:47+00:00"
-    },
-    {
-     "titulo": "Enade: universitários de 18 áreas da graduação fazem prova nesta tarde",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUNkUm4taGFyVVFOYjRmbllmaWRSQ2dYSkJZYkxQTVhZdEFnRFlVSUF4ckVxamsxTnEzRlREY091Y3dqelgwT2pLcl8wZ0YwU0tZYUN3cTRxWlBVRlExWmxwZ3Y0Z0FNdzJFeWVPN25zcURKckdDSV94bUtiRlNzZHJ2N3RLeUg1Vjl0azJnMFFRcXkyUXhsWHhIR2diazdRWXEyTXBR?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLVNoV3RObGh4Nll5UFprSEVDRXZiYnczNER2SzRwbTRObUtZZ2RMTkFpT3FINGMxdGVCLWtRcEJ4cWUzZ1ZHTGIwVXAzRmstNHZ6bGVJOXF0MXdwcVl5VEhiOWRwcGlIVUpWS25XRmgzZDVjei1jaDdNRU5CWVRpcERGVE9wRWM?oc=5",
      "fonte": "Notícia Já",
-     "data": "2026-11-29T16:58:00+00:00"
+     "data": "2026-11-29T22:43:00+00:00"
     },
     {
-     "titulo": "Idoso de 83 anos é atropelado ao atravessar rua para pegar ônibus em BC",
-     "resumo": "Vítima atravessava fora da faixa quando foi atingida por motocicleta e sofreu suspeita de fratura na perna Leia no Camboriú News",
-     "link": "https://camboriu.news/idoso-de-83-anos-e-atropelado-ao-atravessar-rua-para-pegar-onibus-em-bc/",
-     "fonte": "Camboriú News",
-     "data": "2026-11-28T03:45:24+00:00"
-    },
-    {
-     "titulo": "UPA Nações inicia implantação do Protocolo Código Azul e reforça preparação para a temporada de verão",
+     "titulo": "Débora Gadotti Farah acompanha em Balneário Camboriú a eleição do Quinto Constitucional",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObUt3MTNYWXhVQjNyRzZJdVh1NVVQOENKOTRPNVN3NTJDSUpNUFIyYmF4U25KZHQyQVJEZjQ2TmNObk9QdWE0MkhkMS1hTjVFZjV4WE5vcmVwbXM5bjNQekp0S0RoSXhQcFF6UklIRFpJWGx5X0Y0T3ZLbG9XY0QxUjk5c3o3NDhGV0hVV2RLY2xjeHNFTnh4QlBjS0NuclUtelFtUFVKRUM1cXhGZ0JTSFVacFdYaEpmNzR5X0thQTllRXFxZDlLWjhjNk5hMFlB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbVZfTFktWjFjVS0tT1NhRHdMVG5kRUhwS0M4TzRRdkQ2bDBwWG02S2ZHVmlWU2xMSlFPY2VCejRJVHZuUEtpSHdLZmNsRGlLREtzYUdOZ1lwdjVkeFk3bTFZM2c3VXVReGpfRlhONDVfRXNMRk1ON2x3Uk9wSDhSdlAtaERiazdCdmZTT05rNDVNWTRqQlgwUTNOV1pJWEcyVWNRQXg3TFdxTjl1TmNGa0pra2Y5OWZzbjNxTzJn?oc=5",
      "fonte": "Notícia Já",
-     "data": "2026-11-29T15:47:00+00:00"
+     "data": "2026-11-29T22:35:00+00:00"
     },
     {
-     "titulo": "Caminhão da coleta de lixo perde os freios, atinge casa, poste e rompe tubulação de água em BC",
-     "resumo": "Acidente atingiu poste, rompeu tubulação de água e mobilizou Celesc, Emasa, Defesa Civil e Polícia Militar Leia no Camboriú News",
-     "link": "https://camboriu.news/caminhao-da-coleta-de-lixo-perde-os-freios-atinge-casa-poste-e-rompe-tubulacao-de-agua-em-bc/",
-     "fonte": "Camboriú News",
-     "data": "2026-11-28T03:40:51+00:00"
-    },
-    {
-     "titulo": "Corpo de Bombeiros de Barra Velha participa de missão internacional durante congresso nacional em Balneário Camboriú",
+     "titulo": "Enquete: O que os empresários do turismo esperam do verão em Balneário Camboriú?",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZW5NZUNId3BPSkt4QnZNOER6Sk9KbkwyNm9KczRqV2pwRWhaNlN5djVKRWVpdGowNHJJRDBqMHNRc1RpR012dHNidjBqV3VlVkN5TGU3M3hHS0tLRHNsNUdfbERhTVVDUHJjUThQNlB4UF93bU5uUnBzOEp6anhpOUdRcEYzYkdRYjNWcTZWLXJjV19ORW5kSzVSeldVREcwSlpuTXU4amJpdWk0R2JPbmpTczJsZEdDbzBtZVdCcHN3QmFpMUI4bWxldWpnT2l6V1VodmI4UWxiaUZmTzlVN0g2Q2l4VUpnRlZEZg?oc=5",
-     "fonte": "Jornal do Comércio",
-     "data": "2026-11-29T15:16:04+00:00"
-    },
-    {
-     "titulo": "Prefeitura de Balneário Camboriú propõe compensar cessão de imóveis com direito de construir em outra área",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS1Ryc3paT3JkN20yV3Q5cHlDSkpDTDlEd1N2UElfcmx5Y2ZILTBrcHhpS0tmaGxTNHhyYW9yQjNKMjlvS2pTb2R3alc1cmlvWGdYQ2xuTmxrZzBFUUFTcTNHUGZyVmg2X19iZ3V5Q0FUSmJmbEVQa3M2NlZsOXQySG0tYmJOTUhJX0pRRGcwb01naWRZMXR2U3BiclVQV1J6VEh0Yk1PMjh2akNIM1NzUFNEZENBRkpRc25aM09uX0lQMTR5LWFNWXhaZjZGeGxISlE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTEg1MktzZUZpZlBrTzdDT3FCMDdMQ25BYXhHcVRQTlJzZFRWMkRHNHZIbUF0d2hGZDl1TEFnZEdNX0J5YzBYU28tNEVLekpVY2dxc3VVQ25lc0hCNkh1T0F2VXBJOVBpelZjNVB3Qkg0cE91dkpBWnhMNHhRQmZDaDVtRi0wc0dNcVQ2ODg2RHRGZWptU3BpWmNBaXZIVk5EQkxzX1RRMVZiX3JwVEtV?oc=5",
      "fonte": "Página 3",
-     "data": "2026-11-29T15:00:00+00:00"
+     "data": "2026-11-29T22:02:33+00:00"
     },
     {
-     "titulo": "Homem quebra porta de vidro de empresa de ônibus e é preso na rodoviária de Balneário Camboriú",
+     "titulo": "\"Questão de Fé\" vence o 15º Festival da Canção de Balneário Camboriú e leva três prêmios",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa3NCUlBHNFVlWGpEZ1VHZ0k1VnVoRmtWSlFSd2FCRkJtMEJiWXUxaHZpN2lPQ3VVdDhUM21JNFNvS3Z6NDRKWXJNZDROVkZVc1oySEpVOGxIeEVjdDlhT2FvcHJkMWdQVVdWNzJWeVRHZXJENW1YRlVreGNnMHpRQ1FMQ1ZvOW9Hd28xTHZkRWV1VnVGaWxDNWhzMmFGamFtbmc5YVR0akZzaGY3dDhRa2J6Nk9nTFoyelJBT1FicnJkellsYTd0YVV2RG1DZw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGlFWV9XYl95R0J4TjdMcGhCTEM0dzZoVzNpczZGRXR0bUsxOHNBYjNKR0R5eXZDa1B2SnhvSlB6U0VvdlpsN00yMWFEdTI3M2F6T2hsM2ljYk9KU3p1UUYzNHdFZ1BfMmVidEM4VWZDd3d6R3RqVHlpUjV6X3VVNUNCcFhydlhZZDZBTlhCYjBKM0VHSlhiWmhFZVVObG1mTzZBVWVva0pGVm8wYXVrbWhhNEs2Mm13MGRuemRqX3k5UQ?oc=5",
      "fonte": "TopElegance",
-     "data": "2026-11-29T14:57:11+00:00"
+     "data": "2026-11-29T21:56:25+00:00"
+    },
+    {
+     "titulo": "Homem alterado quebra porta de companhia de ônibus na rodoviária de BC",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1M0dGpDdnN4dkVackVJM1dtbkF5SlRxbC1HSGNLclZSY1lNZ0pSdGxMdFRuekJJRmE0NWJJUlU2U2FTWkVGTndkbjdBOUc4cnBMTlZyQkp2TjRsRTBKN05yZFN2QTY4YXpEOVBWVW5OVlN4TGhnYTJtNk5ZY09OcVF1Wjd5REJjNFcyT1A1SGNzSFZHdHVJVg?oc=5",
+     "fonte": "Camboriú News",
+     "data": "2026-11-29T21:19:07+00:00"
+    },
+    {
+     "titulo": "Laboratório Municipal de Balneário Camboriú recebe nota de excelência em avaliação de qualidade",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3dCa082WkVNV0h2UHVKVUJ5Qk41S3hNWFJjbnFkRjY2aXZNNV9vckZ5WjJpbE1zamhBczBsWm9NdzNwLTJTMWoyNE5DYk1kWmpYeGxWUnB1d0Q1NjdvdE1SUnJiTjlieHkza1NWNnFWQUs4WTRrdUVvSGI3ZVk5UXVZMU9iLUl1OHM5WktIbkZ4YXhlRXRoYzdiMzRhQ0V4X09tOXE5SGxzMkwzNVlwT053Vzc2R0xtUk5ZUzg4M3hCbldtRTJyMTZrbVJtOWZXcEFacVgxY29oZGd1WF94eg?oc=5",
+     "fonte": "Santa Catarina em Pauta",
+     "data": "2026-11-29T20:16:00+00:00"
+    },
+    {
+     "titulo": "Homem flagrado abandonando moto furtada volta ao local e é preso com mulher por tráfico em BC",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUGU3VTNFbFItb3FDXzNueHlyOGdGZmMxbzd5S0dMREltQnlXOTFWWFBHc05ESDhFNmpqYV9VazRyQ3NLcEJfU0VlRHhGYm41VWFDcHB1Y0hKQkFodjQwRGtpdExZZl9kbXBXTk5tMHU4UnVzNlMtVk43dTRqUUlKdVpxbjZ5RWppVVY0Rk14VlJFcE9qU1pYa1VCRTZjeXpJeWhvY2ZMM1RLMTIwRmlJOTJhaDhjcDB1X0s3U1B3RDRmUk1uZnRFLTczUGc?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-11-29T20:07:59+00:00"
+    },
+    {
+     "titulo": "Alunos de Balneário Camboriú levam histórias dos bairros à tela em mostra gratuita na Univali",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdGRhdHlCdDRUcUVDb1hGYmctdnE2TTVRZmpIZTBJQzQ3dXlYQkNiZkdGQmNkaWtLcEVKbkxfX1M0dW85NzAzZEJnZWRlS25YS3gySDU4cWJvNjdBN0UzQ0pfWkN3ZWVOSC12QTA5cFBPQjM5eXhxLXJNTHhUYnRidVpxS0lhMUM5akxNbC1PMk9YWTFyS01mNmdaLTQ5RGhid19ZTm5EQTU4NVVOVkJBemFXS05DSjJCSHV0YWZoa3VSOHhB?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-11-29T19:30:55+00:00"
     }
    ]
   }

@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-01T16:03:17.609436+00:00",
+ "atualizado": "2026-12-02T15:07:55.759538+00:00",
  "ibovespa": {
-  "pontos": 176504,
-  "variacao": -1.03,
-  "hora": "2026-12-01T15:48:01+00:00"
+  "pontos": 173305,
+  "variacao": -0.76,
+  "hora": "2026-12-02T14:52:31+00:00"
  },
  "novela": {
   "nome": "Quem Ama Cuida",
@@ -38,6 +38,21 @@
     "data": "2026-12-05",
     "inicio": "21:30",
     "duracao": 70
+   },
+   {
+    "data": "2026-12-07",
+    "inicio": "21:30",
+    "duracao": 70
+   },
+   {
+    "data": "2026-12-08",
+    "inicio": "21:30",
+    "duracao": 70
+   },
+   {
+    "data": "2026-12-09",
+    "inicio": "21:30",
+    "duracao": 70
    }
   ]
  },
@@ -47,64 +62,64 @@
    "nome": "S&P 500",
    "grupo": "indices",
    "simbolo": "^GSPC",
-   "preco": 7398.09,
-   "variacao": 0.73
+   "preco": 7410.28,
+   "variacao": 0.08
   },
   {
    "id": "nasdaq",
    "nome": "Nasdaq",
    "grupo": "indices",
    "simbolo": "^IXIC",
-   "preco": 24731.25,
-   "variacao": 1.03
+   "preco": 24669.37,
+   "variacao": -0.53
   },
   {
    "id": "dow",
    "nome": "Dow Jones",
    "grupo": "indices",
    "simbolo": "^DJI",
-   "preco": 50959.89,
-   "variacao": 0.27
+   "preco": 51361.83,
+   "variacao": 0.84
   },
   {
    "id": "nikkei",
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 60355.85,
-   "variacao": 0.47
+   "preco": 60632.73,
+   "variacao": 0.46
   },
   {
    "id": "dax",
    "nome": "DAX (Alemanha)",
    "grupo": "indices",
    "simbolo": "^GDAXI",
-   "preco": 25538.98,
-   "variacao": 0.65
+   "preco": 25814.46,
+   "variacao": 1.0
   },
   {
    "id": "itub",
    "nome": "Itaú",
    "grupo": "bancos",
    "simbolo": "ITUB4.SA",
-   "preco": 42.88,
-   "variacao": -2.11
+   "preco": 41.6,
+   "variacao": -1.75
   },
   {
    "id": "bbdc",
    "nome": "Bradesco",
    "grupo": "bancos",
    "simbolo": "BBDC4.SA",
-   "preco": 15.92,
-   "variacao": -0.81
+   "preco": 15.06,
+   "variacao": -2.24
   },
   {
    "id": "bbas",
    "nome": "Banco do Brasil",
    "grupo": "bancos",
    "simbolo": "BBAS3.SA",
-   "preco": 17.38,
-   "variacao": 4.2
+   "preco": 16.53,
+   "variacao": -3.62
   }
  ],
  "alertas": {
@@ -113,10 +128,20 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-01 09:16",
-    "fim": "2026-12-02 23:59",
+    "inicio": "2026-12-02 09:17",
+    "fim": "2026-12-03 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+    ]
+   },
+   {
+    "tipo": "Tempestade",
+    "severidade": "Perigo",
+    "cor": "#F96602",
+    "inicio": "2026-12-02 09:22",
+    "fim": "2026-12-02 23:59",
+    "riscos": [
+     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
     ]
    }
   ],
@@ -125,155 +150,165 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-01 09:16",
+    "inicio": "2026-12-02 09:17",
     "fim": "2026-12-02 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+    ]
+   },
+   {
+    "tipo": "Tempestade",
+    "severidade": "Perigo",
+    "cor": "#F96602",
+    "inicio": "2026-12-02 09:22",
+    "fim": "2026-12-02 23:59",
+    "riscos": [
+     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
     ]
    }
   ]
  },
  "rio": {
-  "nivel": 2.59,
-  "leitura": "2026-12-01 12:00",
+  "nivel": 2.51,
+  "leitura": "2026-12-02 11:00",
   "estagio": "Normalidade",
-  "tendencia": "descendo",
-  "variacao3h": -0.05,
+  "tendencia": "subindo",
+  "variacao3h": 0.08,
   "historico": [
-   2.88,
-   2.81,
-   2.81,
-   2.83,
-   2.83,
-   2.82,
-   2.81,
-   2.82,
-   2.85,
-   2.89,
-   2.9,
-   2.87,
-   2.84,
-   2.81,
-   2.78,
-   2.76,
-   2.73,
-   2.7,
-   2.68,
-   2.65,
-   2.64,
-   2.63,
-   2.62,
-   2.59
+   2.59,
+   2.54,
+   2.47,
+   2.45,
+   2.39,
+   2.32,
+   2.29,
+   2.27,
+   2.27,
+   2.3,
+   2.35,
+   2.39,
+   2.39,
+   2.36,
+   2.31,
+   2.27,
+   2.18,
+   2.34,
+   2.46,
+   2.45,
+   2.43,
+   2.45,
+   2.48,
+   2.51
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
   {
-   "titulo": "Windows 11: atualização 27H2 prepara PCs para criptografia pós-quântica; entenda",
+   "titulo": "Samsung libera patch de segurança de novembro para linha Galaxy Tab S12",
+   "resumo": "Os Galaxy Tab S12+ e Tab S12 Ultra estão recebendo o patch de segurança de novembro com correções para mais de 200 vulnerabilidades.",
+   "link": "https://www.oficinadanet.com.br/samsung/74600-samsung-libera-patch-seguranca-novembro-galaxy-tab-s12",
+   "fonte": "Oficina da Net",
+   "data": "2026-12-02T11:33:21+00:00"
+  },
+  {
+   "titulo": "RTX 60: vazamento cita lista de chips das futuras placas de vídeo",
    "resumo": "",
-   "link": "https://www.estadao.com.br/tecmundo/produto-e-review/windows-11-atualizacao-27h2-prepara-pcs-para-criptografia-pos-quantica-entenda/",
+   "link": "https://www.estadao.com.br/tecmundo/produto-e-review/rtx-60-vazamento-cita-lista-de-chips-das-futuras-placas-de-video/",
    "fonte": "TecMundo",
-   "data": "2026-12-01T12:00:00+00:00"
+   "data": "2026-12-02T09:00:00+00:00"
   },
   {
-   "titulo": "Galaxy S22 começa a receber patch de segurança de novembro",
-   "resumo": "Os modelos da linha Galaxy S22 estão recebendo o patch de segurança de novembro com correções para mais de 200 vulnerabilidades.",
-   "link": "https://www.oficinadanet.com.br/samsung/74563-galaxy-s22-comeca-receber-patch-seguranca-novembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-01T11:48:52+00:00"
-  },
-  {
-   "titulo": "Aumento nos ataques cibernéticos com IA sobrecarrega empresas de segurança digital",
+   "titulo": "TZRat: novo malware para Android espiona tela, câmera e microfone de celulares",
    "resumo": "",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/aumento-nos-ataques-ciberneticos-com-ia-sobrecarrega-empresas-de-seguranca-digital/",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/tzrat-novo-malware-para-android-espiona-tela-camera-e-microfone-de-celulares/",
    "fonte": "TecMundo",
-   "data": "2026-11-30T22:00:00+00:00"
+   "data": "2026-12-02T00:00:00+00:00"
   },
   {
-   "titulo": "Malware para Android imita telas de 182 bancos, incluindo ITAÚ e usa IA para estimar o patrimônio das vítimas",
-   "resumo": "Malware para Android pode imitar telas de 182 bancos em 56 países e territórios. Saiba como evitar apps falsos e o que fazer se suspeitar de fraude no telefone.",
-   "link": "https://www.oficinadanet.com.br/seguranca/74534-malware-android-imita-bancos",
-   "fonte": "Oficina da Net",
-   "data": "2026-11-30T11:13:00+00:00"
+   "titulo": "Estapar sofre ataque cibernético e expõe cartões de crédito e identidade de clientes",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/estapar-sofre-ataque-cibernetico-e-expoe-cartoes-de-credito-e-identidade-de-clientes/",
+   "fonte": "TecMundo",
+   "data": "2026-12-01T20:26:00+00:00"
   },
   {
-   "titulo": "Galaxy Z Fold6 e Z Flip6 recebem patch de segurança de novembro",
-   "resumo": "A Samsung liberou o patch de segurança de novembro para os Galaxy Z Fold6 e Z Flip6 com correções para mais de 200 vulnerabilidades.",
-   "link": "https://www.oficinadanet.com.br/samsung/74492-galaxy-z-fold6-z-flip6-recebem-patch-seguranca-novembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-11-27T11:27:29+00:00"
+   "titulo": "WhatsApp ganha chave de segurança para controlar quem pode te mandar mensagens",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/tecmundo/produto-e-review/whatsapp-ganha-chave-de-seguranca-para-controlar-quem-pode-te-mandar-mensagens/",
+   "fonte": "TecMundo",
+   "data": "2026-12-01T18:00:00+00:00"
   }
  ],
  "ataques": {
   "fonte": "Kaspersky Cyberthreat Map",
-  "data": "2026-12-01",
+  "data": "2026-12-02",
   "tipos": {
    "oas": {
     "w": {
      "top": [
       [
        "TM",
-       9.23
+       9.38
       ],
       [
        "MN",
-       6.84
+       6.78
       ],
       [
        "BI",
-       6.52
+       6.53
       ],
       [
        "MM",
-       6.21
+       6.41
       ],
       [
        "CM",
-       5.64
+       5.66
       ],
       [
        "CG",
-       5.41
+       5.42
       ],
       [
        "CN",
-       5.17
-      ],
-      [
-       "TD",
-       5.1
+       5.21
       ],
       [
        "UZ",
-       5.02
-      ],
-      [
-       "AF",
-       5.01
+       5.1
       ],
       [
        "BJ",
-       4.98
+       5.01
+      ],
+      [
+       "AF",
+       5.0
+      ],
+      [
+       "TD",
+       4.9
       ],
       [
        "KZ",
-       4.81
+       4.89
       ],
       [
        "ML",
-       4.62
+       4.63
       ],
       [
        "DZ",
-       4.54
+       4.61
       ],
       [
-       "UG",
-       4.25
+       "VN",
+       4.27
       ]
      ],
      "br": {
-      "pos": 93,
+      "pos": 98,
       "de": 160,
       "pct": 1.7
      }
@@ -282,69 +317,69 @@
      "top": [
       [
        "TM",
-       20.7
+       20.72
       ],
       [
        "BI",
-       14.22
+       14.29
       ],
       [
        "CN",
-       13.33
+       13.14
       ],
       [
        "TD",
-       11.97
+       11.91
       ],
       [
        "AF",
-       11.87
+       11.62
       ],
       [
        "CG",
-       11.23
+       11.26
       ],
       [
        "CM",
-       11.12
+       11.14
       ],
       [
        "MN",
-       11.07
-      ],
-      [
-       "CF",
-       10.8
+       11.11
       ],
       [
        "ML",
+       10.64
+      ],
+      [
+       "CF",
        10.6
       ],
       [
        "MM",
-       10.27
+       10.3
       ],
       [
        "UZ",
-       10.02
+       10.04
       ],
       [
        "BJ",
-       9.48
-      ],
-      [
-       "UG",
-       9.25
+       9.47
       ],
       [
        "MZ",
-       9.24
+       9.38
+      ],
+      [
+       "UG",
+       9.29
       ]
      ],
      "br": {
       "pos": 112,
       "de": 160,
-      "pct": 3.5
+      "pct": 3.49
      }
     }
    },
@@ -353,69 +388,69 @@
      "top": [
       [
        "AL",
-       5.15
+       5.32
+      ],
+      [
+       "BD",
+       3.4
       ],
       [
        "GR",
        3.36
       ],
       [
-       "BD",
+       "LK",
        3.35
       ],
       [
-       "LK",
-       3.25
-      ],
-      [
        "HU",
-       3.03
-      ],
-      [
-       "SI",
-       3.01
+       3.09
       ],
       [
        "BY",
+       3.02
+      ],
+      [
+       "SI",
        3.0
+      ],
+      [
+       "BE",
+       2.85
+      ],
+      [
+       "RS",
+       2.83
+      ],
+      [
+       "SK",
+       2.82
       ],
       [
        "HR",
        2.82
       ],
       [
-       "BE",
-       2.82
-      ],
-      [
        "PE",
-       2.81
-      ],
-      [
-       "RS",
-       2.79
-      ],
-      [
-       "SK",
        2.77
+      ],
+      [
+       "NZ",
+       2.73
+      ],
+      [
+       "AT",
+       2.72
       ],
       [
        "MK",
-       2.77
-      ],
-      [
-       "AO",
-       2.75
-      ],
-      [
-       "PT",
-       2.73
+       2.71
       ]
      ],
      "br": {
-      "pos": 75,
+      "pos": 80,
       "de": 160,
-      "pct": 1.96
+      "pct": 1.95
      }
     },
     "m": {
@@ -426,65 +461,65 @@
       ],
       [
        "BD",
-       8.49
+       8.33
       ],
       [
        "GR",
-       7.68
+       7.59
       ],
       [
        "LK",
-       7.43
+       7.3
       ],
       [
        "BY",
-       7.29
+       7.2
       ],
       [
        "PE",
-       7.28
+       7.19
       ],
       [
        "BE",
-       7.14
+       7.13
       ],
       [
        "SI",
-       7.11
-      ],
-      [
-       "HU",
-       6.99
+       6.98
       ],
       [
        "IS",
-       6.96
+       6.92
+      ],
+      [
+       "HU",
+       6.89
       ],
       [
        "SK",
-       6.77
+       6.68
       ],
       [
        "HR",
-       6.72
+       6.62
       ],
       [
        "CN",
-       6.7
-      ],
-      [
-       "NZ",
-       6.66
+       6.58
       ],
       [
        "RS",
        6.57
+      ],
+      [
+       "MK",
+       6.48
       ]
      ],
      "br": {
-      "pos": 83,
+      "pos": 86,
       "de": 160,
-      "pct": 4.73
+      "pct": 4.7
      }
     }
    },
@@ -493,67 +528,67 @@
      "top": [
       [
        "RS",
-       2.63
+       2.3
       ],
       [
        "MK",
-       1.91
-      ],
-      [
-       "BA",
-       1.83
+       1.75
       ],
       [
        "HR",
-       1.63
+       1.58
       ],
       [
        "ME",
-       1.53
+       1.55
       ],
       [
        "ZA",
-       1.5
-      ],
-      [
-       "MY",
-       1.47
-      ],
-      [
-       "GR",
        1.46
       ],
       [
-       "PT",
-       1.19
+       "MY",
+       1.45
       ],
       [
-       "AE",
+       "BA",
+       1.43
+      ],
+      [
+       "GR",
+       1.38
+      ],
+      [
+       "PT",
        1.15
       ],
       [
+       "AE",
+       1.13
+      ],
+      [
        "ID",
-       1.04
+       1.03
       ],
       [
        "MX",
-       1.0
+       1.02
       ],
       [
        "BD",
        1.0
       ],
       [
-       "UY",
-       0.89
+       "MU",
+       0.96
       ],
       [
-       "SI",
+       "UY",
        0.87
       ]
      ],
      "br": {
-      "pos": 87,
+      "pos": 85,
       "de": 157,
       "pct": 0.21
      }
@@ -562,69 +597,69 @@
      "top": [
       [
        "RS",
-       4.74
+       4.81
       ],
       [
        "BA",
-       4.54
+       4.57
       ],
       [
        "MK",
-       4.25
+       4.28
       ],
       [
        "HR",
-       4.19
+       4.25
       ],
       [
        "ZA",
-       3.05
+       3.12
       ],
       [
        "HU",
-       2.8
+       2.83
       ],
       [
        "GR",
-       2.72
-      ],
-      [
-       "SI",
-       2.57
+       2.75
       ],
       [
        "ME",
-       2.52
+       2.59
+      ],
+      [
+       "SI",
+       2.56
       ],
       [
        "MY",
-       2.51
+       2.54
       ],
       [
        "AE",
-       2.39
+       2.42
       ],
       [
        "PT",
-       2.28
+       2.29
       ],
       [
        "MX",
-       2.14
+       2.17
       ],
       [
        "UY",
-       2.1
+       2.11
       ],
       [
        "VE",
-       2.01
+       2.03
       ]
      ],
      "br": {
       "pos": 81,
       "de": 160,
-      "pct": 0.61
+      "pct": 0.62
      }
     }
    },
@@ -633,11 +668,11 @@
      "top": [
       [
        "SZ",
-       6.62
+       6.92
       ],
       [
        "KR",
-       2.49
+       2.53
       ],
       [
        "EG",
@@ -645,19 +680,19 @@
       ],
       [
        "ET",
-       0.95
+       0.98
       ],
       [
        "TN",
-       0.88
+       0.84
       ],
       [
        "IR",
-       0.78
+       0.8
       ],
       [
        "GQ",
-       0.77
+       0.78
       ],
       [
        "QA",
@@ -673,19 +708,19 @@
       ],
       [
        "MC",
-       0.59
+       0.7
+      ],
+      [
+       "HK",
+       0.6
       ],
       [
        "UY",
        0.58
       ],
       [
-       "HK",
-       0.58
-      ],
-      [
        "SI",
-       0.53
+       0.52
       ],
       [
        "CN",
@@ -693,8 +728,8 @@
       ]
      ],
      "br": {
-      "pos": 72,
-      "de": 157,
+      "pos": 68,
+      "de": 156,
       "pct": 0.18
      }
     },
@@ -702,69 +737,69 @@
      "top": [
       [
        "SZ",
-       7.41
+       7.65
       ],
       [
        "KR",
-       3.35
+       3.38
       ],
       [
        "OM",
-       1.87
+       1.88
       ],
       [
        "EG",
-       1.72
+       1.74
       ],
       [
        "ET",
-       1.52
+       1.55
       ],
       [
        "GH",
-       1.49
+       1.5
       ],
       [
        "UZ",
-       1.47
+       1.48
       ],
       [
        "NA",
-       1.36
+       1.38
       ],
       [
        "TN",
-       1.27
+       1.28
       ],
       [
        "IR",
-       1.26
+       1.27
       ],
       [
        "LS",
-       1.22
+       1.24
       ],
       [
        "SR",
-       1.11
+       1.12
       ],
       [
        "GQ",
        1.09
       ],
       [
-       "DJ",
-       1.08
+       "JO",
+       1.06
       ],
       [
-       "JO",
-       1.07
+       "SI",
+       1.05
       ]
      ],
      "br": {
-      "pos": 67,
+      "pos": 64,
       "de": 160,
-      "pct": 0.37
+      "pct": 0.38
      }
     }
    },
@@ -773,18 +808,18 @@
      "top": [
       [
        "UY",
-       0.29
-      ],
-      [
-       "YE",
-       0.27
+       0.33
       ],
       [
        "MC",
-       0.2
+       0.3
       ],
       [
-       "TM",
+       "YE",
+       0.28
+      ],
+      [
+       "CN",
        0.19
       ],
       [
@@ -792,11 +827,7 @@
        0.18
       ],
       [
-       "CN",
-       0.18
-      ],
-      [
-       "AF",
+       "TM",
        0.17
       ],
       [
@@ -804,49 +835,53 @@
        0.16
       ],
       [
+       "BZ",
+       0.16
+      ],
+      [
+       "AF",
+       0.16
+      ],
+      [
        "JM",
        0.14
       ],
       [
-       "TJ",
-       0.11
-      ],
-      [
        "PK",
-       0.11
+       0.12
       ],
       [
        "HK",
+       0.12
+      ],
+      [
+       "CU",
        0.11
       ],
       [
-       "IT",
+       "TJ",
        0.1
       ],
       [
        "SG",
-       0.09
-      ],
-      [
-       "ME",
-       0.09
+       0.1
       ]
      ],
      "br": {
-      "pos": 64,
-      "de": 154,
-      "pct": 0.04
+      "pos": 53,
+      "de": 153,
+      "pct": 0.05
      }
     },
     "m": {
      "top": [
       [
        "UY",
-       0.73
+       0.74
       ],
       [
        "YE",
-       0.7
+       0.71
       ],
       [
        "TM",
@@ -858,11 +893,11 @@
       ],
       [
        "AF",
-       0.58
+       0.6
       ],
       [
        "KR",
-       0.56
+       0.57
       ],
       [
        "IR",
@@ -870,110 +905,110 @@
       ],
       [
        "SG",
+       0.37
+      ],
+      [
+       "BZ",
        0.35
       ],
       [
        "TJ",
-       0.3
+       0.31
       ],
       [
        "PK",
        0.3
       ],
       [
-       "IQ",
-       0.29
+       "MC",
+       0.3
       ],
       [
        "HK",
-       0.29
+       0.3
       ],
       [
        "MK",
-       0.28
+       0.29
       ],
       [
-       "BZ",
-       0.27
-      ],
-      [
-       "SY",
-       0.26
+       "IQ",
+       0.29
       ]
      ],
      "br": {
-      "pos": 60,
-      "de": 159,
+      "pos": 62,
+      "de": 158,
       "pct": 0.12
      }
     }
    }
   },
   "ontem": {
-   "data": "2026-11-30",
+   "data": "2026-12-01",
    "tipos": {
     "oas": {
      "w": {
       "top": [
        [
         "TM",
-        9.24
+        9.23
        ],
        [
         "MN",
-        6.78
+        6.84
        ],
        [
         "BI",
-        6.45
+        6.52
        ],
        [
         "MM",
-        5.92
+        6.21
        ],
        [
         "CM",
-        5.62
+        5.64
        ],
        [
         "CG",
-        5.37
+        5.41
        ],
        [
         "CN",
-        5.19
+        5.17
        ],
        [
         "TD",
-        5.14
-       ],
-       [
-        "AF",
-        5.05
+        5.1
        ],
        [
         "UZ",
         5.02
        ],
        [
+        "AF",
+        5.01
+       ],
+       [
         "BJ",
-        4.91
+        4.98
        ],
        [
         "KZ",
-        4.84
+        4.81
        ],
        [
         "ML",
-        4.64
+        4.62
        ],
        [
         "DZ",
-        4.51
+        4.54
        ],
        [
         "UG",
-        4.34
+        4.25
        ]
       ]
      },
@@ -981,15 +1016,15 @@
       "top": [
        [
         "TM",
-        20.65
+        20.7
        ],
        [
         "BI",
-        14.13
+        14.22
        ],
        [
         "CN",
-        13.36
+        13.33
        ],
        [
         "TD",
@@ -997,11 +1032,11 @@
        ],
        [
         "AF",
-        11.73
+        11.87
        ],
        [
         "CG",
-        11.19
+        11.23
        ],
        [
         "CM",
@@ -1009,27 +1044,27 @@
        ],
        [
         "MN",
-        11.06
+        11.07
        ],
        [
         "CF",
-        10.97
+        10.8
        ],
        [
         "ML",
-        10.54
+        10.6
        ],
        [
         "MM",
-        10.26
+        10.27
        ],
        [
         "UZ",
-        10.0
+        10.02
        ],
        [
         "BJ",
-        9.46
+        9.48
        ],
        [
         "UG",
@@ -1037,7 +1072,7 @@
        ],
        [
         "MZ",
-        9.23
+        9.24
        ]
       ]
      }
@@ -1047,31 +1082,31 @@
       "top": [
        [
         "AL",
-        5.2
+        5.15
        ],
        [
         "GR",
-        3.39
+        3.36
        ],
        [
         "BD",
-        3.31
+        3.35
        ],
        [
         "LK",
-        3.23
-       ],
-       [
-        "SI",
-        3.09
+        3.25
        ],
        [
         "HU",
-        3.04
+        3.03
+       ],
+       [
+        "SI",
+        3.01
        ],
        [
         "BY",
-        2.96
+        3.0
        ],
        [
         "HR",
@@ -1082,28 +1117,28 @@
         2.82
        ],
        [
-        "SK",
-        2.81
-       ],
-       [
-        "RS",
-        2.81
-       ],
-       [
         "PE",
         2.81
        ],
        [
-        "MK",
+        "RS",
         2.79
        ],
        [
-        "NZ",
-        2.75
+        "SK",
+        2.77
+       ],
+       [
+        "MK",
+        2.77
        ],
        [
         "AO",
-        2.72
+        2.75
+       ],
+       [
+        "PT",
+        2.73
        ]
       ]
      },
@@ -1111,35 +1146,35 @@
       "top": [
        [
         "AL",
-        12.24
+        12.2
        ],
        [
         "BD",
-        8.41
+        8.49
        ],
        [
         "GR",
-        7.69
+        7.68
        ],
        [
         "LK",
-        7.44
+        7.43
+       ],
+       [
+        "BY",
+        7.29
        ],
        [
         "PE",
         7.28
        ],
        [
-        "BY",
-        7.26
+        "BE",
+        7.14
        ],
        [
         "SI",
-        7.16
-       ],
-       [
-        "BE",
-        7.13
+        7.11
        ],
        [
         "HU",
@@ -1147,27 +1182,27 @@
        ],
        [
         "IS",
-        6.91
+        6.96
        ],
        [
         "SK",
-        6.79
-       ],
-       [
-        "NZ",
-        6.72
+        6.77
        ],
        [
         "HR",
-        6.71
+        6.72
        ],
        [
         "CN",
-        6.69
+        6.7
+       ],
+       [
+        "NZ",
+        6.66
        ],
        [
         "RS",
-        6.58
+        6.57
        ]
       ]
      }
@@ -1177,63 +1212,63 @@
       "top": [
        [
         "RS",
-        2.92
-       ],
-       [
-        "BA",
-        2.21
+        2.63
        ],
        [
         "MK",
-        2.03
+        1.91
+       ],
+       [
+        "BA",
+        1.83
        ],
        [
         "HR",
-        1.62
-       ],
-       [
-        "GR",
-        1.53
-       ],
-       [
-        "MY",
-        1.43
+        1.63
        ],
        [
         "ME",
-        1.35
+        1.53
        ],
        [
         "ZA",
-        1.27
+        1.5
+       ],
+       [
+        "MY",
+        1.47
+       ],
+       [
+        "GR",
+        1.46
        ],
        [
         "PT",
-        1.26
+        1.19
        ],
        [
         "AE",
-        1.17
-       ],
-       [
-        "SI",
-        1.12
+        1.15
        ],
        [
         "ID",
-        1.07
+        1.04
        ],
        [
         "MX",
-        0.94
+        1.0
        ],
        [
         "BD",
-        0.92
+        1.0
        ],
        [
-        "BH",
-        0.88
+        "UY",
+        0.89
+       ],
+       [
+        "SI",
+        0.87
        ]
       ]
      },
@@ -1241,63 +1276,63 @@
       "top": [
        [
         "RS",
-        4.69
+        4.74
        ],
        [
         "BA",
-        4.51
-       ],
-       [
-        "HR",
-        4.23
+        4.54
        ],
        [
         "MK",
+        4.25
+       ],
+       [
+        "HR",
         4.19
        ],
        [
         "ZA",
-        2.9
+        3.05
        ],
        [
         "HU",
-        2.85
+        2.8
        ],
        [
         "GR",
-        2.71
+        2.72
        ],
        [
         "SI",
-        2.59
-       ],
-       [
-        "MY",
-        2.52
+        2.57
        ],
        [
         "ME",
-        2.41
+        2.52
+       ],
+       [
+        "MY",
+        2.51
        ],
        [
         "AE",
-        2.36
+        2.39
        ],
        [
         "PT",
-        2.27
-       ],
-       [
-        "UY",
-        2.21
+        2.28
        ],
        [
         "MX",
+        2.14
+       ],
+       [
+        "UY",
         2.1
        ],
        [
         "VE",
-        2.02
+        2.01
        ]
       ]
      }
@@ -1307,62 +1342,62 @@
       "top": [
        [
         "SZ",
-        6.52
+        6.62
        ],
        [
         "KR",
         2.49
        ],
        [
-        "GQ",
-        1.02
-       ],
-       [
         "EG",
-        0.99
+        1.02
        ],
        [
         "ET",
         0.95
        ],
        [
-        "IR",
-        0.8
+        "TN",
+        0.88
        ],
        [
-        "QA",
+        "IR",
+        0.78
+       ],
+       [
+        "GQ",
         0.77
        ],
        [
-        "TN",
-        0.72
+        "QA",
+        0.74
        ],
        [
         "JO",
         0.72
        ],
        [
-        "SR",
-        0.64
+        "NA",
+        0.7
        ],
        [
         "MC",
-        0.64
-       ],
-       [
-        "HK",
-        0.57
+        0.59
        ],
        [
         "UY",
-        0.55
+        0.58
+       ],
+       [
+        "HK",
+        0.58
        ],
        [
         "SI",
-        0.52
+        0.53
        ],
        [
-        "NA",
+        "CN",
         0.5
        ]
       ]
@@ -1371,51 +1406,51 @@
       "top": [
        [
         "SZ",
-        7.7
+        7.41
        ],
        [
         "KR",
-        3.34
+        3.35
        ],
        [
         "OM",
-        1.86
+        1.87
        ],
        [
         "EG",
-        1.75
+        1.72
        ],
        [
         "ET",
-        1.55
+        1.52
        ],
        [
         "GH",
-        1.54
+        1.49
        ],
        [
         "UZ",
         1.47
        ],
        [
-        "IR",
+        "NA",
+        1.36
+       ],
+       [
+        "TN",
         1.27
+       ],
+       [
+        "IR",
+        1.26
        ],
        [
         "LS",
         1.22
        ],
        [
-        "TN",
-        1.16
-       ],
-       [
-        "NA",
-        1.16
-       ],
-       [
         "SR",
-        1.1
+        1.11
        ],
        [
         "GQ",
@@ -1426,8 +1461,8 @@
         1.08
        ],
        [
-        "SI",
-        1.06
+        "JO",
+        1.07
        ]
       ]
      }
@@ -1441,26 +1476,26 @@
        ],
        [
         "YE",
-        0.28
+        0.27
        ],
        [
         "MC",
-        0.25
+        0.2
        ],
        [
         "TM",
-        0.21
+        0.19
        ],
        [
-        "AF",
-        0.19
+        "KR",
+        0.18
        ],
        [
         "CN",
         0.18
        ],
        [
-        "KR",
+        "AF",
         0.17
        ],
        [
@@ -1472,6 +1507,10 @@
         0.14
        ],
        [
+        "TJ",
+        0.11
+       ],
+       [
         "PK",
         0.11
        ],
@@ -1480,11 +1519,7 @@
         0.11
        ],
        [
-        "TJ",
-        0.1
-       ],
-       [
-        "MK",
+        "IT",
         0.1
        ],
        [
@@ -1492,7 +1527,7 @@
         0.09
        ],
        [
-        "IT",
+        "ME",
         0.09
        ]
       ]
@@ -1501,19 +1536,19 @@
       "top": [
        [
         "UY",
-        0.76
+        0.73
        ],
        [
         "YE",
-        0.71
-       ],
-       [
-        "TM",
         0.7
        ],
        [
+        "TM",
+        0.69
+       ],
+       [
         "CN",
-        0.66
+        0.63
        ],
        [
         "AF",
@@ -1529,7 +1564,7 @@
        ],
        [
         "SG",
-        0.36
+        0.35
        ],
        [
         "TJ",
@@ -1540,10 +1575,6 @@
         0.3
        ],
        [
-        "MK",
-        0.29
-       ],
-       [
         "IQ",
         0.29
        ],
@@ -1552,12 +1583,16 @@
         0.29
        ],
        [
-        "SY",
+        "MK",
+        0.28
+       ],
+       [
+        "BZ",
         0.27
        ],
        [
-        "CM",
-        0.27
+        "SY",
+        0.26
        ]
       ]
      }
@@ -1571,60 +1606,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "Mais de um ano após vídeo de Felca sobre adultização, canais com milhões de inscritos estão voltando ao YouTube",
-     "resumo": "Em disputas analisadas pela BBC News Brasil, influenciadores conseguiram reativar canais que somam 30 milhões na Justiça em quatro casos, mas com restrições.",
-     "link": "https://www.bbc.com/portuguese/articles/c6vg28rpzkd2o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB",
+     "resumo": "A economia perdeu força no terceiro trimestre e deve crescer pouco em 2027, mas a indicação de Luiz Carlos Trabuco para a Fazenda é vista como sinal de compromisso com o ajuste das contas públicas e reduz risco de…",
+     "link": "https://www.bbc.com/portuguese/articles/cv8e09792623o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-01T14:48:10+00:00"
+     "data": "2026-12-02T12:09:28+00:00"
     },
     {
-     "titulo": "Após polêmica de espionagem, CEO da Nvidia diz em depoimento que EUA precisam vencer corrida global da IA",
-     "resumo": "CEO da Nvidia chega ao Congresso dos EUA para depor O CEO da Nvidia, Jensen Huang, afirmou nesta terça-feira (1º), durante depoimento ao Congresso dos Estados Unidos, que o país precisa vencer a competição global pelo…",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/01/eua-china-huang-congresso.ghtml",
+     "titulo": "Após Estônia, Letônia anuncia reforço de segurança na fronteira com a Rússia; Lituânia diz que receberá defesas aéreas alemãs",
+     "resumo": "A Letônia anunciou nesta quarta-feira (2) que vai reforçar a segurança em suas passagens de fronteira com a Rússia, mas manterá elas abertas.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/02/letonia-anuncia-reforco-seguranca-fronteira-russia-lituania-defesas-aereas.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-01T14:06:03+00:00"
+     "data": "2026-12-02T14:39:33+00:00"
     },
     {
-     "titulo": "O que o avanço da ultradireita representa para imigrantes na Espanha?",
-     "resumo": "Vox ampliou sua bancada e deve ser peça-chave para a formação do próximo governo espanhol, liderado pelos conservadores do PP. Especialistas avaliam o que pode mudar para os imigrantes, especialmente para os latinos.",
-     "link": "https://www.dw.com/pt-br/o-que-o-avanço-da-ultradireita-representa-para-imigrantes-na-espanha/a-80108240?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Fiji segue exportando água de luxo em meio à seca agravada por El Niño",
+     "resumo": "País é o 4° maior exportador mundial de água engarrafada, mas enfrenta crise hídrica, com comunidades sem acesso à água potável. Em situação paradoxal, Fiji tem recebido doações de água enquanto exporta versão de luxo.",
+     "link": "https://www.dw.com/pt-br/fiji-segue-exportando-água-de-luxo-em-meio-à-seca-agravada-por-el-niño/a-80119123?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-01T15:52:00+00:00"
+     "data": "2026-12-02T14:36:00+00:00"
     },
     {
-     "titulo": "O pequeno e rico país europeu que atrai onda de brasileiros com 'cidadania herdada': 'Mudou minha vida'",
-     "resumo": "Brasileiros lideraram o ranking de estrangeiros que adquiriram a nacionalidade de Luxemburgo entre 2020 e 2025.",
-     "link": "https://www.bbc.com/portuguese/articles/cmze7ljkw45do?at_medium=RSS&at_campaign=rss",
+     "titulo": "7 lições de Warren Buffett, que começou a investir aos 11 e se aposentou com US$ 144 bi",
+     "resumo": "Buffett desenvolveu sua própria forma de administrar os negócios, concentrando-se em investimentos de longo prazo e evitando a compra e venda rápida de ações.",
+     "link": "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-01T09:42:50+00:00"
+     "data": "2026-12-02T14:06:58+00:00"
     },
     {
-     "titulo": "Mais de 100 pessoas morrem em naufrágio de barco com migrantes na costa da Mauritânia",
-     "resumo": "Um barco que transportava migrantes do Senegal para a Europa naufragou na costa da Mauritânia, deixando mais de 100 mortos, segundo um funcionário local da cidade de onde a embarcação partiu e duas fontes da sociedade…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/01/mais-de-100-pessoas-morrem-em-naufragio-de-barco-com-migrantes-na-costa-da-mauritania-diz-agencia.ghtml",
+     "titulo": "VÍDEO: ucranianos casados há 36 anos são atingidos por bombardeio russo em Kiev e marido morre; 'Tiraram ele de mim', diz esposa",
+     "resumo": "Ucranianos casados há 36 anos são atingidos por bombardeio russo em Kiev e marido morre Um ataque russo a Kiev que matou pelo menos cinco pessoas nesta terça-feira (1º) também tirou a vida de Vasyl, de 67 anos.",
+     "link": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/02/video-ucranianos-casados-ha-36-anos-carro-atingido-bombardeio-russo-kiev-marido-morre.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-01T13:58:02+00:00"
+     "data": "2026-12-02T14:04:27+00:00"
     },
     {
-     "titulo": "Novela reacende debate sobre a construção histórica da identidade nordestina e a persistência de estereótipos na literatura, no cinema e na televisão",
-     "resumo": "Polêmica em torno de novela da Globo reacende debate sobre a construção histórica da identidade nordestina e ajuda a entender por que os estereótipos sobre a região persistem no imaginário brasileiro.",
-     "link": "https://www.dw.com/pt-br/novela-reacende-debate-sobre-a-construção-histórica-da-identidade-nordestina-e-a-persistência-de-estereótipos-na-literatura-no-cinema-e-na-televisão/a-80059021?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Justiça alemã decide se TÜV Süd responderá por tragédia em Brumadinho",
+     "resumo": "Certificadora atestou segurança da barragem da Vale quatro meses antes do rompimento, que provocou 272 mortes em 2019. Mais de 1,5 mil impactados pedem indenização, e empresa nega acusações.",
+     "link": "https://www.dw.com/pt-br/justiça-alemã-decide-se-tüv-süd-responderá-por-tragédia-em-brumadinho/a-80118040?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-01T15:28:00+00:00"
+     "data": "2026-12-02T14:14:00+00:00"
     },
     {
-     "titulo": "O que é a remigração, polêmica proposta de partido de direita radical na Espanha que avança na Europa",
-     "resumo": "O Vox incluiu a 'remigração' em seu programa eleitoral, conceito que ganha força entre movimentos da direita radical na Europa. Mas o que isso significa?",
-     "link": "https://www.bbc.com/portuguese/articles/cr78218w1d95o?at_medium=RSS&at_campaign=rss",
+     "titulo": "O gargalo do combate ao câncer no Brasil: 'Não adianta diagnosticar se você não tiver como tratar'",
+     "resumo": "Logo após vencer a eleição, Lula prometeu transformar o tratamento da doença. Mas o quanto melhoraram nos últimos anos? E quais problemas precisamos enfrentar?",
+     "link": "https://www.bbc.com/portuguese/articles/c65yn71qwkvxo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-01T10:27:08+00:00"
+     "data": "2026-12-02T12:17:30+00:00"
     },
     {
-     "titulo": "É #FAKE vídeo de ondas gigantes atingindo Cidade do Cabo, na África do Sul; conteúdo foi criado com IA",
-     "resumo": "Circula nas redes sociais um vídeo que supostamente mostra ondas gigantes atingindo a área litorânea da Cidade do Cabo, na África do Sul. É #FAKE.",
-     "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/01/e-fake-video-de-ondas-gigantes-atingindo-cidade-do-cabo-na-africa-do-sul-conteudo-foi-criado-com-ia.ghtml",
+     "titulo": "VÍDEO: Militares dos EUA entram em 'navio fantasma' suspeito de ser petroleiro russo",
+     "resumo": "Homens da Marinha dos EUA entraram em um navio suspeito de ser um petroleiro russo Militares dos Estados Unidos entraram em um \"navio fantasma\" suspeito de ser um petroleiro russo no Mar da Arábia.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/02/video-militares-dos-eua-entram-em-navio-fantasma-suspeito-de-ser-petroleiro-russo.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-01T13:57:21+00:00"
+     "data": "2026-12-02T14:03:38+00:00"
     }
    ]
   },
@@ -1633,60 +1668,60 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Caso Master: PGR pede a Fachin complementação de relatórios da PF sobre envolvimento de ministros",
-     "resumo": "A Procuradoria-Geral da República (PGR) pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, a complementação dos relatórios elaborados pela Polícia Federal (PF) sobre menções a ministros da…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/01/caso-master-pgr-pede-a-fachin-complementacao-de-relatorios-da-pf-sobre-envolvimento-de-ministros.ghtml",
+     "titulo": "Escala 6x1: Dino dá cinco dias para governo explicar regras de decreto de Lula",
+     "resumo": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de cinco dias para que o governo federal preste esclarecimentos sobre as regras que regulamentam o fim da escala de trabalho 6x1, que prevê seis dias…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/02/escala-6x1-dino-da-cinco-dias-para-governo-explicar-regras-de-decreto-de-lula.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-01T15:51:54+00:00"
+     "data": "2026-12-02T14:41:03+00:00"
     },
     {
-     "titulo": "Lula ouve Centrão e Isnaldo avança para articulação política",
-     "resumo": "MDB tem aval de Motta e Alcolumbre, mas petistas ainda defendem permanência do partido na articulação política",
-     "link": "https://www.poder360.com.br/poder-governo/lula-ouve-centrao-e-isnaldo-avanca-para-articulacao-politica/",
+     "titulo": "Mineração e siderurgia ganham destaque na agenda climática",
+     "resumo": "Cedro investe R$ 3,5 bilhões para ampliar a participação do Brasil na economia verde e reduzir emissões do setor de aço",
+     "link": "https://www.poder360.com.br/conteudo-de-marca/mineracao-e-siderurgia-ganham-destaque-na-agenda-climatica/",
      "fonte": "Poder360",
-     "data": "2026-12-01T15:57:15+00:00"
+     "data": "2026-12-02T15:00:15+00:00"
     },
     {
-     "titulo": "Dino cobra dados de União e estados sobre punição por incêndios florestais",
-     "resumo": "Dino dá prazo para responsabilização por incêndios florestais O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de 15 dias úteis para que a União e 10 estados apresentem relatórios sobre as medidas…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/01/dino-cobra-dados-de-uniao-e-estados-sobre-punicao-por-incendios-florestais.ghtml",
+     "titulo": "Comissão do Senado aprova projeto que proíbe venda de ultraprocessados em escolas",
+     "resumo": "A Comissão de Assuntos Sociais (CAS) do Senado aprovou nesta quarta-feira (2) um projeto de lei (PL) que proíbe a venda de alimentos ultraprocessados, como refrigerantes, salgadinhos e biscoitos recheados, nas cantinas…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/02/comissao-do-senado-aprova-projeto-que-proibe-venda-de-ultraprocessados-em-escolas.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-01T14:28:38+00:00"
+     "data": "2026-12-02T13:35:43+00:00"
     },
     {
-     "titulo": "China prorroga isenção de visto para brasileiros",
-     "resumo": "Medida vale apenas para viagens de até 30 dias; cidadãos de quase 50 países são beneficiados",
-     "link": "https://www.poder360.com.br/poder-china/china-prorroga-isencao-de-visto-para-brasileiros/",
+     "titulo": "Democracia exige conter poder algorítmico, diz Flávio Dino",
+     "resumo": "Ministro disse que celular é um \"engenho maravilhoso e satânico\" e afirmou que a guarda da democracia não cabe só à Corte",
+     "link": "https://www.poder360.com.br/poder-justica/democracia-exige-conter-poder-algoritmico-diz-flavio-dino/",
      "fonte": "Poder360",
-     "data": "2026-12-01T15:56:20+00:00"
+     "data": "2026-12-02T14:50:43+00:00"
     },
     {
-     "titulo": "Paulo Guedes é alvo de quebra de sigilo telefônico em operação contra esquema bilionário de fraude em criptoativos",
-     "resumo": "Quadrilha suspeita de fraudes bilionárias com criptomoedas é alvo de operação A Justiça autorizou a quebra de sigilo telefônico e de mensagens em dispositivos do ex-ministro da Economia Paulo Guedes dentro de uma…",
-     "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/paulo-guedes-e-alvo-de-quebra-de-sigilo-telefonico.ghtml",
+     "titulo": "Governo oferece dois ministérios a cada partido do Centrão em busca de apoio para Lula no Congresso",
+     "resumo": "O governo ofereceu dois ministérios para cada um dos partidos do Centrão a partir de 2027. Republicanos, Progressistas, União Brasil, PSD e MDB apresentaram as primeiras sugestões de nomes que gostariam que fizessem…",
+     "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/02/governo-oferece-dois-ministerios-a-cada-partido-do-centrao-em-busca-de-apoio-para-lula-no-congresso.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-01T14:15:17+00:00"
+     "data": "2026-12-02T13:34:26+00:00"
     },
     {
-     "titulo": "Padilha diz que escolha para a Saúde pode demorar",
-     "resumo": "Ministro afirmou estar tranquilo sobre a composição do próximo ministério e elogiou nomeações anunciadas por Lula",
-     "link": "https://www.poder360.com.br/poder-governo/padilha-diz-que-escolha-para-a-saude-pode-demorar/",
+     "titulo": "Leilão de baterias é suspenso temporariamente por dificuldade de acesso",
+     "resumo": "Certame é realizado na sede da CCEE nesta 4ª feira (2.dez); empresas não conseguiram acessar a plataforma de lances",
+     "link": "https://www.poder360.com.br/poder-energia/leilao-de-baterias-e-suspenso-temporariamente-por-dificuldade-de-acesso/",
      "fonte": "Poder360",
-     "data": "2026-12-01T15:50:22+00:00"
+     "data": "2026-12-02T14:22:26+00:00"
     },
     {
-     "titulo": "Lula, parlamentares e ministros participam de velório de Eunício no Congresso Nacional",
-     "resumo": "Lula chega ao velório de Eunício Oliveira no Congresso Lula chega ao velório de Eunício Oliveira no Congresso O presidente Luiz Inácio Lula da Silva (PT), parlamentares, ministros do Supremo Tribunal Federal (STF) e…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/01/lula-parlamentares-e-ministros-participam-de-velorio-de-eunicio-no-congresso-nacional.ghtml",
+     "titulo": "Expectativa de aliados é de que Lula decida nesta quarta se indica ministro do STF este ano ou só em 2027",
+     "resumo": "Relatórios sobre STF e Master têm jogo de empurra; e Lula estuda indicação para a Corte A expectativa de aliados de Lula é de que o presidente defina nesta quarta-feira (2) se fará ou não a indicação para a vaga de…",
+     "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/02/lula-indicacao-ministro-stf.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-01T13:46:58+00:00"
+     "data": "2026-12-02T12:43:19+00:00"
     },
     {
-     "titulo": "Velório de Eunício Oliveira reúne os Três Poderes em Brasília",
-     "resumo": "Velório do ex-presidente do Senado teve a presença do presidente Lula, representantes do Congresso, ministros do STF, lideranças partidárias e familiares",
-     "link": "https://www.poder360.com.br/poder-congresso/velorio-de-eunicio-oliveira-reune-os-tres-poderes-em-brasilia/",
+     "titulo": "Punição por violência de gênero e raça no Senado vai ao plenário",
+     "resumo": "A proposta prevê a suspensão do mandato do congressista e a cassação em caso de reincidência",
+     "link": "https://www.poder360.com.br/poder-congresso/punicao-por-violencia-de-genero-e-raca-no-senado-vai-ao-plenario/",
      "fonte": "Poder360",
-     "data": "2026-12-01T15:46:43+00:00"
+     "data": "2026-12-02T14:16:12+00:00"
     }
    ]
   },
@@ -1695,11 +1730,11 @@
    "nome": "TI e Segurança",
    "noticias": [
     {
-     "titulo": "YouTube lança retrospectiva 2026 com seus canais e temas favoritos; aprenda a fazer",
+     "titulo": "Spotify Wrapped 2026 é liberado com novidades; confira como acessar o seu",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/youtube-lanca-retrospectiva-2026-com-seus-canais-e-temas-favoritos-aprenda-a-fazer/",
+     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/spotify-wrapped-2026-e-liberado-com-novidades-confira-como-acessar-o-seu/",
      "fonte": "TecMundo",
-     "data": "2026-12-01T15:10:00+00:00"
+     "data": "2026-12-02T13:00:00+00:00"
     },
     {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
@@ -1709,18 +1744,18 @@
      "data": "2022-05-16T12:00:00+00:00"
     },
     {
-     "titulo": "Mais de um ano após vídeo de Felca sobre adultização, canais com milhões de inscritos estão voltando ao YouTube",
-     "resumo": "Mais de um ano depois de um vídeo sobre exploração infantil na internet provocar uma onda de indignação no Brasil (e levar o Congresso a aprovar uma lei específica sobre o tema), a Justiça brasileira mandou o YouTube…",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/01/mais-de-um-ano-apos-video-de-felca-sobre-adultizacao-canais-com-milhoes-de-inscritos-estao-voltando-ao-youtube.ghtml",
+     "titulo": "Spotify revela hits e artistas mais ouvidos em 2026; lista do Brasil é dominada por funk e sertanejo",
+     "resumo": "O Spotify divulgou a lista dos artistas e músicas mais ouvidos na plataforma em 2026. A lista saiu nesta quarta-feira (2), mesmo dia em que os ouvintes puderam acessar às próprias retrospectivas.",
+     "link": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/02/spotify-revela-hits-e-artistas-mais-ouvidos-em-2026-lista-do-brasil-e-dominada-por-funk-e-sertanejo.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-01T15:08:58+00:00"
+     "data": "2026-12-02T13:00:01+00:00"
     },
     {
-     "titulo": "OpenAI propõe limites para o desenvolvimento da superinteligência artificial",
+     "titulo": "Jensen Huang muda versão e admite desvios de chips para a China, dizem parlamentares dos EUA",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/openai-propoe-limites-para-o-desenvolvimento-da-superinteligencia-artificial/",
+     "link": "https://www.estadao.com.br/tecmundo/big-techs/jensen-huang-muda-versao-e-admite-desvios-de-chips-para-a-china-dizem-parlamentares-dos-eua/",
      "fonte": "TecMundo",
-     "data": "2026-12-01T15:00:00+00:00"
+     "data": "2026-12-02T14:45:00+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1730,11 +1765,18 @@
      "data": "2022-05-09T12:00:00+00:00"
     },
     {
-     "titulo": "Massageador elétrico com mãozinha: conheça o item viral e compre com 65% off",
+     "titulo": "Spotify Wrapped 2026: como fazer sua retrospectiva de músicas mais ouvidas",
+     "resumo": "O Spotify liberou nesta quarta-feira (2) sua tradicional retrospectiva musical, que reúne os artistas, as músicas e os gêneros mais ouvidos por cada usuário ao longo do ano.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/02/como-fazer-retrospectiva-spotify-2026.ghtml",
+     "fonte": "g1 Tecnologia",
+     "data": "2026-12-02T13:00:00+00:00"
+    },
+    {
+     "titulo": "Meta prepara novo aplicativo para descobrir eventos presenciais",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/massageador-eletrico-com-maozinha-conheca-o-item-viral-e-compre-com-65-off/",
+     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/meta-prepara-novo-aplicativo-para-descobrir-eventos-presenciais/",
      "fonte": "TecMundo",
-     "data": "2026-12-01T13:20:00+00:00"
+     "data": "2026-12-02T14:00:00+00:00"
     },
     {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
@@ -1744,25 +1786,18 @@
      "data": "2022-05-04T12:00:00+00:00"
     },
     {
-     "titulo": "PicPay sofre instabilidade que afeta o Pix nesta terça-feira (1°)",
-     "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/big-techs/picpay-sofre-instabilidade-que-afeta-o-pix-nesta-terca-feira-1/",
-     "fonte": "TecMundo",
-     "data": "2026-12-01T12:44:00+00:00"
-    },
-    {
-     "titulo": "SE Labs elege a plataforma Falcon, da CrowdStrike, como melhor proteção de endpoint de 2021",
-     "resumo": "Conceituado laboratório independente também concedeu a classificação AAA, mais alta possível, em seu recente relatório sobre ferramentas corporativas de defesa.",
-     "link": "https://www.thehack.com.br/se-labs-elege-a-plataforma-falcon-da-crowdstrike-como-melhor-protecao-de-endpoint-de-2021/",
-     "fonte": "The Hack",
-     "data": "2022-02-24T12:02:52+00:00"
-    },
-    {
-     "titulo": "Como proteger suas contas com gerenciadores de senhas e chaves de acesso; VÍDEO",
-     "resumo": "Como proteger contas com gerenciadores de senha e chaves de acesso A senha do seu Instagram é a mesma que você usa no e-mail e naquela loja onde costuma comprar pela internet? Agora imagine que a senha da loja vazou.",
-     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/como-proteger-suas-contas-com-gerenciadores-de-senhas-e-chaves-de-acesso-video.ghtml",
+     "titulo": "CEO da Nvidia admitiu desvio de chips para a China, diz congressista dos EUA",
+     "resumo": "CEO da Nvidia diz que nunca compartilhou informações confidenciais com espiã chinesa O democrata Gregory Meeks afirmou que o CEO da Nvidia, Jensen Huang, reconheceu, durante um depoimento a portas fechadas no Congresso…",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/02/ceo-da-nvidia-admitiu-desvio-de-chips-para-a-china-diz-congressista-dos-eua.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-01T06:00:00+00:00"
+     "data": "2026-12-02T10:59:28+00:00"
+    },
+    {
+     "titulo": "Google não perdeu corrida da IA por vender chips para rivais, defende executivo",
+     "resumo": "",
+     "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/google-nao-perdeu-corrida-da-ia-por-vender-chips-para-rivais-defende-executivo/",
+     "fonte": "TecMundo",
+     "data": "2026-12-02T13:30:00+00:00"
     }
    ]
   },
@@ -1771,25 +1806,25 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Galípolo: ‘Não consegui ficar na meta de 3% nem um mês’ em 22 meses à frente do Banco Central",
-     "resumo": "O presidente do Banco Central (BC), Gabriel Galípolo, afirmou nesta terça-feira (1º), durante almoço de fim de ano da Federação Brasileira de Bancos (Febraban), que a inflação brasileira não atingiu a meta de 3% em…",
-     "link": "https://www.moneytimes.com.br/galipolo-nao-consegui-ficar-na-meta-de-3-nem-um-mes-em-22-meses-a-frente-do-banco-central/",
+     "titulo": "Wall Street tem direção mista com dados de emprego e Fed no radar; Nasdaq cai quase 1% puxado por Nvidia",
+     "resumo": "Os principais índices de Wall Street operam sem direção na manhã desta quarta-feira (2) com a retomada da pressão vendedora sobre ações do setor de inteligência artificial (IA).",
+     "link": "https://www.moneytimes.com.br/wall-street-abertura-2-12-26-lils/",
      "fonte": "Money Times",
-     "data": "2026-12-01T15:58:17+00:00"
+     "data": "2026-12-02T14:50:23+00:00"
     },
     {
-     "titulo": "Grécia - Ações fecharam o pregão em alta e o Índice Athens General Composite avançou 1,61%",
+     "titulo": "Por que a ação IREN está subindo nas negociações desta manhã?",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/grecia--acoes-fecharam-o-pregao-em-alta-e-o-indice-athens-general-composite-avancou-161-2141758",
+     "link": "https://br.investing.com/news/stock-market-news/por-que-a-acao-iren-esta-subindo-nas-negociacoes-desta-manha-93CH-2143090",
      "fonte": "Investing.com",
-     "data": "2026-12-01T15:50:21+00:00"
+     "data": "2026-12-02T15:00:40+00:00"
     },
     {
-     "titulo": "Grupo Prada abandona o próprio nome: um ano após comprar Versace, holding passa a se chamar 1913 Group",
-     "resumo": "Conglomerado faturou o equivalente a R$ 34,5 bilhões em 2025, e dois terços disso vieram da marca Prada, que segue com o nome intacto nas vitrines The post Grupo Prada abandona o próprio nome: um ano após comprar…",
-     "link": "https://www.seudinheiro.com/2026/lifestyle/grupo-prada-abandona-o-proprio-nome-um-ano-apos-comprar-versace-holding-passa-a-se-chamar-1913-group-edvl/",
+     "titulo": "Warren Buffett deixa fortuna bilionária, mas filhos não ficarão com quase nada; entenda quem vai receber a herança",
+     "resumo": "Megainvestidor destinou mais de 99% de seu patrimônio à filantropia e deixou aos três filhos a missão de decidir o destino de bilhões de dólares até 2034; veja quais são as fundações da família The post Warren Buffett…",
+     "link": "https://www.seudinheiro.com/2026/internacional/warren-buffett-deixa-fortuna-bilionaria-mas-filhos-nao-ficarao-com-quase-nada-entenda-quem-vai-receber-a-heranca-bdap/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-01T16:01:00+00:00"
+     "data": "2026-12-02T14:26:07+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1799,25 +1834,25 @@
      "data": "2026-05-27T21:59:36+00:00"
     },
     {
-     "titulo": "Suzano (SUZB3) aumenta preços de celulose em dezembro",
-     "resumo": "A Suzano (SUZB3) elevou preços de celulose em todos os mercados para dezembro, afirmou uma fonte do mercado nesta terça-feira (1º).",
-     "link": "https://www.moneytimes.com.br/suzano-aumenta-precos-de-celulose-em-dezembro-mlem/",
+     "titulo": "Mercado Pago conquista autorização para operar como banco na Argentina; veja o que muda",
+     "resumo": "O Mercado Pago, plataforma financeira do Mercado Livre (MELI), avançou em sua estratégia de expansão na América Latina.",
+     "link": "https://www.moneytimes.com.br/mercado-pago-conquista-autorizacao-para-operar-como-banco-na-argentina-veja-o-que-muda-bdap/",
      "fonte": "Money Times",
-     "data": "2026-12-01T15:41:14+00:00"
+     "data": "2026-12-02T14:44:34+00:00"
     },
     {
-     "titulo": "Por que as ações da Progress Software estão caindo hoje?",
+     "titulo": "Ação da Neptune Insurance cai após oferta de ações ampliada",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-progress-software-estao-caindo-hoje-93CH-2141757",
+     "link": "https://br.investing.com/news/stock-market-news/acao-da-neptune-insurance-cai-apos-oferta-de-acoes-ampliada-2143091",
      "fonte": "Investing.com",
-     "data": "2026-12-01T15:49:42+00:00"
+     "data": "2026-12-02T15:00:01+00:00"
     },
     {
-     "titulo": "China estende isenção de visto para brasileiros até 2028; o que saber antes de ir",
-     "resumo": "Medida vale até 31 de dezembro de 2028 e permite estadias de até 30 dias para turismo e outras finalidades The post China estende isenção de visto para brasileiros até 2028; o que saber antes de ir appeared first on Seu…",
-     "link": "https://www.seudinheiro.com/2026/lifestyle/china-estende-isencao-de-visto-para-brasileiros-ate-2028-o-que-saber-antes-de-ir-sama/",
+     "titulo": "Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota",
+     "resumo": "Fundo imobiliário se desfaz de imóvel que já abrigou os Correios e prepara renovação de portfólio The post Virada de página: FII vende galpões por R$ 526 milhões e prepara chegada de novos ativos; veja o lucro por cota…",
+     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/virada-de-pagina-fii-vende-galpoes-por-r-526-milhoes-e-prepara-chegada-de-novos-ativos-veja-o-lucro-por-cota-igdl/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-01T15:34:00+00:00"
+     "data": "2026-12-02T14:18:00+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1827,18 +1862,18 @@
      "data": "2026-05-27T21:47:03+00:00"
     },
     {
-     "titulo": "As projeções da Weg (WEGE3) para 2027 e a visão do Citi para a companhia",
-     "resumo": "A Weg (WEGE3) projeta que deve ter um crescimento de receita em dois dígitos a câmbio constante e forte demanda por equipamentos ligados à infraestrutura elétrica no próximo ano.",
-     "link": "https://www.moneytimes.com.br/weg-wege3-projeta-crescimento-de-dois-digitos-em-2027-citi-mantem-recomendacao-de-compra-mlem/",
+     "titulo": "‘A história registrará Warren Buffet como o maior investidor de todos os tempos’: CEO da Berkshire homenageia o ‘Oráculo de Omaha’",
+     "resumo": "Warren Buffet, investidor norte-americano que esteve à frente da Berkshire Hathaway por cinco décadas, morreu na terça-feira (1º), aos 96 anos.",
+     "link": "https://www.moneytimes.com.br/a-historia-registrara-warren-buffet-como-o-maior-investidor-de-todos-os-tempos-ceo-da-berkshire-homenageia-o-oraculo-de-omaha-mlem/",
      "fonte": "Money Times",
-     "data": "2026-12-01T15:40:25+00:00"
+     "data": "2026-12-02T14:41:43+00:00"
     },
     {
-     "titulo": "Por que as ações da Galaxy Digital estão disparando hoje?",
+     "titulo": "Ações da nCino disparam após resultados acima do esperado",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-galaxy-digital-estao-disparando-hoje-93CH-2141753",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-da-ncino-disparam-apos-resultados-acima-do-esperado-93CH-2143087",
      "fonte": "Investing.com",
-     "data": "2026-12-01T15:44:45+00:00"
+     "data": "2026-12-02T14:58:57+00:00"
     }
    ]
   },
@@ -1847,60 +1882,60 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "POLÍCIA CIVIL DEFLAGRA OPERAÇÃO POLICIAL CONTRA O COMÉRCIO ILEGAL DE ARMAS DE FOGO EM BLUMENAU.",
+     "titulo": "MISSA AO VIVO ÀS 19H NO SANTUÁRIO DE BLUMENAU, COM A NOVENA DE NOSSA SENHORA APARECIDA DESATA OS NÓS.",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFV3bTMyMnQtZExkWExWZXhDMHp6OHcxZ0N5VHY5b09zb1hFQjdSNHh6TlAtd3VMWF9sSUtJemNoV2lsWExuM3p2QzE5UFBQZERxSHB5QndoV0U1c2ZaODV5NkFfb2lXaGtmMUEzOXlDRzRDQlh1TzFma2YyTHZSaG9WRFJ6M201SUI1LXBEbjVGcXRYM3BZVDhNczAzaVV1cy1IRFNoYk83NnZFZXZfbmQ5M045bmFQc05CR1JiQQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNnUyNkRBUTZ2S0RkTC1IRUxfaU1zTm9nMzVkTVBPU0ZmWWpUTlNpUXpnMGVIaXg5VnlldUtLUTJRQlFlUVVteXdDVmVibFRMQVVaRFNpa29EbG9QZXQwTWlqSlpCUmFTS3czQUtkR0ZHeEhsbFpubWpKTFJyTDN6N1FfTFdXMmJpajlLTTNNdk5kZ2hhQ2xfWlBmb0pDUG4tdDh6OXQ5WEV3UExxSkEybzI4eDF1X2lUTHVpT1ZjRERhcGljQS1EUkNR?oc=5",
      "fonte": "Blog do Jaime",
-     "data": "2026-12-01T16:00:00+00:00"
+     "data": "2026-12-02T14:15:00+00:00"
     },
     {
-     "titulo": "Tempestade com granizo e ventos de até 60 km/h: Blumenau e mais 1 cidade de SC em alerta amarelo do Inmet",
+     "titulo": "Voos que ligam Blumenau a Florianópolis decolam com apenas 2,7 passageiros em média",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMEtBdUtUVS1tRnMwSFVaVWZWQzRtaUJ5N0ZSSzQwTXJkV2ozS3g4VXd3VG1LVHVheDVrTkhoYW4xVG03Nmt3WjNwQkxha0UyUG9LU0g3RElBUjE1UFdCQkdPamtRMDhsZ2QtXzhVOE1PV1NpaF81bDQ4Y3pGYUhWaGZxYjlqbUZXcHJSMkJCTU50VWVhT0JLX2lxdExCUElYaFZHM2VRcTRET3RGSk1WXzVpMU5Uckp3QWluZTAxbWxLRWNrZ21JNXU2UlZCYzY2bWMzMmM1VVVSaTkzX1pZ?oc=5",
-     "fonte": "O Tempo",
-     "data": "2026-12-01T15:46:54+00:00"
-    },
-    {
-     "titulo": "Polícia Militar cumpre três mandados de prisão em Blumenau na tarde de segunda-feira.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3ppMURZaXRrRkRCMEV6bWIxNFlqUkJvdmNTWFdRYmppeUkzWEFhTjA0d2dXWXdTX2wxZDFIZTRrRTdEWENXS0JaVFJzVVJIYkk1ZlhYNGdvcWhLU1BaeE9uQUtwR00xM0Q3Sm9yWkN2cmhXV095U1F5aGkxRGFPVGNLYnlLX05VaUdlRzVmbGN3Y3JQZVEyVDJBZ0tBTXI3Y0hnS0VGY3VYMVd1U1BJMUV3?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-01T15:15:00+00:00"
-    },
-    {
-     "titulo": "Mais de 12 armas desmontadas e fabricação com impressoras 3D: operação termina com três presos em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYjR0Ylh4NDZsVG9HZlhJMmxKemZ6Tk5uZXdhTzNXMVk4aVEtZmZYVmhPTjd2YzNOeWMxTWtCUE1mTEpfWm5YZURJNjRkbGp5SlBtUGlScXg1Y0VHMTBTbEs4eXQzbDZxbUYxdWIyaGN1UEc1ckMxVGgxWlE5RDJRUHJzOFFaUTlFNEdTRjB0Zw?oc=5",
-     "fonte": "Testo Notícias",
-     "data": "2026-12-01T14:51:37+00:00"
-    },
-    {
-     "titulo": "Ponto gastronômico badalado de Blumenau tem nova dança das cadeiras com volta de bar de cervejaria",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN3Rtc2F5bndRbzlQQXFqUjUyUUdoRnoybjBlSG1Ob2p0dkpBMlhxaEUyR0EyUWJoZDU3cDljS0FMTVlLZ3hSUTh1NDdsVDRCYjZMZjZ2LVZJR0FiNlBQbmRrcS1JSkpXVlNCYmtna1V2bV9OWHVIUXlmRDRpTEhicnFHOWQycXNnV1RnUlo5clh6S08zRVQzUWN1eGRhLXFvSFp4eWdqY3dhNTd3cFUwMHZNSEIxMnVRNzRoeVhualE2TUNKSFJXdDJUYUozdndERGJzSWdrelRGWk11eklnUlVHVWlzdw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWUFqYVBLNVQ1dmRsc2VzWkQzUHVRU0JBOEFWMS13Mzduc2NBaUZEZDdtcjcxeE1xb1FmMVRxTWcwNWM1Wnd1MkhZdzZqMzJIb0FVemFSbUNLUVdPaXRtdGVjWHl4bkgxT29ZN0tlTjZjU2pVODcxeVN1VS1oQnhlcWhkZVpiblhUYUhQLXcyVUZnb2dqYzRuNWx4cTZtRzBMdEZ2alVOMkZyWlZqai1XT1dyQ1NGekt4ckIwQQ?oc=5",
      "fonte": "NSC Total",
-     "data": "2026-12-01T13:44:09+00:00"
+     "data": "2026-12-02T13:38:47+00:00"
     },
     {
-     "titulo": "Facile Adm e Corretora de Seguros está com vaga aberta para Assistente Administrativo em Blumenau",
+     "titulo": "Saiba quais AGFs estarão abertos nos finais de semana de dezembro",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWHZTbE9neG40QlpLa1BFVU9mNml0X3ljYmxQNHVZX3V3TFBBS0xEbGJYWHF0eW44T05xSXh2a2JnR1IxcnFZZEl1bUo2SDJDb3BaWkF0WUlhMkx5MzVxSXJXcENwUmxLNDJucGxxNGRJWlpRTVVtUmdYU3o5MThWeDBFdmtjYzZYd0x3NHhzUVBwNDJKOTM5dDJsSGEyUEcyLWFMclROZ0NrbXV0OFN4dC01bFVfS21ETl92Vjk1NHJxNnRZZmZIUlBPMU9uNWhTVGlTSVVYRTB2ZEZSVWZyb2JMX0N3NTJMLUxyZA?oc=5",
-     "fonte": "Revista Cobertura",
-     "data": "2026-12-01T13:38:08+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yekZVQ0VlYXQ3a2VINUNZeWN2cHdieW1QREhKTm51Z29YTndPVkthbUpIRjYtd3AxdlU1MTc5NmdjYU81c293TUh0TVFCYzViVXMyaWt2cUNzdlJEN0tPMUFR?oc=5",
+     "fonte": "Prefeitura de Blumenau",
+     "data": "2026-12-02T13:28:39+00:00"
     },
     {
-     "titulo": "Corrida e Caminhada do Paradesporto, com Papai Noel e café compartilhado, acontece no sábado na Furb, em Blumenau",
+     "titulo": "Programa Entra21, de Blumenau, abre pré-inscrições para cursos gratuitos de tecnologia em 2027",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVU5kakRiMUFma1gxTlVzNnRKZ2YwdTFyV09uZHJucEUycVp2R0tJOWxtY0JXaXAzNFdEbWc4R1k5UTNfWEI0M043dGlON0tiRUt0T01hb2M1dWxCd2FpZ3NYRkh3RDVtN2xobGxCMzUwVjFqeFRxRGFKRjlDWi1UcGhvTS12Um0tZTNEZGdjd2w5QnFMQmJhQ04xa0ZnbkJKbnJTcEdxUXJpRVY1UExGcFllOTdkWTRneWE2c1ZnUHY0Z01iWTNHelZXQUNqYmlRWlN0M20yN014SEVmQWJfVWt1UUw?oc=5",
-     "fonte": "AJ Notícias",
-     "data": "2026-12-01T13:35:26+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYVBHZm9UY3Q3amdpM01yeGIwbThuOWZ5QjA3OGE2MFd4Zzd0c19mM2hIRTgwRjFlNHJycFJZNkRnQk9UWnY5LURUWHprYjNMOTRQUVY4U1BnOU9fWnNGSDhzenNZaUFHNHdaVDM2YkZPWXhwN2twYzhnUWRtakNjRldHU2tDc1FrQVZtN3JHMHFWc1UteUwzTEE0Ylo5Y0pBVlZqNi1ub01nNHcxQ2F3dHFzMjNkeF9MdDZ3MjhNSjJleGJnTmFwQ19RZF9kdkd5SGRxdjFMRFcyLXFs?oc=5",
+     "fonte": "Santa Catarina em Pauta",
+     "data": "2026-12-02T13:19:00+00:00"
     },
     {
-     "titulo": "Batida entre motos deixa três feridos em estado grave na rua dos Caçadores, em Blumenau",
+     "titulo": "Briga de trânsito termina com homem ferido no pescoço por copo quebrado em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMjFBdWlsN0k3c203cldTVW5ZZTMyT2lCc3pNMGVDOWFKNks3SVBCdGhqQjZzYjhQdVZhMElYelF2ZU5WdVZFalMxUldUaWxwb1ZZbVVHRnVZRV8tX1pxdF9JYnB3SzVkYWhCRlNQOW9QbjZUUl9PdDVZQjFtd3E2OEp4eTBuVUJidzZmTHFaa3NPSnBLNXZWdGJ4cUlDbEdyTkZGOExjSENMNlNmTE01Ql9PbG9iNUdfR1lHYTFtV1Z6SnFW?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-01T12:22:16+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDFsbldPSUw1ZC01bTFXSjlsQUJoaUN0b1MwOVVoUFdzVFh3QjFqRVQ1dGtleTZsc01COWVQeW5ISTY4RE93M3RUeWpIbTRMLVg4MVdwNmJhUldCVGw1cWtQS05iaGRnVjlNdnhWZGtwNVhPRkhKcmpzRUxtQXZPSk5vbDhyWWRXaHJocWQzX0FKWHRQaW00?oc=5",
+     "fonte": "Testo Notícias",
+     "data": "2026-12-02T13:17:55+00:00"
+    },
+    {
+     "titulo": "Entra21 abre pré-inscrições para cursos gratuitos de tecnologia",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84R0w4MUxWSnlOQkhHWXpaNmFJdl9EcWpzQkdrWW1uVk9Hdk5UdUZ4U09GUWNkZ19PQm52TlRsbmlGaDRUSFpjVmR5VTdxbWxJZHhDUEdLRUNTdHFRMEsxRUJ3?oc=5",
+     "fonte": "Prefeitura de Blumenau",
+     "data": "2026-12-02T13:07:21+00:00"
+    },
+    {
+     "titulo": "Veja os acidentes atendidos pela Guarda de Trânsito de Blumenau, nas últimas 24h (das 5h do dia 01/12/26 às 5h do dia 02/12/26).",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ1V0MUdDNXdXdUFnemV2bUtuNGVmYmdvTks2X2I5alJJQmF2VUtVcDQ2SmlRLWlvamJVeUFhZTRMSncyZnpyMGlmUGRnVEFwcTdVN3lTZnJlLWRnVFZNamZXeVVHYUd3MmVlNE5jeUJCQ1pZcVFScXBRVlozV3NfMHNqLUNFUDZlLW5LbDRDY1d0SDVoanlrZkFEcDVJWnJIcVNwYUVuWi1BUGs0SEZfUy0yWEtLNFdERzdnZkR2RW9hZ1hieGtocWc3NUdfS19uSkUtNU05MUU3emhObUZucllPaHhIcmc?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-12-02T13:00:00+00:00"
+    },
+    {
+     "titulo": "Procon Móvel atende em 3 locais de Blumenau em dezembro; veja datas, horários e endereços",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeTR5Si1yVWVzUVJ4QmlNRFpkcmFod3FmaWlIOGJjcW5DY0lPTkVBOV92dmNXWmlldDJhUTZ0N2tfUS1KMzM3ZVZFQ0JmaUt6NWkwZWdhbGNudTVKblVIalE5N1NJQmdnUENlSHE1ZkItS1ViNFZ5TTVtdUxhYWVWRA?oc=5",
+     "fonte": "Farol Blumenau",
+     "data": "2026-12-02T12:56:15+00:00"
     }
    ]
   },
@@ -1909,6 +1944,48 @@
    "nome": "Balneário Camboriú",
    "noticias": [
     {
+     "titulo": "Jovem leva facada de desconhecidos, morre em rodeio e Justiça nega indenização à família em SC",
+     "resumo": "Tribunal considerou que homicídio foi praticado por terceiros e não teve relação com falha na prestação do serviço Leia no Camboriú News",
+     "link": "https://camboriu.news/jovem-leva-facada-de-desconhecidos-morre-em-rodeio-e-justica-nega-indenizacao-a-familia-em-sc/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-02T05:02:40+00:00"
+    },
+    {
+     "titulo": "Grandes eventos fortalecem destinos e ampliam a competitividade turística de Santa Catarina",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdkMweTJvQlZfd3Ixa0ZuaFpoTVVNRGV5NkhEYUZkMkU3bXZFTlh2YXQxMGo2TjI2dV9wN3pfTk5iZGViNEEySTctemNRdzduNDZ1bjA4TVYtRWpHOXJzQWU4TUlocDZEX0J5YkNUdVBtMFJIdXF3VkptRXFFdkRhb3VpUzJsRmliWVBjb21WSHhIaDEtMHA4RXQ4X25jdnktRF9HTXFPSlZxN2V3M3lrQ1FXdmNFTGlVWkcxU2EyQnc1aU0?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-02T14:55:00+00:00"
+    },
+    {
+     "titulo": "Seguradora de conjunto habitacional inventa decisão judicial para tentar barrar ação por defeitos em imóveis e é multada em SC",
+     "resumo": "Tribunal aplicou penalidade de 9,99% do valor atualizado da causa por litigância de má-fé Leia no Camboriú News",
+     "link": "https://camboriu.news/seguradora-de-conjunto-habitacional-inventa-decisao-judicial-para-tentar-barrar-acao-por-defeitos-em-imoveis-e-e-multada-em-sc/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-02T04:50:49+00:00"
+    },
+    {
+     "titulo": "PM reforça policiamento na Barra Sul durante chegada de cruzeiros em Balneário Camboriú",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLVBuOUxrZThnSUR4c05XTTBiTVE4Tm5oanhlUy1fU3VyRnJEQ1htSS1nMzNQbzlsNXVfLXZYaWtWbm00NHFoLVdoMjFCUThPdGZPc0YxVWl4a180Ukd4aENDdlNZSi02eVpUQjN5RXVMZXZ3WVdMcXdpSHA1eS1zeVoyN2NiVDhIS285bnpBWWJVa1BXUWgyTUlEempmS05Yby1KSlNTQWttUm5rZS16TjQ0T1cwUTVxWm5Md25TZG5OelVwampn?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-12-02T14:35:00+00:00"
+    },
+    {
+     "titulo": "Empresa do show de Shakira cumpre obrigação e paga R$ 6,29 milhões pelos fogos do Réveillon de BC",
+     "resumo": "Grupo DMDL cumpriu antecipadamente contrapartida financeira exigida para realização do evento na Praia Central Leia no Camboriú News",
+     "link": "https://camboriu.news/empresa-do-show-de-shakira-cumpre-obrigacao-e-paga-r-629-milhoes-pelos-fogos-do-reveillon-de-bc/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-02T04:42:14+00:00"
+    },
+    {
+     "titulo": "O pix caiu: Grupo DMDL realiza pagamento integral de R$ 6,28 milhões para o show de fogos de Balneário Camboriú",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONjk3c2lnZTdmN1BBLWFoRUFPSUw4UFIxU05LVUtFZWNQX2FFbk9SUGZVc3k3TEUwbE8wQ2xYNUw0cjBRTFBIN3ZPRUZvRERHbDBJRDZ4UW90T0dST216LTZ5RVR4V2JXUF9TMVJTb2k5STNxeHNDMkZkX0JrcXFoSmo5X01TUm5GZmtwZDlsSUJULV9BRksxRVlYcGNTT1YtQ0ZyeE5NVHREaFlXX1BHN3hwVkZ2SHU3RHAwUHRxelhoaUpubHJ6alNRVjkwYmlEWkI2M1U4eXZQWTQ3TTlSOUtLbw?oc=5",
+     "fonte": "Jornal da Manhã",
+     "data": "2026-12-02T14:26:18+00:00"
+    },
+    {
      "titulo": "Homem embriagado agride companheira, é flagrado segurando vítima com rosto ferido e enfrenta policiais em BC",
      "resumo": "Suspeito apresentava sinais de embriaguez e foi contido com instrumentos de menor potencial ofensivo Leia no Camboriú News",
      "link": "https://camboriu.news/homem-embriagado-agride-companheira-ameaca-policiais-e-precisa-ser-contido-apos-resistir-a-abordagem-em-bc/",
@@ -1916,67 +1993,25 @@
      "data": "2026-12-01T03:12:51+00:00"
     },
     {
-     "titulo": "Núcleo da Defesa Civil prepara moradores de Balneário Camboriú para enfrentar chuvas intensas",
+     "titulo": "Desfile de Natal de Balneário Camboriú é transferido para quinta-feira devido à previsão de chuva",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEpkT3pVOURCNkVnS0h6SUltX3pwYmdRQmhxYlBNczNQbFBWOVl5aG9YZHB3ZWxpd2g2ZFZHdG1WbjVsX1g4Q2tRc01MaWhfVVFuR2lrOHdMNjNHTGgyTFpzLXhyRWVobndEanI2bjFOVDg5QURoSGU2MXdVeVRWcUlKcGExMnRaNF9UcHNGWUwxMmktYVNMN01pXy1RcGlEbkwybndORXNTU0Q3ei1TS0c1WTdpT18tQW1tSW9XZw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMU9qTU9oeC1tT0lWMTVXcEJ2djlwMVIxUFN5NWVQTXJ5VGc4OWJpVHB2SGR5N3hSY3hsWmZaY3RIRGhHVmNTbW1wWW4xc0hkN0x5U2hRdGJsR2ZNNkhxTUdaVkZvbkQ2YkZ6NG9KUjViVllUMmQ3cGx2Q3VWSDhYZVVYUmlMLTNNcTFVUlFNZ2NRakw5Sll5NmtJSndaT3RfRkFoY2tjX0wtZ3dBaVpVNVl3RG1maEZrbGV3UldBaThIc0pM?oc=5",
      "fonte": "Portal Menina",
-     "data": "2026-12-01T15:45:50+00:00"
+     "data": "2026-12-02T14:22:23+00:00"
     },
     {
-     "titulo": "Homem coloca fogo em casa enquanto moradores dormiam e pega mais de 4 anos de prisão em SC",
-     "resumo": "Perícia encontrou três focos independentes de incêndio e concluiu que as chamas foram provocadas de forma intencional Leia no Camboriú News",
-     "link": "https://camboriu.news/homem-coloca-fogo-em-casa-enquanto-moradores-dormiam-e-pega-mais-de-4-anos-de-prisao-em-sc/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-01T02:47:09+00:00"
-    },
-    {
-     "titulo": "Última reunião do ano do Conselho Municipal de Fomento à Pesca debateu a Safra da Tainha de 2027",
+     "titulo": "Polícia Militar reforça policiamento na Barra Sul durante chegada de cruzeiros em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPenM1eElmN3NHQXBlZ3JKWC0wV292aG8tbXVDUC1yekp1dUhBc1Fra0tvandqNE9KUG5FOHpBY3QtVkwxd1p1OU5KN1YwZW1PRDF4bnV6SURHTVBKV3M1bWhnSVBqa0I0NGxwS0VaWUdRTHlZclMzcWtUTDIyVHUwZmFFdGlNdmNxbUxHdFRoc2JDcUVMTkpLOTVWYkZqTWJnWksxSDRlaWhJZmlLYlRoeDhzeWFVbXpwX0R1T2xuZWt5WXBYM1RfRWxB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVU9falhRQklaaFN1QzVnMkgtUGtHR1JkcWhXOGRuSHdSenZ2cE1pY2RDNk05Z2tZTFBERFh4MGYtMTNjVmk0WFBDMDM5SDhxM0o4SEEwTXBzSS1hZHNvVWRLRm5JZ19aSEx2ckRmbjlkLXEwXzdyT2NWSnhFTXkxSFNNck9LelJPZXNEM1RpUGw1eUVXODVFYmh4RThwemZOa2Z3dkpsYlE1ci1veUVoNkQ5UVVWZkEteE81MFplZ3JTSFYzajVUZk8zSWZHb2xWa2lhc2tFUjE?oc=5",
+     "fonte": "Jornal Linha Popular",
+     "data": "2026-12-02T14:17:00+00:00"
+    },
+    {
+     "titulo": "MGI autoriza nomeação adicional de 124 aprovados no CPNU 2",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZExIV0JiaWJLNWs5a3FsSm53LU9TbDJGY0ZSUG1DQTBuRVZOZWNNdW1GTWR4ZWlpcXMzRzhDSDhHcXFoRU85ekxOTFJqMnhnYm1UcGJVcUk5eVZBbDVHV2NEVndyZmt5QkdiNDJCcEUzNU45WjR1MWZONHI2VUhwdlhmVGhTb29Dd1JlS3pYb3NhZEp3bi1z?oc=5",
      "fonte": "Notícia Já",
-     "data": "2026-12-01T15:25:00+00:00"
-    },
-    {
-     "titulo": "Hospital interna homem contra a vontade após surto psicótico e terá de indenizá-lo em R$ 5 mil em SC",
-     "resumo": "Pai tentou retirar o paciente da unidade, mas foi informado de que apenas um médico poderia autorizar a alta Leia no Camboriú News",
-     "link": "https://camboriu.news/hospital-interna-homem-contra-a-vontade-apos-surto-psicotico-e-tera-de-indeniza-lo-em-r-5-mil-em-sc/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-01T01:31:36+00:00"
-    },
-    {
-     "titulo": "Governo publica programação orçamentária, com liberação de R$ 3,43 bi",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHlPb0ZQQ0RvVm4wLXpCN25CMzdoc0hwaTNPV0t1MGpmTzl6ZTFlOWpZZW9HSEF2c2VQTzJqbFZldDRHVkQ1b3YybVFxdThyVV9McjF2cXhoVjF2d25uc1lwYjdvY2NueWxxcWtaVkdyTGM0dm9RS1ZrXzM5TVhTX3pwcThWX1FOX3VQNW1XN1pkZGdHRlV1YUpNTGJSemUwRXJN?oc=5",
-     "fonte": "Notícia Já",
-     "data": "2026-12-01T14:58:00+00:00"
-    },
-    {
-     "titulo": "Idoso morre em bueiro aberto e município terá de pagar R$ 50 mil a cada filho em SC",
-     "resumo": "TJSC afastou culpa da vítima e manteve ressarcimento de despesas funerárias Leia no Camboriú News",
-     "link": "https://camboriu.news/idoso-morre-em-bueiro-aberto-e-municipio-tera-de-pagar-r-50-mil-a-cada-filho-em-sc/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-01T01:20:33+00:00"
-    },
-    {
-     "titulo": "Grupo Oceanic prorroga Black Friday e oferece até 64% de desconto em atrações de Balneário Camboriú",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVnFMckZ1MXRRNXB3TzRVcUpsSEtFOUVaamxkMnJtVk5pbVF0N25HVHhVaC1ad3BQSlBhZndURHZ2VmRHSTk4R3pBb0Z4dTgwLWdHSTZBRmtxZFVqdjJKbUtvd1BpamVFZkYzTkhGdHRWaGJscU40a0pJeDlwQ1FkcXhSN3dxYUZ3d29MVGc5d2FISGE0ZUJqY0ZIWm40SExqd2ZXOEdLenR1cmtTY0dHZFB1Tk5mWXQ4dnlQYWhWemNsX3ZFTG9LRGV3dkJfQURk?oc=5",
-     "fonte": "No Ponto SC",
-     "data": "2026-12-01T13:45:48+00:00"
-    },
-    {
-     "titulo": "“Nova cidade” em SC tem quase o tamanho de Balneário Camboriú",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLVNaM084T0NPeXpFSVUyb09CQ3VIU184U05hbFA0cDBoLTQ0THJSQU1oZVpMU3hsb1BkdHRtSDBsUzVvX2tlcUtUbUdqVUIwbkZOdmZpeEtIYlRMbWJGRmFfd2lvMnhBY2NTX3RFaldnRDBhaHIzeEpQYzZSQmVVZW5lUThrbGh6OHhBN0JyNldzSGVDdjFKZjE3ZF9CcTJROFFWa0Q2eGVoWW9OSGVMWU1VYlV2c2lfOTc2UVQ5SjE1MUU2LXFaU2VSSTFDOTVnS2ttMUR5QnJuSjB5dmZBTw?oc=5",
-     "fonte": "NSC Total",
-     "data": "2026-12-01T13:44:00+00:00"
-    },
-    {
-     "titulo": "Balneário Camboriú é campeã catarinense de vôlei masculino sub-15",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTFVDNHp6S0FqN3pKT2c2RDV4MzN4eF9mLV9OQjJUTUlkSXB6QWQ4cVV0ZkZSQTJKeGdGWmg2TnV5UWpVYnZSNGcxZ19xZVBPQ3dRUW9lSjhkbzctNFRFbUJQOGs5VGN5b0ZJdHpCU3Y5OXFjaTFZdDB3Z21RX0ZOZE9hNG4wdHhKbjRqSDRHR1luOE1Sel9GZGcxd3hMUQ?oc=5",
-     "fonte": "Página 3",
-     "data": "2026-12-01T13:31:06+00:00"
+     "data": "2026-12-02T13:58:00+00:00"
     }
    ]
   }

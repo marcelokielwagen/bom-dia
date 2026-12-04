@@ -236,10 +236,6 @@ main{max-width:1040px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 1
 .bolsas .sobe{color:var(--sobe)} .bolsas .cai{color:var(--cai)}
 .fds{margin-top:10px;padding:10px 10px 12px;border-radius:14px;
   background:linear-gradient(120deg,color-mix(in srgb,var(--warm) 22%,var(--chip)),var(--chip) 70%);border-left:4px solid var(--warm)}
-.fds-cidades{display:flex;gap:6px;margin:8px 0 0}
-.fds-cidades button{flex:1;min-width:0;border:1px solid var(--card-line);background:var(--card);color:var(--ink);font:700 .8rem var(--sans);
-  padding:9px 6px;border-radius:999px;cursor:pointer}
-.fds-cidades button[aria-pressed="true"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
 .fds-corpo:not(:empty){margin-top:10px}
 .fds-msg{font-size:.82rem;color:var(--soft);padding:6px 2px}
 .fds-tab{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px}
@@ -366,8 +362,7 @@ footer a{color:inherit}
     <div class="calendario" id="semana"></div>
     <div class="dica">Toque numa hora ou num dia para ver os detalhes aqui em cima.</div>
     <div class="fds" id="fds">
-      <div class="etiqueta">Fim de semana · escolha a cidade</div>
-      <div class="fds-cidades" id="fds-cidades" role="group" aria-label="Cidade da previsão do fim de semana"></div>
+      <div class="etiqueta">Fim de semana por turno</div>
       <div class="fds-corpo" id="fds-corpo" aria-live="polite"></div>
     </div>
     <div class="extras">
@@ -547,6 +542,7 @@ async function carregar() {
     "&timezone=" + encodeURIComponent(TZ) + "&forecast_days=15";
   $("agora").innerHTML = '<span class="etiqueta">Carregando previsão…</span>';
   desenharFeriados();
+  carregarFimDeSemana(cidade);
   mar = null;
   const pedirMar = cidade === "bc" ? fetch("https://marine-api.open-meteo.com/v1/marine?latitude=-26.99&longitude=-48.60" +
     "&current=wave_height,sea_surface_temperature&daily=wave_height_max&forecast_days=15&timezone=" + encodeURIComponent(TZ))
@@ -715,10 +711,9 @@ function desenharSemana() {
   $("semana").innerHTML = html + "</div>";
 }
 
-// ---------- Fim de semana: so busca quando a pessoa toca na cidade ----------
-// Para acrescentar uma cidade basta incluir uma linha em CIDADES (la em cima): o botao aparece sozinho.
-let fdsCidade = null, fdsPedido = 0;
-$("fds-cidades").innerHTML = Object.entries(CIDADES).map(([k, c]) => `<button type="button" data-c="${k}" aria-pressed="false">${esc(c.nome)}</button>`).join("");
+// ---------- Fim de semana por turno: acompanha a cidade escolhida no topo ----------
+// Para acrescentar uma cidade basta incluir uma linha em CIDADES (la em cima).
+let fdsPedido = 0;
 
 // Icone do turno: pega o pior tempo do periodo (chuva/trovoada ganha de nuvem, que ganha de sol)
 function iconeTurno(cods) {
@@ -756,8 +751,6 @@ function tabelaFimDeSemana(h, c) {
 
 async function carregarFimDeSemana(chave) {
   const c = CIDADES[chave], meu = ++fdsPedido;
-  fdsCidade = chave;
-  document.querySelectorAll("#fds-cidades button").forEach(b => b.setAttribute("aria-pressed", b.dataset.c === chave));
   $("fds-corpo").innerHTML = '<div class="fds-msg">⏳ Buscando a previsão de ' + esc(c.nome) + '…</div>';
   const url = "https://api.open-meteo.com/v1/forecast?latitude=" + c.lat + "&longitude=" + c.lon +
     "&hourly=temperature_2m,precipitation_probability,precipitation,weather_code&timezone=" + encodeURIComponent(TZ) + "&past_days=2&forecast_days=10";
@@ -769,10 +762,9 @@ async function carregarFimDeSemana(chave) {
     $("fds-corpo").innerHTML = tabelaFimDeSemana(j.hourly, c);
   } catch (e) {
     if (meu !== fdsPedido) return;
-    $("fds-corpo").innerHTML = '<div class="fds-msg erro">Não consegui buscar a previsão agora. Toque na cidade para tentar de novo.</div>';
+    $("fds-corpo").innerHTML = '<div class="fds-msg erro">Não consegui buscar a previsão agora. Tente recarregar a página.</div>';
   }
 }
-$("fds-cidades").addEventListener("click", e => { const b = e.target.closest("button"); if (b) carregarFimDeSemana(b.dataset.c); });
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 
 // ---------- Feriados (calculados aqui, sem depender de site) ----------

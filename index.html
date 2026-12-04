@@ -234,17 +234,32 @@ main{max-width:1040px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 1
 .bolsas .valor{font:600 1.15rem var(--serif);margin-top:2px;white-space:nowrap}
 .bolsas .var{font-size:.78rem;font-weight:800}
 .bolsas .sobe{color:var(--sobe)} .bolsas .cai{color:var(--cai)}
-.fds{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:10px;padding:10px 14px;border-radius:14px;
+.fds{margin-top:10px;padding:10px 10px 12px;border-radius:14px;
   background:linear-gradient(120deg,color-mix(in srgb,var(--warm) 22%,var(--chip)),var(--chip) 70%);border-left:4px solid var(--warm)}
-.fds[hidden]{display:none}
-.fds h3{margin:2px 0 3px;font:600 clamp(1.02rem,2.6vw,1.2rem)/1.2 var(--serif)}
-.fds p{margin:0;font-size:.82rem;color:var(--soft)}
-.fds .mini{display:flex;gap:8px}
-.fds .mini div{background:var(--card);border-radius:12px;padding:5px 10px;text-align:center;min-width:76px}
-.fds .mini b{display:block;font-size:.78rem;text-transform:capitalize}
-.fds .mini .e{font-size:1.3rem;line-height:1.2}
-.fds .mini .t{font:600 1rem var(--serif)}
-.fds .mini .c{font-size:.72rem;font-weight:700;color:var(--rain)}
+.fds-cidades{display:flex;gap:6px;margin:8px 0 0}
+.fds-cidades button{flex:1;min-width:0;border:1px solid var(--card-line);background:var(--card);color:var(--ink);font:700 .8rem var(--sans);
+  padding:9px 6px;border-radius:999px;cursor:pointer}
+.fds-cidades button[aria-pressed="true"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+.fds-corpo:not(:empty){margin-top:10px}
+.fds-msg{font-size:.82rem;color:var(--soft);padding:6px 2px}
+.fds-tab{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px}
+.fds-tab th,.fds-tab td{text-align:center;padding:0;vertical-align:middle}
+.fds-tab col.c0{width:17%}
+.fds-tab thead th{font-size:.74rem;font-weight:800;padding:5px 2px;border-radius:10px;background:var(--card);line-height:1.15}
+.fds-tab thead th small{display:block;font-weight:600;color:var(--soft);font-size:.62rem}
+.fds-tab thead th.hoje{background:var(--ink);color:var(--on-ink)}
+.fds-tab thead th.hoje small{color:inherit;opacity:.8}
+.fds-tab tbody th{font-size:.64rem;font-weight:800;color:var(--soft);text-align:left;line-height:1.15}
+.fds-tab tbody th span{display:block;font-weight:600;font-size:.58rem;opacity:.8}
+.fds-tab td{background:var(--card);border-radius:10px;padding:6px 1px}
+.fds-tab td.hoje{outline:2px solid var(--accent);outline-offset:-2px}
+.fds-tab td.passou{opacity:.45}
+.fds-tab .e{font-size:1.35rem;line-height:1.2}
+.fds-tab .t{font:600 1rem var(--serif);margin-top:1px}
+.fds-tab .mm{font-size:.6rem;color:var(--soft);font-weight:600;white-space:nowrap}
+.fds-tab .c{font-size:.68rem;font-weight:800;color:var(--rain);margin-top:2px;white-space:nowrap}
+.fds-tab .c.seco{color:var(--soft);font-weight:700}
+@media (max-width:359px){.fds-tab .mm{display:none}}
 .dia{border:1px solid var(--card-line);background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);
   border-radius:18px;padding:12px 6px;text-align:center;cursor:pointer;font:inherit;transition:transform .15s}
 .dia:hover{transform:translateY(-2px)}
@@ -350,7 +365,11 @@ footer a{color:inherit}
     <div class="etiqueta sub-prev">Próximos 15 dias</div>
     <div class="calendario" id="semana"></div>
     <div class="dica">Toque numa hora ou num dia para ver os detalhes aqui em cima.</div>
-    <div class="fds" id="fds" hidden></div>
+    <div class="fds" id="fds">
+      <div class="etiqueta">Fim de semana · escolha a cidade</div>
+      <div class="fds-cidades" id="fds-cidades" role="group" aria-label="Cidade da previsão do fim de semana"></div>
+      <div class="fds-corpo" id="fds-corpo" aria-live="polite"></div>
+    </div>
     <div class="extras">
       <div class="caixa rio" id="rio" hidden></div>
       <div class="caixa feriados-card">
@@ -539,7 +558,6 @@ async function carregar() {
     mar = await pedirMar;
     aplicarCeu(dados.current.weather_code);
     desenharSemana();
-    desenharFimDeSemana();
     desenharDia();
   } catch (e) {
     $("agora").innerHTML = '<span class="erro">Não consegui buscar a previsão agora. Tente recarregar a página.</span>';
@@ -697,46 +715,64 @@ function desenharSemana() {
   $("semana").innerHTML = html + "</div>";
 }
 
-// Aviso do proximo fim de semana: sol ou chuva, com uma mensagem positiva
-function desenharFimDeSemana() {
-  const d = dados.daily, sem = new Date(HOJE + "T12:00:00").getDay();
-  const somar = n => { const x = new Date(HOJE + "T12:00:00"); x.setDate(x.getDate() + n); return x.toISOString().slice(0, 10); };
-  const dias = sem === 0 ? [HOJE] : sem === 6 ? [HOJE, somar(1)] : [somar(6 - sem), somar(7 - sem)];
-  const info = dias.map(dia => {
-    const i = d.time.indexOf(dia); if (i < 0) return null;
-    const prob = d.precipitation_probability_max[i] ?? 0, cod = d.weather_code[i];
-    const estado = prob >= 60 || (cod >= 61 && prob >= 40) ? "chuva" : cod <= 2 && prob < 35 ? "sol" : "nublado";
-    const nome = dia === HOJE ? "hoje" : nomeDia(dia, {weekday: "long"}).replace("-feira", "");
-    return {dia, i, prob, cod, estado, nome};
-  }).filter(Boolean);
-  if (!info.length) { $("fds").hidden = true; return; }
-  const praia = cidade === "bc";
-  const est = info.map(x => x.estado), quando = sem === 0 || sem === 6 ? "Neste fim de semana" : "No fim de semana";
-  const bom = info.find(x => x.estado !== "chuva"), ruim = info.find(x => x.estado === "chuva");
-  let titulo, msg;
-  if (est.every(e => e === "sol")) {
-    titulo = `☀️ ${quando}, sol em ${CIDADES[cidade].nome}!`;
-    msg = praia ? "Dia perfeito para a praia, uma caminhada na orla e um sorvete. Não esqueça o protetor solar!"
-                : "Ótimo para um passeio no parque, uma trilha ou um almoço ao ar livre. Aproveite cada raio de sol!";
-  } else if (est.every(e => e === "chuva")) {
-    titulo = `🌧️ ${quando}, chuva em ${CIDADES[cidade].nome}`;
-    msg = "Hora de desacelerar: um filme, uma comida caseira e tempo com quem você ama. Descansar também é cuidar de si!";
-  } else if (ruim && bom) {
-    titulo = `⛅ ${cap(bom.nome)} sem chuva, ${ruim.nome} com chuva`;
-    msg = `Aproveite ${bom.nome === "hoje" ? "hoje" : "o " + bom.nome} ao ar livre${praia ? " (praia liberada!)" : ""} e guarde ${ruim.nome === "hoje" ? "hoje" : "o " + ruim.nome} para descansar e recarregar as energias.`;
-  } else if (est.includes("sol")) {
-    titulo = `🌤️ ${quando}, tempo firme com sol entre nuvens`;
-    msg = praia ? "Sem chuva forte prevista: dá para curtir a praia com tranquilidade. Bom descanso!"
-                : "Sem chuva forte prevista: bom para sair, passear e aproveitar a cidade. Bom descanso!";
-  } else {
-    titulo = `☁️ ${quando}, nublado mas sem chuva forte`;
-    msg = "Tempo agradável para passear sem sol forte. Leve um casaquinho e aproveite!";
-  }
-  $("fds").innerHTML = `<div><div class="etiqueta">Fim de semana</div><h3>${titulo}</h3><p>${msg}</p></div>
-    <div class="mini">${info.map(x => { const t = tempo(x.cod);
-      return `<div title="${t.txt}"><b>${x.nome}</b><div class="e">${t.ico}</div><div class="t">${r0(d.temperature_2m_max[x.i])}° · ${r0(d.temperature_2m_min[x.i])}°</div><div class="c">💧${x.prob}%</div></div>`; }).join("")}</div>`;
-  $("fds").hidden = false;
+// ---------- Fim de semana: so busca quando a pessoa toca na cidade ----------
+// Para acrescentar uma cidade basta incluir uma linha em CIDADES (la em cima): o botao aparece sozinho.
+let fdsCidade = null, fdsPedido = 0;
+$("fds-cidades").innerHTML = Object.entries(CIDADES).map(([k, c]) => `<button type="button" data-c="${k}" aria-pressed="false">${esc(c.nome)}</button>`).join("");
+
+// Icone do turno: pega o pior tempo do periodo (chuva/trovoada ganha de nuvem, que ganha de sol)
+function iconeTurno(cods) {
+  const gravidade = c => c >= 95 || c === 82 ? 6 : c === 63 || c === 65 || c === 81 || (c >= 66 && c <= 67) ? 5 : (c >= 51 && c <= 61) || c === 80 ? 4 : c === 45 || c === 48 ? 3 : c === 3 ? 2 : c === 2 ? 1 : 0;
+  const pior = cods.reduce((a, c) => gravidade(c) > gravidade(a) ? c : a, cods[0]);
+  const g = gravidade(pior);
+  return {ico: ["☀️", "⛅", "☁️", "🌫️", "🌦️", "🌧️", "⛈️"][g], txt: ["Sol", "Parcialmente nublado", "Nublado", "Neblina", "Chuva leve", "Chuva", "Trovoada"][g]};
 }
+
+function tabelaFimDeSemana(h, c) {
+  const somar = (iso, n) => { const x = new Date(iso + "T12:00:00Z"); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+  const sem = new Date(HOJE + "T12:00:00Z").getUTCDay();
+  const sexta = sem === 5 ? HOJE : sem === 6 ? somar(HOJE, -1) : sem === 0 ? somar(HOJE, -2) : somar(HOJE, 5 - sem);
+  const dias = [sexta, somar(sexta, 1), somar(sexta, 2)], nomes = ["Sexta", "Sábado", "Domingo"];
+  const turnos = [["Manhã", "6–11h", 6, 11], ["Tarde", "12–17h", 12, 17], ["Noite", "18–23h", 18, 23]];
+  const cel = (dia, ini, fim) => {
+    const idx = [];
+    h.time.forEach((t, i) => { const hr = +t.slice(11, 13); if (t.startsWith(dia) && hr >= ini && hr <= fim) idx.push(i); });
+    if (!idx.length) return `<td>—</td>`;
+    const temps = idx.map(i => h.temperature_2m[i]), chuva = Math.max(...idx.map(i => h.precipitation_probability[i] ?? 0));
+    const mm = idx.reduce((s, i) => s + (h.precipitation[i] ?? 0), 0);
+    const ic = iconeTurno(idx.map(i => h.weather_code[i]));
+    const media = temps.reduce((a, b) => a + b, 0) / temps.length;
+    const passou = dia < HOJE || (dia === HOJE && fim < HORA_AGORA);
+    const seco = chuva < 20 && mm < 0.2;
+    return `<td class="${dia === HOJE ? "hoje" : ""}${passou ? " passou" : ""}" title="${ic.txt} · chuva ${chuva}%${mm >= 0.1 ? " · " + mm.toFixed(1) + " mm" : ""}">
+      <div class="e">${ic.ico}</div><div class="t">${r0(media)}°</div><div class="mm">${r0(Math.min(...temps))}–${r0(Math.max(...temps))}°</div>
+      <div class="c${seco ? " seco" : ""}">${seco ? "☂️ sem chuva" : "💧 " + chuva + "%"}</div></td>`;
+  };
+  const cab = dias.map((d, i) => `<th scope="col" class="${d === HOJE ? "hoje" : ""}">${d === HOJE ? "Hoje" : nomes[i]}<small>${d === HOJE ? nomes[i] + " · " : ""}${d.slice(8)}/${d.slice(5, 7)}</small></th>`).join("");
+  const linhas = turnos.map(([n, faixa, ini, fim]) => `<tr><th scope="row">${n}<span>${faixa}</span></th>${dias.map(d => cel(d, ini, fim)).join("")}</tr>`).join("");
+  return `<table class="fds-tab"><caption class="etiqueta" style="text-align:left;caption-side:top;padding-bottom:4px">${esc(c.nome)}</caption>
+    <colgroup><col class="c0"><col><col><col></colgroup><thead><tr><th></th>${cab}</tr></thead><tbody>${linhas}</tbody></table>`;
+}
+
+async function carregarFimDeSemana(chave) {
+  const c = CIDADES[chave], meu = ++fdsPedido;
+  fdsCidade = chave;
+  document.querySelectorAll("#fds-cidades button").forEach(b => b.setAttribute("aria-pressed", b.dataset.c === chave));
+  $("fds-corpo").innerHTML = '<div class="fds-msg">⏳ Buscando a previsão de ' + esc(c.nome) + '…</div>';
+  const url = "https://api.open-meteo.com/v1/forecast?latitude=" + c.lat + "&longitude=" + c.lon +
+    "&hourly=temperature_2m,precipitation_probability,precipitation,weather_code&timezone=" + encodeURIComponent(TZ) + "&past_days=2&forecast_days=10";
+  try {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json();
+    if (meu !== fdsPedido) return; // a pessoa ja tocou em outra cidade
+    $("fds-corpo").innerHTML = tabelaFimDeSemana(j.hourly, c);
+  } catch (e) {
+    if (meu !== fdsPedido) return;
+    $("fds-corpo").innerHTML = '<div class="fds-msg erro">Não consegui buscar a previsão agora. Toque na cidade para tentar de novo.</div>';
+  }
+}
+$("fds-cidades").addEventListener("click", e => { const b = e.target.closest("button"); if (b) carregarFimDeSemana(b.dataset.c); });
 const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 
 // ---------- Feriados (calculados aqui, sem depender de site) ----------

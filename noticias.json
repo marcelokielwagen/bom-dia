@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-04T09:41:08.838704+00:00",
+ "atualizado": "2026-12-04T20:49:31.040502+00:00",
  "ibovespa": {
-  "pontos": 170703,
-  "variacao": -1.11,
-  "hora": "2026-12-03T21:17:00+00:00"
+  "pontos": 170271,
+  "variacao": -0.25,
+  "hora": "2026-12-04T20:34:01+00:00"
  },
  "novela": {
   "nome": "Quem Ama Cuida",
@@ -62,24 +62,24 @@
    "nome": "S&P 500",
    "grupo": "indices",
    "simbolo": "^GSPC",
-   "preco": 7405.98,
-   "variacao": 0.06
+   "preco": 7294.94,
+   "variacao": -1.5
   },
   {
    "id": "nasdaq",
    "nome": "Nasdaq",
    "grupo": "indices",
    "simbolo": "^IXIC",
-   "preco": 24773.02,
-   "variacao": 0.34
+   "preco": 24155.28,
+   "variacao": -2.49
   },
   {
    "id": "dow",
    "nome": "Dow Jones",
    "grupo": "indices",
    "simbolo": "^DJI",
-   "preco": 51156.87,
-   "variacao": -0.2
+   "preco": 50801.13,
+   "variacao": -0.7
   },
   {
    "id": "nikkei",
@@ -94,32 +94,32 @@
    "nome": "DAX (Alemanha)",
    "grupo": "indices",
    "simbolo": "^GDAXI",
-   "preco": 25858.06,
-   "variacao": 0.18
+   "preco": 25917.05,
+   "variacao": 0.4
   },
   {
    "id": "itub",
    "nome": "Itaú",
    "grupo": "bancos",
    "simbolo": "ITUB4.SA",
-   "preco": 40.65,
-   "variacao": -1.67
+   "preco": 40.73,
+   "variacao": 0.2
   },
   {
    "id": "bbdc",
    "nome": "Bradesco",
    "grupo": "bancos",
    "simbolo": "BBDC4.SA",
-   "preco": 14.55,
-   "variacao": -2.48
+   "preco": 14.31,
+   "variacao": -1.65
   },
   {
    "id": "bbas",
    "nome": "Banco do Brasil",
    "grupo": "bancos",
    "simbolo": "BBAS3.SA",
-   "preco": 15.63,
-   "variacao": -4.23
+   "preco": 15.36,
+   "variacao": -1.73
   }
  ],
  "alertas": {
@@ -127,23 +127,12 @@
   "bc": []
  },
  "rio": {
-  "nivel": 2.09,
-  "leitura": "2026-12-04 06:00",
+  "nivel": 1.88,
+  "leitura": "2026-12-04 17:00",
   "estagio": "Normalidade",
   "tendencia": "descendo",
-  "variacao3h": -0.16,
+  "variacao3h": -0.12,
   "historico": [
-   2.34,
-   2.33,
-   2.32,
-   2.34,
-   2.36,
-   2.4,
-   2.4,
-   2.37,
-   2.35,
-   2.31,
-   2.24,
    2.15,
    2.1,
    2.09,
@@ -156,11 +145,29 @@
    2.25,
    2.22,
    2.14,
-   2.09
+   2.09,
+   2.04,
+   2.0,
+   1.96,
+   1.94,
+   1.93,
+   1.96,
+   2.0,
+   2.0,
+   1.98,
+   1.92,
+   1.88
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
+  {
+   "titulo": "Ciberataques contra sistemas de IA aumentaram 800% em 2026, revela pesquisa",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/ciberataques-contra-sistemas-de-ia-aumentaram-800-em-2026-revela-pesquisa/",
+   "fonte": "TecMundo",
+   "data": "2026-12-04T12:30:00+00:00"
+  },
   {
    "titulo": "Autor de port pirata de GTA 6 teria sido preso após explorar falha de tokens ilimitados no Claude",
    "resumo": "",
@@ -181,13 +188,6 @@
    "link": "https://www.estadao.com.br/tecmundo/guia-de-compras/casa-protegida-nas-ferias-cameras-de-seguranca-externas-e-internas-em-promocao/",
    "fonte": "TecMundo",
    "data": "2026-12-03T14:58:00+00:00"
-  },
-  {
-   "titulo": "Amazon, Apple, Google e outras big techs pedem adoção rápida de criptografia pós-quântica",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/gigantes-tech-lancam-manifesto-pedindo-aceleracao-na-adotacao-de-criptografia-pos-quantica/",
-   "fonte": "TecMundo",
-   "data": "2026-12-03T13:30:00+00:00"
   },
   {
    "titulo": "Samsung libera patch de segurança de novembro para linha Galaxy Tab S12",
@@ -1564,60 +1564,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "Por que quase nada mudou 6 meses após classificação do PCC e CV como terroristas pelos EUA",
-     "resumo": "Medida ampliou instrumentos para sanções e rastreamento financeiro, mas especialistas dizem que ainda não há evidências de enfraquecimento operacional das facções.",
-     "link": "https://www.bbc.com/portuguese/articles/ck879lqpyrgpo?at_medium=RSS&at_campaign=rss",
+     "titulo": "STF tem quatro votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+     "resumo": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro.",
+     "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-04T08:45:24+00:00"
+     "data": "2026-12-04T18:00:45+00:00"
     },
     {
-     "titulo": "Como mistério envolvendo marinheiro pode mudar o número oficial de vítimas do Titanic",
-     "resumo": "Réplica em 3D do Titanic revela detalhes do naufrágio Mais de 114 anos após o naufrágio do Titanic, pesquisadores concluíram que a lista oficial de vítimas da tragédia precisa ser corrigida.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/04/como-misterio-envolvendo-marinheiro-pode-mudar-o-numero-oficial-de-vitimas-do-titanic.ghtml",
+     "titulo": "Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã",
+     "resumo": "A Suprema Corte dos Estados Unidos se recusou, nesta sexta-feira (4), a suspender a execução por fuzilamento do ex-major do Exército Nidal Hasan, condenado por matar 13 pessoas na base militar Fort Hood, no Texas, em…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/04/suprema-corte-dos-eua-nao-suspende-execucao-por-fuzilamento-de-autor-de-massacre-em-base-miliar.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-04T08:00:01+00:00"
+     "data": "2026-12-04T19:33:59+00:00"
     },
     {
-     "titulo": "Arqueólogos descobrem tumbas reais maias intactas na Guatemala",
-     "resumo": "Rara descoberta oferece um vislumbre sobre a vida dos governantes de uma cidade sobre a qual os arqueólogos sabiam pouco até agora.",
-     "link": "https://www.dw.com/pt-br/arqueólogos-descobrem-tumbas-reais-maias-intactas-na-guatemala/a-80138795?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Os principais desafios do quarto mandato de Lula",
+     "resumo": "Presidente toma posse em janeiro tendo que lidar com novos e velhos problemas, entre eles garantir uma base com um Congresso que pendeu mais à direita, negociar com Trump e a crise do STF, além de preparar sucessor.",
+     "link": "https://www.dw.com/pt-br/os-principais-desafios-do-quarto-mandato-de-lula/a-80093290?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-04T09:08:00+00:00"
+     "data": "2026-12-04T19:53:00+00:00"
     },
     {
-     "titulo": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
-     "resumo": "Algumas das maiores empresas de tecnologia do mundo têm instado as organizações a atualizarem seus sistemas de criptografia.",
-     "link": "https://www.bbc.com/portuguese/articles/ckj05nppm9v0o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Ela gastou milhões com o ex-marido e sua família, até que eles a mataram de forma macabra",
+     "resumo": "O assassinato de Abby Choi se tornou um dos crimes mais notórios da história de Hong Kong.",
+     "link": "https://www.bbc.com/portuguese/articles/cqr7gjk5gnvvo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-04T09:32:56+00:00"
+     "data": "2026-12-04T19:42:20+00:00"
     },
     {
-     "titulo": "Lula e Milei frente a frente: relembre os ataques e a crise diplomática entre os países",
-     "resumo": "Crise diplomática: Brasil rebaixa embaixada na Argentina e descarta presença de Milei na posse O presidente Luiz Inácio Lula da Silva (PT) e seu equivalente argentino,Javier Milei, devem se encontrar na cúpula do…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/04/lula-e-milei-frente-a-frente-relembre-os-ataques-e-a-crise-diplomatica-entre-os-paises.ghtml",
+     "titulo": "Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco",
+     "resumo": "A Argentina assumiu nesta sexta-feira (4) a presidência rotativa do Mercosul, até então exercida pelo Uruguai. Na cerimônia de transmissão do cargo, em Montevidéu, o presidente Javier Milei fez um discurso em forte…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-04T06:00:00+00:00"
+     "data": "2026-12-04T19:11:53+00:00"
     },
     {
-     "titulo": "Suíça tenta resolver mistério de corpo preso no gelo há 70 anos",
-     "resumo": "Corpo foi descoberto em agosto por alpinista. Moedas encontradas com corpo indicam que ele teria desaparecido entre 1925 e meados da década de 1950.",
-     "link": "https://www.dw.com/pt-br/suíça-tenta-resolver-mistério-de-corpo-preso-no-gelo-há-70-anos/a-80138350?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "A Alemanha está se preparando para uma guerra espacial?",
+     "resumo": "Berlim pretende aprovar ainda este ano pacote bilionário para proteger e atacar satélites em meio à crescente militarização do espaço; Rússia, China, EUA, Irã e Coreia do Norte ampliam capacidades na área.",
+     "link": "https://www.dw.com/pt-br/a-alemanha-está-se-preparando-para-uma-guerra-espacial/a-80146596?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-04T08:33:00+00:00"
+     "data": "2026-12-04T19:31:00+00:00"
     },
     {
-     "titulo": "Modelo de segurança pública do Brasil facilita a expansão das facções e novo ministério precisa mudar essa concepção, diz sociólogo",
-     "resumo": "Gabriel Feltran, professor na Sciences Po, espera que o novo ministério imprima uma nova forma de pensar segurança no Brasil.",
-     "link": "https://www.bbc.com/portuguese/articles/cqjd7rg48zd4o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
+     "resumo": "O governo dos Estados Unidos publicou um alerta para que as empresas atualizem suas medidas de cibersegurança, em resposta aos avanços cada vez mais rápidos da tecnologia.",
+     "link": "https://www.bbc.com/portuguese/articles/cm7021n84pyko?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-03T21:15:45+00:00"
+     "data": "2026-12-04T17:16:33+00:00"
     },
     {
-     "titulo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
-     "resumo": "",
-     "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
+     "titulo": "Lula acusa Europa de difamar carne do Mercosul para mascarar baixa competitividade",
+     "resumo": "Europa 'difama' carne do Mercosul para mascarar baixa competitividade, diz Lula O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que \"difamar a carne exportada pelo Mercosul só serve para…",
+     "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-04T03:04:17+00:00"
+     "data": "2026-12-04T18:57:38+00:00"
     }
    ]
   },
@@ -1626,46 +1626,46 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Governo Lula: leia a agenda de ministros do governo nesta 6ª feira",
-     "resumo": "Cúpula do Mercosul e compromissos em Palmas, Teresina e Fortaleza estão nas agendas de integrantes do Executivo",
-     "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-6a-feira-18/",
-     "fonte": "Poder360",
-     "data": "2026-12-04T09:15:56+00:00"
-    },
-    {
-     "titulo": "O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859",
-     "resumo": "O presidente da Nvidia, Jensen Huang, prestou depoimento no Senado americano nesta quinta-feira (3) em meio a um escândalo que mistura suspeita de espionagem e disputa tecnológica entre Estados Unidos e China.",
-     "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml",
+     "titulo": "PGR faz a primeira denúncia da Operação Sem Desconto, que mirou fraudes no INSS",
+     "resumo": "A Procuradoria-Geral da República (PGR) denunciou 20 pessoas por suspeita de envolvimento nas fraudes do INSS. Entre elas está o ex-presidente do órgão, Alessandro Stefanutto.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/04/pgr-faz-a-primeira-denuncia-da-operacao-sem-desconto-que-mirou-fraudes-no-inss.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-04T03:30:00+00:00"
+     "data": "2026-12-04T19:40:34+00:00"
     },
     {
-     "titulo": "Agenda de Lula: leia os compromissos do presidente nesta 6ª feira",
-     "resumo": "Presidente participa de cúpula do Mercosul, reúne-se com líderes de Paraguai e Uruguai e viaja a São Paulo",
-     "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-6a-feira-8/",
+     "titulo": "Pobreza cai ao menor nível desde 2012, mas atinge 13 mi de trabalhadores",
+     "resumo": "Empregados sem carteira assinada são os mais afetados; dados analisados são referentes a 2025",
+     "link": "https://www.poder360.com.br/poder-economia/pobreza-cai-ao-menor-nivel-desde-2012-mas-atinge-13-mi-de-trabalhadores/",
      "fonte": "Poder360",
-     "data": "2026-12-04T09:15:54+00:00"
+     "data": "2026-12-04T20:46:21+00:00"
     },
     {
-     "titulo": "Saiba quais ações estão na pauta do STF nesta 6ª feira",
-     "resumo": "Sessão virtual começa às 11h e inclui ações sobre a lei da dosimetria e as eleições para o governo do Rio",
-     "link": "https://www.poder360.com.br/poder-justica/saiba-quais-acoes-estao-na-pauta-do-stf-nesta-6a-feira/",
+     "titulo": "“Não podem ter pressa”, diz Lula sobre indicação de mulher negra ao STF",
+     "resumo": "Presidente reagiu a cartaz em Montevidéu e citou as 4 vagas que terá no mandato, sem se comprometer com nenhum perfil",
+     "link": "https://www.poder360.com.br/poder-governo/nao-podem-ter-pressa-diz-lula-sobre-indicacao-de-mulher-negra-ao-stf/",
      "fonte": "Poder360",
-     "data": "2026-12-04T09:15:18+00:00"
+     "data": "2026-12-04T20:43:14+00:00"
     },
     {
-     "titulo": "Novos relatórios da PF sobre relação entre ministros do STF e Master podem arrastar crise no tribunal para 2027",
-     "resumo": "Sadi: Relatórios sobre ministros do STF no caso Master se tornam jogo de empurra na corte A determinação pelo presidente do Supremo Tribunal Federal (STF), Edson Fachin, para que a Polícia Federal (PF) aprofunde a…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/04/novos-relatorios-da-pf-sobre-relacao-entre-ministros-do-stf-e-master-podem-arrastar-crise-no-tribunal-para-2027.ghtml",
+     "titulo": "Miriam Leitão deixa a “Globo” e a “GloboNews",
+     "resumo": "Jornalista seguirá no jornal \"O Globo\" e na \"CBN\"; saída foi comunicada pelo diretor-geral de Jornalismo da emissora",
+     "link": "https://www.poder360.com.br/poder-midia/miriam-leitao-deixa-a-globo-e-a-globonews/",
+     "fonte": "Poder360",
+     "data": "2026-12-04T20:12:29+00:00"
+    },
+    {
+     "titulo": "Lula lê cartaz com pedido por ministra negra no STF, mas diz que não precisa 'pressa', porque terá 4 indicações a fazer",
+     "resumo": "Vocês não podem ter pressa, porque tenho quatro pessoas para indicar, diz Lula sobre ministra negra O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que não precisa \"ter pressa\" para indicar uma…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/04/em-montevideu-lula-le-placa-com-pedido-de-ministra-negra-e-diz-que-nao-e-necessario-pressa-porque-ele-tem-4-indicacoes-a-fazer.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-04T03:00:01+00:00"
+     "data": "2026-12-04T18:43:16+00:00"
     },
     {
-     "titulo": "Saiba quais indicadores e balanços saem nesta 6ª feira",
-     "resumo": "Balança comercial de novembro, juros na Índia e desemprego nos Estados Unidos estão na agenda econômica",
-     "link": "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-e-balancos-saem-nesta-6a-feira-15/",
+     "titulo": "Roger Waters irá cantar na posse de Lula em 5 de janeiro",
+     "resumo": "Cantor britânico é o 1º nome internacional confirmado para a cerimônia; governo também negocia com artistas brasileiros",
+     "link": "https://www.poder360.com.br/poder-governo/roger-waters-ira-cantar-na-posse-de-lula-em-5-de-janeiro/",
      "fonte": "Poder360",
-     "data": "2026-12-04T09:00:34+00:00"
+     "data": "2026-12-04T20:09:41+00:00"
     }
    ]
   },
@@ -1674,11 +1674,11 @@
    "nome": "TI e Segurança",
    "noticias": [
     {
-     "titulo": "Estadão ganha nova área de jogos! Conheça e veja como usar",
+     "titulo": "Steam recebe 5 jogos grátis nesta semana! Veja lista e resgate (04)",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/estadao-ganha-nova-area-de-jogos-conheca-e-veja-como-usar/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/steam-recebe-5-jogos-gratis-nesta-semana-veja-lista-e-resgate-04/",
      "fonte": "TecMundo",
-     "data": "2026-12-04T08:30:00+00:00"
+     "data": "2026-12-04T20:15:00+00:00"
     },
     {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
@@ -1688,18 +1688,18 @@
      "data": "2022-05-16T12:00:00+00:00"
     },
     {
-     "titulo": "IA ajuda a provar hipótese matemática de 167 anos e reacende debate sobre o papel humano nos avanços intelectuais",
-     "resumo": "Inteligência artificial ganha espaço como diferencial competitivo nas empresas Inteligência Artificial Uma inteligência artificial ajudou a produzir uma demonstração matemática que pesquisadores tentavam encontrar havia…",
-     "link": "https://g1.globo.com/educacao/noticia/2026/12/04/ia-ajuda-a-provar-hipotese-de-riemann.ghtml",
+     "titulo": "IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
+     "resumo": "O Muse, agente de inteligência artificial da Meta que executa tarefas em seu nome e chegou ao Brasil na última quinta-feira (3), também é capaz de \"dedurar\" quem não te segue de volta no Instagram.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-04T07:00:00+00:00"
+     "data": "2026-12-04T20:03:13+00:00"
     },
     {
-     "titulo": "Nvidia RTX 5080: como a GPU da se sai em tarefas de inteligência artificial?",
+     "titulo": "China terá regras para impedir relações emocionais de pessoas com robôs",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/nvidia-rtx-5080-como-a-gpu-da-se-sai-em-tarefas-de-inteligencia-artificial/",
+     "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/china-tera-regras-para-impedir-relacoes-emocionais-de-pessoas-com-robos/",
      "fonte": "TecMundo",
-     "data": "2026-12-04T08:30:00+00:00"
+     "data": "2026-12-04T20:00:00+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1709,18 +1709,18 @@
      "data": "2022-05-09T12:00:00+00:00"
     },
     {
-     "titulo": "De conflitos de interesse à resistência da China: o que pode barrar a fusão entre Tesla e SpaceX",
-     "resumo": "Uma possível fusão entre a fabricante de veículos elétricos Tesla e a SpaceX, gigante dos setores aeroespacial, de satélites e inteligência artificial, está despertando entusiasmo em Wall Street apenas seis meses após a…",
-     "link": "https://g1.globo.com/inovacao/noticia/2026/12/04/de-conflitos-de-interesse-a-resistencia-da-china-o-que-pode-barrar-a-fusao-entre-tesla-e-spacex.ghtml",
+     "titulo": "TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
+     "resumo": "A Copa do Mundo de 2026, a volta do BTS, a vitória de Ana Paula Renault no Big Brother Brasil 26 e a febre do \"morango cravejado\" estão entre os principais destaques do ano no TikTok.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-04T06:00:00+00:00"
+     "data": "2026-12-04T17:17:05+00:00"
     },
     {
-     "titulo": "Discord pode retomar lives para maiores de 18 anos, determina Justiça",
+     "titulo": "GTA 6: confira 29 artistas que participam do game",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/discord-pode-retomar-lives-para-maiores-de-18-anos-determina-justica/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-confira-29-artistas-que-participam-do-game/",
      "fonte": "TecMundo",
-     "data": "2026-12-04T00:54:00+00:00"
+     "data": "2026-12-04T19:15:00+00:00"
     },
     {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
@@ -1730,18 +1730,18 @@
      "data": "2022-05-04T12:00:00+00:00"
     },
     {
-     "titulo": "A bolha da IA vai estourar? Entenda os riscos financeiros",
-     "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/bolha-da-ia-o-que-e-sinais-e-riscos-para-a-economia/",
-     "fonte": "TecMundo",
-     "data": "2026-12-03T23:15:00+00:00"
+     "titulo": "Trump defende Jensen Huang um dia após CEO da Nvidia ser interrogado no Congresso americano",
+     "resumo": "O presidente dos Estados Unidos, Donald Trump, defendeu o CEO da Nvidia, Jensen Huang, na manhã desta sexta-feira (4), um dia após o executivo prestar esclarecimentos no Congresso americano sobre o caso extraconjugal…",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/04/trump-defende-jensen-huang-um-dia-apos-ceo-da-nvidia-ser-interrogado-no-congresso-americano.ghtml",
+     "fonte": "g1 Tecnologia",
+     "data": "2026-12-04T16:04:21+00:00"
     },
     {
-     "titulo": "SE Labs elege a plataforma Falcon, da CrowdStrike, como melhor proteção de endpoint de 2021",
-     "resumo": "Conceituado laboratório independente também concedeu a classificação AAA, mais alta possível, em seu recente relatório sobre ferramentas corporativas de defesa.",
-     "link": "https://www.thehack.com.br/se-labs-elege-a-plataforma-falcon-da-crowdstrike-como-melhor-protecao-de-endpoint-de-2021/",
-     "fonte": "The Hack",
-     "data": "2022-02-24T12:02:52+00:00"
+     "titulo": "Códigos de Dress To Impress para resgatar em dezembro no Roblox; confira a lista",
+     "resumo": "",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/codigos-de-dress-to-impress-para-resgatar-em-dezembro-no-roblox-confira-a-lista/",
+     "fonte": "TecMundo",
+     "data": "2026-12-04T19:15:00+00:00"
     }
    ]
   },
@@ -1750,25 +1750,25 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta sexta-feira (4)",
-     "resumo": "A agenda econômica desta sexta-feira (4) tem como destaque a divulgação do payroll dos Estados Unidos, relatório que costuma influenciar diretamente as expectativas para a economia norte-americana.",
-     "link": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-sexta-feira-mlem-3/",
+     "titulo": "Petróleo cai com alívio nas preocupações com a oferta e Oriente Médio no radar",
+     "resumo": "As perspectivas positivas se sobrepuseram às preocupações com os ataques no Oriente Médio",
+     "link": "https://www.moneytimes.com.br/petroleo-4-12-26-lils/",
      "fonte": "Money Times",
-     "data": "2026-12-04T09:30:00+00:00"
+     "data": "2026-12-04T20:25:20+00:00"
     },
     {
-     "titulo": "Por que as ações da Guidewire Software estão caindo hoje?",
+     "titulo": "Poucos clientes relatam economia de custos por uso de IA em escritórios de advocacia",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-guidewire-software-estao-caindo-hoje-93CH-2145249",
+     "link": "https://br.investing.com/news/stock-market-news/poucos-clientes-relatam-economia-de-custos-por-uso-de-ia-em-escritorios-de-advocacia-2145876",
      "fonte": "Investing.com",
-     "data": "2026-12-04T09:30:54+00:00"
+     "data": "2026-12-04T20:42:03+00:00"
     },
     {
-     "titulo": "Como a Caixa Seguridade (CXSE3) consegue ser uma máquina de dividendos? CEO revela os ‘segredos’",
-     "resumo": "Empresa é destaque entre seguradoras da bolsa e se aproveita da rede de distribuição da Caixa para lucrar The post Como a Caixa Seguridade (CXSE3) consegue ser uma máquina de dividendos? CEO revela os ‘segredos’…",
-     "link": "https://www.seudinheiro.com/2026/empresas/como-a-caixa-seguridade-cxse3-consegue-ser-uma-maquina-de-dividendos-ceo-revela-os-segredos/",
+     "titulo": "Três ações de saúde para comprar e duas para evitar: Santander revela onde vê as melhores oportunidades em 2027",
+     "resumo": "Apesar de reconhecer a boa execução das empresas de diagnóstico, banco vê valuations mais exigentes e prefere apostar em hospitais e farmacêuticas The post Três ações de saúde para comprar e duas para evitar: Santander…",
+     "link": "https://www.seudinheiro.com/2026/empresas/tres-acoes-de-saude-para-comprar-e-duas-para-evitar-santander-revela-onde-ve-as-melhores-oportunidades-em-2027-miql/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-04T09:05:00+00:00"
+     "data": "2026-12-04T20:06:10+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1778,25 +1778,25 @@
      "data": "2026-05-27T21:59:36+00:00"
     },
     {
-     "titulo": "Ajuste fiscal: Governo deve apresentar novo pacote nesta sexta; veja o que pode entrar e o que ficou de fora",
-     "resumo": "O governo Lula deve apresentar nesta sexta-feira (4) um novo pacote de medidas de ajuste fiscal. Segundo o Broadcast, o presidente acertou a data com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado…",
-     "link": "https://www.moneytimes.com.br/governo-deve-apresentar-pacote-fiscal-nesta-sexta-veja-o-que-pode-entrar-e-o-que-ficou-de-fora-mazv/",
+     "titulo": "Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana",
+     "resumo": "O dólar encerrou o último pregão da semana com dupla alta, em meio à incertezas fiscais no governo Lula 4 e dados de emprego nos Estados Unidos mais fracos do que o esperado.",
+     "link": "https://www.moneytimes.com.br/dolar-4-12-26-lils/",
      "fonte": "Money Times",
-     "data": "2026-12-04T09:30:00+00:00"
+     "data": "2026-12-04T20:08:00+00:00"
     },
     {
-     "titulo": "Indonésia - Ações fecharam o pregão em queda e o Índice IDX Composite recuou 0,29%",
+     "titulo": "Sistemas da Anthropic e OpenAI são vulneráveis a hackers da China, diz FT",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/indonesia--acoes-fecharam-o-pregao-em-queda-e-o-indice-idx-composite-recuou-029-2145248",
+     "link": "https://br.investing.com/news/stock-market-news/sistemas-da-anthropic-e-openai-sao-vulneraveis-a-hackers-da-china-diz-ft-2145874",
      "fonte": "Investing.com",
-     "data": "2026-12-04T09:30:20+00:00"
+     "data": "2026-12-04T20:35:03+00:00"
     },
     {
-     "titulo": "Mega-Sena 3094 encalha e prêmio em jogo vai a R$ 130 milhões; Lotofácil e outras loterias também acumulam",
-     "resumo": "Embora ninguém tenha acertado em cheio as dezenas válidas pelos sorteios de ontem das loterias da Caixa, alguns apostadores da Mega-Sena, da Quina e da Timemania terão direito a prêmios de consolação na casa das dezenas…",
-     "link": "https://www.seudinheiro.com/2026/economia/mega-sena-3094-encalha-premio-130-milhoes-lotofacil-outras-loterias-tambem-acumulam-rsgp/",
+     "titulo": "Fim da 6×1 tem regras específicas para telemarketing, motoristas e outros profissionais; carga horária pode chegar a 30 horas semanais",
+     "resumo": "Governo publica normas específicas de trabalho para jornalistas, artistas, atendentes de telemarketing, petroleiros e outras profissões The post Fim da 6×1 tem regras específicas para telemarketing, motoristas e outros…",
+     "link": "https://www.seudinheiro.com/2026/carreiras/fim-da-6x1-tem-regras-especificas-para-telemarketing-motoristas-e-outros-profissionais-carga-horaria-pode-chegar-a-30-horas-semanais-giov/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-04T08:53:48+00:00"
+     "data": "2026-12-04T18:24:21+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1806,18 +1806,18 @@
      "data": "2026-05-27T21:47:03+00:00"
     },
     {
-     "titulo": "Bolsas da Ásia fecham em queda após derrocada das criptomoedas e temores sobre IA",
-     "resumo": "As bolsas asiáticas fecharam em baixa nesta sexta-feira (4), em meio à derrocada das criptomoedas, que reacendeu temores de que avanços em inteligência artificial possam comprometer a segurança dos sistemas financeiros.",
-     "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-queda-apos-derrocada-das-criptomoedas-e-temores-sobre-ia-fets/",
+     "titulo": "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade",
+     "resumo": "A Petrobras (PETR4) avalia que as descobertas realizadas no poço de Morpho, na Bacia da Foz do Amazonas, poderão contar com apenas mais uma perfuração para verificar sua comercialidade, ante três autorizadas previamente…",
+     "link": "https://www.moneytimes.com.br/petrobras-avalia-apenas-mais-um-poco-para-verificar-comercialidade-de-descobertas-na-foz/",
      "fonte": "Money Times",
-     "data": "2026-12-04T09:25:00+00:00"
+     "data": "2026-12-04T20:03:40+00:00"
     },
     {
-     "titulo": "Ações da Argan disparam após resultados recordes no trimestre",
+     "titulo": "Brasil - Ações fecharam o pregão em queda e o Índice Bovespa recuou 0,08%",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-argan-disparam-apos-resultados-recordes-no-trimestre-93CH-2145247",
+     "link": "https://br.investing.com/news/stock-market-news/brasil--acoes-fecharam-o-pregao-em-queda-e-o-indice-bovespa-recuou-008-2145870",
      "fonte": "Investing.com",
-     "data": "2026-12-04T09:25:45+00:00"
+     "data": "2026-12-04T20:30:21+00:00"
     }
    ]
   },
@@ -1826,60 +1826,60 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "Previsão do tempo em Blumenau hoje: veja como fica o clima nesta sexta-feira",
+     "titulo": "Gigante de luxo em Blumenau tem cobertura duplex à venda por quase R$ 5 milhões",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPY25DanFJclBPWF9hN1UtNGFCYnItOEF2ekNRVlVvblo4QmpWUUFrUHZrMnh0bXdVY0NmVk9TQVBpNGNYTEtMVnhxaXpPY2NnTUdJVVdhYmJZcXhwaTAxR3BLM0lUVE0zQXcxdmw4d1VKZnNtdkRabGVKak1HbXR5UE5RbWlqZkpodVFlaWVfdUMyajdNZmNYdl9pMFI3cV84VlB0a1NpV1YyZEFvc0trRWRVY1pQWU9uSVpUX3lyeVFJeXVfQldiWXFuSDdPUXBZWU1TN2l2ZklyRGZrZ3ppLTFuRXBoWkFqUmYxbEs2VWJWbjNHYmZIdjNIR0UyT3NHZnhwTFJYQk4?oc=5",
-     "fonte": "Terra",
-     "data": "2026-12-04T07:56:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUJGVnNGZVpUa0VjS0dINHB0MUNPWmIzWDJEZ0xzR0c2VktRdEV3Y2xDNjBpUThZTWcyZDFXNzljYjNLS0ptd0Vwdks0ZVRKR09FZGxnMVA1eWFwenhRRjY3VWtJQUF5WWh2WnlweGZycTg4bktDSVlObEVyMXpyT3h6eWNIdmFyRFBxTkdrS0pBWU5fM3BiVUt1Q1JRdHhEWnVKbDVpbEJab1ZLQlN6LU56alF4U28?oc=5",
+     "fonte": "NSC Total",
+     "data": "2026-12-04T20:37:22+00:00"
     },
     {
-     "titulo": "Emenda de R$ 2,5 milhões é redirecionada de Blumenau para o HNSC, em Tubarão",
+     "titulo": "Em Itajaí, rua Hercílio Luz terá restrição",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWxTU2JRYURmeEliSnR2QXhDc2VhckpZRHlxQVRQYklUREp5cFJMeF9fZWxLQjJyUkY0aVVUejd0UmJfcGFJYjBjbHVZNWluRkVtSjczWkx1aERjQzUwSUtoN3N4eHgyZkRBYmcxX1lZRUI3Tzhzb0JzOW1IbGUwNVNxc29leE5LSU5RclpKb19WcEk4OElISllSZE52SHlKMDNsUmthWi1YN2k2ZFFzWXh4MGlkWkpVbTdrSDhSXzc?oc=5",
-     "fonte": "Folha Regional",
-     "data": "2026-12-04T04:57:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeGdGZGJBUGVOX1lBWWQzQU03VFpNNTlmT2VjN25PUG9DRmp4QnRiSnc0UW5lSTRjVmJIcmxEQ3dZa3pfNVB4Y2V4UVFXMDY4NlFiU05KNU9OVVVWdkxaUUV2SzJySEFDanZrenZjMFExMW8zaDFEUkJQUnY0a0hhdlVLU3BNLUNKYkVyYk5uMXlSUU1WUTBscURfVi1Ycmc5clpUQ0h1LS1uVzBYY0lpM3RNaFZ5b19ZanQ2WVlwcjZNeDR4MDZLUUo0NjAwLWtlTXlZ0gHiAUFVX3lxTFBVYm90SEY2LTlYWWhKcEVqT0VhMVV5NGRjblNpNWo1a2dmMWxkLS1QdVNrV3E3UkVxYmU5eWV2bzBnSXc2bUwxRmI4Mzg4LTItRnE3SmFGY2NTU1VlMkFOZ0t2SXkwZENaanJLZmlaZ0xlRWZnQkM2cmRZZW1pMDIwUTVUcTdNc2J3N2QwVjAxY0h4THdGeFVqeHliWGZ5bzFyc0JER2hiTXdpcDhMOG9GQzlkaUN1Ql94d1hqUFZvc1ZDczU1UU1PbEZWYnZpV250MmdaUHZYR2xiV0t1M09ENkE?oc=5",
+     "fonte": "G1",
+     "data": "2026-12-04T20:17:20+00:00"
     },
     {
-     "titulo": "Santo André conquista o título do Brasileirão Sub-23 Feminino 2026",
+     "titulo": "Confira \"Agenda Cultural\" para Blumenau e região",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUEViS25qRWdOX3hxdGJ6YlZEYVpfbDE3VDE1QlJBbTVFX2tlUDdkaWVEZWdKU2MxSHVFQ2VCcWNzTldBNlNCXzlxTDJRdkUxRHEtbHRYd3B0dWZfeEVQM1I0aXBuVXZIQVRWWWxIV0lucXA1RXpBc3dwZGhLRjgtTUhRSGFsRldmTGtQQUhXVVl0Y2dQdkhURGVRUzlla00?oc=5",
-     "fonte": "Confederação Brasileira de Basketball | CBB",
-     "data": "2026-12-04T01:59:45+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcTA1eVVsbWJoSGp4bmVoRzV0dk9jQm0xU2YxNVFRdVAwYnRiVnh4U05zQVZTWURzZXZlZ1pHbmFHeWxqSVlFN3ZYYjZvaS1rQldwenVDa2o1Ni1ubDBiUnhnaEVreXNMc2hZbktaS2ZaR2RycHFrdVFDbmRGY3h3c3E5cGZaWmNrYjZoWkg1d1l4YzFZanBHX1puNk5kMXdZLXZRcHV1ZmZyNWFnVGNoODVMV0ZxWjQtUFd3cmlOamFIeEpPYnMwMzZfaFp1VnhlSFBRVExXV3V4d9IB6AFBVV95cUxNTlVMeFIwSEloak1qMzRES1g2UVZPNk44dUJHYXM2aVZrME1RZ3FFbU9oa0tERHhsZ3k2Tlg3Y1dGWlYxRHc1T3hkSkU2N0lHYXExbzZyUURpeUhQTU50dXZ4Ym9YanRkU1ZZYTNLcnNPbUxWUWVDWWN6cm15UGljSGkxQl9JSEZHTUN4VF9Kd1ZOUGpHeUxYN2x3YmFNMkJXZjhxbXIwSF9CN2ZBMVNDUVluRkU5RW5ZeEFxbnltTmg5V2hyWU1Zc0FJYkhvSUMzMGdZWUNDRFhETTUwdEV5TGdJU1FDZ3Vn?oc=5",
+     "fonte": "G1",
+     "data": "2026-12-04T20:16:02+00:00"
     },
     {
-     "titulo": "Brasileirão de Verão conhece seus primeiros campeões em Blumenau",
+     "titulo": "O que fazer em Blumenau neste fim de semana? Confira a programação.",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ05LZDUyRllTc2ZCNEIwQnp6RVRJVVo3RzdhWG5ZNGV6VHpfNGdpdm9DVHlNcmI3a2JWdHMzanZiN1UzUHpTWmo2TnBybG9iTGFkZHpyQWJrVS12Wnp4aWdCbmUwclZlRFJvcko2RGVqdTROc1AtUm03RkJlRWU3cEhuUUVWMm9lZXNpYUNyY296OGFrTHlTMXVRcUZFZzdvS184bWg0MDlidkg1V3Zn?oc=5",
-     "fonte": "Confederação Brasileira de Tênis de Mesa",
-     "data": "2026-12-04T00:25:00+00:00"
-    },
-    {
-     "titulo": "Câmara de Blumenau entrega moções de louvor e Comendas Municipais do Mérito nesta quinta-feira.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzduYmYwYmVjTXRhM2hGWGwyeTlqWnI4VWhXQ0ZHQmJkOTR3Vkx2MWRqYzd4V0dJT3FxYUtGbkk5VFNuRnRQTlUyM3NRMk44UWpzRnZyOUZiZEY4UU9kNVBGSi02UVFjVHd2QlYtLU5GZ2prNnlZOUdQRzBPVGtpdHA3Sm5WOWpvUUI0bi1UeTBGeEsyOC1Oa3dza09DaDdFWUFobERDWkl5Ynh4YXY4aktWTGV2LUVXQ1JfV0lGNA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVZueVF5d3pOLVdmU3Y1eUVLRDE1WVJLbVZyeVRBQWpQeXVaV1hlbm1MaFhZTUZhaW90UEVEdmdkbDZOQjM4ajAxSDByejJxNEJSMVhneHJZcFA0YkNVLTFBbnFlV3RoN2lLZE56eGM5LVVLY2FtLW9UYnpnZlVEa0ZjaW8xTEFqaVFKMURDN3JQdHJ4bXFjQg?oc=5",
      "fonte": "Blog do Jaime",
-     "data": "2026-12-03T21:00:00+00:00"
+     "data": "2026-12-04T20:15:00+00:00"
     },
     {
-     "titulo": "Operação da Polícia Civil de Blumenau cumpre 41 mandados em três estados, prende três pessoas e bloqueia até R$ 1,3 bilhão",
+     "titulo": "Após denúncia, Procon apreende mais de 300 produtos vencidos em supermercado do bairro Itoupavazinha, em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMzF2Xy1ETmlNQWVXU2thNmdkanpaek5sWVZhQzJNN0pNVmZraTkxQjVkMVhQZ05qd19hQm5jYnltMFJrMy1fOGliSEgtWVRoME1oWjVRdlJ5alR2RHZmSXNyUS02bXQwS2dwQkdPRWpCcTNQOTF6X2wtWGZUMEZEY1YyajdITktpaC1ZVW9HSXptV180dFFJVWhlWU1IWDBoQUFPaEhlVElHZnBqMFBoVjlFLXdMZDAyZ0RRMFI3ZE1aS2U4NE1HRFpZV3k5RWxNa28tTU10NEZESzhGOGdhSzc1U3hrYlFsVjlkNFNqZU9mdw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWVh5ZjVoNXJiUnNMX0xFWDBEV0tUUjRVQVNROTcySmlhVGxxckh3U2xYelViY3ZGMGZSN0g1M1hIelhmSXBKVTFibURhLVQwSlNrY2hNZzMzdkpWNERGaHRYQjZjMzcwbXUyYk9mRS1tVFIyRTAwaXB5SWphM2podzh2UEdQLVM4WWFQX01JME1XTm5sOTFFX1lzZmZXa3Y5am1RaE9qZUg3R1NiR2duS3lxMXdzV2g2NDdNTlh1a0JqcE9INEx3OGtqV0ppTWRrYjlYVzhSSTl1LVpNU19lTlBNSzhDQQ?oc=5",
      "fonte": "AJ Notícias",
-     "data": "2026-12-03T20:18:21+00:00"
+     "data": "2026-12-04T20:02:53+00:00"
     },
     {
-     "titulo": "Blumenau sedia Campeonato Brasileiro de Tênis de Mesa com cerca de 4 mil atletas e entrada gratuita.",
+     "titulo": "Estudantes que usaram IA para criar imagens íntimas falsas de colegas terão de prestar serviços comunitários em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWUMyZHBpa2ZYOXZuWWJUZm54Ulp0R2tGenpnaFdYRTZzMzMyQXBIQ0VReC1NMW9wSHZpWEVaUGZfNC1QTk5CT2JzaUpvY3BTVW9SQ3d6VEdsbmMwcDU1R21SV2ZPcXpET2ZyY3htZXFnazlvRkt1aXAzZW5FbTVmMEVOTGR5YVRyQ3NKZGZTWTBfU0FJeWYyX1BSdHQyR1M5cDRjaUxyLUNjc09QOEpPNnZNaUZ4NzMyeWxRS1lBcUJYUUIwWEE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObkwtamRINjdlam9pVVVUNXJNNTVrcVZMdlFWalFUTl9TbVg0UHFlWmV4ZHFIV1hCekJTcmVjNjBtOGxRenhQY1plMXE1ZW10OGd1ZF90YTZrSHhtVFU2dGs3VElQZjlzczJ6ZVJJWEZWeUhuWWJQZ1BvR0hsbl85RHFESndPYkx3enFycDFkUC1fNTBaTDZKS2M1d1o5VTlIbWk0N0VqR2tzdWVqdTBfbDFRbHhiMy04RFk4ejdMSkRWbS15XzVEZXlDNWwxMDRlY1d4M2NCZXM1cEU0dm1OUVEwZ190cGFwdzE5ZkNWeFdFUQ?oc=5",
+     "fonte": "AJ Notícias",
+     "data": "2026-12-04T19:34:59+00:00"
+    },
+    {
+     "titulo": "Procon de Blumenau apreende mais de 300 produtos vencidos em supermercado na Itoupavazinha.",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkgxamxRd0o2X2owcmgzaDVoVnhZX1pvUDBOZldWcXgxNWt5dzhUWWFWVFBla2VqRjd4QnNuaUdtNjhpSl9mS2tOeDJFbnZrYnZ4bzA0Mzk2cmtDRWhMYzdCVHJiRzBISlllanpTMGRnNUdjeWNOdmhESXFSZnBEN2NyM0VyS3dDdlBzdDZyUnlKbTc4T1lfamZYU3UxVlZhVWNoS3NMcGhabmlRTElZRVVLWktOODhKcXc?oc=5",
      "fonte": "Blog do Jaime",
-     "data": "2026-12-03T20:15:00+00:00"
+     "data": "2026-12-04T19:15:00+00:00"
     },
     {
-     "titulo": "Incêndio em carro mobiliza bombeiros na Rua Doutor Pedro Zimmermann, próximo ao Aeroporto Regional de Blumenau",
+     "titulo": "Blumenau tem dois judocas convocados para torneio em Moscou",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMlNMMHd0VWliaGp6aUxvT2xXTE9Zc0JLLWJ0bHljMkFTbDYyVDFXZmE5XzNfTXZtRXNrVV85bHFlb2lEcDNZcnVWS2N2MnAzRGpRT2hhc2I0T21jSUdDWTdoTzV2MW41c1VQZXlmcE5XOV9KeGh4Mk5IQ2dVQU9sWkNaTFZZR1kyTEJNNGlJTEJVMEw3aGNvd1pCY0lEdV96cXo1UVVaMkFCYnBISndLRUZlallkdldOQllBa2dxVWJCMkVINmJwd0JiNHdnOVp5YVlwT09HTzR0WmUzTEE?oc=5",
-     "fonte": "AJ Notícias",
-     "data": "2026-12-03T19:35:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5heVA5VUQ3LW1zZHJ2eEpSSDhHM2VTdktGNTN6MVF0akU4ckU4cE5INFNTNVAtRVdhZ3FjaHZYcUxvT1p0Yms5OXZhSnBHNDk1MFVQY0hYUzQxZlVUVWJLVll3?oc=5",
+     "fonte": "Prefeitura de Blumenau",
+     "data": "2026-12-04T18:53:06+00:00"
     }
    ]
   },
@@ -1888,74 +1888,74 @@
    "nome": "Balneário Camboriú",
    "noticias": [
     {
-     "titulo": "Praia Central terá 11 torres e telões para público assistir de graça ao show da Shakira no Réveillon em BC",
-     "resumo": "Espaço público contará com 11 torres de delay e painéis de LED para que público acompanhe apresentação sem comprar ingresso Leia no Camboriú News",
-     "link": "https://camboriu.news/praia-central-tera-11-torres-e-teloes-para-publico-assistir-de-graca-ao-show-da-shakira-no-reveillon-em-bc/",
+     "titulo": "Homem cultiva maconha dentro de casa e é flagrado com 15 pés e 16 flores da planta em Itapema",
+     "resumo": "Operação das polícias civis de Santa Catarina e Paraná cumpriu mandado de busca no bairro Alto São Bento Leia no Camboriú News",
+     "link": "https://camboriu.news/homem-cultiva-maconha-dentro-de-casa-e-e-flagrado-com-15-pes-e-16-flores-da-planta-em-itapema/",
      "fonte": "Camboriú News",
-     "data": "2026-12-04T02:59:58+00:00"
+     "data": "2026-12-04T20:30:11+00:00"
     },
     {
-     "titulo": "Show de Shakira em Balneário Camboriú tem metade dos ingressos vendidos; município detalha trânsito",
+     "titulo": "Prefeitura de Balneário Camboriíu leva projeto “Cultura na Rua” à Vila Fortaleza neste sábado",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM3Q3VHZWMTBMaWh1NGxiSkFDT18yQXhEWmxPVElReGhvOUxwZkpJWTVnRXRnT0hMc1ZIbnBxSmU5WUo4ZEtuNDhIUEZMd3JhZmRvTWh6WUU1ZkpoRlRvS1R5UFdNQUJOYm5zWjJwMUZVZVFTcV9CNkg2eGtRNFdrZTMxSUQ4QmNSR20xUmY0bUloRzZRREhOMkFMOV9FR0VZTXJmNzZYc0JmaGE0bTNKU0tKMzhzTms1amdsQ19n0gHMAUFVX3lxTFBHeEFuN2FYYnJxS0xnd3VBdGZfR0hpRVJ1Y0FSOEpLeHVabzVYU2pzYUtQc2xvdE5TNU5MY2p2cmh1SkZaeFM5aHZUcTZjMENubE5UVTJOWDVEampDNnpBYWh5a0lGSWlkVG5rSlViMkhjTWoxN0QwLU5HeXdnNE82VzNEUE5paW9KcmJmcFJnejhJUS11QXVjdWExWHhjSG52WE11b3lkVWNLOEFndDA0TkhSYXVBTjhwa1FxZXJJSDJ5SVY4UjMwT0FZWA?oc=5",
-     "fonte": "G1",
-     "data": "2026-12-04T07:00:01+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOEg0Wk1FYjNEWVNmSlE1UVFrMEJmMV9BUXJRbmhzWXk0NThoR3Bzak9kX05yS24zUVF5VFZBVnlHTGF5WE1HTHVBcWVHUmg0ZVlOV0w5Mk9aWGdubHBkUThOX3lMeFNsZjVEVTRYT3dPdkFHeFlVaHdmc0FERkZfbjNNR19ZTUdLbjc5TW5Db2FIQVdSdkNYVGloWHdiRjFWOXEwYkVrVE9BM3pxLU41Nk9keFEzYlRuRlhzN2VJN2ZiZnM?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-04T20:36:00+00:00"
     },
     {
-     "titulo": "Por que colocar Shakira no dia em que BC já lota? Prefeita explica decisão para o Réveillon",
-     "resumo": "Juliana Pavan disse que investidores olharam para a força da virada na Praia Central e afirmou que atração não terá recursos públicos Leia no Camboriú News",
-     "link": "https://camboriu.news/por-que-colocar-shakira-no-dia-em-que-bc-ja-lota-prefeita-explica-decisao-para-o-reveillon/",
+     "titulo": "Mulher furta Super Coffee, suplementos e produtos de beleza em supermercado e acaba presa em BC",
+     "resumo": "Seguranças do supermercado perceberam a ação e contiveram a suspeita até a chegada da Guarda Municipal Leia no Camboriú News",
+     "link": "https://camboriu.news/mulher-furta-super-coffee-suplementos-e-produtos-de-beleza-em-supermercado-e-acaba-presa-em-bc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-04T02:41:46+00:00"
+     "data": "2026-12-04T20:26:31+00:00"
     },
     {
-     "titulo": "Porto Belo entra no mapa do luxo",
+     "titulo": "Mulher é presa pela Guarda Municipal após furtar produtos de supermercado",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUtqQ05TTkRnbnpZREJHTGpsV0M0R3d2bURKb0RmcjNUMGJMNWlPSlFvQVB6dkJoQjRacDloN3VNanVZVzZaTDdOY0RrNU5IYjRNTTRiZm1yeV8taHV1MmNuQ05mWUg2NDNubkR3Tk8xTnlNMTRsR3g4T1M2NVI0bmRGa1RFQVhvYWZoRWEzT29oU2wxWlRDa1g0Szdlck9iWWFmcDFCRFRUV2pMRUxXQkdNaW42V2pFaHVVTWVn0gG-AUFVX3lxTE5BS2pDTlNORGduellEQkdMamxXQzRHd3ZtREpvRGZyM1QwYkw1aU9KUW9BUHp2QmhCNFpwOWg3dU1qdVlXNlpMN05jRGs1TkhiNE1NNGJmbXJ5Xy1odXUyY25DTmZZSDY0M25uRHdOTzFOeU0xNGxHeDhPUzY1UjRuZEZrVEVBWG9hZmhFYTNPb2hTbDFaVENrWDRLN2VyT2JZYWZwMUJEVFRXakxFTFdCR01pbjZXakVodVVNZWc?oc=5",
-     "fonte": "Valor Econômico",
-     "data": "2026-12-04T05:05:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTRxQ0lpbFhuSkVOYlJpNnF0ajZLNzNZMXBkVDY1SEV3UW52d3UxbzA3RUtmV0QtcWlzRlhnRWZ4eXpnemJnZjBCbWFGOGJGN0ZKZUZaRmtLeTJmd1dNRXRMLU1nVnQ3Z0RqaTBpZHBVTUpvVkRJZ3dxbVhxY0treTFfV05yQTk4UVEtSE52emZpTGRKZXhIS3Zmb3VQOWRkZ3o0ZGJKLTg3eUk?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-04T20:18:00+00:00"
     },
     {
-     "titulo": "PRF autoriza BC a fechar o acesso 137 da BR-101 durante Réveillon com Shakira",
-     "resumo": "Fechamento está previsto para as 23h do dia 31, mas poderá ocorrer antes caso congestionamento exija mudança na operação Leia no Camboriú News",
-     "link": "https://camboriu.news/prf-autoriza-bc-a-fechar-do-acesso-137-da-br-101-durante-reveillon-com-shakira/",
+     "titulo": "Bruna Rotta e o jogador Kauã Elias anunciam nascimento da filha em Balneário Camboriú",
+     "resumo": "Helena é fruto do antigo relacionamento entre a influenciadora digital e o jogador do Shakhtar Donetsk, da Ucrânia Leia no Camboriú News",
+     "link": "https://camboriu.news/bruna-rotta-e-o-jogador-kaua-elias-anunciam-nascimento-da-filha-em-balneario-camboriu/",
      "fonte": "Camboriú News",
-     "data": "2026-12-04T02:19:38+00:00"
+     "data": "2026-12-04T19:54:24+00:00"
     },
     {
-     "titulo": "Balneário Camboriú apresenta plano de operação para Réveillon com show de Shakira",
+     "titulo": "100 metros em 10 segundos: elevador do maior prédio residencial do mundo em SC terá velocidade do recorde de Usain Bolt",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOVNDZTFqSlhIMFE2TW9KNlFGYVAzNnFlcVZJVE1CanE1bDVPNVFkc0hLSzhJYmtrcHpTN3BBckN2OFUxYWotRGppZjRUYzRxZmlKeXNjZl9xNXplREhaMEdlNWhxOEx2d0xEUTNIQ1lNeWY5TWI5QXJUS3BmbkxhTV9qV3o0RHhEcVJwS1I5NzBWMlY3NXZxM3ZIeGh3Rmx1bW1MeURQaGZFcWVBTG1xVlpFZk1MTG5WMlE?oc=5",
-     "fonte": "No Ponto SC",
-     "data": "2026-12-04T03:07:19+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUmRJY3B2aEdibklIbmpUX3BIRXU4M25hUDhidVJOd0FSeFhKMVBMWGJtU2RrZGFmd04zSzVQSGs5X2UtZ1Y2M3dMVkZUSmRsMHZNOV91ZFZINXdoWlFvWkdUUFpMekMwNFBoMWpxS0JxTUxUM2QxT1hnTlJ5UVpVTDJVNE5hakMtY0lGamNvUHpZRU5TcXV2ZThyRnFCUkNETmZlUFNYcnU4dWpQcnVZOVZoMDdkcEJfZWFYeGNjcnhPS0JFV1E0UXBSLS1WWmpLNEI1cThmU3N1elpVY3REUjlCTHNnejdSLXlvNg?oc=5",
+     "fonte": "NSC Total",
+     "data": "2026-12-04T20:09:45+00:00"
     },
     {
-     "titulo": "BC Bus terá linhas especiais para levar público de graça ao show da Shakira",
-     "resumo": "Circular do Centro terá corredor exclusivo e conexões com regiões Sul, Oeste e Norte da cidade Leia no Camboriú News",
-     "link": "https://camboriu.news/bc-bus-tera-linhas-especiais-para-levar-publico-de-graca-ao-show-da-shakira/",
+     "titulo": "Procurado por estupro de criança de 6 anos em Camboriú é capturado no interior do Paraná",
+     "resumo": "Foragido foi reconhecido após divulgação de sua imagem e estava escondido na casa de um casal de idosos Leia no Camboriú News",
+     "link": "https://camboriu.news/procurado-por-estupro-de-crianca-menor-de-seis-anos-em-camboriu-e-capturado-no-interior-do-parana/",
      "fonte": "Camboriú News",
-     "data": "2026-12-04T02:07:00+00:00"
+     "data": "2026-12-04T19:30:58+00:00"
     },
     {
-     "titulo": "Por que colocar Shakira no dia em que BC já lota? Prefeita explica decisão para o Réveillon",
+     "titulo": "Bruna Rotta e o jogador Kauã Elias anunciam nascimento da filha em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmN2RE5saE8zV294QUdtd3F5aXo3cVh0Nk54NzdXVVlTTk00bHBTZnlWNlQ3aDJEaDBZZ1FxLTBiS3FMaU90N1lYbS1HUnNMYjZqa29Hdmo1OXlDQW5LVVVLUDg2TzRqOUs1UG1ELVAyNC02V1JfdHpjdWluSGFZNm13UnpCdl9RZ2pnU0o3UlRQbUd2MVNsWjNWUUJsRUJQVlNPOHJkeVlybkRCbzd1ZEQ1MA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTTZDLWJfSFZ5MXZEV01wN3F6QjRXcWctTThhbHBJNjlEUlVuLUJFN1dLN055d1dXUy12TE5nN3RGTFU1ajJtdEJqbm1LejNzZDNBMWdHRkJZOVlIajNnSEFRLUxoazhldmlCYVQ5YkN5cV9MUFBjSE55dm5IcXpNcHVlVmtsZVB5T2lqY1hpOUwxTEhCQ0hKMkVjdFZSOGNiU2gtYkNONEROQVV4?oc=5",
      "fonte": "Camboriú News",
-     "data": "2026-12-04T02:41:46+00:00"
+     "data": "2026-12-04T19:54:24+00:00"
     },
     {
-     "titulo": "PRF autoriza BC a fechar o acesso 137 da BR-101 durante Réveillon com Shakira",
+     "titulo": "Desfiles de Natal de Balneário Camboriú incluem apresentações em Libras",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHdzSkF6QnQ4NEIxcFNaYUVEemdvUmUzS1Vsak9OeE1RWm0ydWR5dXhvb3ExeU4zcF9XUHVGRFJmTG9oTktBZW0tSWNuYi1hVGFUQ2hreHJHNzhRUGtZSDF6NGRES1M5LWlmVnQ0VzVBZWlnbndzM2ZfcW53VEtwa1QzREJKZFdpZjlsc0N4SmRoRGpyNFNkNGhTX2VNX0F3R0M4?oc=5",
-     "fonte": "Camboriú News",
-     "data": "2026-12-04T02:19:38+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUFtSm0ycDB0MlZ2T3FSNGZ0MkFuc0NxNnJsSzJMeFI3Q0JrWWhkWTRDUDhYVmtYMGR5cWFiY0w2SHlwRnEtVTNaQnNsQk5BellXd3Vnd2lfZXVIT0NRa0xuRFU4VWthU1RQZXppSk5iMnpqUUwzMkZ4YUk0Z29KVTFmRC1EbUhyLWtGWUNqSVZ5Z18td2U5N0J4eThHWTRuZ3VtNTg2eTVNdHdW?oc=5",
+     "fonte": "nopontosc.com.br",
+     "data": "2026-12-04T19:53:07+00:00"
     },
     {
-     "titulo": "Shakira fará em Balneário Camboriú o primeiro show de virada de ano da carreira",
+     "titulo": "Coletivo Orgânico encerra edição de Balneário Camboriú com exposição e evento aberto ao público nesta sexta",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR2t2dWlQdmd4T2FsSHg0M1BRLTVQdnliNTdtazd6NF9GdVVJM3M2X0RfV2R4Y1dmOHB4Mmlhd2NTV0RBOE9abUM2Vl9hbUIzdkYxUWFBUmE3cmFKb2JhbEZscVRBd0hHVVZ4aGxkSXdNNnUwTU1zRFFKYjl4OGpSeVRlTWtqQVpaOHlKSE90dk00OW9kVXBmOVQzaEtvei1acF96NWhJdFdJaHBHZW91STFKMA?oc=5",
-     "fonte": "primeira página sc",
-     "data": "2026-12-04T01:42:48+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMlVycGJ1TUJ1S2pjUVRYdXJCN0ZyOFk2Rk83bXkzdV9FNTQyRFZSd2ZrV0pSQ1ctWVBhckhYOG80Q29WMmtQN2RfVlRLTVZzQjNidm9ZdXowdGhrU2dpWkY4a3JkQmxjd2U3bWFHT0ZDMFZ5NVpVLTN5eV9ObnVwY0gzaVl3aDF3ZGtCMndxZ3oySktuT3l1NDZTSzFRaDZNQjBXVGlldl9vS0kwUlhtdlN6dHFoRG5mMlN4WklaMVNadlhIbjRwN1BhWVVkV0I1am53?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-04T19:31:26+00:00"
     }
    ]
   }

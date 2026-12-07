@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T20:29:43.341579+00:00",
+ "atualizado": "2026-12-07T02:33:06.217727+00:00",
  "ibovespa": {
   "pontos": 170284,
   "variacao": -0.25,
@@ -81,8 +81,8 @@
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 59944.73,
-   "variacao": -2.7
+   "preco": 59876.41,
+   "variacao": -0.11
   },
   {
    "id": "dax",
@@ -144,18 +144,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.45,
-  "leitura": "2026-12-06 17:00",
+  "nivel": 1.37,
+  "leitura": "2026-12-06 23:00",
   "estagio": "Normalidade",
-  "tendencia": "descendo",
-  "variacao3h": -0.1,
+  "tendencia": "estável",
+  "variacao3h": 0.03,
   "historico": [
-   1.46,
-   1.42,
-   1.45,
-   1.49,
-   1.49,
-   1.51,
    1.58,
    1.67,
    1.76,
@@ -173,11 +167,24 @@
    1.55,
    1.59,
    1.55,
-   1.45
+   1.45,
+   1.34,
+   1.33,
+   1.34,
+   1.34,
+   1.36,
+   1.37
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
+  {
+   "titulo": "OpenAI afirma que o governo dos EUA quer supervisionar a criptografia das empresas de IA",
+   "resumo": "",
+   "link": "https://www.estadao.com.br/tecmundo/openai-afirma-que-o-governo-dos-eua-quer-supervisionar-a-criptografia-das-empresas-de-ia/",
+   "fonte": "TecMundo",
+   "data": "2026-12-07T01:24:00+00:00"
+  },
   {
    "titulo": "Golpe usa extensão falsa do Planilhas Google para roubar mensagens do Gmail",
    "resumo": "",
@@ -198,13 +205,6 @@
    "link": "https://www.estadao.com.br/tecmundo/inteligencia-artificial/ias-podem-viabilizar-ataque-bioterrorista-em-larga-escala-alerta-bill-gates/",
    "fonte": "TecMundo",
    "data": "2026-12-05T18:00:00+00:00"
-  },
-  {
-   "titulo": "Reino Unido alerta para perigo ‘real’ da IA e prevê riscos cibernéticos no mundo",
-   "resumo": "",
-   "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/reino-unido-alerta-para-perigo-real-da-ia-e-preve-riscos-ciberneticos-no-mundo/",
-   "fonte": "TecMundo",
-   "data": "2026-12-05T15:10:00+00:00"
   },
   {
    "titulo": "Samsung libera patch de segurança de novembro para linha Galaxy Tab S12",
@@ -1581,6 +1581,27 @@
    "nome": "Mundo",
    "noticias": [
     {
+     "titulo": "Eisenkot anuncia que está preparado para formar novo governo em Israel e substituir Netanyahu como premiê",
+     "resumo": "Anúncio foi feito horas antes do fim do prazo de 28 dias para que Eisenkot conseguisse formar uma coalizão e se tornar primeiro-ministro. Seu governo ainda precisará passar por uma votação no Parlamento, o Knesset.",
+     "link": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-12-06T22:07:43+00:00"
+    },
+    {
+     "titulo": "6 fatos sobre Gadi Eisenkot, ex-general que pode tirar Netanyahu do poder em Israel",
+     "resumo": "Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder Gadi Eisenkot, de 66 anos, anunciou neste domingo (6) que conseguiu formar uma coalizão de governo e comunicou o resultado ao…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/06/6-fatos-sobre-gadi-eisenkot-ex-general-que-pode-tirar-netanyahu-do-poder-em-israel.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-12-06T23:40:22+00:00"
+    },
+    {
+     "titulo": "Oposicionista anuncia acordo para formar governo minoritário em Israel",
+     "resumo": "Gadi Eisenkot promete ampliar base caso assuma o poder, após semanas de negociações com todo o espectro político. Se obtiver aprovação do Parlamento, ele tirará Benjamin Netanyahu do poder.",
+     "link": "https://www.dw.com/pt-br/oposicionista-anuncia-acordo-para-formar-governo-minoritário-em-israel/a-80154110?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-12-06T20:48:00+00:00"
+    },
+    {
      "titulo": "O que pode mudar para imigrantes na Espanha com vitória da direita nas eleições",
      "resumo": "A imigração ocupou posição de destaque durante a recente campanha eleitoral espanhola. E o partido Vox - que deve compor com o vencedor, o Partido Popular - já adiantou que, entre suas linhas básicas para formar uma…",
      "link": "https://www.bbc.com/portuguese/articles/cm15e0j214xyo?at_medium=RSS&at_campaign=rss",
@@ -1588,11 +1609,11 @@
      "data": "2026-12-06T19:48:20+00:00"
     },
     {
-     "titulo": "Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder",
-     "resumo": "REUTERS/Amir Cohen Gadi Eisenkot, líder da oposição em Israel, anunciou neste domingo (6) que conseguiu formar um acordo para criar um novo governo para o país.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml",
+     "titulo": "EUA confirmam que caça F-16 foi atingido por engano por outra aeronave americana em Ormuz",
+     "resumo": "As Forças Armadas dos Estados Unidos afirmaram neste domingo (6) que um de seus caças F-16, que caiu na sexta-feira (4) perto do Estreito de Ormuz, no Irã, foi atingido por engano por outra aeronave americana.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/06/eua-confirmam-que-caca-f-16-foi-atingido-por-engano-por-outra-aeronave-americana-em-ormuz.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-06T19:26:49+00:00"
+     "data": "2026-12-06T21:14:22+00:00"
     },
     {
      "titulo": "Irã permite às mulheres obter habilitação para motocicletas",
@@ -1602,39 +1623,18 @@
      "data": "2026-12-06T19:20:00+00:00"
     },
     {
-     "titulo": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-     "resumo": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. Com o voto de Flávio Dino neste domingo, o placar chegou a 6 a 0 para manter a lei aprovada pelo Congresso.",
-     "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+     "titulo": "9 momentos da cultura pop que definiram 2026",
+     "resumo": "Repórter de entretenimento da BBC News seleciona alguns dos momentos que viralizaram e marcaram os últimos 12 meses.",
+     "link": "https://www.bbc.com/portuguese/articles/cq5y1w51exn9o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-05T01:49:33+00:00"
+     "data": "2026-12-07T00:28:03+00:00"
     },
     {
-     "titulo": "Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
-     "resumo": "O presidente da Argentina, Javier Milei, publicou neste domingo (6) uma série de mensagens nas redes sociais com críticas ao presidente Luiz Inácio Lula da Silva (PT).",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml",
+     "titulo": "Líder da oposição em Israel, Eisenkot anuncia acordo que pode tirar Netanyahu do poder",
+     "resumo": "Eisenkot diz que tem apoio para governar Israel Gadi Eisenkot, líder da oposição em Israel, anunciou neste domingo (6) que conseguiu formar um acordo para criar um novo governo para o país.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/06/opositor-de-netanyahu-declara-que-conseguiu-formar-novo-governo-para-israel.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-06T19:17:11+00:00"
-    },
-    {
-     "titulo": "Assistir a filhotes por horas ao vivo pode acalmar o cérebro",
-     "resumo": "Transmissões monótonas na internet viram uma febre. Segundo neurologista, esta pode ser uma ferramenta contra estresse e depressão, em oposição aos vídeos curtos no TikTok.",
-     "link": "https://www.dw.com/pt-br/assistir-a-filhotes-por-horas-ao-vivo-pode-acalmar-o-cérebro/a-80153604?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-12-06T17:05:00+00:00"
-    },
-    {
-     "titulo": "'Horrenda': a polêmica em torno da pintura mais chocante de Picasso",
-     "resumo": "Inicialmente desprezada, a polêmica pintura 'As Jovens Senhoras de Avignon' se tornou uma das obras mais conhecidas de Picasso.",
-     "link": "https://www.bbc.com/portuguese/articles/ck9d79j91pj8o?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-12-06T19:00:25+00:00"
-    },
-    {
-     "titulo": "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
-     "resumo": "O senador americano Chuck Schumer, democrata de Nova York, anunciou neste domingo (6) que não disputará a reeleição em 2028, encerrando uma carreira de quase cinco décadas no Congresso dos Estados Unidos.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-12-06T17:52:48+00:00"
+     "data": "2026-12-06T19:26:49+00:00"
     }
    ]
   },
@@ -1643,11 +1643,11 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Ricardo Nunes diz que “seria uma honra ser governador de São Paulo”",
-     "resumo": "Prefeito da capital paulista não pode se candidatar à reeleição municipal em 2028; disse que sucessão no Estado cabe a Tarcísio decidir",
-     "link": "https://www.poder360.com.br/poder-brasil/ricardo-nunes-diz-que-seria-uma-honra-ser-governador-de-sao-paulo/",
+     "titulo": "Governador de Alagoas renuncia a um mês do fim do mandato",
+     "resumo": "Paulo Dantas (MDB) é cotado para assumir vaga no Tribunal de Contas do Estado; governador eleito JHC toma posse em janeiro",
+     "link": "https://www.poder360.com.br/poder-brasil/governador-de-alagoas-renuncia-a-um-mes-do-fim-do-mandato/",
      "fonte": "Poder360",
-     "data": "2026-12-06T20:03:01+00:00"
+     "data": "2026-12-07T02:07:03+00:00"
     },
     {
      "titulo": "De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre de câncer de pele",
@@ -1657,11 +1657,11 @@
      "data": "2026-12-06T17:47:32+00:00"
     },
     {
-     "titulo": "Lula desdenha Grêmio e diz que vencer time gaúcho “não é muita coisa”",
-     "resumo": "Grêmio enfrenta o Palmeiras neste domingo (6.dez) no Estádio Mané Garrincha, em Brasília, pela final da Copa do Brasil",
-     "link": "https://www.poder360.com.br/poder-sportsmkt/lula-desdenha-gremio-e-diz-que-vencer-time-gaucho-nao-e-muita-coisa/",
+     "titulo": "Palmeiras vence Copa do Brasil e leva R$ 96 mi em premiações acumuladas",
+     "resumo": "Clube paulista venceu o Grêmio por 2 a 1 no Mané Garrincha, em Brasília; só pela conquista do título, receberá R$ 78 milhões",
+     "link": "https://www.poder360.com.br/poder-sportsmkt/palmeiras-vence-copa-do-brasil-e-leva-premio-milionario/",
      "fonte": "Poder360",
-     "data": "2026-12-06T19:21:55+00:00"
+     "data": "2026-12-07T01:16:08+00:00"
     },
     {
      "titulo": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
@@ -1671,11 +1671,11 @@
      "data": "2026-12-06T15:58:38+00:00"
     },
     {
-     "titulo": "Sem citar nomes, Flávio cobra “traíras” e “ingratos” nas redes sociais",
-     "resumo": "Ex-candidato à Presidência está nos EUA desde 28 de outubro, quando perdeu o 2º turno; publicação se dá durante a atritos entre a família Bolsonaro e líderes da direita",
-     "link": "https://www.poder360.com.br/poder-eleicoes/sem-citar-nomes-flavio-cobra-trairas-e-ingratos-nas-redes-sociais/",
+     "titulo": "Morre Marlyne Barrett, atriz da série “Chicago Med”, aos 48 anos",
+     "resumo": "Artista morreu depois de enfrentar uma doença não revelada; familiares afirmam que a morte não tem relação com o câncer diagnosticado em 2022",
+     "link": "https://www.poder360.com.br/poder-gente/morre-marlyne-barrett-atriz-da-serie-chicago-med-aos-48-anos/",
      "fonte": "Poder360",
-     "data": "2026-12-06T18:47:35+00:00"
+     "data": "2026-12-07T01:00:36+00:00"
     },
     {
      "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
@@ -1685,11 +1685,11 @@
      "data": "2026-12-06T15:37:03+00:00"
     },
     {
-     "titulo": "Lula diz estar livre de câncer de pele após retirar 5 manchas",
-     "resumo": "Presidente afirmou que lesões foram removidas em procedimento realizado no sábado (5.dez) e recomendou cuidados com a exposição ao sol",
-     "link": "https://www.poder360.com.br/poder-governo/lula-diz-estar-livre-de-cancer-de-pele-apos-retirar-5-manchas/",
+     "titulo": "Pan Am planeja voltar a operar em 2027 com só um avião e voos fretados",
+     "resumo": "Companhia aérea que encerrou suas atividades há 35 anos solicita autorização ao governo dos EUA para realizar voos fretados domésticos e internacionais",
+     "link": "https://www.poder360.com.br/poder-infra/pan-am-planeja-voltar-a-operar-em-2027-com-so-um-aviao-e-voos-fretados/",
      "fonte": "Poder360",
-     "data": "2026-12-06T17:43:22+00:00"
+     "data": "2026-12-07T00:00:37+00:00"
     }
    ]
   },
@@ -1698,11 +1698,11 @@
    "nome": "TI e Segurança",
    "noticias": [
     {
-     "titulo": "Golpe usa extensão falsa do Planilhas Google para roubar mensagens do Gmail",
+     "titulo": "OpenAI afirma que o governo dos EUA quer supervisionar a criptografia das empresas de IA",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/ciberseguranca/golpe-usa-extensao-falsa-do-planilhas-google-para-roubar-mensagens-do-gmail/",
+     "link": "https://www.estadao.com.br/tecmundo/openai-afirma-que-o-governo-dos-eua-quer-supervisionar-a-criptografia-das-empresas-de-ia/",
      "fonte": "TecMundo",
-     "data": "2026-12-06T18:00:00+00:00"
+     "data": "2026-12-07T01:24:00+00:00"
     },
     {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
@@ -1719,11 +1719,11 @@
      "data": "2026-12-06T12:18:37+00:00"
     },
     {
-     "titulo": "GTA 6: 15 lugares reais de Miami que aparecem no jogo",
+     "titulo": "Path of Exile 2, Stage Tour e mais! Veja os lançamentos de games da semana",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/gta-6-15-lugares-reais-de-miami-que-inspiraram-vice-city/",
+     "link": "https://www.estadao.com.br/tecmundo/voxel/path-of-exile-2-stage-tour-e-mais-veja-os-lancamentos-de-games-da-semana/",
      "fonte": "TecMundo",
-     "data": "2026-12-06T17:15:00+00:00"
+     "data": "2026-12-06T22:30:00+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1740,11 +1740,11 @@
      "data": "2026-12-06T10:54:21+00:00"
     },
     {
-     "titulo": "Epic Games libera novo jogo grátis no celular! Resgate agora no Android (06)",
+     "titulo": "Home office: 75 vagas para trabalho remoto internacional [06/12]",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/epic-games-libera-novo-jogo-gratis-no-celular-resgate-agora-no-android-06/",
+     "link": "https://www.estadao.com.br/tecmundo/home-office-75-vagas-para-trabalho-remoto-internacional-0612/",
      "fonte": "TecMundo",
-     "data": "2026-12-06T16:15:00+00:00"
+     "data": "2026-12-06T22:00:00+00:00"
     },
     {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
@@ -1761,11 +1761,11 @@
      "data": "2026-12-06T06:00:01+00:00"
     },
     {
-     "titulo": "Halo Studios não deverá ser fechada após nova desenvolvedora ficar responsável pela franquia",
+     "titulo": "Play Store oferece apps pagos de graça por tempo limitado; baixe agora",
      "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/halo-studios-nao-devera-ser-fechada-apos-nova-desenvolvedora-ficar-responsavel-pela-franquia/",
+     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/play-store-oferece-apps-pagos-de-de-graca-por-tempo-limitado-baixe-agora/",
      "fonte": "TecMundo",
-     "data": "2026-12-06T14:15:00+00:00"
+     "data": "2026-12-06T21:00:00+00:00"
     }
    ]
   },
@@ -1781,18 +1781,18 @@
      "data": "2026-12-06T15:05:21+00:00"
     },
     {
-     "titulo": "Os robotáxis da Tesla podem se tornar uma máquina de bilhões?",
+     "titulo": "Por que as ações da Honda estão subindo hoje?",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/os-robotaxis-da-tesla-podem-se-tornar-uma-maquina-de-bilhoes-2146452",
+     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-honda-estao-subindo-hoje-93CH-2146492",
      "fonte": "Investing.com",
-     "data": "2026-12-06T20:06:38+00:00"
+     "data": "2026-12-07T02:13:38+00:00"
     },
     {
-     "titulo": "Mercado Livre (MELI34) e Amazon na mira? Meta lança IA que promete mudar o jeito de comprar on-line e já ameaça gigantes do varejo",
-     "resumo": "Muse chega ao país integrado ao WhatsApp e já nasce com parcerias com 24 empresas, mas ausência de Mercado Livre e Amazon chama a atenção; BTG vê disputa pelo controle da relação com o consumidor The post Mercado Livre…",
-     "link": "https://www.seudinheiro.com/2026/empresas/mercado-livre-meli34-e-amazon-na-mira-meta-lanca-ia-que-promete-mudar-o-jeito-de-comprar-on-line-e-ja-ameaca-gigantes-do-varejo-bdap/",
+     "titulo": "Temor de que computação quântica ponha bitcoin (BTC) em risco derruba criptomoeda em 35% em um mês",
+     "resumo": "O chamado \"risco quântico\" já gerou alertas na indústria cripto e de inteligência artificial de que sistemas criptografados poderiam ser quebrados The post Temor de que computação quântica ponha bitcoin (BTC) em risco…",
+     "link": "https://www.seudinheiro.com/2026/criptomoedas/temor-de-que-computacao-quantica-ponha-bitcoin-btc-em-risco-derruba-criptomoeda-em-35-em-um-mes/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-06T20:10:00+00:00"
+     "data": "2026-12-06T21:01:00+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1809,18 +1809,18 @@
      "data": "2026-12-06T14:45:00+00:00"
     },
     {
-     "titulo": "O que os gestores de fundos estão comprando para o fim de 2026",
+     "titulo": "Ações da LG Energy Solution caem ao menor nível em 2 semanas após ciberataque",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/o-que-os-gestores-de-fundos-estao-comprando-para-o-fim-de-2026-2146446",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-da-lg-energy-solution-caem-ao-menor-nivel-em-2-semanas-apos-ciberataque-2146491",
      "fonte": "Investing.com",
-     "data": "2026-12-06T19:30:10+00:00"
+     "data": "2026-12-07T02:07:24+00:00"
     },
     {
-     "titulo": "Banco do Brasil: de conta global a perspectivas para a ação BBAS3, banco estatal foi o campeão de audiência na semana",
-     "resumo": "Três matérias sobre o banco figuraram na lista de mais lidas do Seu Dinheiro; veja o que mais bombou na semana The post Banco do Brasil: de conta global a perspectivas para a ação BBAS3, banco estatal foi o campeão de…",
-     "link": "https://www.seudinheiro.com/2026/economia/banco-do-brasil-de-conta-global-a-perspectivas-para-a-acao-bbas3-banco-estatal-foi-o-campeao-de-audiencia-na-semana-julw/",
+     "titulo": "Mercado Livre (MELI34) e Amazon na mira? Meta lança IA que promete mudar o jeito de comprar on-line e já ameaça gigantes do varejo",
+     "resumo": "Muse chega ao país integrado ao WhatsApp e já nasce com parcerias com 24 empresas, mas ausência de Mercado Livre e Amazon chama a atenção; BTG vê disputa pelo controle da relação com o consumidor The post Mercado Livre…",
+     "link": "https://www.seudinheiro.com/2026/empresas/mercado-livre-meli34-e-amazon-na-mira-meta-lanca-ia-que-promete-mudar-o-jeito-de-comprar-on-line-e-ja-ameaca-gigantes-do-varejo-bdap/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-06T19:20:00+00:00"
+     "data": "2026-12-06T20:10:00+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1837,11 +1837,11 @@
      "data": "2026-12-06T14:35:10+00:00"
     },
     {
-     "titulo": "Arranha-céu na capital da Arábia Saudita é atingido por drone em ataque dos houthis",
+     "titulo": "Por que as ações da Ingenia Communities estão despencando hoje?",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/arranhaceu-na-capital-da-arabia-saudita-e-atingido-por-drone-em-ataque-dos-houthis-2146430",
+     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-ingenia-communities-estao-despencando-hoje-93CH-2146489",
      "fonte": "Investing.com",
-     "data": "2026-12-06T17:14:03+00:00"
+     "data": "2026-12-07T01:51:40+00:00"
     }
    ]
   },
@@ -1864,6 +1864,13 @@
      "data": "2026-12-06T15:00:00+00:00"
     },
     {
+     "titulo": "Ex-Palmeiras e Flamengo, Corrêa volta ao Rio Branco como técnico para a Série A3",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUUZfMVJ6RDd3Q1dxOG15SlFOUmpoVW9ncllkUEJRRkpSWjNtVzVJbXloMGs2Z3RWWldVMnh6MHdOQkc1UnZHbUhXQXF0ZkVNV09jWDQ0WEQzbldvcnF4TXlIOTFIZUxUd0p1ckU5STl3VkZ5anpCa05hOWZuemd0ZlMzODdNd2N0VGNiV0c5S3diWnB4a1dKM0l4NTBnVVFvU0paWmx0WDgxdDA1dkhmWkNn?oc=5",
+     "fonte": "TODODIA",
+     "data": "2026-12-06T13:52:42+00:00"
+    },
+    {
      "titulo": "Projeto Groove Urbano recebe músicos convidados de Itajaí e Curitiba em sua 29ª edição, no dia 16 de dezembro, em Blumenau",
      "resumo": "",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNThlSjBZV21Vc3Y0ZW1HQlZDU2QzYldyam43Zm5kM0dTTy1BOUVad3g5LWw0bTdJSml1UHVkajdIVGFJMXJndHF6anlXSHZaYVB3LTI1UDNwSXJoUXp5ekc2T2tzZEFpNUtrRm10QUdpb1ppUGdhRktIR0NLZ3hOdlc2dC0xX25NMHRSZ1NXaEI4amxSbTJJYWQxejNhWmxuU044cE1iOUlhMUZMMy05VVh5OEV3Vk9MWVM3UEhPMDBqcEdnVEJrQ2tVZ2xpc3QwMEV1ZEdmdi1HcGlNdWhib0NOWjY5TURE?oc=5",
@@ -1875,7 +1882,7 @@
      "resumo": "",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQlFWZHJ1WW05NjVUVXllTE5BamY2VFhjVlZCd2IxYXByYXJXVlhxaGdYd1U4SlJvUWotRXRJYXY2UXEwVVZuMC1ReXRqTXhSOVBMSGZIYW84WFFRM1U4N3RLM2F6VzkxRGQ1M2tRMG9ORUFxQjBHLS1GZjA0Q1pCTF9BR2ZWMzNoNy1GOEgyMHVQVk05TUtaNy1ZanlTci1CR3d6d1JqVlpfUkh0Vk1kVkhOU09yZGhWM2dsOUlkLU9RTklL?oc=5",
      "fonte": "OCP News",
-     "data": "2026-12-06T13:45:40+00:00"
+     "data": "2026-12-06T13:44:29+00:00"
     },
     {
      "titulo": "PM prende dois homens após casos de agressão e ameaça contra mulheres em Blumenau",
@@ -1892,18 +1899,11 @@
      "data": "2026-12-06T12:10:57+00:00"
     },
     {
-     "titulo": "BR-470: retorno no km 66, em Indaial, será fechado a partir desta segunda-feira",
+     "titulo": "Alunos de Blumenau que criaram imagens íntimas falsas de colegas com IA recebem medidas socioeducativas",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaWJDc2tuOXVXcXZhUDFFN29CT05ISExyMnYtVWYyc1JwLUktSExxRDlhVXZVNGhfcjg5NlktX0ZiMEZILXJieHhOZjNqWnlUSGlTazE5eVhzUnFBVXVTQ25ZSjNsUE1FdHpnTDZ6V2M5TndlaGtJVVJEeTNjMm9fUlVEYlhWTEp3cXM5VjFwbldIZndHMk10NTRLVTYyUk9EWmtIc3VEem5maDhUWHQ0QlBDR0hRbzBGLUxqNFhaYUIybjZxNW9KdENBaWs?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVnl1NzZMbjFyOEtramhxcFREZ3prT0hFdkNmbEx6RmVxOU9LZXBDdFRLVzNFQWxzeGd6NmdMWUxyYkFJUi1sUU91eUlxbU1zdFc5Z0hrdzh1RFp3aklRdHpvMDhtTzdiZTV4ZWVvUHFaTlhHVmVvTnZnb0pRVU1QbEZNNW5saF95Z2Z2VVNzUGpoSlNaZlo4MWxOY1czT2JsdDlPc2k2VEhuaVY4REdoeE1EaTJOMDFpb21GeDhNYkN0WW1na1RlMVROa2NYNDdNS29aYVJkcWVMWHYwV3NtUm8xbGFNSEhYZjNPTUxVWU0?oc=5",
      "fonte": "O Auditório",
-     "data": "2026-12-06T11:20:48+00:00"
-    },
-    {
-     "titulo": "Blumenau terá apresentação gratuita de orquestra com arrecadação para o Hospital Santo Antônio",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcHhGV1dHQk5ZRGc3UGgxSTJPZUdHaGV2UXA1a083ajVOOXpIRDZIN3ROUHZuRUNGdk1BbktaMllRckJRNDNpZkZ2OGJ1b3FWenFabDlPS2hoRU5HOFNHV2lzUUp5TGNjSkVkQk9jWnUtalMxTHBxUng2SVhCM1lWSDBhQy1EVVF0SEdQZVQ1MUZVWTZJM0h6bjFZaWRoay1DZml2VzdrNlRjR2ZQRXBJSXQtSVJfN2pvdlZLUHhIVTZXSDBCd0pGeHJiRQ?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-12-06T10:43:47+00:00"
+     "data": "2026-12-06T11:40:20+00:00"
     }
    ]
   },
@@ -1919,11 +1919,11 @@
      "data": "2026-12-06T20:12:26+00:00"
     },
     {
-     "titulo": "Mancha no Rio Camboriú foi flagrada no dia da coleta que apontou balneabilidade negativa na Praia Central de BC",
+     "titulo": "Balneário Camboriú inicia embarques e desembarques de cruzeiros na temporada |",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcllhSkMwbk5qaGNDZkQ0WHY0Y3U2bURkU2c0RGlkOXB4S1VUY2pkcFFHTnRWZV9fd0VSbzJHeFNWbTJ0YkJhTlVLNFZaZzc4OVBTblpySEV5YUs4YWsxQUk5NkxWenZuV1MxM2EyTnFjNC1IMGRpMnFoNF9YTjFXRUVlQ21XdE9pSUpnQnd2MURSSWQtNWJMTVo5ZUd5U1J4YnVQMGliUlF1YnZWTVZRMEdnaURqRmRPdjlUeG5kRnhsRVFGSU01em5hdGFFS2s?oc=5",
-     "fonte": "Camboriú News",
-     "data": "2026-12-06T20:12:26+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1Q3Tkh1eGo4UTJPaVQ0RFUzSFBsZ3Y2YzBfMGJLZnljWlRxUUMwbVdJN2FGbURCbHBjaHktaVNibXBVejdwa0s3eW1GZHpWM0ltSVhjQTlzWlRuUWRkWDA0Ung4SWdVQm5Ha1dBVHUtRDZyQnlxa05aRUdKUVVJLTdMMG9oWWVnLTFUblA3c2J2NXFobDZDdXU1YnAwQ2xxS2lOSjBOVXQ?oc=5",
+     "fonte": "O JANELÃO",
+     "data": "2026-12-07T01:33:53+00:00"
     },
     {
      "titulo": "Após resultado negativo de balneabilidade na Praia Central de BC, Emasa atribui situação às chuvas",
@@ -1933,11 +1933,11 @@
      "data": "2026-12-06T19:17:37+00:00"
     },
     {
-     "titulo": "Studio Adriana Alcântara apresenta o espetáculo ‘Flashback’ no Municipal de Balneário Camboriú",
+     "titulo": "Marcelo Falcão se apresenta em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcHE2ZTdvbDBPQW01aFh4QzZKdFNFOGJMckFseFVPNkdnWmJrdGNXS2txcjNCeTE5Z1dqQXpLZEo4a3R6dmJFUExiYThFU1FwQnh6aWJMeWpwMU9TeENBZnF2ZnpQNk5oSG5YMUszbFl0SllRX2xmakVFcGNIbFhBOExNTW5TT3BZUXQ3ck9uc2x0NnJDaDhoWEZGZkxfWFRMZTVGXzdSeU5OdWltRDlMM09MWnZPMG9JOXc3WUNFZGxVQQ?oc=5",
-     "fonte": "Página 3",
-     "data": "2026-12-06T20:00:33+00:00"
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOVpXQXFZMkJPNElWOFpFQ3d0RldpcnFENGtoN3dUQzJUemxwR25IbEoyNzdPVjc0cE9UcDlGZHN4SVpKMVphTl9yVTlnVmNlaXFyU1ZkYkQyS0ZRV1d2UjVwdWVjSlZlbVI1OTNGaHV0MnhCQU1vSjIyLXZMbndhbGR5MGNwNENDMEc4dk5n?oc=5",
+     "fonte": "DIARINHO",
+     "data": "2026-12-07T00:42:51+00:00"
     },
     {
      "titulo": "Praia Central de BC inicia temporada com 90% dos pontos monitorados impróprios para banho",
@@ -1947,11 +1947,11 @@
      "data": "2026-12-06T04:43:33+00:00"
     },
     {
-     "titulo": "A Prefeitura de Balneário Camboriú (SC) autorizou o cercamento de quase 10% da Praia Central para a realização de um show privado da cantora Shakira durante a festa de Réveillon na cidade. Os preços cobrados vão de R$ 380 a R$ 2.810. Em contrapart",
+     "titulo": "Estreia dos embarques de cruzeiro em BC tem 40 passageiros a bordo do MSC Seaview rumo a Punta del Este",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nUzVKS3BWMHAwVTZBdjRXNFNwU1pZbGdyZzItdHJhb2lqUm8wSEp2MmN1c0NqSHBzbWE1QVZKUGZyblQ5Q0pIYklLaVZnSDNrdkE?oc=5",
-     "fonte": "Instagram",
-     "data": "2026-12-06T20:00:21+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPc0UwZUl4V2Uzdk9ZUWd1RE5UQmdmdm4wX2xsbXFkMUF3TVlaOUFXRkY2dHRDX1E2SkZ1UlRqclZ4MUtuZXpwQ05lQzctdUhra2hLNU5TenRPNWd3dE5MUEd0ckltcmg4ZDdSUVR6Uko5U0NGbnBPbERuNDZadzZmazVrMmR0cTdHNENWSno2SUtCYVc3MTNJRk5UN0MxUm9KaGFUSXNPYVRNdGdjS1lUdmNZWm81Ny13N2E4MXlna29Ub1d1Z05vMzFUWHYtOXRlZWZFLVhBakJfZw?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-12-07T00:41:00+00:00"
     },
     {
      "titulo": "Achado não é roubado? Dupla encontra cartão de crédito, sai fazendo compras e acaba condenada a 2 anos em SC",
@@ -1961,25 +1961,25 @@
      "data": "2026-12-06T04:14:48+00:00"
     },
     {
-     "titulo": "Novas matrículas na rede municipal de ensino de Balneário Camboriú começam nesta segunda-feira",
+     "titulo": "Zanara, mascote da Copa do Mundo Feminina, é revelada por Marta",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMm1LdHpUaFhJUlVuVFVaVE1JTnNtVkt4REl2RFpTTHdnNGpRdDU0SkhEU1hvYi1fYU13Tm1mQWZCclhvcDI0T3F1dWhocHU0REIzUnMyMnFkSkswcGRoeENOTFRSTlFCaGdVTWNiOHFwM0hSdngzRXBDcXAyUDBoZXRETW15M0YyN3Z3ZFp4djc1ZFZzcmVtUVhEOWlOUDRtak90XzVsdmF5dmhMMk0zWHZMSDRIWG11dGFJcUREcDBLZ3NZam1NYUhhUQ?oc=5",
-     "fonte": "No Ponto SC",
-     "data": "2026-12-06T19:38:51+00:00"
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWXJkcmVCb2xNV2hIQlFBTzM0UkxYUGd5eWktWlA4RTRUQWZLZmZNekNjMi1CQjJWMGZCV1NLaXdWU3hOX19USThCdXJuaS13enNOdm9mOFNHOGw1bEx5RWhtUHRPMWtTdjhybWFrV1JGRGtRNHkxQWFFWjVjZTF4NzJIV0gzX2pGLUh0UERfRm5DRFVueTVBT0VPTQ?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-06T23:32:00+00:00"
     },
     {
-     "titulo": "Polícia Militar cumpre mandado de prisão por condenação de furto em Balneário Camboriú",
+     "titulo": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeFZTQWxMUE9welI3VWIyMjBuUzdDbGlfUTVUUVJYVWVwbGEyNDMxUm1oUmRMeXFDVDIwN1hJRnBQYy1aTXpRa19haEk2VGFJczdzTHZfVHhHR05uRm1lN1BwMDFmbFZSMFFGMEN5X0lUN0dsNm5JUEw0bFF2TUdLVE5tMlhJVDB2dnpYUEN2X2ZXaDllaHMzUzZheHZmeVA4bVQ4QkJTNzBlZXhqZ01ZMFEtYUxxTTg5ME9aOVctMzU?oc=5",
-     "fonte": "No Ponto SC",
-     "data": "2026-12-06T19:38:51+00:00"
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcTVtTFZpdDNfQkM3T243X3J4T0F6Zk9qTm9ERnBWZ2ZXUDdfNmRqYklkdkswY0hic1JXbEJFNlN4TEVIeUJPYzdGTm1qM3djYVA4QVE3eGIyYUctQUVhcW9PeUQ5UkFLYlNxeGNRMTF4a2Qwci1ibDZUcmY2TmYzR0NzUllVdl9OMUt6Y3VFYl9rcmZGTjVlOGFFOW5BSjkz?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-06T22:44:00+00:00"
     },
     {
-     "titulo": "Após resultado negativo de balneabilidade na Praia Central de BC, Emasa atribui situação às chuvas",
+     "titulo": "Eleição da Mesa da Câmara de Balneário Camboriú deve ser antecipada, com Marcos Kurtz favorito",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGM2akhEXzI4aG1xdjZuaFJHMi1saHVlbVdiRHdpNExQMWlnWGRhdDZ0RmhGRjA2NkRKNlN5RUd3dDJ1SlpPTmZSS244VnpuVi1DdzI0NHh2d09NWmZsRWloT1psTmd4WDh6Qjd4M3BRU25tR21mMkZrdV9CeUhxczFoTVhHcEhJNGFaYUM5Mmh0ZGZBckh5WDRIS3dCQ1lTRzgzWnpiVVJsOTd3ZVZaSktuaER0VU9CRlh5Sg?oc=5",
-     "fonte": "Camboriú News",
-     "data": "2026-12-06T19:17:37+00:00"
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSTY1a3BBT2VCcU9GTF8xcWFqVnE2YTVDVDRpalVLeW0yZTBEU05WMk1YejJPWDNPeDM5aWJWTDgyMjNEeEVOWERhY0laeTVnbEU1ZGRWYkFjQWM1U24xdlNzVU9YUUx2dGpKUzVISFUtYjdJSUZreDFNNVIxZXp1NVB0dkJrNWp4cGFMaGFNYS1ibmd3N2VOamNMV0ZLV2o3VndadFBvYVlWcnU3R0RGRjVaNkF2LWJPb2VvNXcydw?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-06T21:30:00+00:00"
     }
    ]
   }

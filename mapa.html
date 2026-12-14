@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="icons/icone-180.png">
 <title>Mapa do tempo</title>
 <script>/* Confere se existe versao mais nova do site; se existir, recarrega ignorando a copia guardada (atualizada por scripts/nova_versao.py) */
-(function(){var B="20261214193401";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregouMapa";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
+(function(){var B="20261214194702";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregouMapa";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
 <style>
 :root{--sans:"Manrope","Segoe UI",system-ui,sans-serif;--ink:#eef1ff;--soft:#a9b3d6;--chip:rgba(238,241,255,.1);--accent:#9db4ff;--on-ink:#0b1026}
 *{box-sizing:border-box}
@@ -46,7 +46,7 @@ body{height:100dvh;overflow:hidden}
 .radar-escala{position:relative;height:14px;font-size:.68rem;color:var(--soft)}
 .radar-escala span{position:absolute;top:0}
 .radar-escala span:nth-child(1){left:0}
-.radar-escala span:nth-child(2){left:47.8%;transform:translateX(-50%)}
+.radar-escala span:nth-child(2){left:31.4%;transform:translateX(-50%)}
 .radar-escala span:nth-child(3){right:0}
 .radar-cred{font-size:.58rem;color:var(--soft);margin-top:6px;opacity:.75;line-height:1.3}
 .radar-cred a{color:inherit}
@@ -73,8 +73,8 @@ body{height:100dvh;overflow:hidden}
     <button type="button" id="btn-local">📍 Atualizar local</button>
   </div>
   <input type="range" id="radar-barra" min="0" max="23" value="11" step="1" aria-label="Linha do tempo do radar: passado e previsão">
-  <div class="radar-escala"><span>−2 h</span><span>agora</span><span>+2 h (previsão)</span></div>
-  <div class="radar-cred">Radar <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> · Mapa © <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a>/<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OSM</a> · Satélite Esri · Relevo Mapzen/AWS · Nuvens NASA GOES · previsão de 2 h é estimativa</div>
+  <div class="radar-escala"><span>−2 h</span><span>agora</span><span>+4 h (previsão)</span></div>
+  <div class="radar-cred">Radar <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> · Mapa © <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a>/<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OSM</a> · Satélite Esri · Relevo Mapzen/AWS · Nuvens NASA GOES · previsão de 4 h é estimativa e fica menos confiável quanto mais longe</div>
 </div>
 <!-- usados pelo radar.js, mas que esta pagina nao mostra -->
 <p id="radar-frase" hidden></p>
@@ -112,8 +112,8 @@ function atualizarLocal(silencioso) {
 }
 $("btn-local").addEventListener("click", () => atualizarLocal(false));
 </script>
-<script>window.RADAR_INICIAL = {sat: true, d3: true, margemBaixo: 150};</script>
-<script src="radar.js?v=20261214193401"></script>
+<script>window.RADAR_INICIAL = {sat: true, d3: true, margemBaixo: 150, horas: 4};</script>
+<script src="radar.js?v=20261214194702"></script>
 <script>
 if (!posicao) atualizarLocal(true);   // sem posicao vinda do widget: tenta o GPS (se o navegador ja deixou, sem perguntar de novo)
 </script>

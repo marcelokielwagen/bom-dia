@@ -227,11 +227,13 @@ async function enderecoDe(lat, lon) {
   const cantos = J => { const x0 = J.ox, x1 = J.ox + 2 * MET, y0 = J.oy, y1 = J.oy + 2 * MET; return [[lonDe(x0), latDe(y0)], [lonDe(x1), latDe(y0)], [lonDe(x1), latDe(y1)], [lonDe(x0), latDe(y1)]]; };
   // opacidade da chuva: forte de longe, mais leve ao aproximar (para nao cobrir ruas e bairros)
   const OP = ["interpolate", ["linear"], ["zoom"], 8, .9, 12, .8, 15, .7, 18, .62];
+  const OP3 = ["interpolate", ["linear"], ["zoom"], 8, .5, 12, .42, 15, .36, 18, .32];   // no 3D o chao fica so com uma "sombra" da chuva
   const OP_NUV = ["interpolate", ["linear"], ["zoom"], 6, .8, 9, .65, 12, .15];
   const GOES = "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GOES-East_ABI_GeoColor/default/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png";
   const SAT = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}";
   const INI = window.RADAR_INICIAL || {};   // a pagina so do mapa abre ja em satelite + 3D
   let mapa = null, mapaPronto = null, marcador = null, modoSat = !!INI.sat, modo3d = !!INI.d3, nuvens = false, seq = 0;
+  const HORAS = INI.horas || 2, NF = HORAS * 6;   // quadros de previsao: 1 a cada 10 min
   const zoomIni = () => modo3d ? 11.6 : ZOOM_INI, margem = () => ({top: 0, left: 0, right: 0, bottom: INI.margemBaixo || 0});
 
   function carregarLib() {
@@ -286,46 +288,189 @@ async function enderecoDe(lat, lon) {
       m.touchZoomRotate.disableRotation();
       m.addControl(new maplibregl.ScaleControl({unit: "metric"}), "bottom-left");
       await new Promise((ok, falha) => { m.once("load", ok); m.once("error", e => { if (!m.loaded()) falha(e.error); }); });
-      mapa = m; return m;
+      mapa = m; m.addLayer(nuv3d, "waterway_line_label"); return m;
     })().catch(e => { mapaPronto = null; throw e; });
     return mapaPronto;
   }
   // imagem do quadro: ampliada e suavizada para nao aparecer em "quadradinhos" quando se aproxima
-  // textura de nuvem: ruido em varias escalas (grande + fino) que da o aspecto "esfarrapado" da chuva de verdade
-  let _ruido = null;
-  function ruido(n) {
-    if (_ruido && _ruido.width === n) return _ruido;
-    const o = document.createElement("canvas"); o.width = o.height = n;
-    const g = o.getContext("2d"); g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(0, 0, n, n);
-    g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high";
-    for (const [r, p] of [[5, .5], [12, .45], [28, .4], [60, .3], [130, .2]]) {
-      const c = document.createElement("canvas"); c.width = c.height = r;
-      const cg = c.getContext("2d"), im = cg.createImageData(r, r);
-      for (let i = 0; i < r * r; i++) { im.data[i * 4] = im.data[i * 4 + 1] = im.data[i * 4 + 2] = 255; im.data[i * 4 + 3] = Math.random() * 255; }
-      cg.putImageData(im, 0, 0); g.globalAlpha = p; g.drawImage(c, 0, 0, n, n);
+  // ----- Desenho da chuva: campo suavizado (bicubico) + textura de nuvem + paleta azul + relevo falso (luz) -----
+  const NQ = 3 * 2 * MET, MESH = 160;                  // imagem de saida (px) e malha das nuvens 3D
+  let _fbm = null;
+  function fbm() {
+    if (_fbm) return _fbm;
+    const n = NQ, out = new Float32Array(n * n);
+    let tot = 0;
+    for (const [r, p] of [[6, 1], [14, .8], [30, .6], [66, .45], [140, .3]]) {
+      tot += p;
+      const g = new Float32Array((r + 1) * (r + 1)); for (let i = 0; i < g.length; i++) g[i] = Math.random();
+      for (let y = 0; y < n; y++) {
+        const fy = y / n * r, y0 = fy | 0, ty = fy - y0, sy = ty * ty * (3 - 2 * ty);
+        for (let x = 0; x < n; x++) {
+          const fx = x / n * r, x0 = fx | 0, tx = fx - x0, sx = tx * tx * (3 - 2 * tx);
+          const a = g[y0 * (r + 1) + x0], b = g[y0 * (r + 1) + x0 + 1], c = g[(y0 + 1) * (r + 1) + x0], d = g[(y0 + 1) * (r + 1) + x0 + 1];
+          out[y * n + x] += p * ((a + (b - a) * sx) * (1 - sy) + (c + (d - c) * sx) * sy);
+        }
+      }
     }
-    return _ruido = o;
+    for (let i = 0; i < out.length; i++) out[i] = Math.max(-1, Math.min(1, (out[i] / tot - 0.5) * 3.4));
+    return _fbm = out;
   }
-  function suave(cv) {
-    const n = cv.width * 3, o = document.createElement("canvas"); o.width = o.height = n;
-    const g = o.getContext("2d"); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high";
-    try { g.filter = "blur(3.5px)"; } catch (e) {}
-    g.drawImage(cv, 0, 0, n, n);
-    try { g.filter = "none"; } catch (e) {}
-    g.globalCompositeOperation = "destination-in"; g.drawImage(ruido(n), 0, 0);   // a chuva ganha o desenho irregular da nuvem
-    return o;
+  // dBZ -> cor (azul clarinho = fraca ... azul bem escuro/roxo = muito forte); a transparencia some nas bordas
+  const STOPS = [[12,190,228,255,0],[16,165,218,255,115],[21,118,190,255,170],[27,72,160,255,205],[33,44,122,248,224],[39,32,92,226,238],[45,26,62,190,248],[51,22,40,146,255],[58,40,24,110,255]];
+  const LUT = (() => {
+    const t = new Uint8ClampedArray(256 * 4);
+    for (let i = 0; i < 256; i++) {
+      const d = 10 + i / 4; let a = STOPS[0], b = STOPS[STOPS.length - 1];
+      for (let k = 0; k < STOPS.length - 1; k++) if (d >= STOPS[k][0] && d <= STOPS[k + 1][0]) { a = STOPS[k]; b = STOPS[k + 1]; break; }
+      const u = d <= STOPS[0][0] ? 0 : d >= STOPS[STOPS.length - 1][0] ? 1 : (d - a[0]) / (b[0] - a[0]);
+      const s = u * u * (3 - 2 * u);
+      for (let c = 0; c < 4; c++) t[i * 4 + c] = a[c + 1] + (b[c + 1] - a[c + 1]) * s;
+    }
+    return t;
+  })();
+  function renderQuadro(dbz) {
+    const W = 2 * MET, n = NQ, R = n / W;
+    // 1) chao suave nas bordas + desfoque leve (binomial 2x) para tirar a cara de "quadradinho" do radar
+    let s = new Float32Array(W * W);
+    for (let i = 0; i < s.length; i++) s[i] = dbz[i] < 8 ? 4 : dbz[i];
+    for (let rep = 0; rep < 2; rep++) {
+      const t = new Float32Array(W * W);
+      for (let y = 0; y < W; y++) for (let x = 0; x < W; x++) {
+        const xm = Math.max(0, x - 1), xp = Math.min(W - 1, x + 1);
+        t[y * W + x] = (s[y * W + xm] + 2 * s[y * W + x] + s[y * W + xp]) / 4;
+      }
+      for (let y = 0; y < W; y++) {
+        const ym = Math.max(0, y - 1), yp = Math.min(W - 1, y + 1);
+        for (let x = 0; x < W; x++) s[y * W + x] = (t[ym * W + x] + 2 * t[y * W + x] + t[yp * W + x]) / 4;
+      }
+    }
+    // 2) ampliacao bicubica (Catmull-Rom)
+    const pesos = (u) => [-.5 * u * u * u + u * u - .5 * u, 1.5 * u * u * u - 2.5 * u * u + 1, -1.5 * u * u * u + 2 * u * u + .5 * u, .5 * u * u * u - .5 * u * u];
+    const xi = new Int16Array(n * 4), xw = new Float32Array(n * 4);
+    for (let x = 0; x < n; x++) {
+      const f = (x + .5) / R - .5, x0 = Math.floor(f), w = pesos(f - x0);
+      for (let k = 0; k < 4; k++) { xi[x * 4 + k] = Math.min(W - 1, Math.max(0, x0 - 1 + k)); xw[x * 4 + k] = w[k]; }
+    }
+    const g = new Float32Array(n * n), ru = fbm();
+    for (let y = 0; y < n; y++) {
+      const f = (y + .5) / R - .5, y0 = Math.floor(f), w = pesos(f - y0);
+      const r0 = Math.min(W - 1, Math.max(0, y0 - 1)) * W, r1 = Math.min(W - 1, Math.max(0, y0)) * W, r2 = Math.min(W - 1, Math.max(0, y0 + 1)) * W, r3 = Math.min(W - 1, Math.max(0, y0 + 2)) * W;
+      for (let x = 0; x < n; x++) {
+        let v = 0;
+        for (let k = 0; k < 4; k++) { const c = xi[x * 4 + k]; v += xw[x * 4 + k] * (w[0] * s[r0 + c] + w[1] * s[r1 + c] + w[2] * s[r2 + c] + w[3] * s[r3 + c]); }
+        // 3) textura de nuvem: o ruido mexe na intensidade so onde ja tem chuva
+        const m = Math.min(1, Math.max(0, (v - 8) / 12));
+        g[y * n + x] = v + ru[y * n + x] * 7 * m;
+      }
+    }
+    // 4) cor + luz vindo do canto superior esquerdo (da volume as nuvens)
+    const cv = document.createElement("canvas"); cv.width = cv.height = n;
+    const cx = cv.getContext("2d"), im = cx.createImageData(n, n), d = im.data;
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
+      const i = y * n + x, v = g[i];
+      if (v < 10) continue;
+      const gx = (g[y * n + Math.min(n - 1, x + 2)] - g[y * n + Math.max(0, x - 2)]) / 4, gy = (g[Math.min(n - 1, y + 2) * n + x] - g[Math.max(0, y - 2) * n + x]) / 4;
+      const luz = Math.min(1.28, Math.max(.74, 1 + .22 * (gx + gy))), li = Math.min(255, Math.max(0, Math.round((v - 10) * 4))) * 4;
+      d[i * 4] = Math.min(255, LUT[li] * luz); d[i * 4 + 1] = Math.min(255, LUT[li + 1] * luz); d[i * 4 + 2] = Math.min(255, LUT[li + 2] * luz); d[i * 4 + 3] = LUT[li + 3];
+    }
+    cx.putImageData(im, 0, 0);
+    // altura das nuvens 3D: mais intensidade = torre mais alta
+    const h = new Float32Array((MESH + 1) * (MESH + 1));
+    for (let j = 0; j <= MESH; j++) for (let i = 0; i <= MESH; i++) {
+      const v = g[Math.min(n - 1, Math.round(j * (n - 1) / MESH)) * n + Math.min(n - 1, Math.round(i * (n - 1) / MESH))];
+      h[j * (MESH + 1) + i] = Math.pow(Math.min(1, Math.max(0, (v - 12) / 46)), 1.15) * 3600;
+    }
+    return {cv, h};
   }
   function camadaQuadro(E, i) {
     const f = E.frames[i]; if (!f || !f.dbz) return null;
     const id = "rq-" + E.id + "-" + i;
     if (!mapa.getSource(id)) {
-      if (!f.url) f.url = suave(pintar(f.dbz)).toDataURL("image/png");
+      if (!f.url) { const r = renderQuadro(f.dbz); f.cv = r.cv; f.h = r.h; f.url = r.cv.toDataURL("image/png"); }
       mapa.addSource(id, {type: "image", url: f.url, coordinates: cantos(E.J)});
       mapa.addLayer({id, type: "raster", source: id, paint: {"raster-opacity": 0, "raster-opacity-transition": {duration: 380, delay: 0}, "raster-resampling": "linear"}}, "waterway_line_label");
       E.camadas.push(id);
     }
     return id;
   }
+
+  // ----- Nuvens 3D (WebGL): a chuva vira uma "folha" de nuvem flutuando acima do vale, mais alta onde a chuva e mais forte -----
+  // So aparece com o mapa inclinado (botao 3D) e some quando voce chega bem perto (ai vale a chuva desenhada no chao).
+  const VS3 = `#version 300 es
+in vec2 a_uv; in float a_h;
+uniform mat4 u_m; uniform vec2 u_o; uniform vec2 u_s; uniform float u_base; uniform float u_mz;
+out vec2 v_uv; out float v_h;
+void main() { v_uv = a_uv; v_h = a_h; vec2 p = u_o + a_uv * u_s; gl_Position = u_m * vec4(p, (u_base + a_h) * u_mz, 1.0); }`;
+  const FS3 = `#version 300 es
+precision mediump float;
+in vec2 v_uv; in float v_h; uniform sampler2D u_t; uniform float u_a; out vec4 o;
+void main() { vec4 c = texture(u_t, v_uv); float s = .86 + .3 * clamp(v_h / 3600., 0., 1.); o = vec4(c.rgb * s, c.a) * u_a; }`;
+  const nuv3d = {
+    id: "nuvens3d", type: "custom", renderingMode: "3d", ok: false, cur: null, prev: null, t0: 0, J: null, prog: null, dados: new WeakMap(),
+    onAdd(m, gl) {
+      if (typeof WebGL2RenderingContext === "undefined" || !(gl instanceof WebGL2RenderingContext)) return;
+      const sh = (t, src) => { const s = gl.createShader(t); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
+      try {
+        const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, VS3)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, FS3)); gl.linkProgram(p);
+        if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
+        this.prog = p; this.loc = {uv: gl.getAttribLocation(p, "a_uv"), h: gl.getAttribLocation(p, "a_h")};
+        this.u = Object.fromEntries(["u_m", "u_o", "u_s", "u_base", "u_mz", "u_t", "u_a"].map(k => [k, gl.getUniformLocation(p, k)]));
+        const n = MESH + 1, uv = new Float32Array(n * n * 2), idx = new Uint32Array(MESH * MESH * 6);
+        for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { uv[(j * n + i) * 2] = i / MESH; uv[(j * n + i) * 2 + 1] = j / MESH; }
+        let k = 0;
+        for (let j = 0; j < MESH; j++) for (let i = 0; i < MESH; i++) { const a = j * n + i; idx.set([a, a + 1, a + n, a + 1, a + n + 1, a + n], k); k += 6; }
+        this.bUV = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, this.bUV); gl.bufferData(gl.ARRAY_BUFFER, uv, gl.STATIC_DRAW);
+        this.bIdx = gl.createBuffer(); gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.bIdx); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, idx, gl.STATIC_DRAW);
+        this.nIdx = idx.length; this.ok = true;
+      } catch (e) { console.warn("nuvens 3D indisponiveis:", e); }
+    },
+    quadro(gl, f) {
+      let d = this.dados.get(f); if (d) return d;
+      const vao = gl.createVertexArray(); gl.bindVertexArray(vao);
+      gl.bindBuffer(gl.ARRAY_BUFFER, this.bUV); gl.enableVertexAttribArray(this.loc.uv); gl.vertexAttribPointer(this.loc.uv, 2, gl.FLOAT, false, 0, 0);
+      const bh = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bh); gl.bufferData(gl.ARRAY_BUFFER, f.h, gl.STATIC_DRAW);
+      gl.enableVertexAttribArray(this.loc.h); gl.vertexAttribPointer(this.loc.h, 1, gl.FLOAT, false, 0, 0);
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.bIdx); gl.bindVertexArray(null);
+      const tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, f.cv);
+      gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      d = {vao, tex}; this.dados.set(f, d); return d;
+    },
+    mostrar(J, f) {
+      if (!this.ok) return;
+      this.J = J;
+      if (f === this.cur) return;
+      this.prev = this.cur; this.cur = f && f.cv ? f : null; this.t0 = performance.now();
+      if (mapa) mapa.triggerRepaint();
+    },
+    alfa() {
+      const z = mapa.getZoom(), p = mapa.getPitch();
+      return .92 * Math.min(1, Math.max(0, (p - 18) / 22)) * (1 - Math.min(1, Math.max(0, (z - 12.6) / 1.6)));
+    },
+    render(gl, matrix) {
+      if (!this.ok || !this.J || (!this.cur && !this.prev)) return;
+      const A = this.alfa(); if (A <= 0.01) return;
+      const k = Math.min(1, (performance.now() - this.t0) / 420), c = cantos(this.J);
+      const tl = maplibregl.MercatorCoordinate.fromLngLat(c[0]), tr = maplibregl.MercatorCoordinate.fromLngLat(c[1]), bl = maplibregl.MercatorCoordinate.fromLngLat(c[3]);
+      const mz = maplibregl.MercatorCoordinate.fromLngLat(mapa.getCenter()).meterInMercatorCoordinateUnits();
+      gl.useProgram(this.prog);
+      gl.uniformMatrix4fv(this.u.u_m, false, matrix); gl.uniform2f(this.u.u_o, tl.x, tl.y); gl.uniform2f(this.u.u_s, tr.x - tl.x, bl.y - tl.y);
+      gl.uniform1f(this.u.u_base, 2300); gl.uniform1f(this.u.u_mz, mz); gl.uniform1i(this.u.u_t, 0);
+      gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA); gl.disable(gl.CULL_FACE); gl.depthMask(false);
+      for (const [f, a] of [[this.prev, (1 - k) * A], [this.cur, (this.prev ? k : 1) * A]]) {
+        if (!f || a <= 0.005) continue;
+        const d = this.quadro(gl, f);
+        gl.uniform1f(this.u.u_a, a); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, d.tex);
+        gl.bindVertexArray(d.vao); gl.drawElements(gl.TRIANGLES, this.nIdx, gl.UNSIGNED_INT, 0);
+      }
+      gl.bindVertexArray(null); gl.depthMask(true);
+      if (k < 1) mapa.triggerRepaint();
+    }
+  };
+
   function limparQuadros(E) {
     if (!E || !mapa) return;
     for (const id of E.camadas) { if (mapa.getLayer(id)) mapa.removeLayer(id); if (mapa.getSource(id)) mapa.removeSource(id); }
@@ -365,6 +510,7 @@ async function enderecoDe(lat, lon) {
   $("radar-3d").addEventListener("click", () => {
     if (!mapa) return; modo3d = !modo3d; aplicarModos();
     mapa.easeTo({pitch: modo3d ? 60 : 0, bearing: modo3d ? -12 : 0, zoom: modo3d ? Math.max(mapa.getZoom(), 12.5) : mapa.getZoom(), duration: 1100});
+    if (estado) desenhar(estado.atual);
   });
 
   function desenhar(i) {
@@ -372,7 +518,8 @@ async function enderecoDe(lat, lon) {
     const f = E.frames[i];
     E.atual = i; $("radar-barra").value = i;
     const id = f && f.dbz ? camadaQuadro(E, i) : null;
-    for (const c of E.camadas) mapa.setPaintProperty(c, "raster-opacity", c === id ? OP : 0);
+    for (const c of E.camadas) mapa.setPaintProperty(c, "raster-opacity", c === id ? (modo3d ? OP3 : OP) : 0);
+    nuv3d.mostrar(E.J, id ? f : null);
     const previsao = f.tipo === "f", tag = $("radar-tag");
     tag.className = "radar-tag" + (previsao ? " prev" : "");
     tag.textContent = previsao ? `PREVISÃO · ${hora(f.time)} (+${hm(f.min)})` : (i === E.agora ? `AGORA · radar das ${hora(f.time)}` : `RADAR · ${hora(f.time)}`);
@@ -388,7 +535,7 @@ async function enderecoDe(lat, lon) {
       const Wd = 2 * MET, v = E.res ? E.res.v : {x: 0, y: 0}, ult = E.frames[E.agora];
       let fonte = await lerMosaico(E.quadros[E.agora], E.J);
       if (!fonte) fonte = {dbz: ult.dbz, N: Wd, offx: 0, offy: 0};
-      for (let k = 1; k <= 12; k++) {
+      for (let k = 1; k <= NF; k++) {
         const sx = Math.round(v.x * k), sy = Math.round(v.y * k), out = new Float32Array(Wd * Wd).fill(-32);
         for (let y = 0; y < Wd; y++) {
           const yy = fonte.offy + y - sy; if (yy < 0 || yy >= fonte.N) continue;
@@ -425,6 +572,7 @@ async function enderecoDe(lat, lon) {
   window.carregarRadar = async function (recentrar) {
     const meu = ++pedido, c = lugar();
     parar();
+    garantirMapa(c).catch(() => {});   // ja vai carregando o mapa enquanto le o radar
     $("radar-frase").textContent = "Lendo o radar…"; $("radar-previsao").hidden = true;
     $("radar-det").textContent = c.gps ? "📍 buscando o endereço…" : "📍 " + c.nome;
     if (c.gps) enderecoDe(c.lat, c.lon).then(t => { if (meu === pedido) $("radar-det").textContent = "📍 " + (t || "sua localização"); });
@@ -445,7 +593,7 @@ async function enderecoDe(lat, lon) {
       mats.forEach((x, k) => { estado.frames[ult - 3 + k].dbz = x; });
       marcarPonto(c); aplicarModos();
       if (!mesmo || recentrar) vistaInicial(!!marcador && m.loaded() && estado.id > 1);
-      $("radar-barra").max = 23; $("radar-barra").value = ult;
+      $("radar-barra").max = 11 + NF; $("radar-barra").value = ult;
       desenhar(ult);
       if (sem) { $("radar-frase").textContent = "Sem cobertura de radar neste local"; return; }
       if (!mats[mats.length - 1]) throw new Error("sem quadro recente");

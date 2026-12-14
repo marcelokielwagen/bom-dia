@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install numpy pillow
-      - run: python -I scripts/chuva.py "$RUNNER_TEMP/chuva.json"
+      - run: python -I scripts/chuva.py "$RUNNER_TEMP/dados"
       # O arquivo vai para a branch "dados", sempre com um unico commit (sobrescrito),
       # para nao encher o historico do projeto de commits a cada 10 minutos.
       - name: Publicar na branch dados
@@ -30,7 +30,7 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git switch --orphan dados
           git rm -rf -q --ignore-unmatch .
-          cp "$RUNNER_TEMP/chuva.json" chuva.json
-          git add chuva.json
+          cp "$RUNNER_TEMP"/dados/*.json .
+          git add -A
           git commit -q -m "Chuva"
           git push -q --force origin dados

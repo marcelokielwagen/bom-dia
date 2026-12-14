@@ -1,72 +1,162 @@
-// Widget "Chuva agora" para o app Scriptable (iPhone) — tela de bloqueio e tela inicial.
+// Widget "Chuva agora" para o app Scriptable (iPhone): descobre onde você está e mostra
+// quando a chuva começa ou termina, com a linha do tempo das próximas 2 horas.
 // Como usar: no Scriptable, crie um script novo, cole este texto e salve (nome: Chuva).
-// Depois adicione um widget do Scriptable e, em "Script", escolha "Chuva".
-// Em "Parameter" (parametro) escreva: blumenau   ou   bc    (vazio = blumenau).
-// Tela de bloqueio: use os formatos retangular, circular ou de uma linha (acima do relógio).
-const CIDADE = (args.widgetParameter || "blumenau").trim().toLowerCase();
-const URL_DADOS = "https://raw.githubusercontent.com/marcelokielwagen/bom-dia/dados/chuva.json";
-const URL_SITE = "https://marcelokielwagen.github.io/bom-dia/";
+// Adicione um widget do Scriptable (tela inicial ou de bloqueio) e escolha o script "Chuva".
+// Na primeira vez, libere a localização para o Scriptable (de preferência "Sempre").
+// Parameter (opcional): deixe vazio para usar a sua posição, ou escreva  blumenau  /  bc  para fixar a cidade.
 
-async function buscar() {
-  const r = new Request(URL_DADOS + "?t=" + Date.now());
-  r.timeoutInterval = 15;
+const BASE = "https://raw.githubusercontent.com/marcelokielwagen/bom-dia/dados/";
+const SITE = "https://marcelokielwagen.github.io/bom-dia/";
+const FIXAS = {blumenau: {nome: "Blumenau", lat: -26.9194, lon: -49.0661}, bc: {nome: "Balneário Camboriú", lat: -26.9906, lon: -48.6348}};
+
+// ==== NUCLEO (sem nada do iPhone; testado fora dele) ====
+const Z = 7, T = 256;
+const NOMES = ["Sem chuva", "Chuva fraca", "Chuva moderada", "Chuva forte", "Chuva muito forte"];
+const CORES = ["#5b6573", "#4fb3ff", "#1e90ff", "#ffb700", "#ff4d3d"];
+
+function mundo(lat, lon) {
+  const n = T * (1 << Z), s = Math.sin(lat * Math.PI / 180);
+  return {x: (lon + 180) / 360 * n, y: (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * n};
+}
+// Arquivo do tile e posição na grade para uma coordenada
+function celula(lat, lon) {
+  const w = mundo(lat, lon), tx = Math.floor(w.x / T), ty = Math.floor(w.y / T);
+  return {tx, ty, arquivo: `t_${tx}_${ty}.json`, px: w.x - tx * T, py: w.y - ty * T};
+}
+// Série de níveis (0..4, 9 = sem dado) de 5 em 5 min para o ponto, já descontando o tempo desde o radar
+function serieDoPonto(tile, px, py, agoraMs) {
+  const i = Math.min(tile.n - 1, Math.max(0, Math.floor(px / tile.g))), j = Math.min(tile.n - 1, Math.max(0, Math.floor(py / tile.g)));
+  const s = tile.tab[tile.idx[j * tile.n + i]].split("").map(Number);
+  const passos = Math.max(0, Math.min(6, Math.round((agoraMs / 1000 - tile.radar) / 300)));
+  return {niveis: s.slice(passos), atrasoMin: Math.round((agoraMs / 1000 - tile.radar) / 60)};
+}
+const hm = m => Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0");
+// Resume a série: título, texto da direita e quando muda
+function resumo(niveis) {
+  if (niveis[0] === 9) return {estado: "semradar", nivel: 0, titulo: "Sem radar aqui", rotulo: "Fora da", valor: "cobertura", min: null};
+  const n = niveis.map(x => x === 9 ? 0 : x), ate = niveis.findIndex(x => x === 9), alcance = ate < 0 ? n.length : ate;
+  const pico = (de, fim) => Math.max(0, ...n.slice(de, fim + 1));
+  if (n[0] > 0) {
+    let fim = -1;
+    for (let k = 1; k < alcance - 2; k++) if (n[k] === 0 && n[k + 1] === 0 && n[k + 2] === 0) { fim = k; break; }
+    const nivel = pico(0, fim < 0 ? alcance - 1 : fim);
+    return fim < 0 ? {estado: "chovendo", nivel: n[0], titulo: NOMES[n[0]], rotulo: "Sem previsão", valor: "de parar", min: null}
+                   : {estado: "chovendo", nivel: Math.max(n[0], nivel), titulo: NOMES[Math.max(n[0], nivel)], rotulo: "Termina em", valor: hm(Math.max(5, fim * 5)), min: fim * 5};
+  }
+  const ini = n.findIndex((x, k) => k < alcance && x > 0);
+  if (ini > 0) {
+    let fim = ini; while (fim < alcance - 2 && !(n[fim] === 0 && n[fim + 1] === 0 && n[fim + 2] === 0)) fim++;
+    const nivel = pico(ini, Math.min(fim, alcance - 1));
+    return {estado: "chega", nivel, titulo: NOMES[nivel], rotulo: "Começa em", valor: hm(ini * 5), min: ini * 5};
+  }
+  return {estado: "seca", nivel: 0, titulo: "Sem chuva", rotulo: "Próximas 2 h", valor: "secas", min: null};
+}
+// ==== FIM DO NUCLEO ====
+
+async function pegarJSON(arquivo) {
+  const r = new Request(BASE + arquivo + "?t=" + Math.floor(Date.now() / 60000));
+  r.timeoutInterval = 20;
   return await r.loadJSON();
 }
 
-let dados = null, erro = null;
-try { dados = await buscar(); } catch (e) { erro = e; }
+// Onde estou: GPS (aproximado, rápido); se falhar, usa o último lugar conhecido
+async function onde() {
+  const fm = FileManager.local(), arq = fm.joinPath(fm.documentsDirectory(), "chuva_local.json");
+  const param = (args.widgetParameter || "").trim().toLowerCase();
+  if (FIXAS[param]) return FIXAS[param];
+  try {
+    Location.setAccuracy("kilometer");
+    const l = await Location.current();
+    let nome = "Aqui";
+    try { const g = await Location.reverseGeocode(l.latitude, l.longitude, "pt_BR"); nome = g[0].locality || g[0].subAdministrativeArea || nome; } catch (e) {}
+    const p = {nome, lat: l.latitude, lon: l.longitude};
+    fm.writeString(arq, JSON.stringify(p));
+    return p;
+  } catch (e) {
+    if (fm.fileExists(arq)) return JSON.parse(fm.readString(arq));
+    return FIXAS.blumenau;
+  }
+}
 
-const c = dados && dados.cidades ? dados.cidades[CIDADE] : null;
-const idadeMin = dados ? Math.round((Date.now() - new Date(dados.atualizado).getTime()) / 60000) : null;
-const velho = idadeMin !== null && idadeMin > 40;      // dados parados ha muito tempo: avisa
-const COR = ["#9aa4b2", "#8fd0f5", "#2f7fd1", "#ffb700", "#e23b2e"];
-const ICO = {chovendo: "cloud.rain.fill", chega: "cloud.drizzle.fill", seca: "sun.max.fill"};
+// Linha do tempo: barras de 5 em 5 min, com traços e horas a cada 30 min
+function desenharLinha(r, largura, altura, comHoras) {
+  const dc = new DrawContext();
+  dc.size = new Size(largura, altura); dc.opaque = false; dc.respectScreenScale = true;
+  const topo = 4, base = altura - (comHoras ? 34 : 4), alto = base - topo, passos = 24, w = largura / passos;
+  const agora = new Date(), inicio = agora.getTime();
+  if (comHoras) {
+    dc.setFont(Font.systemFont(26)); dc.setTextColor(new Color("#8e8e93"));
+    for (let m = 0; m <= 120; m++) {
+      const t = new Date(inicio + m * 60000);
+      if (t.getMinutes() % 30 !== 0) continue;
+      const x = Math.round(m / 120 * (largura - 2)) + 1;
+      dc.setFillColor(new Color("#3a3f4a")); dc.fillRect(new Rect(x, topo, 2, alto));
+      const txt = String(t.getHours()).padStart(2, "0") + ":" + String(t.getMinutes()).padStart(2, "0");
+      dc.drawTextInRect(txt, new Rect(Math.min(x - 8, largura - 90), altura - 30, 110, 30));
+    }
+  }
+  r.niveis.slice(0, passos).forEach((v, k) => {
+    if (v === 9 || v === 0) return;
+    const h = alto * (0.22 + 0.2 * v) ;
+    dc.setFillColor(new Color(CORES[v]));
+    const p = new Path(); p.addRoundedRect(new Rect(k * w + 2, base - h, w - 4, h), 4, 4); dc.addPath(p); dc.fillPath();
+  });
+  if (!r.niveis.slice(0, passos).some(v => v > 0 && v !== 9)) {   // seco: um tracinho no chão
+    dc.setFillColor(new Color("#3a3f4a")); dc.fillRect(new Rect(0, base - 3, largura, 3));
+  }
+  return dc.getImage();
+}
 
-const titulo = !c ? "Chuva: sem dados" : (velho ? "⚠️ " : "") + c.titulo;
-const sub = !c ? "Abra o app e tente de novo" : (velho ? `dados de ${idadeMin} min atrás` : c.curto);
-const cor = c ? COR[c.intensidade || 0] : COR[0];
-const nome = c ? c.nome : CIDADE;
+// ----- Monta o widget -----
+const lugar = await onde();
+let r = null, aviso = "", atraso = 0;
+try {
+  const c = celula(lugar.lat, lugar.lon), tile = await pegarJSON(c.arquivo);
+  const s = serieDoPonto(tile, c.px, c.py, Date.now());
+  atraso = s.atrasoMin; r = {...resumo(s.niveis), niveis: s.niveis};
+  if (atraso > 40) aviso = `⚠️ dados de ${atraso} min atrás`;
+} catch (e) {
+  aviso = String(e).includes("404") || String(e).includes("Parse") ? "Fora da área coberta" : "Sem conexão agora";
+}
 
 const w = new ListWidget();
-w.url = URL_SITE;
-w.refreshAfterDate = new Date(Date.now() + 10 * 60 * 1000);   // o iPhone decide quando; é só um pedido
+w.url = SITE;
+w.refreshAfterDate = new Date(Date.now() + 10 * 60 * 1000);   // pedido; quem decide é o iPhone
+const fam = config.widgetFamily || "medium";
+const icone = r ? (r.estado === "semradar" ? "antenna.radiowaves.left.and.right.slash" : r.estado === "seca" ? "sun.max.fill" : r.nivel >= 3 ? "cloud.heavyrain.fill" : r.nivel === 2 ? "cloud.rain.fill" : "cloud.drizzle.fill") : "exclamationmark.triangle.fill";
 
-const fam = config.widgetFamily;
 if (fam === "accessoryInline") {
-  w.addText(c ? `${c.estado === "seca" ? "☀️" : "🌧️"} ${titulo}` : "Chuva: sem dados");
+  w.addText(r ? `${r.estado === "seca" ? "☀️" : "🌧️"} ${r.estado === "seca" ? "Sem chuva em 2 h" : r.rotulo + " " + r.valor}` : "Chuva: " + aviso);
 } else if (fam === "accessoryCircular") {
-  // círculo: minutos até a chuva (ou até parar); "—" se seco
-  const m = c && c.minutos !== null && c.minutos !== undefined ? c.minutos : null;
-  const t = w.addText(c ? (c.estado === "seca" ? "☀️" : (m === null ? "🌧️" : (m >= 60 ? Math.floor(m / 60) + "h" + String(m % 60).padStart(2, "0") : m + "'"))) : "?");
+  const t = w.addText(r ? (r.estado === "seca" ? "☀️" : (r.min === null ? "🌧️" : (r.min >= 60 ? hm(r.min) : r.min + "'"))) : "?");
   t.font = Font.boldSystemFont(20); t.centerAlignText();
-  const s = w.addText(c ? (c.estado === "chovendo" ? "para" : c.estado === "chega" ? "chove" : "seco") : "");
+  const s = w.addText(r ? (r.estado === "chovendo" ? "para" : r.estado === "chega" ? "chove" : "seco") : "");
   s.font = Font.systemFont(9); s.centerAlignText();
 } else if (fam === "accessoryRectangular") {
-  const a = w.addText(titulo); a.font = Font.boldSystemFont(14); a.minimumScaleFactor = .7;
-  const b = w.addText(sub); b.font = Font.systemFont(12); b.minimumScaleFactor = .7;
-  const d = w.addText(nome); d.font = Font.systemFont(10); d.textOpacity = .7;
+  const a = w.addText(r ? r.titulo + " · " + lugar.nome : aviso); a.font = Font.boldSystemFont(13); a.minimumScaleFactor = .7; a.lineLimit = 1;
+  if (r) {
+    const b = w.addText(r.estado === "seca" ? "Sem chuva nas próximas 2 h" : r.rotulo + " " + r.valor); b.font = Font.systemFont(12); b.lineLimit = 1;
+    const im = w.addImage(desenharLinha(r, 320, 36, false)); im.imageSize = new Size(150, 16);
+  }
 } else {
-  // tela inicial (pequeno/médio): fundo escuro com cor da intensidade
-  w.backgroundColor = new Color("#14202e");
-  w.setPadding(14, 14, 14, 14);
-  const n = w.addText(nome.toUpperCase()); n.font = Font.boldSystemFont(10); n.textColor = new Color("#a3adbd");
+  w.backgroundColor = new Color("#000000"); w.setPadding(14, 16, 12, 16);
+  const topo = w.addStack(); topo.centerAlignContent();
+  const ic = topo.addImage(SFSymbol.named(icone).image); ic.imageSize = new Size(34, 34); ic.tintColor = new Color(r ? CORES[r.nivel] : "#8e8e93");
+  topo.addSpacer(10);
+  const esq = topo.addStack(); esq.layoutVertically();
+  const t = esq.addText(r ? r.titulo : "Chuva"); t.font = Font.boldSystemFont(20); t.textColor = Color.white(); t.minimumScaleFactor = .7; t.lineLimit = 1;
+  const c = esq.addText(lugar.nome); c.font = Font.systemFont(14); c.textColor = new Color("#8e8e93"); c.lineLimit = 1;
+  topo.addSpacer();
+  if (r) {
+    const dir = topo.addStack(); dir.layoutVertically();
+    const a = dir.addText(r.rotulo); a.font = Font.systemFont(14); a.textColor = new Color("#8e8e93"); a.rightAlignText();
+    const b = dir.addText(r.valor); b.font = Font.systemFont(20); b.textColor = Color.white(); b.rightAlignText();
+  }
   w.addSpacer(6);
-  if (c) {
-    const im = w.addImage(SFSymbol.named(ICO[c.estado] || "cloud.fill").image);
-    im.imageSize = new Size(28, 28); im.tintColor = new Color(cor);
-    w.addSpacer(4);
+  if (r) {
+    const im = w.addImage(desenharLinha(r, 700, 190, true)); im.imageSize = new Size(fam === "small" ? 140 : 320, fam === "small" ? 60 : 86); im.resizable = true;
   }
-  const a = w.addText(titulo); a.font = Font.boldSystemFont(18); a.textColor = Color.white(); a.minimumScaleFactor = .7;
-  const b = w.addText(sub); b.font = Font.systemFont(13); b.textColor = new Color("#a3adbd"); b.minimumScaleFactor = .7;
-  if (c && c.tira && fam !== "small") {
-    w.addSpacer(8);
-    const linha = w.addStack(); linha.spacing = 3;
-    c.tira.forEach(v => {
-      const q = linha.addStack(); q.size = new Size(14, 10); q.cornerRadius = 3;
-      q.backgroundColor = new Color(v ? COR[v] : "#2a3748");
-    });
-    const e = w.addText("agora → +2 h"); e.font = Font.systemFont(9); e.textColor = new Color("#a3adbd");
-  }
+  if (aviso) { const av = w.addText(aviso); av.font = Font.systemFont(11); av.textColor = new Color("#ffb700"); }
 }
 
 if (config.runsInWidget) Script.setWidget(w);

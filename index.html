@@ -303,6 +303,7 @@ footer{text-align:center;font-size:.72rem;margin-top:26px;color:var(--head-ink);
 footer a{color:inherit}
 
 /* Chuva agora (radar) */
+.radar-frase,.radar-det{display:none}
 .radar-frase{font-weight:800;font-size:1.3rem;line-height:1.25;margin:0 0 4px}
 .radar-det{font-size:.85rem;color:var(--soft);margin:0 0 12px}
 .radar-tira{display:flex;gap:3px;margin:6px 0 2px}
@@ -725,10 +726,8 @@ function desenharDia(manter) {
       </div>`;
   } else if (ehHoje) {
     const c = dados.current, t = tempo(c.weather_code, !c.is_day);
-    $("agora").innerHTML = `<div class="etiqueta">Agora em ${esc(lugar().nome)}</div>
-      <div class="grande"><span class="temp">${r0(c.temperature_2m)}°</span><span class="ico">${t.ico}</span></div>
+    $("agora").innerHTML = `<div class="grande"><span class="temp">${r0(c.temperature_2m)}°</span><span class="ico">${t.ico}</span></div>
       <div class="cond">${t.txt}</div>
-      <div class="aviso-chuva">${aviso}</div>
       <div class="fichas">
         ${marTxt}
         ${sol}
@@ -1094,7 +1093,7 @@ $("btn-onde").addEventListener("click", async () => {
 
   // ----- Mapa: zoom, arrasto, pinca (a vista e (cx,cy) em px do zoom 7 e k = px de tela por px do zoom 7) -----
   // O desenho do mapa tem o mesmo tamanho (em px) que aparece na tela: assim os nomes das ruas e cidades saem legiveis
-  const cvR = $("radar-canvas"), K_MAX = 24;
+  const cvR = $("radar-canvas"), K_MAX = 600;
   let W = 340, H = 255, K_MIN = 1.4;
   function medir() {
     const w = Math.max(240, Math.round(cvR.getBoundingClientRect().width) || 340);
@@ -1116,7 +1115,7 @@ $("btn-onde").addEventListener("click", async () => {
     return t;
   }
   function fundoMapa(g, V) {
-    const zb = Math.max(5, Math.min(13, Math.floor(7 + Math.log2(V.k / 1.15)))), f = 1 << (zb - 7), tam = T / f * V.k;
+    const zb = Math.max(5, Math.min(17, Math.floor(7 + Math.log2(V.k / 1.0)))), f = 1 << (zb - 7), tam = T / f * V.k;
     const x0 = V.cx - W / 2 / V.k, x1 = V.cx + W / 2 / V.k, y0 = V.cy - H / 2 / V.k, y1 = V.cy + H / 2 / V.k;
     for (let ty = Math.floor(y0 * f / T); ty <= Math.floor(y1 * f / T); ty++)
       for (let tx = Math.floor(x0 * f / T); tx <= Math.floor(x1 * f / T); tx++) {

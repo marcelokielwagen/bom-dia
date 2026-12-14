@@ -126,7 +126,7 @@ try {
 }
 
 const w = new ListWidget();
-w.url = SITE;
+w.url = SITE + "mapa.html#" + lugar.lat.toFixed(4) + "," + lugar.lon.toFixed(4);   // abre so o mapa do tempo, ja no seu ponto (o que vem depois do "#" nao vai para o servidor)
 w.refreshAfterDate = new Date(Date.now() + 10 * 60 * 1000);   // pedido; quem decide é o iPhone
 const fam = config.widgetFamily || "medium";
 const icone = r ? (r.estado === "semradar" ? "antenna.radiowaves.left.and.right.slash" : r.estado === "seca" ? "sun.max.fill" : r.estado === "possivel" ? "cloud.sun.rain.fill" : r.nivel >= 3 ? "cloud.heavyrain.fill" : r.nivel === 2 ? "cloud.rain.fill" : "cloud.drizzle.fill") : "exclamationmark.triangle.fill";

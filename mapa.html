@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1026">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mapa do tempo">
+<link rel="apple-touch-icon" href="icons/icone-180.png">
+<title>Mapa do tempo</title>
+<script>/* Confere se existe versao mais nova do site; se existir, recarrega ignorando a copia guardada (atualizada por scripts/nova_versao.py) */
+(function(){var B="20261214192505";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregouMapa";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
+<style>
+:root{--sans:"Manrope","Segoe UI",system-ui,sans-serif;--ink:#eef1ff;--soft:#a9b3d6;--chip:rgba(238,241,255,.1);--accent:#9db4ff;--on-ink:#0b1026}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#0b1026;color:var(--ink);font:15px/1.4 var(--sans);overscroll-behavior:none}
+body{display:flex;flex-direction:column;height:100dvh;padding-top:env(safe-area-inset-top)}
+.radar-mapa{position:relative;flex:1;min-height:0;overflow:hidden;background:#16203a}
+#radar-gl{position:absolute;inset:0}
+.radar-tag{position:absolute;left:10px;top:10px;z-index:2;padding:5px 10px;border-radius:8px;font:700 13px/17px var(--sans);color:#fff;background:rgba(18,28,42,.82);pointer-events:none}
+.radar-tag.prev{background:rgba(196,106,0,.94)}
+.radar-det{position:absolute;left:10px;top:46px;z-index:2;max-width:calc(100% - 70px);padding:4px 10px;border-radius:8px;font:600 12px/16px var(--sans);color:#fff;background:rgba(18,28,42,.72);pointer-events:none}
+.radar-det:empty{display:none}
+.radar-zoom{position:absolute;right:10px;top:10px;z-index:2;display:flex;flex-direction:column;gap:6px}
+.radar-zoom button{width:40px;height:40px;border:0;border-radius:11px;background:rgba(255,255,255,.93);color:#14202e;font:700 22px/1 var(--sans);cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.radar-zoom button.pq{height:34px;font-size:16px;transition:background .15s}
+.radar-zoom button#radar-3d{font-size:13px;font-weight:800}
+.radar-zoom button[aria-pressed="true"]{background:#2f7be0;color:#fff}
+.meu-ponto{width:16px;height:16px;border-radius:50%;background:#e23b2e;border:3px solid #fff;box-sizing:border-box;animation:pulso 2s ease-out infinite}
+.meu-ponto.gps{background:#1e7bff;--p:30,123,255}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(var(--p,226,59,46),.6)}100%{box-shadow:0 0 0 24px rgba(var(--p,226,59,46),0)}}
+.maplibregl-ctrl-scale{font-size:10px}
+.painel{padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#0b1026;border-top:1px solid rgba(255,255,255,.08)}
+.radar-ctl{display:flex;align-items:center;gap:10px;font-size:.85rem}
+.radar-ctl .rel{color:var(--soft);flex:1;min-width:0}
+#radar-play{width:50px;height:50px;border:0;border-radius:50%;padding:0;display:grid;place-items:center;background:linear-gradient(135deg,#2f7be0,#7a4fe0);box-shadow:0 6px 14px -6px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.35);cursor:pointer;transition:transform .12s;flex:none}
+#radar-play:active{transform:scale(.94)}
+#radar-play svg{width:24px;height:24px;fill:#fff}
+#radar-play .girando{animation:gira 1s linear infinite;fill:none}
+@keyframes gira{to{transform:rotate(360deg)}}
+#btn-local{border:0;border-radius:999px;padding:9px 14px;font:700 .8rem var(--sans);background:var(--chip);color:var(--ink);cursor:pointer;white-space:nowrap;flex:none}
+#btn-local:active{background:rgba(255,255,255,.2)}
+#radar-barra{width:100%;margin:10px 0 0;accent-color:var(--accent)}
+.radar-escala{position:relative;height:14px;font-size:.68rem;color:var(--soft)}
+.radar-escala span{position:absolute;top:0}
+.radar-escala span:nth-child(1){left:0}
+.radar-escala span:nth-child(2){left:47.8%;transform:translateX(-50%)}
+.radar-escala span:nth-child(3){right:0}
+.radar-cred{font-size:.6rem;color:var(--soft);margin-top:6px;opacity:.8}
+.radar-cred a{color:inherit}
+</style>
+</head>
+<body>
+<div class="radar-mapa">
+  <div id="radar-gl" aria-label="Mapa do radar: arraste para mover, pince ou use + e − para aproximar"></div>
+  <div class="radar-tag" id="radar-tag">Carregando…</div>
+  <div class="radar-det" id="radar-det"></div>
+  <div class="radar-zoom">
+    <button type="button" id="radar-mais" aria-label="Aproximar">+</button>
+    <button type="button" id="radar-menos" aria-label="Afastar">−</button>
+    <button type="button" id="radar-centro" aria-label="Voltar para o meu ponto">◎</button>
+    <button type="button" id="radar-sat" class="pq" aria-pressed="false" aria-label="Satélite">🛰️</button>
+    <button type="button" id="radar-3d" class="pq" aria-pressed="false" aria-label="Visão 3D">3D</button>
+    <button type="button" id="radar-nuv" class="pq" aria-pressed="false" aria-label="Nuvens do satélite">☁️</button>
+  </div>
+</div>
+<div class="painel">
+  <div class="radar-ctl">
+    <button type="button" id="radar-play" aria-label="Animar o radar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+    <span class="rel" id="radar-rel"></span>
+    <button type="button" id="btn-local">📍 Atualizar local</button>
+  </div>
+  <input type="range" id="radar-barra" min="0" max="23" value="11" step="1" aria-label="Linha do tempo do radar: passado e previsão">
+  <div class="radar-escala"><span>−2 h</span><span>agora</span><span>+2 h (previsão)</span></div>
+  <div class="radar-cred">Radar: <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> · Mapa: © <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a>, <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Satélite: Esri · Nuvens: NASA GIBS (GOES). A previsão das próximas 2 horas é uma estimativa: a chuva é empurrada no rumo em que andou nos últimos 30 minutos.</div>
+</div>
+<!-- usados pelo radar.js, mas que esta pagina nao mostra -->
+<p id="radar-frase" hidden></p>
+<div id="radar-previsao" hidden><div id="radar-tira"></div></div>
+<script>
+const TZ = "America/Sao_Paulo";
+const $ = id => document.getElementById(id);
+const CIDADES = {blumenau: {nome: "Blumenau", lat: -26.9194, lon: -49.0661}, bc: {nome: "Balneário Camboriú", lat: -26.9906, lon: -48.6348}};
+let iniciando = false, posicao = null, cidade = "blumenau";
+try { cidade = localStorage.getItem("cidade") || cidade; } catch (e) {}
+if (!CIDADES[cidade]) cidade = "blumenau";
+// O widget abre esta pagina com a posicao dele depois do "#" (ex.: mapa.html#-26.91,-49.06); o que vem depois do "#" nao vai para o servidor
+const h = location.hash.match(/^#(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/);
+if (h && Math.abs(+h[1]) <= 90 && Math.abs(+h[2]) <= 180) posicao = {lat: +h[1], lon: +h[2]};
+function lugar() {
+  if (!posicao) { const c = CIDADES[cidade]; return {nome: c.nome, lat: c.lat, lon: c.lon, gps: false}; }
+  return {nome: "sua localização", lat: posicao.lat, lon: posicao.lon, gps: true};
+}
+// Atualiza o local pelo GPS do aparelho e leva o mapa para la
+function atualizarLocal(silencioso) {
+  const b = $("btn-local");
+  return new Promise(res => {
+    if (!navigator.geolocation) { if (!silencioso) b.textContent = "📍 Sem GPS neste aparelho"; return res(false); }
+    b.textContent = "📍 Buscando…";
+    navigator.geolocation.getCurrentPosition(p => {
+      posicao = {lat: p.coords.latitude, lon: p.coords.longitude};
+      b.textContent = "📍 Atualizar local";
+      window.carregarRadar(true); res(true);
+    }, () => {
+      b.textContent = silencioso ? "📍 Atualizar local" : "📍 Libere o acesso à localização";
+      if (!silencioso) setTimeout(() => { b.textContent = "📍 Atualizar local"; }, 4000);
+      res(false);
+    }, {enableHighAccuracy: true, maximumAge: 30 * 1000, timeout: 20000});
+  });
+}
+$("btn-local").addEventListener("click", () => atualizarLocal(false));
+</script>
+<script src="radar.js?v=20261214192505"></script>
+<script>
+if (!posicao) atualizarLocal(true);   // sem posicao vinda do widget: tenta o GPS (se o navegador ja deixou, sem perguntar de novo)
+</script>
+</body>
+</html>

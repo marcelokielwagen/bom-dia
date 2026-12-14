@@ -162,9 +162,10 @@ if (fam === "accessoryInline") {
     const a = dir.addText(r.rotulo); a.font = Font.systemFont(14); a.textColor = new Color("#8e8e93"); a.rightAlignText();
     const b = dir.addText(r.valor); b.font = Font.systemFont(20); b.textColor = Color.white(); b.rightAlignText();
   }
-  w.addSpacer(6);
+  w.addSpacer();
   if (r) {
-    const im = w.addImage(desenharLinha(r, 700, 190, true)); im.imageSize = new Size(fam === "small" ? 140 : 320, fam === "small" ? 60 : 86); im.resizable = true;
+    const radarHora = new Date(Date.now() - atraso * 60000).toLocaleTimeString("pt-BR", {hour: "2-digit", minute: "2-digit"});
+    const d = w.addText("Radar das " + radarHora); d.font = Font.systemFont(12); d.textColor = new Color("#8e8e93");
   }
   if (aviso) { const av = w.addText(aviso); av.font = Font.systemFont(11); av.textColor = new Color("#ffb700"); }
 }

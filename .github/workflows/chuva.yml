@@ -1,0 +1,36 @@
+name: Atualizar chuva
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # a cada 10 minutos (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:          # botao "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chuva
+  cancel-in-progress: true
+
+jobs:
+  chuva:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pillow
+      - run: python -I scripts/chuva.py "$RUNNER_TEMP/chuva.json"
+      # O arquivo vai para a branch "dados", sempre com um unico commit (sobrescrito),
+      # para nao encher o historico do projeto de commits a cada 10 minutos.
+      - name: Publicar na branch dados
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan dados
+          git rm -rf -q --ignore-unmatch .
+          cp "$RUNNER_TEMP/chuva.json" chuva.json
+          git add chuva.json
+          git commit -q -m "Chuva"
+          git push -q --force origin dados

@@ -70,7 +70,7 @@ async function onde() {
   const param = (args.widgetParameter || "").trim().toLowerCase();
   if (FIXAS[param]) return FIXAS[param];
   try {
-    Location.setAccuracy("kilometer");
+    Location.setAccuracyToHundredMeters();   // GPS preciso (~100 m)
     const l = await Location.current();
     let nome = "Aqui";
     try { const g = await Location.reverseGeocode(l.latitude, l.longitude, "pt_BR"); nome = g[0].locality || g[0].subAdministrativeArea || nome; } catch (e) {}

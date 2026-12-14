@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="icons/icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script>/* Confere se existe versao mais nova do site; se existir, recarrega ignorando a copia guardada (atualizada por scripts/nova_versao.py) */
-(function(){var B="20261214184418";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregou";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
+(function(){var B="20261214185415";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregou";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
 <title>Bom Dia</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff9a6b'/%3E%3Cstop offset='1' stop-color='%234b3f8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23a)'/%3E%3Ccircle cx='32' cy='38' r='13' fill='%23ffd66b'/%3E%3Crect x='6' y='44' width='52' height='4' rx='2' fill='%23fff' opacity='.85'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,9 +76,10 @@ main{max-width:1040px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 1
 .saudacao{font:400 clamp(2.4rem,8vw,4rem)/.95 var(--serif);letter-spacing:-.02em;margin:0}
 .saudacao em{font-style:italic;color:var(--accent)}
 .data{margin-top:8px;font-weight:500;opacity:.8;text-transform:capitalize}
-.cidades{display:flex;gap:6px}
+.cidades{display:flex;gap:6px;flex-wrap:wrap}
 .cidades button{border:1px solid var(--card-line);background:var(--card);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);
   font:700 .85rem var(--sans);padding:9px 15px;border-radius:12px;cursor:pointer;transition:all .2s}
+.cidades .onde{font-weight:700}
 .cidades button[aria-pressed="true"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
 
 .vidro>.cidades{margin-bottom:16px}
@@ -121,7 +122,7 @@ main{max-width:1040px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 1
 .etiqueta{font:800 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
 
 /* Destaque */
-.hero{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:center}
+.hero{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:start}
 .grande{display:flex;align-items:flex-start;gap:10px;margin-top:6px}
 .grande .temp{font:400 6.2rem/.85 var(--serif);letter-spacing:-.04em}
 .grande .ico{font-size:2.6rem;line-height:1;margin-top:6px}
@@ -309,7 +310,10 @@ footer a{color:inherit}
 .radar-eixo{display:flex;justify-content:space-between;font-size:.68rem;color:var(--soft);margin-bottom:12px}
 .radar-mapa{position:relative;border-radius:16px;overflow:hidden;background:var(--chip);aspect-ratio:4/3}
 [data-ceu^="noite"] .radar-mapa canvas{filter:brightness(.72) contrast(1.05)}
-.radar-mapa canvas{display:block;width:100%;height:100%}
+.radar-mapa canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.radar-mapa canvas:active{cursor:grabbing}
+.radar-zoom{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
+.radar-zoom button{width:36px;height:36px;border:0;border-radius:10px;background:rgba(255,255,255,.92);color:#14202e;font:700 20px/1 var(--sans);cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.25)}
 .radar-ctl{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:.8rem;flex-wrap:wrap}
 .radar-ctl button{border:0;border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;background:var(--accent);color:var(--on-ink,#fff);cursor:pointer}
 .radar-ctl .chip{background:var(--chip);color:var(--ink)}
@@ -370,20 +374,41 @@ footer a{color:inherit}
 
   <section class="vidro">
     <div class="cidades" role="group" aria-label="Escolha a cidade">
+      <button type="button" class="onde" id="btn-onde" aria-pressed="false">📍 Onde estou</button>
       <button data-cidade="blumenau" aria-pressed="true">Blumenau</button>
       <button data-cidade="bc" aria-pressed="false">Balneário Camboriú</button>
     </div>
+    <div class="atualizado" id="loc-aviso" hidden></div>
     <div class="hero" aria-live="polite">
       <div id="agora"><span class="etiqueta">Carregando previsão…</span></div>
-      <div class="grafico">
-        <div class="etiqueta" id="titulo-grafico">Temperatura ao longo do dia</div>
-        <div id="grafico"></div>
+      <div class="radar-bloco" id="radar">
+        <div class="etiqueta" id="radar-titulo">Chuva agora</div>
+        <p class="radar-frase" id="radar-frase" aria-live="polite">Lendo o radar…</p>
+        <p class="radar-det" id="radar-det"></p>
+        <div id="radar-previsao" hidden>
+          <div class="radar-tira" id="radar-tira"></div>
+          <div class="radar-eixo"><span>agora</span><span>+30 min</span><span>+1 h</span><span>+1h30</span><span>+2 h</span></div>
+        </div>
+        <div class="radar-mapa">
+          <canvas id="radar-canvas" width="640" height="480" aria-label="Mapa do radar: arraste para mover, pince ou use + e − para aproximar"></canvas>
+          <div class="radar-zoom">
+            <button type="button" id="radar-mais" aria-label="Aproximar">+</button>
+            <button type="button" id="radar-menos" aria-label="Afastar">−</button>
+            <button type="button" id="radar-centro" aria-label="Voltar para o meu ponto">◎</button>
+          </div>
+        </div>
+        <div class="radar-ctl">
+          <button type="button" id="radar-play">▶ Animar</button>
+          <span class="rel" id="radar-rel"></span>
+        </div>
+        <input type="range" id="radar-barra" min="0" max="23" value="11" step="1" aria-label="Linha do tempo do radar: passado e previsão">
+        <div class="radar-escala"><span>−2 h</span><span>agora</span><span>+2 h (previsão)</span></div>
+        <div class="radar-cred">Radar: <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> · Mapa: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">colaboradores do OpenStreetMap</a> · A previsão das próximas 2 horas é uma estimativa: a chuva é empurrada no rumo em que andou nos últimos 30 minutos, e quanto mais longe no tempo, menos confiável. O radar gratuito mostra chuva, não nuvens.</div>
       </div>
     </div>
-    <div class="horas" id="horas"></div>
     <div class="etiqueta sub-prev">Próximos 15 dias</div>
     <div class="calendario" id="semana"></div>
-    <div class="dica">Toque numa hora ou num dia para ver os detalhes aqui em cima.</div>
+    <div class="dica">Toque num dia para ver os detalhes aqui em cima.</div>
     <div class="fds" id="fds">
       <div class="etiqueta">Fim de semana por turno</div>
       <div class="fds-corpo" id="fds-corpo" aria-live="polite"></div>
@@ -398,24 +423,6 @@ footer a{color:inherit}
     </div>
   </section>
 
-  <section class="vidro" id="radar">
-    <div class="etiqueta" id="radar-titulo">Chuva agora</div>
-    <p class="radar-frase" id="radar-frase" aria-live="polite">Lendo o radar…</p>
-    <p class="radar-det" id="radar-det"></p>
-    <div id="radar-previsao" hidden>
-      <div class="radar-tira" id="radar-tira"></div>
-      <div class="radar-eixo"><span>agora</span><span>+30 min</span><span>+1 h</span><span>+1h30</span><span>+2 h</span></div>
-    </div>
-    <div class="radar-mapa"><canvas id="radar-canvas" width="512" height="384"></canvas></div>
-    <div class="radar-ctl">
-      <button type="button" id="radar-play">▶ Animar</button>
-      <span class="rel" id="radar-rel"></span>
-      <button type="button" class="chip" id="radar-onde" aria-pressed="false">📍 Onde estou</button>
-    </div>
-    <input type="range" id="radar-barra" min="0" max="23" value="11" step="1" aria-label="Linha do tempo do radar: passado e previsão">
-    <div class="radar-escala"><span>−2 h</span><span>agora</span><span>+2 h (previsão)</span></div>
-    <div class="radar-cred">Radar: <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> · Mapa: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">colaboradores do OpenStreetMap</a> · A previsão das próximas 2 horas é uma estimativa: a chuva é empurrada no rumo em que andou nos últimos 30 minutos, e quanto mais longe no tempo, menos confiável. O radar gratuito mostra chuva, não nuvens.</div>
-  </section>
 
   <section class="vidro faturas">
     <div id="faturas"></div>
@@ -461,7 +468,7 @@ footer a{color:inherit}
     <div class="gm-leitura" id="gm-leitura"></div>
   </div>
 </div>
-<script src="frases.js?v=20261214184418"></script>
+<script src="frases.js?v=20261214185415"></script>
 <script>
 // Ao atualizar (ou voltar para a pagina), sempre comeca la em cima
 try { history.scrollRestoration = "manual"; } catch (e) {}
@@ -572,22 +579,57 @@ if (window.CORES_CANCER) { const [nomeCor, cor] = escolher(window.CORES_CANCER, 
 let horaSel = null, mar = null, dados = null, diaSel = HOJE, cidade = "blumenau";
 try { cidade = localStorage.getItem("cidade") || cidade; } catch(e) {}
 if (!CIDADES[cidade]) cidade = "blumenau";
+
+// ---------- Onde estou (GPS do aparelho) ----------
+// Com o botao ligado, previsao, radar e fim de semana usam as coordenadas exatas do aparelho
+// (a temperatura da Open-Meteo e corrigida pela altitude do ponto). "cidade" passa a ser a mais proxima,
+// so para o que depende de cidade (rio, noticias, mar).
+let posicao = null, iniciando = false;
+function distKm(a, b) {
+  const p = Math.PI / 180, dp = (b.lat - a.lat) * p, dl = (b.lon - a.lon) * p;
+  const h = Math.sin(dp / 2) ** 2 + Math.cos(a.lat * p) * Math.cos(b.lat * p) * Math.sin(dl / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.sqrt(h));
+}
+function maisPerto(p) {
+  let m = null;
+  for (const [k, c] of Object.entries(CIDADES)) { const d = distKm(p, c); if (!m || d < m.d) m = {k, d, c}; }
+  return m;
+}
+function lugar() {
+  if (!posicao) { const c = CIDADES[cidade]; return {nome: c.nome, lat: c.lat, lon: c.lon, gps: false}; }
+  const m = maisPerto(posicao), pr = posicao.prec ? ` (±${posicao.prec >= 1000 ? Math.round(posicao.prec / 1000) + " km" : posicao.prec + " metros"})` : "";
+  return {nome: "sua localização" + (m.d <= 60 ? ", perto de " + m.c.nome : "") + pr, lat: posicao.lat, lon: posicao.lon, gps: true};
+}
+const ehLocal = chave => cidade === chave && (!posicao || maisPerto(posicao).d <= 50);   // rio de Blumenau e mar de BC so valem perto
+function avisoLoc(t) { $("loc-aviso").textContent = t || ""; $("loc-aviso").hidden = !t; }
+function pedirPosicao(silencioso) {
+  return new Promise(res => {
+    if (!navigator.geolocation) { if (!silencioso) avisoLoc("Este aparelho não informa a localização."); return res(false); }
+    navigator.geolocation.getCurrentPosition(p => {
+      posicao = {lat: p.coords.latitude, lon: p.coords.longitude, prec: Math.round(p.coords.accuracy)};
+      cidade = maisPerto(posicao).k; avisoLoc(""); res(true);
+    }, () => { if (!silencioso) avisoLoc("Não consegui a sua localização. Libere o acesso no navegador e tente de novo."); res(false); },
+    {enableHighAccuracy: true, maximumAge: 60 * 1000, timeout: silencioso ? 8000 : 20000});
+  });
+}
+const guardarOnde = ligado => { try { ligado ? localStorage.setItem("onde", "1") : localStorage.removeItem("onde"); } catch (e) {} };
 aplicarCeu(0);
 
 async function carregar() {
-  document.querySelectorAll(".cidades button").forEach(b => b.setAttribute("aria-pressed", b.dataset.cidade === cidade));
-  const c = CIDADES[cidade];
-  const url = "https://api.open-meteo.com/v1/forecast?latitude=" + c.lat + "&longitude=" + c.lon +
+  document.querySelectorAll(".cidades button[data-cidade]").forEach(b => b.setAttribute("aria-pressed", !posicao && b.dataset.cidade === cidade));
+  $("btn-onde").setAttribute("aria-pressed", !!posicao);
+  const c = lugar();
+  const url = "https://api.open-meteo.com/v1/forecast?latitude=" + c.lat.toFixed(3) + "&longitude=" + c.lon.toFixed(3) +
     "&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,is_day" +
     "&hourly=temperature_2m,precipitation_probability,weather_code,is_day" +
     "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,sunrise,sunset,uv_index_max" +
     "&timezone=" + encodeURIComponent(TZ) + "&forecast_days=15";
   $("agora").innerHTML = '<span class="etiqueta">Carregando previsão…</span>';
   desenharFeriados();
-  carregarFimDeSemana(cidade);
+  carregarFimDeSemana();
   if (window.carregarRadar) window.carregarRadar();
   mar = null;
-  const pedirMar = cidade === "bc" ? fetch("https://marine-api.open-meteo.com/v1/marine?latitude=-26.99&longitude=-48.60" +
+  const pedirMar = ehLocal("bc") ? fetch("https://marine-api.open-meteo.com/v1/marine?latitude=-26.99&longitude=-48.60" +
     "&current=wave_height,sea_surface_temperature&daily=wave_height_max&forecast_days=15&timezone=" + encodeURIComponent(TZ))
     .then(r => r.ok ? r.json() : null).catch(() => null) : Promise.resolve(null);
   try {
@@ -628,7 +670,6 @@ function horasDoDia(dia) {
 }
 
 function desenharDia(manter) {
-  const rolagemAntes = $("horas").scrollLeft;
   const d = dados.daily, i = d.time.indexOf(diaSel), ehHoje = diaSel === HOJE;
   const horas = horasDoDia(diaSel);
   const hm = s => s ? s.slice(11,16) : "--";
@@ -637,7 +678,7 @@ function desenharDia(manter) {
   const uv = d.uv_index_max ? d.uv_index_max[i] : null;
   const uvTxt = uv == null ? "" : `<span>☀️ UV máx <b>${r0(uv)}</b> ${uv >= 11 ? "extremo" : uv >= 8 ? "muito alto" : uv >= 6 ? "alto" : uv >= 3 ? "moderado" : "baixo"}</span>`;
   let marTxt = "";
-  if (mar && cidade === "bc") {
+  if (mar && ehLocal("bc")) {
     const mi = mar.daily ? mar.daily.time.indexOf(diaSel) : -1;
     if (ehHoje && mar.current) marTxt = `<span>🌊 Ondas <b>${mar.current.wave_height.toFixed(1).replace(".", ",")} m</b></span><span>🏖️ Água <b>${r0(mar.current.sea_surface_temperature)}°</b></span>`;
     else if (mi >= 0) marTxt = `<span>🌊 Ondas até <b>${mar.daily.wave_height_max[mi].toFixed(1).replace(".", ",")} m</b></span>`;
@@ -647,7 +688,7 @@ function desenharDia(manter) {
   if (sel) {
     const t = tempo(sel.cod, sel.noite), hh = String(sel.h).padStart(2, "0") + "h";
     const quando = ehHoje ? (sel.h === HORA_AGORA ? "agora" : "hoje · " + hh) : nomeDia(diaSel, {weekday: "long", day: "numeric", month: "short"}) + " · " + hh;
-    $("agora").innerHTML = `<div class="etiqueta" style="text-transform:capitalize">${quando} · ${esc(CIDADES[cidade].nome)}</div>
+    $("agora").innerHTML = `<div class="etiqueta" style="text-transform:capitalize">${quando} · ${esc(lugar().nome)}</div>
       <div class="grande"><span class="temp">${r0(sel.temp)}°</span><span class="ico">${t.ico}</span></div>
       <div class="cond">${t.txt}</div>
       <div class="aviso-chuva">💧 Chance de chuva às ${hh}: ${sel.chuva ?? 0}%</div>
@@ -659,7 +700,7 @@ function desenharDia(manter) {
       </div>`;
   } else if (ehHoje) {
     const c = dados.current, t = tempo(c.weather_code, !c.is_day);
-    $("agora").innerHTML = `<div class="etiqueta">Agora em ${esc(CIDADES[cidade].nome)}</div>
+    $("agora").innerHTML = `<div class="etiqueta">Agora em ${esc(lugar().nome)}</div>
       <div class="grande"><span class="temp">${r0(c.temperature_2m)}°</span><span class="ico">${t.ico}</span></div>
       <div class="cond">${t.txt}</div>
       <div class="aviso-chuva">${aviso}</div>
@@ -672,7 +713,7 @@ function desenharDia(manter) {
       </div>`;
   } else {
     const t = tempo(d.weather_code[i]);
-    $("agora").innerHTML = `<div class="etiqueta" style="text-transform:capitalize">${nomeDia(diaSel,{weekday:"long",day:"numeric",month:"short"})} · ${esc(CIDADES[cidade].nome)}</div>
+    $("agora").innerHTML = `<div class="etiqueta" style="text-transform:capitalize">${nomeDia(diaSel,{weekday:"long",day:"numeric",month:"short"})} · ${esc(lugar().nome)}</div>
       <div class="grande"><span class="temp">${r0(d.temperature_2m_max[i])}°</span><span class="ico">${t.ico}</span></div>
       <div class="cond">${t.txt}</div>
       <div class="aviso-chuva">${aviso}</div>
@@ -683,51 +724,6 @@ function desenharDia(manter) {
         ${sol}
       </div>`;
   }
-  const marca = horaSel != null ? horaSel : (ehHoje ? HORA_AGORA : -1);
-  const rotulo = horaSel != null && !(ehHoje && horaSel === HORA_AGORA) ? String(horaSel).padStart(2, "0") + "h" : "agora";
-  $("titulo-grafico").textContent = "Temperatura por hora · " + (ehHoje ? "hoje" : nomeDia(diaSel, {weekday: "long", day: "numeric", month: "numeric"}));
-  $("grafico").innerHTML = grafico(horas, marca, rotulo, horaSel != null);
-  $("horas").innerHTML = horas.map(x => {
-    const t = tempo(x.cod, x.noite), atual = ehHoje && x.h === HORA_AGORA;
-    return `<button type="button" class="hora${atual ? " atual" : ""}${horaSel === x.h ? " sel" : ""}" data-h="${x.h}" aria-pressed="${horaSel === x.h}" title="${String(x.h).padStart(2,"0")}h · ${t.txt} · chuva ${x.chuva ?? 0}%">
-      <div class="h">${atual ? "agora" : String(x.h).padStart(2,"0") + "h"}</div><div class="e">${t.ico}</div>
-      <div class="t">${r0(x.temp)}°</div><div class="c"><i style="width:${x.chuva ?? 0}%"></i></div></button>`;
-  }).join("");
-  if (manter) $("horas").scrollLeft = rolagemAntes;
-  else { const atual = $("horas").querySelector(".atual"); $("horas").scrollLeft = atual ? atual.offsetLeft - $("horas").offsetLeft - 4 : 0; }
-}
-
-function grafico(horas, agora, rotulo, destaque) {
-  if (!horas.length) return "";
-  const W = 640, H = 200, pe = 24, pd = 10, top = 26, base = 140, chTop = 154, chBase = 180;
-  const ts = horas.map(x => x.temp), mn = Math.floor(Math.min(...ts)) - 1, mx = Math.ceil(Math.max(...ts)) + 1;
-  const X = h => pe + (h / 23) * (W - pe - pd);
-  const Y = t => top + (1 - (t - mn) / (mx - mn)) * (base - top);
-  const pts = horas.map(x => [X(x.h), Y(x.temp)]);
-  // curva suave
-  let linha = `M${pts[0][0]} ${pts[0][1]}`;
-  for (let i = 1; i < pts.length; i++) { const [x0,y0] = pts[i-1], [x1,y1] = pts[i], mx2 = (x0 + x1) / 2; linha += ` C${mx2} ${y0} ${mx2} ${y1} ${x1} ${y1}`; }
-  const area = linha + ` L${pts[pts.length-1][0]} ${base} L${pts[0][0]} ${base} Z`;
-  const iMax = ts.indexOf(Math.max(...ts)), iMin = ts.indexOf(Math.min(...ts));
-  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico da temperatura e chance de chuva por hora">
-    <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--warm)" stop-opacity=".45"/><stop offset="1" stop-color="var(--warm)" stop-opacity="0"/></linearGradient></defs>`;
-  for (let h = 0; h <= 21; h += 3) s += `<text x="${X(h)}" y="${H-4}" text-anchor="middle">${String(h).padStart(2,"0")}h</text>`;
-  s += `<line x1="${pe}" x2="${W-pd}" y1="${base}" y2="${base}" stroke="var(--grid)"/>`;
-  const bw = (W - pe - pd) / 24 * .55;
-  horas.forEach(x => { const hgt = (x.chuva || 0) / 100 * (chBase - chTop); s += `<rect x="${X(x.h) - bw/2}" y="${chTop}" width="${bw}" height="${chBase - chTop}" rx="2" fill="var(--grid)" opacity=".5"/>`;
-    if (hgt > 0) s += `<rect x="${X(x.h) - bw/2}" y="${chBase - hgt}" width="${bw}" height="${hgt}" rx="2" fill="var(--rain)"/>`; });
-  s += `<text x="${pe - 6}" y="${chBase - 4}" text-anchor="end">💧</text>`;
-  if (agora >= 0) s += `<line x1="${X(agora)}" x2="${X(agora)}" y1="${top - 6}" y2="${chBase}" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 3"/><text x="${X(agora)}" y="${top - 10}" text-anchor="middle" style="fill:var(--accent)">${rotulo || "agora"}</text>`;
-  s += `<path d="${area}" fill="url(#g)"/><path d="${linha}" fill="none" stroke="var(--warm)" stroke-width="3" stroke-linecap="round"/>`;
-  const marcar = new Set([0, 3, 6, 9, 12, 15, 18, 21, iMax, iMin].filter(i => i < horas.length));
-  marcar.forEach(i => { const ext = i === iMax || i === iMin;
-    s += `<circle cx="${pts[i][0]}" cy="${pts[i][1]}" r="${ext ? 4.5 : 3}" fill="${ext ? "var(--warm)" : "var(--sky3)"}" stroke="var(--warm)" stroke-width="2"/>`;
-    s += `<text class="vt" x="${pts[i][0]}" y="${pts[i][1] + (i === iMin ? 18 : -9)}" text-anchor="middle">${r0(horas[i].temp)}°</text>`; });
-  if (destaque && agora >= 0) {
-    const k = horas.findIndex(x => x.h === agora);
-    if (k >= 0) s += `<circle cx="${pts[k][0]}" cy="${pts[k][1]}" r="6.5" fill="var(--accent)" stroke="#fff" stroke-width="2.5"/><text class="vt" x="${pts[k][0]}" y="${pts[k][1] - 12}" text-anchor="middle" style="fill:var(--accent)">${r0(horas[k].temp)}°</text>`;
-  }
-  return s + "</svg>";
 }
 
 function desenharSemana() {
@@ -792,10 +788,10 @@ function tabelaFimDeSemana(h, c) {
     <colgroup><col class="c0"><col><col><col></colgroup><thead><tr><th></th>${cab}</tr></thead><tbody>${linhas}</tbody></table>`;
 }
 
-async function carregarFimDeSemana(chave) {
-  const c = CIDADES[chave], meu = ++fdsPedido;
+async function carregarFimDeSemana() {
+  const c = lugar(), meu = ++fdsPedido;
   $("fds-corpo").innerHTML = '<div class="fds-msg">⏳ Buscando a previsão de ' + esc(c.nome) + '…</div>';
-  const url = "https://api.open-meteo.com/v1/forecast?latitude=" + c.lat + "&longitude=" + c.lon +
+  const url = "https://api.open-meteo.com/v1/forecast?latitude=" + c.lat.toFixed(3) + "&longitude=" + c.lon.toFixed(3) +
     "&hourly=temperature_2m,precipitation_probability,precipitation,weather_code&timezone=" + encodeURIComponent(TZ) + "&past_days=2&forecast_days=10";
   try {
     const r = await fetch(url);
@@ -842,11 +838,10 @@ function desenharFeriados() {
   }).join("");
 }
 
-// Leva a tela ate o quadro de hora em hora (painel, grafico e horas)
+// Leva a tela ate o painel do dia (la em cima) quando se toca num dia do calendario
 function irParaHoras() {
   const topo = document.querySelector(".hero").getBoundingClientRect().top + window.scrollY - 14;
-  const fundo = $("horas").getBoundingClientRect().bottom + window.scrollY + 10;
-  window.scrollTo({top: Math.max(0, Math.max(topo, fundo - window.innerHeight)), behavior: "smooth"});
+  window.scrollTo({top: Math.max(0, topo), behavior: "smooth"});
 }
 $("semana").addEventListener("click", e => {
   const b = e.target.closest(".cal-dia"); if (!b) return;
@@ -856,26 +851,30 @@ $("semana").addEventListener("click", e => {
   desenharDia();
   irParaHoras();
 });
-$("horas").addEventListener("click", e => {
-  const b = e.target.closest(".hora"); if (!b) return;
-  const h = +b.dataset.h; horaSel = horaSel === h ? null : h;
-  desenharDia(true);
-  document.querySelector(".hero").scrollIntoView({behavior: "smooth", block: "nearest"});
-});
 $("agora").addEventListener("click", e => { if (e.target.closest("#voltar-dia")) { horaSel = null; desenharDia(true); } });
-$("grafico").addEventListener("click", e => {
-  const svg = $("grafico").querySelector("svg"); if (!svg) return;
-  const r = svg.getBoundingClientRect(), h = Math.round(((e.clientX - r.left) / r.width * 640 - 24) / (640 - 24 - 10) * 23);
-  if (h >= 0 && h <= 23 && horasDoDia(diaSel).some(x => x.h === h)) { horaSel = h; desenharDia(true); }
-});
-document.querySelectorAll(".cidades button").forEach(b => b.addEventListener("click", () => {
-  cidade = b.dataset.cidade; diaSel = HOJE; horaSel = null;
-  try { localStorage.setItem("cidade", cidade); } catch(e) {}
+function recarregarTudo() {
+  diaSel = HOJE; horaSel = null;
   carregar();
   if (window.reajustarNoticias) window.reajustarNoticias();
   desenharRio();
+}
+document.querySelectorAll(".cidades button[data-cidade]").forEach(b => b.addEventListener("click", () => {
+  cidade = b.dataset.cidade; posicao = null; guardarOnde(false); avisoLoc("");
+  try { localStorage.setItem("cidade", cidade); } catch(e) {}
+  recarregarTudo();
 }));
-carregar();
+$("btn-onde").addEventListener("click", async () => {
+  if (posicao) { posicao = null; guardarOnde(false); avisoLoc(""); recarregarTudo(); return; }
+  const btn = $("btn-onde"); btn.textContent = "📍 Buscando…";
+  const ok = await pedirPosicao(false);
+  btn.textContent = "📍 Onde estou";
+  if (ok) { guardarOnde(true); recarregarTudo(); }
+});
+(async () => {   // se o "Onde estou" estava ligado, tenta de novo sem perguntar nada (so funciona se o navegador ja deixou)
+  let lig = false; try { lig = localStorage.getItem("onde") === "1"; } catch (e) {}
+  if (lig) { iniciando = true; await pedirPosicao(true); iniciando = false; }
+  carregar();
+})();
 
 // ---------- Chuva agora: radar do RainViewer + previsao propria (movimento da chuva) ----------
 // Pega as imagens do radar das ultimas 2 horas, mede para onde a chuva anda e projeta ate a cidade.
@@ -1073,28 +1072,85 @@ carregar();
     return g.getImageData(Math.min(T - 1, Math.floor(wx - tx * T)), Math.min(T - 1, Math.floor(wy - ty * T)), 1, 1).data[3] >= 128;
   }
 
-  async function prepararMapa(c, J) {
-    const ox8 = J.ox * 2, oy8 = (J.oy + 32) * 2, tilesB = [];
-    for (let ty = Math.floor(oy8 / T); ty <= Math.floor((oy8 + 383) / T); ty++)
-      for (let tx = Math.floor(ox8 / T); tx <= Math.floor((ox8 + 511) / T); tx++) tilesB.push({tx, ty});
-    const fundo = await Promise.all(tilesB.map(t => img(`https://tile.openstreetmap.org/8/${t.tx}/${t.ty}.png`)));
-    return {ox8, oy8, tilesB, fundo};
+  // ----- Mapa: zoom, arrasto, pinca (a vista e (cx,cy) em px do zoom 7 e k = px de tela por px do zoom 7) -----
+  const cvR = $("radar-canvas"), W = cvR.width, H = cvR.height, K_MIN = W / (2 * MET), K_MAX = 24;
+  const tilesMapa = new Map();
+  let agendado = false;
+  function agendar() { if (agendado) return; agendado = true; requestAnimationFrame(() => { agendado = false; if (estado) desenhar(estado.atual); }); }
+  function tileMapa(z, x, y) {
+    const n = 1 << z; if (y < 0 || y >= n || x < 0 || x >= n) return null;
+    const k = z + "/" + x + "/" + y; let t = tilesMapa.get(k);
+    if (!t) {
+      if (tilesMapa.size > 300) tilesMapa.clear();
+      t = {img: null}; tilesMapa.set(k, t);
+      const i = new Image(); i.onload = () => { t.img = i; agendar(); }; i.src = `https://tile.openstreetmap.org/${k}.png`;
+    }
+    return t;
   }
+  function fundoMapa(g, V) {
+    const zb = Math.max(5, Math.min(13, Math.round(7 + Math.log2(V.k)))), f = 1 << (zb - 7), tam = T / f * V.k;
+    const x0 = V.cx - W / 2 / V.k, x1 = V.cx + W / 2 / V.k, y0 = V.cy - H / 2 / V.k, y1 = V.cy + H / 2 / V.k;
+    for (let ty = Math.floor(y0 * f / T); ty <= Math.floor(y1 * f / T); ty++)
+      for (let tx = Math.floor(x0 * f / T); tx <= Math.floor(x1 * f / T); tx++) {
+        const sx = (tx * T / f - V.cx) * V.k + W / 2, sy = (ty * T / f - V.cy) * V.k + H / 2, t = tileMapa(zb, tx, ty);
+        if (t && t.img) g.drawImage(t.img, sx, sy, tam + 0.6, tam + 0.6);
+        else { const p = zb > 5 ? tileMapa(zb - 1, tx >> 1, ty >> 1) : null; if (p && p.img) g.drawImage(p.img, (tx & 1) * 128, (ty & 1) * 128, 128, 128, sx, sy, tam + 0.6, tam + 0.6); }
+      }
+  }
+  function limitar(V) {
+    const J = estado.J, hw = W / 2 / V.k, hh = H / 2 / V.k;
+    V.k = Math.min(K_MAX, Math.max(K_MIN, V.k));
+    V.cx = hw >= MET ? J.ox + MET : Math.min(J.ox + 2 * MET - hw, Math.max(J.ox + hw, V.cx));
+    V.cy = hh >= MET ? J.oy + MET : Math.min(J.oy + 2 * MET - hh, Math.max(J.oy + hh, V.cy));
+  }
+  function zoomEm(fator, sx, sy) {
+    const V = estado.vista, wx = V.cx + (sx - W / 2) / V.k, wy = V.cy + (sy - H / 2) / V.k;
+    V.k = Math.min(K_MAX, Math.max(K_MIN, V.k * fator));
+    V.cx = wx - (sx - W / 2) / V.k; V.cy = wy - (sy - H / 2) / V.k;
+    limitar(V); agendar();
+  }
+  function vistaInicial(J) { return {cx: J.ox + J.cx, cy: J.oy + J.cy, k: 6}; }
+  const ptrs = new Map();
+  const ponto = e => { const r = cvR.getBoundingClientRect(); return {x: (e.clientX - r.left) * W / r.width, y: (e.clientY - r.top) * H / r.height}; };
+  cvR.addEventListener("pointerdown", e => { cvR.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, ponto(e)); });
+  cvR.addEventListener("pointermove", e => {
+    if (!estado || !ptrs.has(e.pointerId)) return;
+    const p = ponto(e), antes = ptrs.get(e.pointerId), V = estado.vista;
+    if (ptrs.size === 1) { V.cx -= (p.x - antes.x) / V.k; V.cy -= (p.y - antes.y) / V.k; limitar(V); }
+    else if (ptrs.size === 2) {
+      const outro = [...ptrs.entries()].find(([id]) => id !== e.pointerId)[1];
+      const d0 = Math.hypot(antes.x - outro.x, antes.y - outro.y), d1 = Math.hypot(p.x - outro.x, p.y - outro.y);
+      if (d0 > 0) zoomEm(d1 / d0, (p.x + outro.x) / 2, (p.y + outro.y) / 2);
+    }
+    ptrs.set(e.pointerId, p); agendar();
+  });
+  const soltar = e => ptrs.delete(e.pointerId);
+  cvR.addEventListener("pointerup", soltar); cvR.addEventListener("pointercancel", soltar);
+  cvR.addEventListener("wheel", e => { if (!estado) return; e.preventDefault(); const p = ponto(e); zoomEm(Math.exp(-e.deltaY * 0.0016), p.x, p.y); }, {passive: false});
+  cvR.addEventListener("dblclick", e => { if (!estado) return; const p = ponto(e); zoomEm(2, p.x, p.y); });
+  $("radar-mais").addEventListener("click", () => estado && zoomEm(1.6, W / 2, H / 2));
+  $("radar-menos").addEventListener("click", () => estado && zoomEm(1 / 1.6, W / 2, H / 2));
+  $("radar-centro").addEventListener("click", () => { if (estado) { estado.vista = vistaInicial(estado.J); agendar(); } });
+
   function retangulo(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
   function desenhar(i) {
-    const E = estado; if (!E || !E.mapa) return;
-    const m = E.mapa, J = E.J, cv = $("radar-canvas"), g = cv.getContext("2d"), f = E.frames[i];
+    const E = estado; if (!E) return;
+    const J = E.J, V = E.vista, g = cvR.getContext("2d"), f = E.frames[i];
     E.atual = i; $("radar-barra").value = i;
-    g.clearRect(0, 0, cv.width, cv.height);
-    m.tilesB.forEach((t, k) => m.fundo[k] && g.drawImage(m.fundo[k], t.tx * T - m.ox8, t.ty * T - m.oy8));
+    g.fillStyle = "#cfd8dc"; g.fillRect(0, 0, W, H);
+    fundoMapa(g, V);
     if (f && f.dbz) {
       if (!f.cv) f.cv = pintar(f.dbz);
       g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high";
-      g.globalAlpha = .85; g.drawImage(f.cv, 0, -64, 4 * MET, 4 * MET); g.globalAlpha = 1;
+      g.globalAlpha = .85; g.drawImage(f.cv, (J.ox - V.cx) * V.k + W / 2, (J.oy - V.cy) * V.k + H / 2, 2 * MET * V.k, 2 * MET * V.k); g.globalAlpha = 1;
     }
-    const x = J.cx * 2, y = (J.cy - 32) * 2;
-    g.beginPath(); g.arc(x, y, 8, 0, 7); g.fillStyle = "#fff"; g.fill();
-    g.beginPath(); g.arc(x, y, 5, 0, 7); g.fillStyle = "#e23b2e"; g.fill();
+    const x = (J.ox + J.cx - V.cx) * V.k + W / 2, y = (J.oy + J.cy - V.cy) * V.k + H / 2;
+    g.beginPath(); g.arc(x, y, 9, 0, 7); g.fillStyle = "#fff"; g.fill();
+    g.beginPath(); g.arc(x, y, 6, 0, 7); g.fillStyle = estado.gps ? "#1e7bff" : "#e23b2e"; g.fill();
+    // escala em km
+    const pxKm = V.k / KMPX(E.c), alvo = 110 / pxKm, nice = [1, 2, 5, 10, 20, 50, 100].filter(n => n <= alvo).pop() || 1, larg = nice * pxKm;
+    g.fillStyle = "rgba(255,255,255,.85)"; g.fillRect(10, H - 30, larg + 16, 22);
+    g.fillStyle = "#14202e"; g.fillRect(18, H - 14, larg, 3); g.font = "bold 13px system-ui, sans-serif"; g.textBaseline = "alphabetic"; g.fillText(nice + " km", 18, H - 18);
     const previsao = f.tipo === "f", txt = previsao ? `PREVISÃO · ${hora(f.time)} (+${hm(f.min)})` : (i === E.agora ? `AGORA · radar das ${hora(f.time)}` : `RADAR · ${hora(f.time)}`);
     g.font = "bold 19px system-ui, sans-serif";
     const w = g.measureText(txt).width + 22;
@@ -1109,14 +1165,14 @@ carregar();
     if (!E) return false;
     if (!E.carregando) E.carregando = (async () => {
       await Promise.all(E.frames.map(async (f, i) => { if (f.tipo === "p" && !f.dbz) f.dbz = await lerDbz(E.quadros[i], E.J); }));
-      const W = 2 * MET, v = E.res ? E.res.v : {x: 0, y: 0}, ult = E.frames[E.agora];
+      const Wd = 2 * MET, v = E.res ? E.res.v : {x: 0, y: 0}, ult = E.frames[E.agora];
       let fonte = await lerMosaico(E.quadros[E.agora], E.J);
-      if (!fonte) fonte = {dbz: ult.dbz, N: W, offx: 0, offy: 0};
+      if (!fonte) fonte = {dbz: ult.dbz, N: Wd, offx: 0, offy: 0};
       for (let k = 1; k <= 12; k++) {
-        const sx = Math.round(v.x * k), sy = Math.round(v.y * k), out = new Float32Array(W * W).fill(-32);
-        for (let y = 0; y < W; y++) {
+        const sx = Math.round(v.x * k), sy = Math.round(v.y * k), out = new Float32Array(Wd * Wd).fill(-32);
+        for (let y = 0; y < Wd; y++) {
           const yy = fonte.offy + y - sy; if (yy < 0 || yy >= fonte.N) continue;
-          for (let x = 0; x < W; x++) { const xx = fonte.offx + x - sx; if (xx >= 0 && xx < fonte.N) out[y * W + x] = fonte.dbz[yy * fonte.N + xx]; }
+          for (let x = 0; x < Wd; x++) { const xx = fonte.offx + x - sx; if (xx >= 0 && xx < fonte.N) out[y * Wd + x] = fonte.dbz[yy * fonte.N + xx]; }
         }
         E.frames.push({tipo: "f", min: k * 10, time: ult.time + k * 600, dbz: out, cv: null});
       }
@@ -1142,30 +1198,8 @@ carregar();
     passo();
   }
 
-  // ----- Onde estou (localizacao do aparelho) -----
-  let onde = null;                              // {lat, lon} quando o botao esta ligado
-  const btnOnde = $("radar-onde");
-  function marcarOnde(ligado) { btnOnde.setAttribute("aria-pressed", ligado); try { ligado ? localStorage.setItem("radarOnde", "1") : localStorage.removeItem("radarOnde"); } catch (e) {} }
-  function pedirPosicao(silencioso) {
-    return new Promise(res => {
-      if (!navigator.geolocation) { if (!silencioso) $("radar-det").textContent = "Este aparelho não informa a localização."; return res(false); }
-      navigator.geolocation.getCurrentPosition(p => { onde = {lat: p.coords.latitude, lon: p.coords.longitude, prec: Math.round(p.coords.accuracy)}; res(true); },
-        () => { if (!silencioso) { $("radar-det").textContent = "Não consegui a sua localização. Libere o acesso no navegador e tente de novo."; } res(false); },
-        {enableHighAccuracy: true, maximumAge: 60 * 1000, timeout: 20000});
-    });
-  }
-  btnOnde.addEventListener("click", async () => {
-    if (btnOnde.getAttribute("aria-pressed") === "true") { onde = null; marcarOnde(false); window.carregarRadar(); return; }
-    btnOnde.textContent = "📍 Buscando…";
-    const ok = await pedirPosicao(false);
-    btnOnde.textContent = "📍 Onde estou";
-    if (ok) { marcarOnde(true); window.carregarRadar(); }
-  });
-  // escolher uma cidade nos botoes desliga o "onde estou"
-  document.addEventListener("click", e => { if (e.target.closest && e.target.closest(".cidades button")) { onde = null; marcarOnde(false); } }, true);
-
   window.carregarRadar = async function () {
-    const meu = ++pedido, c = onde ? {nome: "Minha localização" + (onde.prec ? " (±" + (onde.prec >= 1000 ? Math.round(onde.prec / 1000) + " km" : onde.prec + " m") + ")" : ""), lat: onde.lat, lon: onde.lon} : CIDADES[cidade];
+    const meu = ++pedido, c = lugar();
     parar();
     $("radar-titulo").textContent = "Chuva agora · " + c.nome;
     $("radar-frase").textContent = "Lendo o radar…"; $("radar-det").textContent = ""; $("radar-previsao").hidden = true;
@@ -1175,10 +1209,12 @@ carregar();
       if (meu !== pedido) return;
       host = d.host; quadros = d.radar.past.slice(-12);
       const J = janela(c), ult = quadros.length - 1;
-      const [mapa, sem, ...mats] = await Promise.all([prepararMapa(c, J), semCobertura(J), ...quadros.slice(-4).map(q => lerDbz(q, J))]);
+      const [sem, ...mats] = await Promise.all([semCobertura(J), ...quadros.slice(-4).map(q => lerDbz(q, J))]);
       if (meu !== pedido) return;
-      estado = {J, mapa, quadros, agora: ult, res: null, frames: quadros.map(q => ({tipo: "p", time: q.time, dbz: null, cv: null})), prontos: false, carregando: null, atual: ult};
+      const antiga = estado && estado.vista && Math.hypot(estado.J.ox - J.ox, estado.J.oy - J.oy) < 1 ? estado.vista : null;   // mesmo lugar: mantem o zoom que a pessoa escolheu
+      estado = {J, c, gps: c.gps, vista: antiga || vistaInicial(J), quadros, agora: ult, res: null, frames: quadros.map(q => ({tipo: "p", time: q.time, dbz: null, cv: null})), prontos: false, carregando: null, atual: ult};
       mats.forEach((m, k) => { estado.frames[ult - 3 + k].dbz = m; });
+      limitar(estado.vista);
       $("radar-barra").max = 23; $("radar-barra").value = ult;
       desenhar(ult);
       if (sem) { $("radar-frase").textContent = "Sem cobertura de radar neste local"; $("radar-det").textContent = "O radar gratuito não alcança aqui, então não dá para prever a chuva."; return; }
@@ -1190,7 +1226,7 @@ carregar();
       if (meu === pedido) { $("radar-frase").textContent = "Não consegui ler o radar agora."; $("radar-det").textContent = "Tente atualizar em alguns minutos."; }
     }
   };
-  $("radar-play").addEventListener("click", () => { if (estado && estado.mapa) animar(); });
+  $("radar-play").addEventListener("click", () => { if (estado) animar(); });
   $("radar-barra").addEventListener("input", async e => {
     parar();
     const i = Number(e.target.value), E = estado;
@@ -1199,12 +1235,7 @@ carregar();
     if (E.frames[i]) desenhar(i);
   });
   setInterval(() => { if (document.visibilityState === "visible" && !anim) window.carregarRadar(); }, 5 * 60 * 1000);
-  // se o "onde estou" estava ligado da ultima vez, tenta de novo sem perguntar nada (so funciona se o navegador ja deixou)
-  (async () => {
-    let ligado = false; try { ligado = localStorage.getItem("radarOnde") === "1"; } catch (e) {}
-    if (ligado && await pedirPosicao(true)) btnOnde.setAttribute("aria-pressed", "true");
-    window.carregarRadar();
-  })();
+  if (!iniciando) window.carregarRadar();
 })();
 
 // ---------- Noticias (arquivo atualizado pelo GitHub a cada 3 horas) ----------
@@ -1263,7 +1294,7 @@ const fmtQuando = s => { // "2026-11-14 23:59" -> "sáb 14/11 23h59"
 };
 function desenharRio() {
   const r = dadosRobo && dadosRobo.rio;
-  if (cidade !== "blumenau" || !r) { $("rio").hidden = true; return; }
+  if (!ehLocal("blumenau") || !r) { $("rio").hidden = true; return; }
   const cor = {"Normalidade": "#2fa66a", "Observação": "#d4a90f", "Atenção": "#ee8a1e", "Alerta": "#d9453b", "Alerta máximo": "#8e1b2c"};
   const faixas = [30, 10, 20, 20, 20];
   const cores = ["#2fa66a", "#e6c229", "#ee8a1e", "#d9453b", "#8e1b2c"];

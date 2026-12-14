@@ -139,11 +139,15 @@ if (fam === "accessoryInline") {
   const s = w.addText(r ? (r.estado === "chovendo" ? "para" : r.estado === "chega" ? "chove" : r.estado === "possivel" ? "talvez" : "seco") : "");
   s.font = Font.systemFont(9); s.centerAlignText();
 } else if (fam === "accessoryRectangular") {
-  const a = w.addText(r ? r.titulo + " · " + lugar.nome : aviso); a.font = Font.boldSystemFont(13); a.minimumScaleFactor = .7; a.lineLimit = 1;
-  if (r) {
-    const b = w.addText(r.estado === "seca" ? "Sem chuva nas próximas 2 h" : r.rotulo + " " + r.valor); b.font = Font.systemFont(12); b.lineLimit = 1;
-    const im = w.addImage(desenharLinha(r, 320, 36, false)); im.imageSize = new Size(150, 16);
-  }
+  // tela de bloqueio: como está agora, quando muda e de que hora é o radar
+  const agoraTxt = !r ? aviso : r.estado === "chovendo" ? "Agora: " + r.titulo.toLowerCase() : r.estado === "semradar" ? "Sem radar aqui" : "Agora: sem chuva";
+  const mudaTxt = !r ? "" : r.estado === "chovendo" ? (r.min === null ? "Sem previsão de parar" : "Termina em " + r.valor)
+    : r.estado === "chega" ? "Começa em " + r.valor : r.estado === "possivel" ? "Talvez chova em " + r.valor
+    : r.estado === "seca" ? "Sem chuva em 2 h" : "";
+  const a = w.addText(agoraTxt); a.font = Font.systemFont(12); a.minimumScaleFactor = .7; a.lineLimit = 1;
+  if (mudaTxt) { const b = w.addText(mudaTxt); b.font = Font.boldSystemFont(16); b.minimumScaleFactor = .6; b.lineLimit = 1; }
+  const radarHora = new Date(Date.now() - atraso * 60000).toLocaleTimeString("pt-BR", {hour: "2-digit", minute: "2-digit"});
+  const d = w.addText(lugar.nome + (r ? " · radar " + radarHora : "")); d.font = Font.systemFont(10); d.textOpacity = .7; d.lineLimit = 1;
 } else {
   w.backgroundColor = new Color("#000000"); w.setPadding(14, 16, 12, 16);
   const topo = w.addStack(); topo.centerAlignContent();

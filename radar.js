@@ -226,11 +226,13 @@ async function enderecoDe(lat, lon) {
   const latDe = y => Math.atan(Math.sinh(Math.PI * (1 - 2 * y / (T * (1 << Z))))) * 180 / Math.PI;
   const cantos = J => { const x0 = J.ox, x1 = J.ox + 2 * MET, y0 = J.oy, y1 = J.oy + 2 * MET; return [[lonDe(x0), latDe(y0)], [lonDe(x1), latDe(y0)], [lonDe(x1), latDe(y1)], [lonDe(x0), latDe(y1)]]; };
   // opacidade da chuva: forte de longe, mais leve ao aproximar (para nao cobrir ruas e bairros)
-  const OP = ["interpolate", ["linear"], ["zoom"], 8, .92, 12, .9, 15, .85, 18, .8];
+  const OP = ["interpolate", ["linear"], ["zoom"], 8, .9, 12, .8, 15, .7, 18, .62];
   const OP_NUV = ["interpolate", ["linear"], ["zoom"], 6, .8, 9, .65, 12, .15];
   const GOES = "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GOES-East_ABI_GeoColor/default/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png";
   const SAT = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}";
-  let mapa = null, mapaPronto = null, marcador = null, modoSat = false, modo3d = false, nuvens = false, seq = 0;
+  const INI = window.RADAR_INICIAL || {};   // a pagina so do mapa abre ja em satelite + 3D
+  let mapa = null, mapaPronto = null, marcador = null, modoSat = !!INI.sat, modo3d = !!INI.d3, nuvens = false, seq = 0;
+  const zoomIni = () => modo3d ? 11.6 : ZOOM_INI, margem = () => ({top: 0, left: 0, right: 0, bottom: INI.margemBaixo || 0});
 
   function carregarLib() {
     if (window.maplibregl) return Promise.resolve();
@@ -264,9 +266,12 @@ async function enderecoDe(lat, lon) {
     }
     const b3 = L("building-3d"); if (b3) b3.minzoom = 13;
     st.sources.sat = {type: "raster", tiles: [SAT], tileSize: 256, maxzoom: 19, attribution: "Esri"};
+    st.sources.dem = {type: "raster-dem", tiles: ["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"], encoding: "terrarium", tileSize: 256, maxzoom: 14, attribution: "Mapzen/AWS"};
     st.sources.goes = {type: "raster", tiles: [GOES], tileSize: 256, maxzoom: 7, attribution: "NASA GIBS"};
     const antes = st.layers.findIndex(l => l.id === "building");
     st.layers.splice(antes, 0, {id: "sat", type: "raster", source: "sat", layout: {visibility: "none"}, paint: {"raster-fade-duration": 300}});
+    st.layers.splice(antes + 1, 0, {id: "relevo", type: "hillshade", source: "dem", layout: {visibility: "none"},
+      paint: {"hillshade-exaggeration": .55, "hillshade-shadow-color": "#0a1220", "hillshade-highlight-color": "#ffffff", "hillshade-accent-color": "#223046", "hillshade-illumination-direction": 315}});
     const aq = st.layers.findIndex(l => l.id === "waterway_line_label");
     st.layers.splice(aq, 0, {id: "nuvens", type: "raster", source: "goes", layout: {visibility: "none"}, paint: {"raster-opacity": OP_NUV, "raster-fade-duration": 400}});
     return st;
@@ -276,7 +281,7 @@ async function enderecoDe(lat, lon) {
     mapaPronto = (async () => {
       await carregarLib();
       const st = ajustarEstilo(await (await fetch("https://tiles.openfreemap.org/styles/liberty")).json());
-      const m = new maplibregl.Map({container: "radar-gl", style: st, center: [c.lon, c.lat], zoom: ZOOM_INI, minZoom: 7.5, maxZoom: 18.5, maxPitch: 70,
+      const m = new maplibregl.Map({container: "radar-gl", style: st, center: [c.lon, c.lat], zoom: zoomIni(), pitch: modo3d ? 60 : 0, bearing: modo3d ? -12 : 0, padding: margem(), minZoom: 7.5, maxZoom: 18.5, maxPitch: 75,
         pitchWithRotate: false, dragRotate: false, attributionControl: false, fadeDuration: 250});
       m.touchZoomRotate.disableRotation();
       m.addControl(new maplibregl.ScaleControl({unit: "metric"}), "bottom-left");
@@ -286,11 +291,29 @@ async function enderecoDe(lat, lon) {
     return mapaPronto;
   }
   // imagem do quadro: ampliada e suavizada para nao aparecer em "quadradinhos" quando se aproxima
+  // textura de nuvem: ruido em varias escalas (grande + fino) que da o aspecto "esfarrapado" da chuva de verdade
+  let _ruido = null;
+  function ruido(n) {
+    if (_ruido && _ruido.width === n) return _ruido;
+    const o = document.createElement("canvas"); o.width = o.height = n;
+    const g = o.getContext("2d"); g.fillStyle = "rgba(255,255,255,.35)"; g.fillRect(0, 0, n, n);
+    g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high";
+    for (const [r, p] of [[5, .5], [12, .45], [28, .4], [60, .3], [130, .2]]) {
+      const c = document.createElement("canvas"); c.width = c.height = r;
+      const cg = c.getContext("2d"), im = cg.createImageData(r, r);
+      for (let i = 0; i < r * r; i++) { im.data[i * 4] = im.data[i * 4 + 1] = im.data[i * 4 + 2] = 255; im.data[i * 4 + 3] = Math.random() * 255; }
+      cg.putImageData(im, 0, 0); g.globalAlpha = p; g.drawImage(c, 0, 0, n, n);
+    }
+    return _ruido = o;
+  }
   function suave(cv) {
     const n = cv.width * 3, o = document.createElement("canvas"); o.width = o.height = n;
     const g = o.getContext("2d"); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high";
-    try { g.filter = "blur(2.5px)"; } catch (e) {}
-    g.drawImage(cv, 0, 0, n, n); return o;
+    try { g.filter = "blur(3.5px)"; } catch (e) {}
+    g.drawImage(cv, 0, 0, n, n);
+    try { g.filter = "none"; } catch (e) {}
+    g.globalCompositeOperation = "destination-in"; g.drawImage(ruido(n), 0, 0);   // a chuva ganha o desenho irregular da nuvem
+    return o;
   }
   function camadaQuadro(E, i) {
     const f = E.frames[i]; if (!f || !f.dbz) return null;
@@ -310,7 +333,7 @@ async function enderecoDe(lat, lon) {
   }
   function vistaInicial(animar) {
     const E = estado; if (!E || !mapa) return;
-    const op = {center: [E.c.lon, E.c.lat], zoom: ZOOM_INI, pitch: modo3d ? 60 : 0, bearing: 0};
+    const op = {center: [E.c.lon, E.c.lat], zoom: zoomIni(), pitch: modo3d ? 60 : 0, bearing: modo3d ? -12 : 0, padding: margem()};
     if (animar) mapa.flyTo({...op, duration: 1400, essential: true}); else mapa.jumpTo(op);
   }
   function marcarPonto(c) {
@@ -324,6 +347,9 @@ async function enderecoDe(lat, lon) {
     mapa.setLayoutProperty("sat", "visibility", modoSat ? "visible" : "none");
     mapa.setLayoutProperty("building", "visibility", modoSat ? "none" : "visible");
     mapa.setLayoutProperty("nuvens", "visibility", nuvens ? "visible" : "none");
+    mapa.setLayoutProperty("relevo", "visibility", modoSat || modo3d ? "visible" : "none");
+    try { mapa.setTerrain(modo3d ? {source: "dem", exaggeration: 1.3} : null); } catch (e) {}
+    alternar("radar-sat", modoSat); alternar("radar-3d", modo3d);
     // sobre o satelite as letras ficam brancas com contorno escuro
     for (const id of ["label_city", "label_city_capital", "label_town", "label_other", "label_village", "highway-name-major", "highway-name-minor", "highway-name-path"]) {
       if (!mapa.getLayer(id)) continue;
@@ -337,8 +363,8 @@ async function enderecoDe(lat, lon) {
   $("radar-sat").addEventListener("click", () => { modoSat = !modoSat; alternar("radar-sat", modoSat); aplicarModos(); });
   $("radar-nuv").addEventListener("click", () => { nuvens = !nuvens; alternar("radar-nuv", nuvens); aplicarModos(); });
   $("radar-3d").addEventListener("click", () => {
-    if (!mapa) return; modo3d = !modo3d; alternar("radar-3d", modo3d);
-    mapa.easeTo({pitch: modo3d ? 60 : 0, bearing: modo3d ? -15 : 0, zoom: modo3d ? Math.max(mapa.getZoom(), 14.5) : mapa.getZoom(), duration: 900});
+    if (!mapa) return; modo3d = !modo3d; aplicarModos();
+    mapa.easeTo({pitch: modo3d ? 60 : 0, bearing: modo3d ? -12 : 0, zoom: modo3d ? Math.max(mapa.getZoom(), 12.5) : mapa.getZoom(), duration: 1100});
   });
 
   function desenhar(i) {

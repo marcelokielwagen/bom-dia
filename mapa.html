@@ -9,19 +9,19 @@
 <link rel="apple-touch-icon" href="icons/icone-180.png">
 <title>Mapa do tempo</title>
 <script>/* Confere se existe versao mais nova do site; se existir, recarrega ignorando a copia guardada (atualizada por scripts/nova_versao.py) */
-(function(){var B="20261214192505";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregouMapa";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
+(function(){var B="20261214193401";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregouMapa";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
 <style>
 :root{--sans:"Manrope","Segoe UI",system-ui,sans-serif;--ink:#eef1ff;--soft:#a9b3d6;--chip:rgba(238,241,255,.1);--accent:#9db4ff;--on-ink:#0b1026}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#0b1026;color:var(--ink);font:15px/1.4 var(--sans);overscroll-behavior:none}
-body{display:flex;flex-direction:column;height:100dvh;padding-top:env(safe-area-inset-top)}
-.radar-mapa{position:relative;flex:1;min-height:0;overflow:hidden;background:#16203a}
+body{height:100dvh;overflow:hidden}
+.radar-mapa{position:absolute;inset:0;overflow:hidden;background:#16203a}
 #radar-gl{position:absolute;inset:0}
-.radar-tag{position:absolute;left:10px;top:10px;z-index:2;padding:5px 10px;border-radius:8px;font:700 13px/17px var(--sans);color:#fff;background:rgba(18,28,42,.82);pointer-events:none}
+.radar-tag{position:absolute;left:12px;top:calc(12px + env(safe-area-inset-top));backdrop-filter:blur(10px);z-index:2;padding:5px 10px;border-radius:8px;font:700 13px/17px var(--sans);color:#fff;background:rgba(18,28,42,.82);pointer-events:none}
 .radar-tag.prev{background:rgba(196,106,0,.94)}
-.radar-det{position:absolute;left:10px;top:46px;z-index:2;max-width:calc(100% - 70px);padding:4px 10px;border-radius:8px;font:600 12px/16px var(--sans);color:#fff;background:rgba(18,28,42,.72);pointer-events:none}
+.radar-det{position:absolute;left:12px;top:calc(48px + env(safe-area-inset-top));backdrop-filter:blur(10px);z-index:2;max-width:calc(100% - 70px);padding:4px 10px;border-radius:8px;font:600 12px/16px var(--sans);color:#fff;background:rgba(18,28,42,.72);pointer-events:none}
 .radar-det:empty{display:none}
-.radar-zoom{position:absolute;right:10px;top:10px;z-index:2;display:flex;flex-direction:column;gap:6px}
+.radar-zoom{position:absolute;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:2;display:flex;flex-direction:column;gap:6px}
 .radar-zoom button{width:40px;height:40px;border:0;border-radius:11px;background:rgba(255,255,255,.93);color:#14202e;font:700 22px/1 var(--sans);cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 .radar-zoom button.pq{height:34px;font-size:16px;transition:background .15s}
 .radar-zoom button#radar-3d{font-size:13px;font-weight:800}
@@ -30,7 +30,9 @@ body{display:flex;flex-direction:column;height:100dvh;padding-top:env(safe-area-
 .meu-ponto.gps{background:#1e7bff;--p:30,123,255}
 @keyframes pulso{0%{box-shadow:0 0 0 0 rgba(var(--p,226,59,46),.6)}100%{box-shadow:0 0 0 24px rgba(var(--p,226,59,46),0)}}
 .maplibregl-ctrl-scale{font-size:10px}
-.painel{padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#0b1026;border-top:1px solid rgba(255,255,255,.08)}
+.painel{position:absolute;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:3;padding:12px 16px 10px;border-radius:24px;background:rgba(10,16,36,.6);-webkit-backdrop-filter:blur(20px) saturate(1.5);backdrop-filter:blur(20px) saturate(1.5);border:1px solid rgba(255,255,255,.16);box-shadow:0 14px 40px -12px rgba(0,0,0,.6)}
+@media (min-width:700px){.painel{left:50%;right:auto;width:560px;transform:translateX(-50%)}}
+.maplibregl-ctrl-bottom-left{margin-bottom:150px}
 .radar-ctl{display:flex;align-items:center;gap:10px;font-size:.85rem}
 .radar-ctl .rel{color:var(--soft);flex:1;min-width:0}
 #radar-play{width:50px;height:50px;border:0;border-radius:50%;padding:0;display:grid;place-items:center;background:linear-gradient(135deg,#2f7be0,#7a4fe0);box-shadow:0 6px 14px -6px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.35);cursor:pointer;transition:transform .12s;flex:none}
@@ -46,7 +48,7 @@ body{display:flex;flex-direction:column;height:100dvh;padding-top:env(safe-area-
 .radar-escala span:nth-child(1){left:0}
 .radar-escala span:nth-child(2){left:47.8%;transform:translateX(-50%)}
 .radar-escala span:nth-child(3){right:0}
-.radar-cred{font-size:.6rem;color:var(--soft);margin-top:6px;opacity:.8}
+.radar-cred{font-size:.58rem;color:var(--soft);margin-top:6px;opacity:.75;line-height:1.3}
 .radar-cred a{color:inherit}
 </style>
 </head>
@@ -72,7 +74,7 @@ body{display:flex;flex-direction:column;height:100dvh;padding-top:env(safe-area-
   </div>
   <input type="range" id="radar-barra" min="0" max="23" value="11" step="1" aria-label="Linha do tempo do radar: passado e previsão">
   <div class="radar-escala"><span>−2 h</span><span>agora</span><span>+2 h (previsão)</span></div>
-  <div class="radar-cred">Radar: <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> · Mapa: © <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a>, <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Satélite: Esri · Nuvens: NASA GIBS (GOES). A previsão das próximas 2 horas é uma estimativa: a chuva é empurrada no rumo em que andou nos últimos 30 minutos.</div>
+  <div class="radar-cred">Radar <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> · Mapa © <a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a>/<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OSM</a> · Satélite Esri · Relevo Mapzen/AWS · Nuvens NASA GOES · previsão de 2 h é estimativa</div>
 </div>
 <!-- usados pelo radar.js, mas que esta pagina nao mostra -->
 <p id="radar-frase" hidden></p>
@@ -110,7 +112,8 @@ function atualizarLocal(silencioso) {
 }
 $("btn-local").addEventListener("click", () => atualizarLocal(false));
 </script>
-<script src="radar.js?v=20261214192505"></script>
+<script>window.RADAR_INICIAL = {sat: true, d3: true, margemBaixo: 150};</script>
+<script src="radar.js?v=20261214193401"></script>
 <script>
 if (!posicao) atualizarLocal(true);   // sem posicao vinda do widget: tenta o GPS (se o navegador ja deixou, sem perguntar de novo)
 </script>

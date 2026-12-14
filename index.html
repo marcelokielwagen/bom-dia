@@ -310,10 +310,18 @@ footer a{color:inherit}
 .radar-tira i{flex:1;height:22px;border-radius:6px;background:var(--chip)}
 .radar-eixo{display:flex;justify-content:space-between;font-size:.68rem;color:var(--soft);margin-bottom:12px}
 .radar-mapa{position:relative;border-radius:16px;overflow:hidden;background:var(--chip);aspect-ratio:4/3}
-[data-ceu^="noite"] .radar-mapa canvas{filter:brightness(.72) contrast(1.05)}
-.radar-mapa canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
-.radar-mapa canvas:active{cursor:grabbing}
-.radar-zoom{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
+[data-ceu^="noite"] .radar-mapa .maplibregl-canvas{filter:brightness(.8) contrast(1.05)}
+#radar-gl{position:absolute;inset:0}
+.radar-tag{position:absolute;left:8px;top:8px;z-index:2;padding:4px 8px;border-radius:7px;font:700 12px/16px var(--sans);color:#fff;background:rgba(18,28,42,.8);pointer-events:none}
+.radar-tag.prev{background:rgba(196,106,0,.94)}
+.radar-zoom button.pq{width:36px;height:30px;font-size:15px;transition:background .15s}
+.radar-zoom button#radar-3d{font-size:12px;font-weight:800}
+.radar-zoom button[aria-pressed="true"]{background:#2f7be0;color:#fff}
+.meu-ponto{width:16px;height:16px;border-radius:50%;background:#e23b2e;border:3px solid #fff;box-sizing:border-box;animation:pulso 2s ease-out infinite}
+.meu-ponto.gps{background:#1e7bff;--p:30,123,255}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(var(--p,226,59,46),.6)}100%{box-shadow:0 0 0 24px rgba(var(--p,226,59,46),0)}}
+.maplibregl-ctrl-scale{font-size:10px}
+.radar-zoom{position:absolute;right:8px;top:8px;z-index:2;display:flex;flex-direction:column;gap:6px}
 .radar-zoom button{width:36px;height:36px;border:0;border-radius:10px;background:rgba(255,255,255,.92);color:#14202e;font:700 20px/1 var(--sans);cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.25)}
 .radar-ctl{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:.8rem;flex-wrap:wrap}
 .radar-ctl button{border:0;border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;background:var(--accent);color:var(--on-ink,#fff);cursor:pointer}
@@ -395,11 +403,15 @@ footer a{color:inherit}
           <div class="radar-eixo"><span>agora</span><span>+30 min</span><span>+1 h</span><span>+1h30</span><span>+2 h</span></div>
         </div>
         <div class="radar-mapa">
-          <canvas id="radar-canvas" width="640" height="480" aria-label="Mapa do radar: arraste para mover, pince ou use + e − para aproximar"></canvas>
+          <div id="radar-gl" aria-label="Mapa do radar: arraste para mover, pince ou use + e − para aproximar"></div>
+          <div class="radar-tag" id="radar-tag"></div>
           <div class="radar-zoom">
             <button type="button" id="radar-mais" aria-label="Aproximar">+</button>
             <button type="button" id="radar-menos" aria-label="Afastar">−</button>
             <button type="button" id="radar-centro" aria-label="Voltar para o meu ponto">◎</button>
+            <button type="button" id="radar-sat" class="pq" aria-pressed="false" aria-label="Satélite">🛰️</button>
+            <button type="button" id="radar-3d" class="pq" aria-pressed="false" aria-label="Visão 3D">3D</button>
+            <button type="button" id="radar-nuv" class="pq" aria-pressed="false" aria-label="Nuvens do satélite">☁️</button>
           </div>
         </div>
         <div class="radar-ctl">
@@ -1091,98 +1103,136 @@ $("btn-onde").addEventListener("click", async () => {
     return g.getImageData(Math.min(T - 1, Math.floor(wx - tx * T)), Math.min(T - 1, Math.floor(wy - ty * T)), 1, 1).data[3] >= 128;
   }
 
-  // ----- Mapa: zoom, arrasto, pinca (a vista e (cx,cy) em px do zoom 7 e k = px de tela por px do zoom 7) -----
-  // O desenho do mapa tem o mesmo tamanho (em px) que aparece na tela: assim os nomes das ruas e cidades saem legiveis
-  const cvR = $("radar-canvas"), K_MAX = 600;
-  let W = 340, H = 255, K_MIN = 1.4;
-  function medir() {
-    const w = Math.max(240, Math.round(cvR.getBoundingClientRect().width) || 340);
-    cvR.width = w; cvR.height = Math.round(w * 0.75); W = cvR.width; H = cvR.height; K_MIN = W / (2 * MET);
-  }
-  medir();
-  window.addEventListener("resize", () => { medir(); if (estado) { limitar(estado.vista); agendar(); } });
-  const tilesMapa = new Map();
-  let agendado = false;
-  function agendar() { if (agendado) return; agendado = true; requestAnimationFrame(() => { agendado = false; if (estado) desenhar(estado.atual); }); }
-  function tileMapa(z, x, y) {
-    const n = 1 << z; if (y < 0 || y >= n || x < 0 || x >= n) return null;
-    const k = z + "/" + x + "/" + y; let t = tilesMapa.get(k);
-    if (!t) {
-      if (tilesMapa.size > 300) tilesMapa.clear();
-      t = {img: null}; tilesMapa.set(k, t);
-      const i = new Image(); i.onload = () => { t.img = i; agendar(); }; i.src = `https://tile.openstreetmap.org/${k}.png`;
-    }
-    return t;
-  }
-  function fundoMapa(g, V) {
-    const zb = Math.max(5, Math.min(17, Math.floor(7 + Math.log2(V.k / 1.0)))), f = 1 << (zb - 7), tam = T / f * V.k;
-    const x0 = V.cx - W / 2 / V.k, x1 = V.cx + W / 2 / V.k, y0 = V.cy - H / 2 / V.k, y1 = V.cy + H / 2 / V.k;
-    for (let ty = Math.floor(y0 * f / T); ty <= Math.floor(y1 * f / T); ty++)
-      for (let tx = Math.floor(x0 * f / T); tx <= Math.floor(x1 * f / T); tx++) {
-        const sx = (tx * T / f - V.cx) * V.k + W / 2, sy = (ty * T / f - V.cy) * V.k + H / 2, t = tileMapa(zb, tx, ty);
-        if (t && t.img) g.drawImage(t.img, sx, sy, tam + 0.6, tam + 0.6);
-        else { const p = zb > 5 ? tileMapa(zb - 1, tx >> 1, ty >> 1) : null; if (p && p.img) g.drawImage(p.img, (tx & 1) * 128, (ty & 1) * 128, 128, 128, sx, sy, tam + 0.6, tam + 0.6); }
-      }
-  }
-  function limitar(V) {
-    const J = estado.J, hw = W / 2 / V.k, hh = H / 2 / V.k;
-    V.k = Math.min(K_MAX, Math.max(K_MIN, V.k));
-    V.cx = hw >= MET ? J.ox + MET : Math.min(J.ox + 2 * MET - hw, Math.max(J.ox + hw, V.cx));
-    V.cy = hh >= MET ? J.oy + MET : Math.min(J.oy + 2 * MET - hh, Math.max(J.oy + hh, V.cy));
-  }
-  function zoomEm(fator, sx, sy) {
-    const V = estado.vista, wx = V.cx + (sx - W / 2) / V.k, wy = V.cy + (sy - H / 2) / V.k;
-    V.k = Math.min(K_MAX, Math.max(K_MIN, V.k * fator));
-    V.cx = wx - (sx - W / 2) / V.k; V.cy = wy - (sy - H / 2) / V.k;
-    limitar(V); agendar();
-  }
-  function vistaInicial(J) { return {cx: J.ox + J.cx, cy: J.oy + J.cy, k: Math.max(K_MIN, W / 72)}; }
-  const ptrs = new Map();
-  const ponto = e => { const r = cvR.getBoundingClientRect(); return {x: (e.clientX - r.left) * W / r.width, y: (e.clientY - r.top) * H / r.height}; };
-  cvR.addEventListener("pointerdown", e => { cvR.setPointerCapture(e.pointerId); ptrs.set(e.pointerId, ponto(e)); });
-  cvR.addEventListener("pointermove", e => {
-    if (!estado || !ptrs.has(e.pointerId)) return;
-    const p = ponto(e), antes = ptrs.get(e.pointerId), V = estado.vista;
-    if (ptrs.size === 1) { V.cx -= (p.x - antes.x) / V.k; V.cy -= (p.y - antes.y) / V.k; limitar(V); }
-    else if (ptrs.size === 2) {
-      const outro = [...ptrs.entries()].find(([id]) => id !== e.pointerId)[1];
-      const d0 = Math.hypot(antes.x - outro.x, antes.y - outro.y), d1 = Math.hypot(p.x - outro.x, p.y - outro.y);
-      if (d0 > 0) zoomEm(d1 / d0, (p.x + outro.x) / 2, (p.y + outro.y) / 2);
-    }
-    ptrs.set(e.pointerId, p); agendar();
-  });
-  const soltar = e => ptrs.delete(e.pointerId);
-  cvR.addEventListener("pointerup", soltar); cvR.addEventListener("pointercancel", soltar);
-  cvR.addEventListener("wheel", e => { if (!estado) return; e.preventDefault(); const p = ponto(e); zoomEm(Math.exp(-e.deltaY * 0.0016), p.x, p.y); }, {passive: false});
-  cvR.addEventListener("dblclick", e => { if (!estado) return; const p = ponto(e); zoomEm(2, p.x, p.y); });
-  $("radar-mais").addEventListener("click", () => estado && zoomEm(1.6, W / 2, H / 2));
-  $("radar-menos").addEventListener("click", () => estado && zoomEm(1 / 1.6, W / 2, H / 2));
-  $("radar-centro").addEventListener("click", () => { if (estado) { estado.vista = vistaInicial(estado.J); agendar(); } });
+  // ----- Mapa 3D (MapLibre + mapa vetorial OpenFreeMap): as letras sao desenhadas pelo motor, entao acompanham o zoom -----
+  const ZOOM_INI = 9.6, CID_ATE = 12.4;      // a cidade some depois do 3o clique no "+" (9,6 -> 12,6)
+  const lonDe = x => x / (T * (1 << Z)) * 360 - 180;
+  const latDe = y => Math.atan(Math.sinh(Math.PI * (1 - 2 * y / (T * (1 << Z))))) * 180 / Math.PI;
+  const cantos = J => { const x0 = J.ox, x1 = J.ox + 2 * MET, y0 = J.oy, y1 = J.oy + 2 * MET; return [[lonDe(x0), latDe(y0)], [lonDe(x1), latDe(y0)], [lonDe(x1), latDe(y1)], [lonDe(x0), latDe(y1)]]; };
+  // opacidade da chuva: forte de longe, mais leve ao aproximar (para nao cobrir ruas e bairros)
+  const OP = ["interpolate", ["linear"], ["zoom"], 8, .85, 11, .72, 13, .5, 15, .36, 17, .26];
+  const OP_NUV = ["interpolate", ["linear"], ["zoom"], 6, .8, 9, .65, 12, .15];
+  const GOES = "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/GOES-East_ABI_GeoColor/default/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png";
+  const SAT = "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}";
+  let mapa = null, mapaPronto = null, marcador = null, modoSat = false, modo3d = false, nuvens = false, seq = 0;
 
-  function retangulo(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
-  function desenhar(i) {
-    const E = estado; if (!E) return;
-    const J = E.J, V = E.vista, g = cvR.getContext("2d"), f = E.frames[i];
-    E.atual = i; $("radar-barra").value = i;
-    g.fillStyle = "#cfd8dc"; g.fillRect(0, 0, W, H);
-    fundoMapa(g, V);
-    if (f && f.dbz) {
-      if (!f.cv) f.cv = pintar(f.dbz);
-      g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high";
-      g.globalAlpha = .85; g.drawImage(f.cv, (J.ox - V.cx) * V.k + W / 2, (J.oy - V.cy) * V.k + H / 2, 2 * MET * V.k, 2 * MET * V.k); g.globalAlpha = 1;
+  function carregarLib() {
+    if (window.maplibregl) return Promise.resolve();
+    return window._mlp || (window._mlp = new Promise((ok, falha) => {
+      const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css"; document.head.appendChild(l);
+      const s = document.createElement("script"); s.src = "https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js";
+      s.onload = ok; s.onerror = () => { window._mlp = null; falha(new Error("biblioteca do mapa")); }; document.head.appendChild(s);
+    }));
+  }
+  // Ajusta o estilo "liberty": cidade so nos primeiros zooms, bairros e ruas maiores e mais legiveis, satelite e nuvens escondidos
+  function ajustarEstilo(st) {
+    const L = id => st.layers.find(l => l.id === id);
+    const tam = (...p) => ["interpolate", ["linear"], ["zoom"], ...p];
+    for (const id of ["label_city", "label_city_capital", "label_town"]) {
+      const l = L(id); if (!l) continue;
+      l.maxzoom = CID_ATE;
+      l.layout["text-size"] = tam(7, 14, 10, 17, 12.4, 20);
+      l.paint["text-halo-width"] = 2; l.paint["text-color"] = "#0b1622";
     }
-    const x = (J.ox + J.cx - V.cx) * V.k + W / 2, y = (J.oy + J.cy - V.cy) * V.k + H / 2;
-    g.beginPath(); g.arc(x, y, 8, 0, 7); g.fillStyle = "#fff"; g.fill();
-    g.beginPath(); g.arc(x, y, 5.5, 0, 7); g.fillStyle = estado.gps ? "#1e7bff" : "#e23b2e"; g.fill();
-    // escala em km
-    const pxKm = V.k / KMPX(E.c), alvo = 80 / pxKm, nice = [1, 2, 5, 10, 20, 50, 100].filter(n => n <= alvo).pop() || 1, larg = nice * pxKm;
-    g.fillStyle = "rgba(255,255,255,.88)"; g.fillRect(8, H - 28, larg + 14, 20);
-    g.fillStyle = "#14202e"; g.fillRect(15, H - 14, larg, 2.5); g.font = "bold 11px system-ui, sans-serif"; g.textBaseline = "alphabetic"; g.fillText(nice + " km", 15, H - 17);
-    const previsao = f.tipo === "f", txt = previsao ? `PREVISÃO · ${hora(f.time)} (+${hm(f.min)})` : (i === E.agora ? `AGORA · radar das ${hora(f.time)}` : `RADAR · ${hora(f.time)}`);
-    g.font = "bold 12px system-ui, sans-serif";
-    const w = g.measureText(txt).width + 16;
-    retangulo(g, 8, 8, w, 24, 7); g.fillStyle = previsao ? "rgba(196,106,0,.94)" : "rgba(18,28,42,.8)"; g.fill();
-    g.fillStyle = "#fff"; g.textBaseline = "middle"; g.fillText(txt, 16, 21);
+    for (const id of ["label_other", "label_village"]) {
+      const l = L(id); if (!l) continue;
+      l.minzoom = 10.5; delete l.maxzoom;
+      Object.assign(l.layout, {"text-font": ["Noto Sans Bold"], "text-transform": "none", "text-letter-spacing": 0.01, "text-max-width": 7, "text-padding": 4,
+        "text-size": tam(10.5, 13, 13, 16, 16, 21)});
+      Object.assign(l.paint, {"text-color": "#12263a", "text-halo-color": "rgba(255,255,255,.95)", "text-halo-width": 2.2, "text-halo-blur": .5});
+    }
+    for (const [id, mz] of [["highway-name-major", 12.5], ["highway-name-minor", 14.2], ["highway-name-path", 15.5]]) {
+      const l = L(id); if (!l) continue;
+      l.minzoom = mz; l.layout["text-size"] = tam(12, 12, 14, 14, 17, 19);
+      l.paint["text-color"] = "#2b3a4a"; l.paint["text-halo-color"] = "rgba(255,255,255,.95)"; l.paint["text-halo-width"] = 2;
+    }
+    const b3 = L("building-3d"); if (b3) b3.minzoom = 13;
+    st.sources.sat = {type: "raster", tiles: [SAT], tileSize: 256, maxzoom: 19, attribution: "Esri"};
+    st.sources.goes = {type: "raster", tiles: [GOES], tileSize: 256, maxzoom: 7, attribution: "NASA GIBS"};
+    const antes = st.layers.findIndex(l => l.id === "building");
+    st.layers.splice(antes, 0, {id: "sat", type: "raster", source: "sat", layout: {visibility: "none"}, paint: {"raster-fade-duration": 300}});
+    const aq = st.layers.findIndex(l => l.id === "waterway_line_label");
+    st.layers.splice(aq, 0, {id: "nuvens", type: "raster", source: "goes", layout: {visibility: "none"}, paint: {"raster-opacity": OP_NUV, "raster-fade-duration": 400}});
+    return st;
+  }
+  function garantirMapa(c) {
+    if (mapaPronto) return mapaPronto;
+    mapaPronto = (async () => {
+      await carregarLib();
+      const st = ajustarEstilo(await (await fetch("https://tiles.openfreemap.org/styles/liberty")).json());
+      const m = new maplibregl.Map({container: "radar-gl", style: st, center: [c.lon, c.lat], zoom: ZOOM_INI, minZoom: 7.5, maxZoom: 18.5, maxPitch: 70,
+        pitchWithRotate: false, dragRotate: false, attributionControl: false, fadeDuration: 250});
+      m.touchZoomRotate.disableRotation();
+      m.addControl(new maplibregl.ScaleControl({unit: "metric"}), "bottom-left");
+      await new Promise((ok, falha) => { m.once("load", ok); m.once("error", e => { if (!m.loaded()) falha(e.error); }); });
+      mapa = m; return m;
+    })().catch(e => { mapaPronto = null; throw e; });
+    return mapaPronto;
+  }
+  // imagem do quadro: ampliada e suavizada para nao aparecer em "quadradinhos" quando se aproxima
+  function suave(cv) {
+    const n = cv.width * 3, o = document.createElement("canvas"); o.width = o.height = n;
+    const g = o.getContext("2d"); g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high";
+    try { g.filter = "blur(2.5px)"; } catch (e) {}
+    g.drawImage(cv, 0, 0, n, n); return o;
+  }
+  function camadaQuadro(E, i) {
+    const f = E.frames[i]; if (!f || !f.dbz) return null;
+    const id = "rq-" + E.id + "-" + i;
+    if (!mapa.getSource(id)) {
+      if (!f.url) f.url = suave(pintar(f.dbz)).toDataURL("image/png");
+      mapa.addSource(id, {type: "image", url: f.url, coordinates: cantos(E.J)});
+      mapa.addLayer({id, type: "raster", source: id, paint: {"raster-opacity": 0, "raster-opacity-transition": {duration: 380, delay: 0}, "raster-resampling": "linear"}}, "waterway_line_label");
+      E.camadas.push(id);
+    }
+    return id;
+  }
+  function limparQuadros(E) {
+    if (!E || !mapa) return;
+    for (const id of E.camadas) { if (mapa.getLayer(id)) mapa.removeLayer(id); if (mapa.getSource(id)) mapa.removeSource(id); }
+    E.camadas = [];
+  }
+  function vistaInicial(animar) {
+    const E = estado; if (!E || !mapa) return;
+    const op = {center: [E.c.lon, E.c.lat], zoom: ZOOM_INI, pitch: modo3d ? 60 : 0, bearing: 0};
+    if (animar) mapa.flyTo({...op, duration: 1400, essential: true}); else mapa.jumpTo(op);
+  }
+  function marcarPonto(c) {
+    if (marcador) marcador.remove();
+    const el = document.createElement("div"); el.className = "meu-ponto" + (c.gps ? " gps" : "");
+    marcador = new maplibregl.Marker({element: el}).setLngLat([c.lon, c.lat]).addTo(mapa);
+  }
+  function alternar(id, ligado) { const b = $(id); b.setAttribute("aria-pressed", ligado ? "true" : "false"); }
+  function aplicarModos() {
+    if (!mapa) return;
+    mapa.setLayoutProperty("sat", "visibility", modoSat ? "visible" : "none");
+    mapa.setLayoutProperty("building", "visibility", modoSat ? "none" : "visible");
+    mapa.setLayoutProperty("nuvens", "visibility", nuvens ? "visible" : "none");
+    // sobre o satelite as letras ficam brancas com contorno escuro
+    for (const id of ["label_city", "label_city_capital", "label_town", "label_other", "label_village", "highway-name-major", "highway-name-minor", "highway-name-path"]) {
+      if (!mapa.getLayer(id)) continue;
+      mapa.setPaintProperty(id, "text-color", modoSat ? "#ffffff" : (id.startsWith("highway") ? "#2b3a4a" : id.startsWith("label_c") || id === "label_town" ? "#0b1622" : "#12263a"));
+      mapa.setPaintProperty(id, "text-halo-color", modoSat ? "rgba(0,0,0,.8)" : "rgba(255,255,255,.95)");
+    }
+  }
+  $("radar-mais").addEventListener("click", () => mapa && mapa.zoomIn({duration: 450}));
+  $("radar-menos").addEventListener("click", () => mapa && mapa.zoomOut({duration: 450}));
+  $("radar-centro").addEventListener("click", () => vistaInicial(true));
+  $("radar-sat").addEventListener("click", () => { modoSat = !modoSat; alternar("radar-sat", modoSat); aplicarModos(); });
+  $("radar-nuv").addEventListener("click", () => { nuvens = !nuvens; alternar("radar-nuv", nuvens); aplicarModos(); });
+  $("radar-3d").addEventListener("click", () => {
+    if (!mapa) return; modo3d = !modo3d; alternar("radar-3d", modo3d);
+    mapa.easeTo({pitch: modo3d ? 60 : 0, bearing: modo3d ? -15 : 0, zoom: modo3d ? Math.max(mapa.getZoom(), 14.5) : mapa.getZoom(), duration: 900});
+  });
+
+  function desenhar(i) {
+    const E = estado; if (!E || !mapa) return;
+    const f = E.frames[i];
+    E.atual = i; $("radar-barra").value = i;
+    const id = f && f.dbz ? camadaQuadro(E, i) : null;
+    for (const c of E.camadas) mapa.setPaintProperty(c, "raster-opacity", c === id ? OP : 0);
+    const previsao = f.tipo === "f", tag = $("radar-tag");
+    tag.className = "radar-tag" + (previsao ? " prev" : "");
+    tag.textContent = previsao ? `PREVISÃO · ${hora(f.time)} (+${hm(f.min)})` : (i === E.agora ? `AGORA · radar das ${hora(f.time)}` : `RADAR · ${hora(f.time)}`);
     $("radar-rel").textContent = previsao ? `Previsão para ${hora(f.time)} — estimativa` : `Radar das ${hora(f.time)}` + (i === E.agora ? " (mais recente)" : "");
   }
 
@@ -1243,10 +1293,15 @@ $("btn-onde").addEventListener("click", async () => {
       const J = janela(c), ult = quadros.length - 1;
       const [sem, ...mats] = await Promise.all([semCobertura(J), ...quadros.slice(-4).map(q => lerDbz(q, J))]);
       if (meu !== pedido) return;
-      const antiga = estado && estado.vista && Math.hypot(estado.J.ox - J.ox, estado.J.oy - J.oy) < 1 ? estado.vista : null;   // mesmo lugar: mantem o zoom que a pessoa escolheu
-      estado = {J, c, gps: c.gps, vista: antiga || vistaInicial(J), quadros, agora: ult, res: null, frames: quadros.map(q => ({tipo: "p", time: q.time, dbz: null, cv: null})), prontos: false, carregando: null, atual: ult};
-      mats.forEach((m, k) => { estado.frames[ult - 3 + k].dbz = m; });
-      limitar(estado.vista);
+      let m;
+      try { m = await garantirMapa(c); } catch (e) { $("radar-rel").textContent = "Não consegui carregar o mapa agora."; throw e; }
+      if (meu !== pedido) return;
+      const mesmo = estado && Math.hypot(estado.J.ox - J.ox, estado.J.oy - J.oy) < 1;   // mesmo lugar: mantem o zoom que a pessoa escolheu
+      limparQuadros(estado);
+      estado = {id: ++seq, camadas: [], J, c, gps: c.gps, quadros, agora: ult, res: null, frames: quadros.map(q => ({tipo: "p", time: q.time, dbz: null, cv: null})), prontos: false, carregando: null, atual: ult};
+      mats.forEach((x, k) => { estado.frames[ult - 3 + k].dbz = x; });
+      marcarPonto(c); aplicarModos();
+      if (!mesmo) vistaInicial(!!marcador && m.loaded() && estado.id > 1);
       $("radar-barra").max = 23; $("radar-barra").value = ult;
       desenhar(ult);
       if (sem) { $("radar-frase").textContent = "Sem cobertura de radar neste local"; return; }

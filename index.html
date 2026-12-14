@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="icons/icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script>/* Confere se existe versao mais nova do site; se existir, recarrega ignorando a copia guardada (atualizada por scripts/nova_versao.py) */
-(function(){var B="20261114140643";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregou";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
+(function(){var B="20261214175125";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregou";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
 <title>Bom Dia</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff9a6b'/%3E%3Cstop offset='1' stop-color='%234b3f8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23a)'/%3E%3Ccircle cx='32' cy='38' r='13' fill='%23ffd66b'/%3E%3Crect x='6' y='44' width='52' height='4' rx='2' fill='%23fff' opacity='.85'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -301,6 +301,21 @@ main{max-width:1040px;margin:0 auto;padding:max(22px,env(safe-area-inset-top)) 1
 footer{text-align:center;font-size:.72rem;margin-top:26px;color:var(--head-ink);opacity:.65}
 footer a{color:inherit}
 
+/* Chuva agora (radar) */
+.radar-frase{font-weight:800;font-size:1.25rem;line-height:1.25;margin:8px 0 2px}
+.radar-det{font-size:.85rem;color:var(--soft);margin:0 0 12px}
+.radar-tira{display:flex;gap:3px;margin:6px 0 2px}
+.radar-tira i{flex:1;height:22px;border-radius:6px;background:var(--chip)}
+.radar-eixo{display:flex;justify-content:space-between;font-size:.68rem;color:var(--soft);margin-bottom:12px}
+.radar-mapa{position:relative;border-radius:16px;overflow:hidden;background:var(--chip);aspect-ratio:4/3}
+[data-ceu^="noite"] .radar-mapa canvas{filter:brightness(.72) contrast(1.05)}
+.radar-mapa canvas{display:block;width:100%;height:100%}
+.radar-ctl{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:.8rem}
+.radar-ctl button{border:0;border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;background:var(--accent);color:var(--on-ink,#fff);cursor:pointer}
+.radar-ctl .rel{color:var(--soft)}
+.radar-cred{font-size:.65rem;color:var(--soft);margin-top:8px}
+.radar-cred a{color:inherit}
+
 @media (max-width:760px){
   .hero,.frases,.noticias{grid-template-columns:minmax(0,1fr)}
   .grande .temp{font-size:5rem}
@@ -375,6 +390,22 @@ footer a{color:inherit}
     </div>
   </section>
 
+  <section class="vidro" id="radar">
+    <div class="etiqueta" id="radar-titulo">Chuva agora</div>
+    <p class="radar-frase" id="radar-frase" aria-live="polite">Lendo o radar…</p>
+    <p class="radar-det" id="radar-det"></p>
+    <div id="radar-previsao" hidden>
+      <div class="radar-tira" id="radar-tira"></div>
+      <div class="radar-eixo"><span>agora</span><span>+30 min</span><span>+1 h</span><span>+1h30</span><span>+2 h</span></div>
+    </div>
+    <div class="radar-mapa"><canvas id="radar-canvas" width="512" height="384"></canvas></div>
+    <div class="radar-ctl">
+      <button type="button" id="radar-play">▶ Animar</button>
+      <span class="rel" id="radar-rel"></span>
+    </div>
+    <div class="radar-cred">Radar: <a href="https://www.rainviewer.com/" target="_blank" rel="noopener">RainViewer</a> · Mapa: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">colaboradores do OpenStreetMap</a> · A previsão é uma estimativa feita aqui a partir do movimento da chuva nos últimos 30 minutos.</div>
+  </section>
+
   <section class="vidro faturas">
     <div id="faturas"></div>
     <div id="novela" hidden></div>
@@ -419,7 +450,7 @@ footer a{color:inherit}
     <div class="gm-leitura" id="gm-leitura"></div>
   </div>
 </div>
-<script src="frases.js?v=20261114140643"></script>
+<script src="frases.js?v=20261214175125"></script>
 <script>
 // Ao atualizar (ou voltar para a pagina), sempre comeca la em cima
 try { history.scrollRestoration = "manual"; } catch (e) {}
@@ -543,6 +574,7 @@ async function carregar() {
   $("agora").innerHTML = '<span class="etiqueta">Carregando previsão…</span>';
   desenharFeriados();
   carregarFimDeSemana(cidade);
+  if (window.carregarRadar) window.carregarRadar();
   mar = null;
   const pedirMar = cidade === "bc" ? fetch("https://marine-api.open-meteo.com/v1/marine?latitude=-26.99&longitude=-48.60" +
     "&current=wave_height,sea_surface_temperature&daily=wave_height_max&forecast_days=15&timezone=" + encodeURIComponent(TZ))
@@ -833,6 +865,226 @@ document.querySelectorAll(".cidades button").forEach(b => b.addEventListener("cl
   desenharRio();
 }));
 carregar();
+
+// ---------- Chuva agora: radar do RainViewer + previsao propria (movimento da chuva) ----------
+// Pega as imagens do radar das ultimas 2 horas, mede para onde a chuva anda e projeta ate a cidade.
+(function () {
+  const Z = 7, T = 256, MET = 128;            // zoom maximo do radar, tamanho do tile, meia-janela de analise (px)
+  const LIM = 15;                             // dBZ minimo para contar como chuva
+  const KMPX = c => 40075.016 * Math.cos(c.lat * Math.PI / 180) / (T * (1 << Z));
+  let host = "", quadros = [], pedido = 0, anim = null, estado = null;
+
+  const mundo = (lat, lon) => {
+    const n = T * (1 << Z), s = Math.sin(lat * Math.PI / 180);
+    return {x: (lon + 180) / 360 * n, y: (0.5 - Math.log((1 + s) / (1 - s)) / (4 * Math.PI)) * n};
+  };
+  const img = (url, cors) => new Promise(res => {
+    const i = new Image(); if (cors) i.crossOrigin = "anonymous";
+    i.onload = () => res(i); i.onerror = () => res(null); i.src = url;
+  });
+  const hm = m => m < 60 ? m + " min" : Math.floor(m / 60) + "h" + (m % 60 ? String(m % 60).padStart(2, "0") : "");
+  const hora = ts => new Date(ts * 1000).toLocaleTimeString("pt-BR", {hour: "2-digit", minute: "2-digit", timeZone: TZ});
+  const mmh = d => Math.pow(Math.pow(10, d / 10) / 200, 0.625);
+  const nivel = d => d < LIM ? 0 : d < 25 ? 1 : d < 35 ? 2 : d < 45 ? 3 : 4;
+  const NOME = ["sem chuva", "chuva fraca", "chuva moderada", "chuva forte", "chuva muito forte"];
+  const COR = ["", "#8fd0f5", "#2f7fd1", "#ffb700", "#e23b2e"];
+
+  // tiles que cobrem a janela de analise ao redor da cidade
+  function janela(c) {
+    const w = mundo(c.lat, c.lon), ox = Math.floor(w.x) - MET, oy = Math.floor(w.y) - MET;
+    const tiles = [];
+    for (let ty = Math.floor(oy / T); ty <= Math.floor((oy + 2 * MET - 1) / T); ty++)
+      for (let tx = Math.floor(ox / T); tx <= Math.floor((ox + 2 * MET - 1) / T); tx++) tiles.push({tx, ty});
+    return {ox, oy, cx: w.x - ox, cy: w.y - oy, tiles};
+  }
+  const urlRadar = (q, t, cor) => `${host}${q.path}/${T}/${Z}/${t.tx}/${t.ty}/${cor ? "2/1_0" : "0/0_0"}.png`;
+
+  // Quadro -> matriz de dBZ (esquema "preto e branco" do RainViewer: tom de cinza = dBZ + 32)
+  async function lerDbz(q, J) {
+    const imgs = await Promise.all(J.tiles.map(t => img(urlRadar(q, t, false), true)));
+    if (imgs.some(i => !i)) return null;
+    const cv = document.createElement("canvas"); cv.width = cv.height = 2 * MET;
+    const g = cv.getContext("2d", {willReadFrequently: true});
+    J.tiles.forEach((t, k) => g.drawImage(imgs[k], t.tx * T - J.ox, t.ty * T - J.oy));
+    const px = g.getImageData(0, 0, 2 * MET, 2 * MET).data, out = new Float32Array(4 * MET * MET);
+    for (let i = 0; i < out.length; i++) out[i] = px[i * 4 + 3] < 128 ? -32 : px[i * 4] - 32;
+    return out;
+  }
+
+  // Quanto a chuva andou entre dois quadros (em px): testa deslocamentos perto do palpite (gx,gy) e fica com o que mais combina
+  function deslocamento(novo, velho, gx = 0, gy = 0, S = 16) {
+    const W = 2 * MET, R = 80, c = MET, f = v => v >= LIM ? v : 0;
+    let n = 0;
+    for (let y = c - R; y < c + R; y += 2) for (let x = c - R; x < c + R; x += 2) if (novo[y * W + x] >= LIM) n++;
+    if (n < 40) return null;
+    const cand = [];
+    for (let dy = gy - S; dy <= gy + S; dy++) for (let dx = gx - S; dx <= gx + S; dx++)
+      if (Math.abs(dx) + R < MET - 1 && Math.abs(dy) + R < MET - 1) cand.push([dx, dy]);
+    cand.sort((p, q) => Math.hypot(p[0] - gx, p[1] - gy) - Math.hypot(q[0] - gx, q[1] - gy));
+    let melhor = Infinity, bx = gx, by = gy;
+    for (const [dx, dy] of cand) {
+      let e = 0;
+      for (let y = c - R; y < c + R; y += 2) for (let x = c - R; x < c + R; x += 2)
+        e += Math.abs(f(novo[y * W + x]) - f(velho[(y - dy) * W + (x - dx)]));
+      if (e < melhor - 1e-6) { melhor = e; bx = dx; by = dy; }
+    }
+    return {dx: bx, dy: by};
+  }
+
+  // dBZ maximo perto de um ponto da matriz (null se estiver fora da janela)
+  function amostra(m, x, y) {
+    const W = 2 * MET, xi = Math.round(x), yi = Math.round(y), r = 2;
+    if (xi < r || yi < r || xi >= W - r || yi >= W - r) return null;
+    let mx = -32;
+    for (let j = -r; j <= r; j++) for (let i = -r; i <= r; i++) mx = Math.max(mx, m[(yi + j) * W + xi + i]);
+    return mx;
+  }
+
+  function analisar(mats, J) {
+    const n = mats.length - 1, ult = mats[n];
+    let v = {x: 0, y: 0}, movel = false;
+    // 1) passo de 10 min (aguenta chuva rapida), media dos pares que concordam
+    const p = [];
+    for (let k = n; k >= 1 && p.length < 3; k--) if (mats[k] && mats[k - 1]) { const r = deslocamento(mats[k], mats[k - 1]); if (r) p.push(r); }
+    if (p.length) {
+      const ref = p[0], ok = p.filter(r => Math.hypot(r.dx - ref.dx, r.dy - ref.dy) <= 3);
+      v = {x: ok.reduce((s, r) => s + r.dx, 0) / ok.length, y: ok.reduce((s, r) => s + r.dy, 0) / ok.length}; movel = true;
+      // 2) refina com 30 min (mais fino para chuva lenta)
+      if (n >= 3 && mats[n - 3]) {
+        const r = deslocamento(ult, mats[n - 3], Math.round(v.x * 3), Math.round(v.y * 3), 4);
+        if (r) v = {x: r.dx / 3, y: r.dy / 3};
+      }
+    }
+    const serie = [];                         // dBZ previsto na cidade de 5 em 5 min
+    let limite = null;
+    for (let t = 0; t <= 120; t += 5) {
+      const k = t / 10, d = amostra(ult, J.cx - v.x * k, J.cy - v.y * k);
+      if (d === null) { limite = t; break; }
+      serie.push(d);
+    }
+    // existe chuva em algum lugar da janela?
+    let eco = 0;
+    for (let i = 0; i < ult.length; i += 3) if (ult[i] >= LIM) eco++;
+    return {v, movel, serie, limite, eco};
+  }
+
+  function texto(r, c) {
+    const s = r.serie, niv = s.map(nivel), km = KMPX(c);
+    const vel = Math.hypot(r.v.x, r.v.y) * km * 6;                 // km/h
+    const dirs = ["Leste", "Sudeste", "Sul", "Sudoeste", "Oeste", "Noroeste", "Norte", "Nordeste"];
+    const ang = (Math.atan2(r.v.y, r.v.x) * 180 / Math.PI + 360) % 360;
+    const rumo = dirs[Math.round(ang / 45) % 8];
+    const deslocando = r.movel && vel >= 3;
+    let frase, det = "";
+    const max = (de, ate) => Math.max(0, ...niv.slice(de / 5, ate / 5 + 1));
+    if (niv[0] > 0) {
+      let fim = null;
+      for (let i = 1; i < niv.length - 1; i++) if (niv[i] === 0 && niv[i + 1] === 0) { fim = i * 5; break; }
+      const nome = NOME[max(0, fim ?? 120)];
+      frase = fim === null
+        ? (r.limite ? `🌧️ Chovendo agora (${NOME[niv[0]]}), sem previsão de parar` : `🌧️ Chovendo agora (${NOME[niv[0]]}), sem sinal de parar nas próximas 2 h`)
+        : `🌧️ Chovendo agora — deve parar em ~${hm(Math.max(5, Math.round(fim / 5) * 5))}`;
+      if (fim !== null) det = `Mais forte nesse período: ${nome}.`;
+    } else {
+      const ini = niv.findIndex(x => x > 0);
+      if (ini > 0) {
+        let fim = ini; while (fim < niv.length - 1 && !(niv[fim] === 0 && niv[fim + 1] === 0)) fim++;
+        const dur = (fim - ini) * 5, nome = NOME[max(ini * 5, Math.min(fim * 5, 120))];
+        frase = `🌦️ Chuva chega em ~${hm(ini * 5)}`;
+        det = fim >= niv.length - 1 ? `Deve ser ${nome}, e continuar além das próximas 2 h.` : `Deve ser ${nome}, por uns ${hm(Math.max(10, dur))}.`;
+      } else if (r.eco === 0) {
+        frase = "😎 Sem chuva num raio de ~140 km"; det = "Nenhum eco de chuva no radar agora.";
+      } else if (!deslocando && r.eco > 0) {
+        frase = "🌤️ Sem chuva aqui agora"; det = "Há chuva na região, mas sem rumo definido para a cidade.";
+      } else {
+        frase = "😎 Sem chuva prevista nas próximas 2 horas";
+        det = "Há chuva na região, mas ela não deve chegar aqui nesse período.";
+      }
+    }
+    if (deslocando) det += (det ? " " : "") + `Chuva da região se move para ${rumo} a ~${Math.round(vel / 5) * 5 || 5} km/h.`;
+    if (r.limite && r.limite < 120) det += ` Previsão confiável até ~${hm(r.limite)}.`;
+    return {frase, det, niv};
+  }
+
+  function tira(niv) {
+    const el = $("radar-tira"); el.innerHTML = "";
+    for (let b = 0; b < 12; b++) {
+      const v = niv.slice(b * 2, b * 2 + 2), d = document.createElement("i");
+      if (!v.length) { d.style.opacity = ".25"; }
+      else { const m = Math.max(...v); if (m > 0) d.style.background = COR[m]; }
+      d.title = `${hm(b * 10)} → ` + (v.length ? NOME[Math.max(...v)] : "sem dados");
+      el.appendChild(d);
+    }
+    $("radar-previsao").hidden = false;
+  }
+
+  // ----- Mapa -----
+  async function prepararMapa(c, J) {
+    const ox8 = J.ox * 2, oy8 = (J.oy + 32) * 2, tilesB = [];
+    for (let ty = Math.floor(oy8 / T); ty <= Math.floor((oy8 + 383) / T); ty++)
+      for (let tx = Math.floor(ox8 / T); tx <= Math.floor((ox8 + 511) / T); tx++) tilesB.push({tx, ty});
+    const fundo = await Promise.all(tilesB.map(t => img(`https://tile.openstreetmap.org/8/${t.tx}/${t.ty}.png`)));
+    const rotulos = [];
+    return {ox8, oy8, tilesB, fundo, rotulos};
+  }
+  function desenhar(i) {
+    const m = estado.mapa, J = estado.J, cv = $("radar-canvas"), g = cv.getContext("2d");
+    g.clearRect(0, 0, cv.width, cv.height);
+    m.tilesB.forEach((t, k) => m.fundo[k] && g.drawImage(m.fundo[k], t.tx * T - m.ox8, t.ty * T - m.oy8));
+    const q = quadros[i];
+    if (q && q.imgs) {
+      g.globalAlpha = .72;
+      J.tiles.forEach((t, k) => q.imgs[k] && g.drawImage(q.imgs[k], (t.tx * T - J.ox) * 2, (t.ty * T - J.oy - 32) * 2, T * 2, T * 2));
+      g.globalAlpha = 1;
+    }
+    m.tilesB.forEach((t, k) => m.rotulos[k] && g.drawImage(m.rotulos[k], t.tx * T - m.ox8, t.ty * T - m.oy8));
+    const x = J.cx * 2, y = (J.cy - 32) * 2;
+    g.beginPath(); g.arc(x, y, 8, 0, 7); g.fillStyle = "#fff"; g.fill();
+    g.beginPath(); g.arc(x, y, 5, 0, 7); g.fillStyle = "#e23b2e"; g.fill();
+    if (q) $("radar-rel").textContent = `Radar das ${hora(q.time)}` + (i === quadros.length - 1 ? " (mais recente)" : "");
+  }
+  async function carregarImgs(i) {
+    const q = quadros[i];
+    if (!q.imgs) q.imgs = await Promise.all(estado.J.tiles.map(t => img(urlRadar(q, t, true))));
+  }
+  async function animar() {
+    const btn = $("radar-play");
+    if (anim) { clearInterval(anim); anim = null; btn.textContent = "▶ Animar"; return; }
+    btn.textContent = "Carregando…";
+    await Promise.all(quadros.map((_, i) => carregarImgs(i)));
+    let i = 0; btn.textContent = "⏸ Parar";
+    anim = setInterval(() => { desenhar(i); i = (i + 1) % quadros.length; if (i === 0) i = 0; }, 450);
+  }
+
+  window.carregarRadar = async function () {
+    const meu = ++pedido, c = CIDADES[cidade];
+    if (anim) { clearInterval(anim); anim = null; $("radar-play").textContent = "▶ Animar"; }
+    $("radar-titulo").textContent = "Chuva agora · " + c.nome;
+    $("radar-frase").textContent = "Lendo o radar…"; $("radar-det").textContent = ""; $("radar-previsao").hidden = true;
+    try {
+      const r = await fetch("https://api.rainviewer.com/public/weather-maps.json", {cache: "no-store"});
+      const d = await r.json();
+      if (meu !== pedido) return;
+      host = d.host; quadros = d.radar.past.slice(-12);
+      const J = janela(c), ult = quadros.length - 1;
+      estado = {J, mapa: null};
+      const [mapa, ...mats] = await Promise.all([prepararMapa(c, J), ...quadros.slice(-4).map(q => lerDbz(q, J))]);
+      if (meu !== pedido) return;
+      estado.mapa = mapa;
+      await carregarImgs(ult);
+      if (meu !== pedido) return;
+      desenhar(ult);
+      if (!mats[mats.length - 1]) throw new Error("sem quadro recente");
+      const res = analisar(mats, J), tx = texto(res, c);
+      $("radar-frase").textContent = tx.frase; $("radar-det").textContent = tx.det; tira(tx.niv);
+    } catch (e) {
+      if (meu === pedido) { $("radar-frase").textContent = "Não consegui ler o radar agora."; $("radar-det").textContent = "Tente atualizar em alguns minutos."; }
+    }
+  };
+  $("radar-play").addEventListener("click", () => { if (estado && estado.mapa) animar(); });
+  setInterval(() => { if (document.visibilityState === "visible") window.carregarRadar(); }, 5 * 60 * 1000);
+  window.carregarRadar();
+})();
 
 // ---------- Noticias (arquivo atualizado pelo GitHub a cada 3 horas) ----------
 const ICONE_CAT = {mundo: "🌍", politica: "🏛️", ti: "💻", acoes: "📈", blumenau: "📍", bc: "📍"};

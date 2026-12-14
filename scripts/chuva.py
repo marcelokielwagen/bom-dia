@@ -8,8 +8,9 @@ Uso local: python -I scripts/chuva.py pasta_de_saida
 
 Arquivos gerados na pasta:
   info.json          hora da atualizacao e do radar
-  t_<x>_<y>.json     um por tile do radar (zoom 7): grade 64x64 de pontos, cada um com 25 niveis
-                     (0 sem chuva .. 4 muito forte, 9 sem dado) de 5 em 5 minutos a partir do radar
+  t_<x>_<y>.json     um por tile do radar (zoom 7): grade 64x64 de pontos, cada um com 25 passos de 5 em 5 min
+                     a partir do radar. Cada passo e um caractere: 0 sem chuva, 1..4 chuva certa (fraca..muito forte),
+                     a..d chuva so possivel (fraca..muito forte), 9 sem dado/sem radar
 """
 import io
 import json
@@ -159,20 +160,49 @@ def main():
 
     n = T // G
     idx = np.arange(n)
+    # velocidade de cada tile (sem chuva para medir -> media) e grade 3x3 para interpolar sem saltos nas bordas
+    VXg = np.array([[(vel[(a, b)] or media)[0] for a in range(3)] for b in range(3)])
+    VYg = np.array([[(vel[(a, b)] or media)[1] for a in range(3)] for b in range(3)])
+
+    def interp(g, X, Y):
+        fx, fy = np.clip((X - T / 2) / T, 0, 2 - 1e-6), np.clip((Y - T / 2) / T, 0, 2 - 1e-6)
+        i0, j0 = fx.astype(int), fy.astype(int)
+        u, w = fx - i0, fy - j0
+        return (g[j0, i0] * (1 - u) * (1 - w) + g[j0, i0 + 1] * u * (1 - w) + g[j0 + 1, i0] * (1 - u) * w + g[j0 + 1, i0 + 1] * u * w)
+
+    # imagem integral da chuva (>= LIM) para medir "que parte da vizinhanca esta com chuva" (probabilidade)
+    II = np.pad(np.cumsum(np.cumsum((ult >= LIM).astype(np.float64), 0), 1), ((1, 0), (1, 0)))
+
+    def fracao(xi, yi, r):
+        x1, x2 = np.clip(xi - r, 0, W), np.clip(xi + r + 1, 0, W)
+        y1, y2 = np.clip(yi - r, 0, H), np.clip(yi + r + 1, 0, H)
+        area = np.maximum((x2 - x1) * (y2 - y1), 1)
+        return (II[y2, x2] - II[y1, x2] - II[y2, x1] + II[y1, x1]) / area
+
+    CH = np.array(list("01234abcd9"))
     for b in range(3):
         for a in range(3):
             v = vel[(a, b)] or media
             X = a * T + (idx[None, :] + 0.5) * G + np.zeros((n, 1))
             Y = b * T + (idx[:, None] + 0.5) * G + np.zeros((1, n))
+            VX, VY = interp(VXg, X, Y), interp(VYg, X, Y)
             niveis = np.full((PASSOS, n, n), 9, dtype=np.uint8)
             for s in range(PASSOS):
                 k = s * 5 / 10
-                xi = np.round(X - v[0] * k).astype(int)
-                yi = np.round(Y - v[1] * k).astype(int)
+                xi = np.round(X - VX * k).astype(int)
+                yi = np.round(Y - VY * k).astype(int)
                 dentro = (xi >= 2) & (yi >= 2) & (xi < W - 2) & (yi < H - 2)
-                d = M[np.clip(yi, 0, H - 1), np.clip(xi, 0, W - 1)]
+                xc, yc = np.clip(xi, 0, W - 1), np.clip(yi, 0, H - 1)
+                d = M[yc, xc]
                 lev = (d >= 15).astype(np.uint8) + (d >= 25) + (d >= 35) + (d >= 45)
-                niveis[s] = np.where(dentro, lev, 9)
+                if s == 0:
+                    cod = lev                                    # agora: o que o radar mostra
+                else:
+                    # quanto mais longe no tempo, maior a vizinhanca olhada: com a chuva em >= 50% dela e "certo",
+                    # entre 20% e 50% e "possivel" (codigos 5..8)
+                    p = fracao(xc, yc, int(round(2 + s * 5 / 10)))
+                    cod = np.where(p >= 0.5, lev, np.where(p >= 0.2, np.maximum(lev, 1) + 4, 0)).astype(np.uint8)
+                niveis[s] = np.where(dentro, cod, 9)
             niveis[:, sem_radar[np.clip(np.round(Y).astype(int), 0, H - 1), np.clip(np.round(X).astype(int), 0, W - 1)]] = 9
             linhas = niveis.reshape(PASSOS, n * n).T
             unicos, inv = np.unique(linhas, axis=0, return_inverse=True)
@@ -180,7 +210,7 @@ def main():
             rumo = DIRS[round(((math.degrees(math.atan2(v[1], v[0])) + 360) % 360) / 45) % 8]
             dados = {"tx": tx0 + a, "ty": ty0 + b, "g": G, "n": n, "passo": 5, "radar": quadros[-1]["time"],
                      "vento": {"kmh": round(kmh), "rumo": rumo, "medido": bool(vel[(a, b)])},
-                     "tab": ["".join(str(x) for x in u) for u in unicos], "idx": [int(i) for i in inv.reshape(-1)]}
+                     "tab": ["".join(CH[u]) for u in unicos], "idx": [int(i) for i in inv.reshape(-1)]}
             (pasta / f"t_{tx0 + a}_{ty0 + b}.json").write_text(json.dumps(dados, separators=(",", ":")), encoding="utf-8", newline="\n")
             print(f"t_{tx0 + a}_{ty0 + b}: {len(unicos)} padroes, chuva {round(kmh)} km/h {rumo}" + ("" if vel[(a, b)] else " (media)"))
     info = {"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "radar": quadros[-1]["time"],

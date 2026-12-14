@@ -23,32 +23,37 @@ function celula(lat, lon) {
   const w = mundo(lat, lon), tx = Math.floor(w.x / T), ty = Math.floor(w.y / T);
   return {tx, ty, arquivo: `t_${tx}_${ty}.json`, px: w.x - tx * T, py: w.y - ty * T};
 }
-// Série de níveis (0..4, 9 = sem dado) de 5 em 5 min para o ponto, já descontando o tempo desde o radar
+// Série de passos (de 5 em 5 min) do ponto, já descontando o tempo desde o radar.
+// Códigos: 0 sem chuva · 1..4 chuva certa (fraca..muito forte) · 5..8 só possível (fraca..muito forte) · 9 sem dado
 function serieDoPonto(tile, px, py, agoraMs) {
   const i = Math.min(tile.n - 1, Math.max(0, Math.floor(px / tile.g))), j = Math.min(tile.n - 1, Math.max(0, Math.floor(py / tile.g)));
-  const s = tile.tab[tile.idx[j * tile.n + i]].split("").map(Number);
+  const s = tile.tab[tile.idx[j * tile.n + i]].split("").map(ch => ch === "9" ? 9 : ch >= "a" ? ch.charCodeAt(0) - 97 + 5 : Number(ch));
   const passos = Math.max(0, Math.min(6, Math.round((agoraMs / 1000 - tile.radar) / 300)));
   return {niveis: s.slice(passos), atrasoMin: Math.round((agoraMs / 1000 - tile.radar) / 60)};
 }
 const hm = m => Math.floor(m / 60) + ":" + String(m % 60).padStart(2, "0");
 // Resume a série: título, texto da direita e quando muda
-function resumo(niveis) {
-  if (niveis[0] === 9) return {estado: "semradar", nivel: 0, titulo: "Sem radar aqui", rotulo: "Fora da", valor: "cobertura", min: null};
-  const n = niveis.map(x => x === 9 ? 0 : x), ate = niveis.findIndex(x => x === 9), alcance = ate < 0 ? n.length : ate;
-  const pico = (de, fim) => Math.max(0, ...n.slice(de, fim + 1));
-  if (n[0] > 0) {
+function resumo(c) {
+  if (c[0] === 9) return {estado: "semradar", nivel: 0, titulo: "Sem radar aqui", rotulo: "Fora da", valor: "cobertura", min: null};
+  const ate = c.findIndex(x => x === 9), alcance = ate < 0 ? c.length : ate;
+  const certo = c.map(x => x >= 1 && x <= 4 ? x : 0), poss = c.map(x => x >= 5 && x <= 8 ? x - 4 : 0);
+  const pico = (v, de, fim) => Math.max(0, ...v.slice(de, fim + 1));
+  const semChuva3 = (k) => certo[k] === 0 && certo[k + 1] === 0 && certo[k + 2] === 0;   // 15 min seguidos sem chuva certa
+  if (certo[0] > 0) {
     let fim = -1;
-    for (let k = 1; k < alcance - 2; k++) if (n[k] === 0 && n[k + 1] === 0 && n[k + 2] === 0) { fim = k; break; }
-    const nivel = pico(0, fim < 0 ? alcance - 1 : fim);
-    return fim < 0 ? {estado: "chovendo", nivel: n[0], titulo: NOMES[n[0]], rotulo: "Sem previsão", valor: "de parar", min: null}
-                   : {estado: "chovendo", nivel: Math.max(n[0], nivel), titulo: NOMES[Math.max(n[0], nivel)], rotulo: "Termina em", valor: hm(Math.max(5, fim * 5)), min: fim * 5};
+    for (let k = 1; k < alcance - 2; k++) if (semChuva3(k)) { fim = k; break; }
+    const nivel = Math.max(certo[0], pico(certo, 0, fim < 0 ? alcance - 1 : fim));
+    return fim < 0 ? {estado: "chovendo", nivel, titulo: NOMES[nivel], rotulo: "Sem previsão", valor: "de parar", min: null}
+                   : {estado: "chovendo", nivel, titulo: NOMES[nivel], rotulo: "Termina em", valor: hm(Math.max(5, fim * 5)), min: fim * 5};
   }
-  const ini = n.findIndex((x, k) => k < alcance && x > 0);
+  const ini = certo.findIndex((x, k) => k < alcance && x > 0);
   if (ini > 0) {
-    let fim = ini; while (fim < alcance - 2 && !(n[fim] === 0 && n[fim + 1] === 0 && n[fim + 2] === 0)) fim++;
-    const nivel = pico(ini, Math.min(fim, alcance - 1));
+    let fim = ini; while (fim < alcance - 2 && !semChuva3(fim)) fim++;
+    const nivel = pico(certo, ini, Math.min(fim, alcance - 1));
     return {estado: "chega", nivel, titulo: NOMES[nivel], rotulo: "Começa em", valor: hm(ini * 5), min: ini * 5};
   }
+  const ip = poss.findIndex((x, k) => k < alcance && x > 0);
+  if (ip > 0) return {estado: "possivel", nivel: pico(poss, ip, Math.min(ip + 6, alcance - 1)), titulo: "Possível chuva", rotulo: "Talvez em", valor: hm(ip * 5), min: ip * 5};
   return {estado: "seca", nivel: 0, titulo: "Sem chuva", rotulo: "Próximas 2 h", valor: "secas", min: null};
 }
 // ==== FIM DO NUCLEO ====
@@ -97,8 +102,9 @@ function desenharLinha(r, largura, altura, comHoras) {
   }
   r.niveis.slice(0, passos).forEach((v, k) => {
     if (v === 9 || v === 0) return;
-    const h = alto * (0.22 + 0.2 * v) ;
-    dc.setFillColor(new Color(CORES[v]));
+    const poss = v >= 5, nv = poss ? v - 4 : v;
+    const h = alto * (0.22 + 0.2 * nv) * (poss ? 0.7 : 1);
+    dc.setFillColor(new Color(CORES[nv], poss ? 0.4 : 1));
     const p = new Path(); p.addRoundedRect(new Rect(k * w + 2, base - h, w - 4, h), 4, 4); dc.addPath(p); dc.fillPath();
   });
   if (!r.niveis.slice(0, passos).some(v => v > 0 && v !== 9)) {   // seco: um tracinho no chão
@@ -123,14 +129,14 @@ const w = new ListWidget();
 w.url = SITE;
 w.refreshAfterDate = new Date(Date.now() + 10 * 60 * 1000);   // pedido; quem decide é o iPhone
 const fam = config.widgetFamily || "medium";
-const icone = r ? (r.estado === "semradar" ? "antenna.radiowaves.left.and.right.slash" : r.estado === "seca" ? "sun.max.fill" : r.nivel >= 3 ? "cloud.heavyrain.fill" : r.nivel === 2 ? "cloud.rain.fill" : "cloud.drizzle.fill") : "exclamationmark.triangle.fill";
+const icone = r ? (r.estado === "semradar" ? "antenna.radiowaves.left.and.right.slash" : r.estado === "seca" ? "sun.max.fill" : r.estado === "possivel" ? "cloud.sun.rain.fill" : r.nivel >= 3 ? "cloud.heavyrain.fill" : r.nivel === 2 ? "cloud.rain.fill" : "cloud.drizzle.fill") : "exclamationmark.triangle.fill";
 
 if (fam === "accessoryInline") {
-  w.addText(r ? `${r.estado === "seca" ? "☀️" : "🌧️"} ${r.estado === "seca" ? "Sem chuva em 2 h" : r.rotulo + " " + r.valor}` : "Chuva: " + aviso);
+  w.addText(r ? `${r.estado === "seca" ? "☀️" : r.estado === "possivel" ? "🌦️" : "🌧️"} ${r.estado === "seca" ? "Sem chuva em 2 h" : r.rotulo + " " + r.valor}` : "Chuva: " + aviso);
 } else if (fam === "accessoryCircular") {
   const t = w.addText(r ? (r.estado === "seca" ? "☀️" : (r.min === null ? "🌧️" : (r.min >= 60 ? hm(r.min) : r.min + "'"))) : "?");
   t.font = Font.boldSystemFont(20); t.centerAlignText();
-  const s = w.addText(r ? (r.estado === "chovendo" ? "para" : r.estado === "chega" ? "chove" : "seco") : "");
+  const s = w.addText(r ? (r.estado === "chovendo" ? "para" : r.estado === "chega" ? "chove" : r.estado === "possivel" ? "talvez" : "seco") : "");
   s.font = Font.systemFont(9); s.centerAlignText();
 } else if (fam === "accessoryRectangular") {
   const a = w.addText(r ? r.titulo + " · " + lugar.nome : aviso); a.font = Font.boldSystemFont(13); a.minimumScaleFactor = .7; a.lineLimit = 1;

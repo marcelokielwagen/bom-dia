@@ -281,8 +281,8 @@ async function enderecoDe(lat, lon) {
   function garantirMapa(c) {
     if (mapaPronto) return mapaPronto;
     mapaPronto = (async () => {
-      await carregarLib();
-      const st = ajustarEstilo(await (await fetch("https://tiles.openfreemap.org/styles/liberty")).json());
+      const [, estilo] = await Promise.all([carregarLib(), fetch("https://tiles.openfreemap.org/styles/liberty").then(r => r.json())]);   // biblioteca e estilo baixam juntos
+      const st = ajustarEstilo(estilo);
       const m = new maplibregl.Map({container: "radar-gl", style: st, center: [c.lon, c.lat], zoom: zoomIni(), pitch: modo3d ? 60 : 0, bearing: modo3d ? -12 : 0, padding: margem(), minZoom: 7.5, maxZoom: 18.5, maxPitch: 75,
         pitchWithRotate: false, dragRotate: false, attributionControl: false, fadeDuration: 250});
       m.touchZoomRotate.disableRotation();
@@ -294,7 +294,7 @@ async function enderecoDe(lat, lon) {
   }
   // imagem do quadro: ampliada e suavizada para nao aparecer em "quadradinhos" quando se aproxima
   // ----- Desenho da chuva: campo suavizado (bicubico) + textura de nuvem + paleta azul + relevo falso (luz) -----
-  const NQ = 3 * 2 * MET, MESH = 160;                  // imagem de saida (px) e malha das nuvens 3D
+  const NQ = 2 * 2 * MET, MESH = 96;                  // imagem de saida (px) e malha das nuvens 3D
   let _fbm = null;
   function fbm() {
     if (_fbm) return _fbm;

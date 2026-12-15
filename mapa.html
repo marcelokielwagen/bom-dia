@@ -17,7 +17,7 @@
 <link rel="preload" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" as="script">
 <link rel="preload" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" as="style">
 <script>/* Confere se existe versao mais nova do site; se existir, recarrega ignorando a copia guardada (atualizada por scripts/nova_versao.py) */
-(function(){var B="20261214194702";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregouMapa";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
+(function(){var B="20261215182902";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregouMapa";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
 <style>
 :root{--sans:"Manrope","Segoe UI",system-ui,sans-serif;--ink:#f4f6ff;--soft:rgba(244,246,255,.68);--card:rgba(255,255,255,.13);--line:rgba(255,255,255,.16);--accent:#9db4ff;--c1:#2d6fc4;--c2:#16407a;--mh:46dvh}
 html[data-ceu="amanhecer"]{--c1:#d98a6a;--c2:#5b4a8a}
@@ -484,7 +484,7 @@ setInterval(() => { if (document.visibilityState === "visible") carregarPrevisao
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") carregarPrevisao(); });
 </script>
 <script>window.RADAR_INICIAL = {sat: true, d3: true, margemBaixo: 70, horas: 4};</script>
-<script src="radar.js?v=20261214194702"></script>
+<script src="radar.js?v=20261215182902"></script>
 <script>
 if (lug.gps && !location.hash) atualizarLocal(true);   // se a ultima escolha foi o GPS, atualiza sem perguntar de novo
 </script>

@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-17T13:01:34.092855+00:00",
+ "atualizado": "2026-12-17T19:46:00.755645+00:00",
  "ibovespa": {
-  "pontos": 163610,
-  "variacao": 0.7,
-  "hora": "2026-12-16T21:18:00+00:00"
+  "pontos": 165165,
+  "variacao": 0.95,
+  "hora": "2026-12-17T19:30:31+00:00"
  },
  "novela": {
   "nome": "Quem Ama Cuida",
@@ -62,24 +62,24 @@
    "nome": "S&P 500",
    "grupo": "indices",
    "simbolo": "^GSPC",
-   "preco": 6974.08,
-   "variacao": -0.15
+   "preco": 7181.98,
+   "variacao": 2.98
   },
   {
    "id": "nasdaq",
    "nome": "Nasdaq",
    "grupo": "indices",
    "simbolo": "^IXIC",
-   "preco": 23448.5,
-   "variacao": 1.48
+   "preco": 24381.28,
+   "variacao": 3.98
   },
   {
    "id": "dow",
    "nome": "Dow Jones",
    "grupo": "indices",
    "simbolo": "^DJI",
-   "preco": 47916.42,
-   "variacao": -1.2
+   "preco": 48888.14,
+   "variacao": 2.03
   },
   {
    "id": "nikkei",
@@ -94,32 +94,32 @@
    "nome": "DAX (Alemanha)",
    "grupo": "indices",
    "simbolo": "^GDAXI",
-   "preco": 25129.3,
-   "variacao": 1.23
+   "preco": 25175.51,
+   "variacao": 1.42
   },
   {
    "id": "itub",
    "nome": "Itaú",
    "grupo": "bancos",
    "simbolo": "ITUB4.SA",
-   "preco": 37.97,
-   "variacao": 0.96
+   "preco": 38.35,
+   "variacao": 1.0
   },
   {
    "id": "bbdc",
    "nome": "Bradesco",
    "grupo": "bancos",
    "simbolo": "BBDC4.SA",
-   "preco": 13.81,
-   "variacao": 2.37
+   "preco": 14.19,
+   "variacao": 2.75
   },
   {
    "id": "bbas",
    "nome": "Banco do Brasil",
    "grupo": "bancos",
    "simbolo": "BBAS3.SA",
-   "preco": 15.31,
-   "variacao": 2.55
+   "preco": 15.21,
+   "variacao": -0.65
   }
  ],
  "alertas": {
@@ -184,6 +184,20 @@
  },
  "seguranca": [
   {
+   "titulo": "Galaxy Watch Ultra 2 começa a receber patch de segurança de novembro",
+   "resumo": "A Samsung liberou o patch de novembro para o Galaxy Watch Ultra 2. A atualização corrige diversas vulnerabilidades e aumenta a segurança do relógio.",
+   "link": "https://www.oficinadanet.com.br/samsung/74959-galaxy-watch-ultra-2-recebe-patch-seguranca-novembro",
+   "fonte": "Oficina da Net",
+   "data": "2026-12-17T12:02:26+00:00"
+  },
+  {
+   "titulo": "Samsung atualiza Galaxy A54, A56 e A57 com patch de segurança de dezembro",
+   "resumo": "Os Galaxy A54, A56 e A57 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
+   "link": "https://www.oficinadanet.com.br/samsung/74957-samsung-atualiza-galaxy-a54-a56-a57-patch-dezembro",
+   "fonte": "Oficina da Net",
+   "data": "2026-12-17T11:56:41+00:00"
+  },
+  {
    "titulo": "Samsung atualiza linha Galaxy Tab S12 com patch de segurança de dezembro",
    "resumo": "Os Galaxy Tab S12+ e Tab S12 Ultra estão recebendo o patch de segurança de dezembro. A atualização corrige quase 100 vulnerabilidades e aumenta a proteção dos dispositivos.",
    "link": "https://www.oficinadanet.com.br/samsung/74934-samsung-atualiza-galaxy-tab-s12-patch-seguranca-dezembro",
@@ -196,20 +210,6 @@
    "link": "https://www.oficinadanet.com.br/samsung/74933-galaxy-z-fold7-z-flip7-recebem-patch-seguranca-dezembro",
    "fonte": "Oficina da Net",
    "data": "2026-12-16T11:26:42+00:00"
-  },
-  {
-   "titulo": "Galaxy Z Fold8, Fold8 Ultra e Flip8 recebem patch de segurança de dezembro",
-   "resumo": "Os Galaxy Z Fold8, Z Fold8 Ultra e Z Flip8 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
-   "link": "https://www.oficinadanet.com.br/samsung/74866-galaxy-z-fold8-fold8-ultra-flip8-patch-seguranca-dezembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-14T11:58:44+00:00"
-  },
-  {
-   "titulo": "Motorola Edge 70 Fusion começa a receber patch de segurança de novembro",
-   "resumo": "O patch de segurança de novembro está chegando ao Edge 70 Fusion. A atualização corrige mais de 100 vulnerabilidades e aumenta a proteção do aparelho.",
-   "link": "https://www.oficinadanet.com.br/motorola/74829-motorola-edge-70-fusion-recebe-patch-seguranca-novembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-11T12:42:19+00:00"
   },
   {
    "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
@@ -1586,60 +1586,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "Por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso com o Tietê",
-     "resumo": "Londres levou mais de um século para trazer o Tâmisa de volta à vida. São Paulo tenta despoluir o Tietê há mais de 30 anos, com bilhões investidos, e o rio segue impróprio em vários trechos.",
-     "link": "https://www.bbc.com/portuguese/articles/cqrmyr32w2p3o?at_medium=RSS&at_campaign=rss",
+     "titulo": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
+     "resumo": "Ministério da Saúde ressaltou que a vacinação contra a mpox não é destinada à população em geral. O público-alvo prioritário é restrito a pessoas vivendo com HIV e com indicador de imunodepressão grave.",
+     "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-17T10:15:27+00:00"
+     "data": "2026-12-17T19:13:15+00:00"
     },
     {
-     "titulo": "Deputados dos EUA tentam derrubar veto de Trump a projeto sobre caso Epstein",
-     "resumo": "Deputados dos Estados Unidos foram convocados para uma votação de emergência nesta quinta-feira (17) para tentar derrubar o veto do presidente Donald Trump a um projeto de lei que prevê mais transparência na divulgação…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/17/eua-deputados-votam-para-tentar-derrubar-veto-de-trump-sobre-caso-epstein.ghtml",
+     "titulo": "Congresso dos EUA derruba veto de Trump e abre caminho para divulgação de mais documentos do caso Epstein",
+     "resumo": "O Congresso dos Estados Unidos derrubou o veto do presidente Donald Trump a um projeto de lei que obriga seu governo a divulgar mais documentos relacionados ao caso Jeffrey Epstein.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/17/senado-dos-eua-comeca-a-votar-derrubada-de-veto-de-trump-a-divulgacao-de-novos-arquivos-do-caso-epstein.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-17T12:47:48+00:00"
+     "data": "2026-12-17T18:23:21+00:00"
     },
     {
-     "titulo": "Os esportes que arriscam ficar de fora dos Jogos Olímpicos de 2032",
-     "resumo": "Golfe, polo aquático e hipismo estão entre algumas modalidades ameaçadas de exlusão nos Jogos Olímpicos de 2032. COI discute mudanças no programa olímpico para conter custos e conquistar novos públicos.",
-     "link": "https://www.dw.com/pt-br/os-esportes-que-arriscam-ficar-de-fora-dos-jogos-olímpicos-de-2032/a-80250855?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Câmara dos EUA derruba veto de Trump à abertura de arquivos Epstein",
+     "resumo": "Resultado é lido como sinal da influência reduzida do republicano em Washington.",
+     "link": "https://www.dw.com/pt-br/câmara-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-17T11:59:00+00:00"
+     "data": "2026-12-17T19:23:00+00:00"
     },
     {
-     "titulo": "As meninas no Paraná que pararam de andar por doença raríssima — e melhoraram tomando vitaminas",
-     "resumo": "As irmãs receberam diagnósticos iniciais que não identificaram a doença genética. Enquanto a mais nova se recuperou completamente após o tratamento, a mais velha convive com sequelas neurológicas.",
-     "link": "https://www.bbc.com/portuguese/articles/cwm2m35qeerpo?at_medium=RSS&at_campaign=rss",
+     "titulo": "TSE tem maioria para impedir posse de Deltan Dallagnol como senador, mas Mendonça suspende julgamento e parlamentar é diplomado",
+     "resumo": "Ex-procurador foi diplomado pelo TRE do Paraná, mas tendência é que perca mandato",
+     "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-17T08:50:33+00:00"
+     "data": "2026-12-17T19:37:15+00:00"
     },
     {
-     "titulo": "VÍDEO: deputado dá tapa no rosto de rival durante briga no Parlamento de Kosovo",
-     "resumo": "Deputado dá tapa no rosto de rival durante briga no Parlamento de Kosovo Um deputado deu um tapa no rosto de um colega rival durante uma briga no Parlamento de Kosovo nesta quinta-feira (17).",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/17/video-deputado-tapa-rival-briga-parlamento-kosovo.ghtml",
+     "titulo": "Deputado argentino veterano da guerra das Malvinas rasga bandeira britânica",
+     "resumo": "O deputado argentino Aldo Leiva, veterano da Guerra das Malvinas de 1982, rasga uma bandeira do Reino Unido durante um debate sobre o arquipélago no Congresso Nacional, em Buenos Aires, em 16 de dezembro de 2026.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/17/deputado-argentino-rasga-bandeira-britanica-durante-sessao-parlamentar.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-17T11:56:19+00:00"
+     "data": "2026-12-17T17:28:35+00:00"
     },
     {
-     "titulo": "Menos açúcar na infância, menor risco de desenvolver câncer no futuro",
-     "resumo": "Pesquisadores analisaram efeitos do racionamento de açúcar no Reino Unido na 2° Guerra e descobriram que a alimentação nos primeiros 1.000 dias de vida pode influenciar a saúde até 50 anos depois.",
-     "link": "https://www.dw.com/pt-br/menos-açúcar-na-infância-menor-risco-de-desenvolver-câncer-no-futuro/a-80241009?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Quem será o novo secretário-geral da ONU?",
+     "resumo": "A poucos dias do fim do mandato de António Guterres, ONU enfrenta impasse inédito na escolha de seu próximo líder. Disputa entre potências com direito a veto ameaça deixar organização sem comando.",
+     "link": "https://www.dw.com/pt-br/quem-será-o-novo-secretário-geral-da-onu/a-80259263?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-17T11:21:00+00:00"
+     "data": "2026-12-17T19:01:00+00:00"
     },
     {
-     "titulo": "Trump veta projeto de lei sobre arquivos de Epstein minutos antes de entrar em vigor",
-     "resumo": "O projeto de lei que determina a divulgação de mais documentos ainda pode se tornar lei se o Congresso votar pela derrubada do veto.",
-     "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+     "resumo": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
+     "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-17T11:14:36+00:00"
+     "data": "2026-12-17T16:42:16+00:00"
     },
     {
-     "titulo": "Sede do Vox, de extrema direita, é alvo de buscas em meio às negociações para integrar novo governo na Espanha",
-     "resumo": "Espanha pode ter a extrema-direita de volta ao governo pela 1ª vez em mais de 50 anos Agentes da Procuradoria Europeia realizaram buscas na sede do Vox, partido de extrema direita da Espanha, em Madri, por suspeitas de…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/17/sede-do-vox-de-extrema-direita-e-alvo-de-buscas-em-meio-as-negociacoes-para-integrar-novo-governo-na-espanha.ghtml",
+     "titulo": "Romênia acusa Rússia de planejar sabotagem contra base aérea da Otan",
+     "resumo": "As autoridades da Romênia impediram uma tentativa de sabotagem russa contra uma das principais bases aéreas da Otan no leste europeu, além de outras ameaças híbridas desde o fim de novembro, informou o Ministério da…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/17/romenia-acusa-russia-recrutar-sabotadores-ataque-hibrido-base-aerea-otan.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-17T11:37:02+00:00"
+     "data": "2026-12-17T16:45:05+00:00"
     }
    ]
   },
@@ -1648,60 +1648,60 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Fachin pede manifestação da PGR sobre rito para decidir sobre investigação de ministros",
-     "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, enviou para uma nova manifestação da Procuradoria-Geral da República (PGR) o primeiro relatório da Polícia Federal (PF) que apontou a relações de…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/17/fachin-pede-manifestacao-da-pgr-sobre-rito-para-decidir-sobre-investigacao-de-ministros.ghtml",
+     "titulo": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões para emendas e reforço no Bolsa Família",
+     "resumo": "A Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira (17) o Orçamento de 2027. Com previsão de direcionar R$ 68,7 bilhões para emendas parlamentares a ampliação de recursos para os programas sociais.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-17T12:35:21+00:00"
+     "data": "2026-12-17T18:10:31+00:00"
     },
     {
-     "titulo": "Ao vivo: Lula participa de homenagem aos 15 anos da Força Nacional do SUS",
-     "resumo": "Evento reconhece contribuições à saúde pública brasileira; cerimônia é realizada no Palácio do Planalto, em Brasília",
-     "link": "https://www.poder360.com.br/poder-governo/ao-vivo-lula-vai-a-cerimonia-de-entrega-da-medalha-oswaldo-cruz/",
+     "titulo": "Lula elogia Múcio e diz que Forças Armadas voltaram à “normalidade”",
+     "resumo": "Presidente apresenta o sucessor, Elias Rosa, em almoço com oficiais-generais e se despede do atual ministro da Defesa",
+     "link": "https://www.poder360.com.br/poder-governo/lula-elogia-mucio-e-diz-que-forcas-armadas-voltaram-a-normalidade/",
      "fonte": "Poder360",
-     "data": "2026-12-17T12:30:34+00:00"
+     "data": "2026-12-17T19:31:57+00:00"
     },
     {
-     "titulo": "De olho em 2030, Marcos Pereira tende a recusar convite de Lula para assumir ministério",
-     "resumo": "Marcos Pereira, presidente do Republicanos Agência da Câmara dos Deputados O presidente do Republicanos, Marcos Pereira, tende a recusar o convite feito pelo presidente Lula (PT) para integrar o governo.",
-     "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/marcos-pereira-republicanos-lula-ministerio.ghtml",
+     "titulo": "Inquérito das Fake News: Mendonça revoga medidas cautelares impostas por Moraes contra auditor da Receita",
+     "resumo": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), revogou, na noite de quarta-feira (16), as principais medidas cautelares impostas ao auditor fiscal da Receita Federal Ricardo Mansano de Moraes, alvo de uma…",
+     "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/inquerito-das-fake-news-mendonca-revoga-medidas-cautelares-impostas-por-moraes-contra-auditor-da-receita.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-17T12:14:41+00:00"
+     "data": "2026-12-17T16:26:58+00:00"
     },
     {
-     "titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
-     "resumo": "Alckmin e Trabuco são os 2 ministros confirmados; outros 28 nomes estão em discussão para integrar a Esplanada",
-     "link": "https://www.poder360.com.br/poder-governo/saiba-quais-ministros-ja-foram-definidos-por-lula-para-o-4o-mandato-8/",
+     "titulo": "Dallagnol é diplomado senador mesmo com maioria contra no TSE",
+     "resumo": "Quatro ministros votaram para barrar o candidato por fraude e Mendonça suspendeu o julgamento; diplomação foi feita no Tribunal Regional Eleitoral do Paraná",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/dallagnol-e-diplomado-senador-mesmo-com-maioria-contra-no-tse/",
      "fonte": "Poder360",
-     "data": "2026-12-17T12:26:54+00:00"
+     "data": "2026-12-17T19:31:39+00:00"
     },
     {
-     "titulo": "PGR denuncia ex-assessor e empresário do garimpo por participação na fuga de Ramagem para os EUA",
-     "resumo": "A Procuradoria-Geral da República (PGR) denunciou ao Supremo Tribunal Federal (STF) três pessoas por participação na fuga para os Estados Unidos do deputado cassado Alexandre Ramagem, condenado a 16 anos na trama…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/17/pgr-denuncia-ex-assessor-e-empresario-do-garimpo-por-participacao-na-fuga-de-ramagem-para-os-eua.ghtml",
+     "titulo": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
+     "resumo": "O Tribunal Superior Eleitoral (TSE) formou maioria nesta quinta-feira (17) para negar o registro de candidatura de Deltan Dallagnol (Novo-PR), eleito senador pelo Paraná.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-17T11:35:23+00:00"
+     "data": "2026-12-17T16:08:48+00:00"
     },
     {
-     "titulo": "Ao vivo: TSE analisa candidatura de Deltan Dallagnol ao Senado",
-     "resumo": "O presidente do Tribunal, Kassio Nunes Marques, incluiu o processo na pauta desta 5ª depois de decisões opostas no STF",
-     "link": "https://www.poder360.com.br/poder-justica/ao-vivo-tse-analisa-candidatura-de-deltan-dallagnol-ao-senado/",
+     "titulo": "Dallagnol diz ter chances pequenas no TSE após pedido de vista",
+     "resumo": "Senador eleito associa julgamento à eleição para presidente do Senado; Corte tem 4 votos pela inelegibilidade",
+     "link": "https://www.poder360.com.br/poder-justica/dallagnol-diz-ter-chances-pequenas-no-tse-apos-pedido-de-vista/",
      "fonte": "Poder360",
-     "data": "2026-12-17T12:18:41+00:00"
+     "data": "2026-12-17T19:14:11+00:00"
     },
     {
-     "titulo": "Dosimetria: Bolsonaro, Braga Netto e Anderson Torres pediram redução de pena; veja próximos passos",
-     "resumo": "Com o aval do Supremo Tribunal Federal (STF) à Lei da Dosimetria, as defesas do ex-presidente Jair Bolsonaro (PL), e dos ex-ministros Walter Braga Netto e Anderson Torres entraram com recursos para pedir revisão das…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/17/dosimetria-bolsonaro-e-aliados-pedem-reducao-de-pena-entenda-como-fica.ghtml",
+     "titulo": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
+     "resumo": "O ministro da Fazenda, Dario Durigan, estimou que a ampliação do limite de faturamento do Simples Nacional, discutida pelo Congresso Nacional, pode provocar um impacto de até R$ 100 bilhões anuais nas contas públicas.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-17T11:26:02+00:00"
+     "data": "2026-12-17T16:00:30+00:00"
     },
     {
-     "titulo": "Argentina muda regras eleitorais a menos de 1 ano do pleito",
-     "resumo": "Congresso aprova suspensão das prévias eleitorais em 2027, institui ficha limpa e acaba com debate obrigatório no 1º turno",
-     "link": "https://www.poder360.com.br/poder-internacional/argentina-muda-regras-eleitorais-a-menos-de-1-ano-do-pleito/",
+     "titulo": "Governo de SP fecha contrato de tags de pedágio e estima poupar R$ 24 mi",
+     "resumo": "Contratação define 47.600 tags mensais por R$ 0,94 cada; antes, órgãos estaduais pagavam pelo menos R$ 15,90 pelo serviço",
+     "link": "https://www.poder360.com.br/poder-brasil/governo-de-sp-fecha-contrato-de-tags-de-pedagio-e-estima-poupar-r-24-mi/",
      "fonte": "Poder360",
-     "data": "2026-12-17T12:16:21+00:00"
+     "data": "2026-12-17T19:13:14+00:00"
     }
    ]
   },
@@ -1710,6 +1710,13 @@
    "nome": "TI e Segurança",
    "noticias": [
     {
+     "titulo": "Site Anna’s Archive é desativado após processo de US$ 13 trilhões por pirataria",
+     "resumo": "",
+     "link": "https://www.estadao.com.br/tecmundo/produto-e-review/site-annas-archive-e-desativado-apos-processo-de-us-13-trilhoes-por-pirataria/",
+     "fonte": "TecMundo",
+     "data": "2026-12-17T19:30:00+00:00"
+    },
+    {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
      "resumo": "A maratona de três semanas vai oferecer, sem custo algum, o curso “Fundamentos em Cibersegurança” da Cisco Networking Academy.",
      "link": "https://www.thehack.com.br/programa-gratuito-quer-capacitar-novos-talentos-em-ciberseguranca/",
@@ -1717,11 +1724,11 @@
      "data": "2022-05-16T12:00:00+00:00"
     },
     {
-     "titulo": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
-     "resumo": "O Google anunciou nesta quarta-feira (16) o lançamento do Gemini Titanium, um modelo de inteligência artificial (IA) desenvolvido especificamente para identificar vulnerabilidades em sistemas digitais, ajudar a corrigir…",
-     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml",
+     "titulo": "Inteligência artificial na matemática é eleita o maior avanço científico de 2026 pela revista Science",
+     "resumo": "A inteligência artificial (IA) foi escolhida pela revista científica Science como o maior avanço científico de 2026 por seu impacto na matemática.",
+     "link": "https://g1.globo.com/educacao/noticia/2026/12/17/ia-na-matematica-maior-avanco-cientifico-de-2026-revista-science.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-17T11:59:51+00:00"
+     "data": "2026-12-17T19:00:00+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1731,11 +1738,11 @@
      "data": "2022-05-09T12:00:00+00:00"
     },
     {
-     "titulo": "TikTok é multado em € 1,91 bilhão na União Europeia por recursos 'viciantes'",
-     "resumo": "Logo do Tik Tok Jornal Nacional A União Europeia multou o TikTok em € 1,91 bilhão (cerca de R$ 12 bilhões) nesta quinta-feira (17) por considerar que recursos da plataforma podem causar dependência e prejudicar o…",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml",
+     "titulo": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
+     "resumo": "A Itália aprovou uma lei que proíbe o acesso de menores de 13 anos às redes sociais. A medida segue a tendência de outros países que vêm adotando restrições ao uso dessas plataformas diante das preocupações com os…",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-17T11:34:31+00:00"
+     "data": "2026-12-17T13:28:16+00:00"
     },
     {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
@@ -1745,11 +1752,11 @@
      "data": "2022-05-04T12:00:00+00:00"
     },
     {
-     "titulo": "Facebook e Instagram lançam funções para limitar tempo de uso de adolescentes após acordo judicial nos EUA",
-     "resumo": "Facebook e Instagram lançaram novos recursos para limitar o tempo que adolescentes passam nas plataformas. As medidas fazem parte de um acordo judicial firmado pela Meta, empresa controladora das duas redes sociais…",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/facebook-e-instagram-lancam-funcoes-para-limitar-tempo-de-uso-de-adolescentes-nos-eua.ghtml",
+     "titulo": "Google lança Gemini Titanium, IA de cibersegurança que identificou mais de 100 falhas em 48 horas",
+     "resumo": "O Google anunciou nesta quarta-feira (16) o lançamento do Gemini Titanium, um modelo de inteligência artificial (IA) desenvolvido especificamente para identificar vulnerabilidades em sistemas digitais, ajudar a corrigir…",
+     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/17/google-ia-ciber.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-17T10:45:11+00:00"
+     "data": "2026-12-17T11:59:51+00:00"
     },
     {
      "titulo": "SE Labs elege a plataforma Falcon, da CrowdStrike, como melhor proteção de endpoint de 2021",
@@ -1759,11 +1766,11 @@
      "data": "2022-02-24T12:02:52+00:00"
     },
     {
-     "titulo": "Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
-     "resumo": "A Justiça dos Estados Unidos autorizou, nesta quarta-feira (16), a venda do negócio de aplicativos e chatbots da Character.AI por US$ 24,7 milhões (cerca de R$ 132 milhões).",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
+     "titulo": "TikTok é multado em € 1,91 bilhão na União Europeia por recursos 'viciantes'",
+     "resumo": "Logo do Tik Tok Jornal Nacional A União Europeia multou o TikTok em € 1,91 bilhão (cerca de R$ 12 bilhões) nesta quinta-feira (17) por considerar que recursos da plataforma podem causar dependência e prejudicar o…",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/tik-tok-ue-multa-viciante.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-16T23:33:14+00:00"
+     "data": "2026-12-17T11:34:31+00:00"
     }
    ]
   },
@@ -1772,25 +1779,25 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Day trade: Compre XP (XPBR31) e venda Embraer (EMBJ3) para ganhar até 1,4% hoje (17), segundo a Ágora",
-     "resumo": "XP (XPBR31) é uma das recomendações de compra em day trade da Ágora Investimentos para esta quinta-feira (17). As ações da empresa fecharam a sessão da última quarta-feira (16) cotadas a R$ 88,37.",
-     "link": "https://www.moneytimes.com.br/day-trade-compre-xp-xpbr31-e-venda-embraer-embj3-para-ganhar-ate-14-hoje-17-segundo-a-agora/",
+     "titulo": "Crescimento de assinantes do Microsoft 365 Copilot desacelera drasticamente",
+     "resumo": "A Microsoft tinha cerca de 38 milhões de assinantes de seu assistente de IA Microsoft 365 Copilot no final de setembro, em uma forte desaceleração do crescimento trimestral, informou o The Information nesta…",
+     "link": "https://www.moneytimes.com.br/crescimento-de-assinantes-do-microsoft-365-copilot-desacelera-drasticamente/",
      "fonte": "Money Times",
-     "data": "2026-12-17T12:51:02+00:00"
+     "data": "2026-12-17T19:33:35+00:00"
     },
     {
-     "titulo": "Por que as ações da CoreWeave estão disparando hoje?",
+     "titulo": "Por que as ações da Agility Robotics estão disparando hoje?",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-coreweave-estao-disparando-hoje-93CH-2156481",
+     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-agility-robotics-estao-disparando-hoje-93CH-2156927",
      "fonte": "Investing.com",
-     "data": "2026-12-17T12:39:13+00:00"
+     "data": "2026-12-17T19:30:45+00:00"
     },
     {
-     "titulo": "Fim da escala 6×1 tem um preço? BC incorpora impacto da redução da jornada nas projeções de inflação e PIB",
-     "resumo": "Autoridade monetária já incorporou os potenciais impactos da redução da jornada de trabalho às projeções para a economia brasileira The post Fim da escala 6×1 tem um preço? BC incorpora impacto da redução da jornada nas…",
-     "link": "https://www.seudinheiro.com/2026/economia/fim-da-escala-6x1-tem-um-preco-bc-incorpora-impacto-da-reducao-da-jornada-nas-projecoes-de-inflacao-e-pib/",
+     "titulo": "Com reforma de IR, doação pode ser taxada em até 18% já no ano que vem; entenda",
+     "resumo": "Regra vale para presentes ou distribuição de bens que não vêem de pais e avós e, por isso, não se caracterizariam herança The post Com reforma de IR, doação pode ser taxada em até 18% já no ano que vem; entenda appeared…",
+     "link": "https://www.seudinheiro.com/2026/financas-pessoais/com-reforma-de-ir-doacao-pode-ser-taxada-em-ate-18-ja-no-ano-que-vem-entenda-rmjk/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-17T12:50:00+00:00"
+     "data": "2026-12-17T19:43:58+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1800,25 +1807,25 @@
      "data": "2026-05-27T21:59:36+00:00"
     },
     {
-     "titulo": "Banco da Inglaterra mantém taxa de juros em 4%, mas indica possível alta em fevereiro",
-     "resumo": "O Banco da Inglaterra manteve a taxa de juros nesta quinta-feira (17), pegando de surpresa muitos investidores que apostavam em um aumento, mas afirmou que uma alta poderá ocorrer em sua próxima reunião, em fevereiro…",
-     "link": "https://www.moneytimes.com.br/banco-da-inglaterra-surpreende-investidores-e-mantem-taxa-de-juros-mas-pode-agir-em-fevereiro-mazv/",
+     "titulo": "Fim da sintonia? BoE e BCE dão sinais de pausa, enquanto Fed prepara novas altas de juros em 2027",
+     "resumo": "O esperado aperto generalizado da política monetária por parte dos principais Bancos Centrais sofreu uma pausa nesta quinta-feira (17), quando o Banco da Inglaterra (BoE, na sigla em inglês) surpreendeu ao manter a taxa…",
+     "link": "https://www.moneytimes.com.br/fim-da-sintonia-boe-e-bce-dao-sinais-de-pausa-enquanto-fed-prepara-novas-altas-de-juros-lils/",
      "fonte": "Money Times",
-     "data": "2026-12-17T12:36:40+00:00"
+     "data": "2026-12-17T19:32:59+00:00"
     },
     {
-     "titulo": "Goldman Sachs aponta os 3 maiores riscos do mercado agora",
+     "titulo": "Companhias aéreas recorrem à IA para impulsionar receita com passagens, aumentando receios sobre tarifas e privacidade",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/goldman-sachs-aponta-os-3-maiores-riscos-do-mercado-agora-2156476",
+     "link": "https://br.investing.com/news/stock-market-news/companhias-aereas-recorrem-a-ia-para-impulsionar-receita-com-passagens-aumentando-receios-sobre-tarifas-e-privacidade-2156925",
      "fonte": "Investing.com",
-     "data": "2026-12-17T12:35:03+00:00"
+     "data": "2026-12-17T19:28:03+00:00"
     },
     {
-     "titulo": "FII vende agência do Banco do Brasil (BBAS3) pouco depois de renovar aluguel; veja o lucro estimado",
-     "resumo": "TVRI11 se desfaz de imóvel em Fortaleza (CE) após estender contrato de locação até 2036, mas instituição financeira segue como principal inquilina do portfólio The post FII vende agência do Banco do Brasil (BBAS3) pouco…",
-     "link": "https://www.seudinheiro.com/2026/financas-pessoais/renovou-mas-nao-esperou-fii-vende-agencia-do-banco-do-brasil-bbas3-pouco-depois-de-renovar-aluguel-veja-o-lucro-estimado-igdl/",
+     "titulo": "Fim da 6×1 pode reduzir vale-transporte, refeição e alimentação para alguns profissionais; entenda as regras",
+     "resumo": "A lei da nova jornada de trabalho estabelece que o salário não pode ser reduzido, mas não menciona os benefícios.",
+     "link": "https://www.seudinheiro.com/2026/carreiras/fim-da-6x1-pode-reduzir-vale-transporte-vale-refeicao-e-vale-alimentacao-para-alguns-profissionais-entenda-as-regras-giov/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-17T12:30:00+00:00"
+     "data": "2026-12-17T19:03:28+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1828,156 +1835,99 @@
      "data": "2026-05-27T21:47:03+00:00"
     },
     {
-     "titulo": "Porto Seguro (PSSA3) recebe aporte de R$ 462 milhões do IFC",
-     "resumo": "A Porto Seguro (PSSA3) informou ao mercado na quarta-feira (16) a conclusão do investimento de US$ 80 milhões feito pelo International Finance Corporation (IFC), instituição integrante do Grupo Banco Mundial, em sua…",
-     "link": "https://www.moneytimes.com.br/porto-seguro-pssa3-recebe-aporte-de-r-462-milhoes-do-ifc-lmrs/",
+     "titulo": "Moraes inicia revisão de penas de condenados pelo 8 de janeiro",
+     "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), deu início nesta quinta-feira (17) à revisão das penas de condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente…",
+     "link": "https://www.moneytimes.com.br/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro-lmrs/",
      "fonte": "Money Times",
-     "data": "2026-12-17T12:26:13+00:00"
+     "data": "2026-12-17T19:23:00+00:00"
     },
     {
-     "titulo": "Ações da Robinhood Markets disparam com pedido de banco cripto",
+     "titulo": "Envelhecimento da população pode levar 75% dos países à categoria de crédito “junk”, alerta S&P",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-robinhood-markets-disparam-com-pedido-de-banco-cripto-93CH-2156473",
+     "link": "https://br.investing.com/news/stock-market-news/envelhecimento-da-populacao-pode-levar-75-dos-paises-a-categoria-de-credito-junk-alerta-sp-2156922",
      "fonte": "Investing.com",
-     "data": "2026-12-17T12:29:14+00:00"
+     "data": "2026-12-17T19:21:19+00:00"
     }
    ]
   },
   {
    "id": "blumenau",
    "nome": "Blumenau",
-   "noticias": [
-    {
-     "titulo": "Suspeito de tentativa de estupro é preso por esfaquear homem em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWXVxWmtrcXlaemtkcVB0UENmTW5GQ3RQQWpwRmxhOGRienZILTkxbkNjQmpQeS1hRHY2aDNGVVBPSzN2eFFZSy1RUkFyR3otSDFoNGFDZk5oTFVvNl84Q2lOblRwYkFRcnhqVFFMdWpaNUxaYW84Nk13UjZWM1BGRy10NHkwYm9kRmdfTG90ZFFZOTI5UGxLekV6blEwajE3ZHViOGxR?oc=5",
-     "fonte": "sctododia",
-     "data": "2026-12-17T12:51:56+00:00"
-    },
-    {
-     "titulo": "Ônibus de Blumenau terão menos horários a partir de sábado; veja como fica em cada dia",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjRGTUJVaEo0VmZZbEFmaWk5NmlidXUta3Q5LVJsTXJEVFU0aUJILTdzY3J6Snk1Y3RoQUJuZEZPSFBXeFMtalkwWkR3Q3RsR1RkQ1RsNHBUNVc1QjdEZDFUNmszNi05VEJ1RjBaVG1RbEVNYncxdDkta3hTM0lRQ2ttcW1hSlpRMmhld1BJT0tvY2o2eUlnZEZNNHV2LXpucm1BWDd0RGg0NWhWN3RpTUdiSW1HSUhRc0dScEtMY2gwOUFkOTZXTUtYSktQeXM?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-17T12:37:00+00:00"
-    },
-    {
-     "titulo": "Nova estação de água de Blumenau vai atender 150 mil pessoas; veja os bairros e quando começa a funcionar",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTFh4TnA3YTdRR1RpNng3N3FaOTg2ZDR5N3dGZXQzWU9nb2U3dkJVa01uQkJEQmxSYTgzeVJBMjNUdmFURVN0NVAta1ZCSE81d21hYU5QLVFMUDdQZEVlMnFZYXp1TTJUZDBJTDA0bnMwc3JtSl9xdE1IOXpObnp0cUJadTRxYzBReDdvTDBaYWhJOGt0aFd1OERhems2d0dlWXRxQ3BFclBSb19BOUlVVGp1a2djUlJJMXBGSktJSVdiSnNneTR5U2dvWjF3Sm81VkY3NEtXVGc?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-17T11:46:00+00:00"
-    },
-    {
-     "titulo": "Transporte coletivo de Blumenau terá horários ajustados durante as festas de fim de ano.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlJnRmNtVm1ZMXM1dGpyeVFXSVBkSm9Gam1uNW05UnMtVTl5SzRSYktZQk5uaTQtQzBJSGJwOFBHZFUzR3hmTUVDWnFjcFJ4MF96NlpGMDIwS1hQRDM2Q0pTQUZJVUdxTGJfX3p4cWRTRm9OY1VvY2Z1R3AyU1czWXhHMWpFaHFNS0hCOUNxX1JBZ3YxVEZfSjlQVTVwSERVeE5jTG9YTHFOb2h2Sm9nLW5oS0prQQ?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-17T11:45:00+00:00"
-    },
-    {
-     "titulo": "Arcanjo-03 é acionado após colisão entre moto e carro que deixa duas pessoas feridas em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ3ZRYTMyMjdTZnl2ak1FUmJQVmR6YzZFQm1oR2tsQ1oyTXQ2UnlITE1QRnZWQ0N2VG5hNFowVDZ3MUg1V1ZMVHpNcl9kek9oVjl0b2w0Z21wSE9CSDBVRVhVQk5mdHFjOGh0RXlZaW02VVl2WGJUZGJ5elB2c2FvYS1tY2s0cXpZWWhIZkxYY0FVd0NHU3QweThhSjEyUV8tcVMyMUVnaERrNzdrR2hzU3YybmV0aEs2bTJ2dWlwaW51bUpvUFFoZm5OX09QZw?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-12-17T11:15:08+00:00"
-    },
-    {
-     "titulo": "Sol e calor nesta quinta-feira em Blumenau. Temperatura agora em 23°C e a máxima prevista de 30°C. Tem chance de chuva no período da tarde.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQelBSakE2cGpmdkhDdnpCYk8xV3d2ZnZ1UVpJWXROOWhjSElwY3V2MVFqZFNXaVRoZ3VuNjc3UjFybFlHTTI1NC1xNVRxOVJfa3JYU2RFYW9Ib3JTODJMR2NzYTJHcTlsVnBRVjdhR245TmVHN2pGcy1TNGtWbmpMNkNvTWxfdFAxRVRIQ08xbFpuOU9NM080YmNMYUJZbmNSNWRtYTZsV1VkcjR1VUl6R2ZFdDNhVXlkR2RvbF9Oc0J4alJlZ1hQR2lrX3pYYnowQmJjbTQ2T1pod0FTdF8yTnhULW1SU3ppRGdWM2tIMVhVSURq?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-17T11:10:00+00:00"
-    },
-    {
-     "titulo": "Justiça aceita denúncia contra 10 investigados por esquema de fraudes em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObEMyRlN4SGc5aVJWdXZHUThjNXg1X0xSNWJQQlk1M011Ty11eGNXRGc0U1pzZW5yZ0c1eDZ2cVVtQXVLVEVrVEZBWTlTY3h1TVA0aFBHVFk5UnRDcjd5Wmh1Nm01OHFHLUhXWFUwOVUyZmpBcGZnRWs3VmtFUy1LSkZMT3R2aUxDbVdlN0lSWi1PcEZHUXdScEtiRFRLVzZCRk1VTkpFX0ZWb1NqOE4yUDdacmZlbjZmQXA4TF9TVTE?oc=5",
-     "fonte": "SCC10",
-     "data": "2026-12-17T10:56:01+00:00"
-    },
-    {
-     "titulo": "Blumenau terá representante na abertura do circuito mundial de atletismo paralímpico em Dubai",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcUVCS0IzSS12Vk5vVThVR2lCVTlMcFBfSnNWUl9BSk5SekRORVhtWnpGWnN0U3l5ekk4akRPYmtiRVEtRTlYT0s4a2o2WTE2N19SZldCX3JEOUdLSjVXR2FKeVZMWTRFVEhhVUJVTzFSa1F6RkxuYUZxY0JhVVlqY0x6TVFXQlVUaVlWNVhMdmVxVzRIZUhpWWZVUkFFN25fQnRPd28xVzE4M3lKbG9mQm1vNC1sYXNNb0JPMjRoNFVrNk1mclJ6b0J3?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-12-17T10:54:35+00:00"
-    }
-   ]
+   "noticias": []
   },
   {
    "id": "bc",
    "nome": "Balneário Camboriú",
    "noticias": [
     {
-     "titulo": "Prefeitura de BC anuncia multa de R$ 1,88 milhão e retenção do dinheiro dos fogos de empresa que desistiu do show de Shakira",
-     "resumo": "A Prefeitura de Balneário Camboriú se manifestou oficialmente na tarde desta quarta-feira (16) sobre a crise envolvendo a realização do show de Shakira no Réveillon da cidade.",
-     "link": "https://camboriu.news/prefeitura-de-bc-anuncia-multa-de-r-188-milhao-e-retencao-do-dinheiro-dos-fogos-de-empresa-que-desistiu-do-show-de-shakira/",
+     "titulo": "Bravura Park oferece cortesias em atrações de aventura em troca de alimentos até domingo",
+     "resumo": "Campanha de Natal Solidário destinará doações a entidades de Tijucas e região Leia no Camboriú News",
+     "link": "https://camboriu.news/bravura-park-oferece-cortesias-em-atracoes-de-aventura-em-troca-de-alimentos-ate-domingo/",
      "fonte": "Camboriú News",
-     "data": "2026-12-16T21:49:00+00:00"
+     "data": "2026-12-17T17:32:14+00:00"
     },
     {
-     "titulo": "Cancelado: show da cantora Shakira não será realizado na Praia Central de Balneário Camboriú",
+     "titulo": "Comerciante é condenado após fiscalização encontrar 60 cigarros eletrônicos em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOenlsNTZScUFBSWJ6X1pCZGlUbUJza3A3eFQ2QTdaS0ZCeUlnRnhJTzlVWkwySU5LYXZLeURyZ1lzcm9xWTJjczl6Vk5SeTk3SlN4aGpLQm9Kb0xLMFFRSjZ0U2cxQnVXRXNlazFBNlBtUGFkcThLSG9YQUV2X0FLbWttUVNIZS1SZVVsSkgyUEg1cVNRenlVVWYwMDZRWkJ0dEhvS2RQWkY5U2w0QTdCVEtpZmFjV2FFeWpJSg?oc=5",
-     "fonte": "Portal Menina",
-     "data": "2026-12-17T12:57:16+00:00"
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBeTRKbFRLN1F1bWV6MW0yakNfRkIzQ09uN0c3aDU1Zl80eUFyS0ZfZ3FVUGFBZHZGeldIMEF6Y0ZHaWVfZENBX1dobEE3Mkp0Wl9JY3BqSGVoRVZyVFhRWXpNRlBtUXQ0SlE5TkZ2QUVCSFJsdHBKWkxIaE16Zw?oc=5",
+     "fonte": "Olho Vivo Can",
+     "data": "2026-12-17T19:31:47+00:00"
     },
     {
-     "titulo": "Agora é oficial: empresas anunciam desistência da produção da turnê de Shakira no Brasil e show em BC segue incerto",
-     "resumo": "Em comunicado, organizadoras confirmam saída da produção nacional e afirmam que a decisão sobre a realização das apresentações cabe a outras empresas Leia no Camboriú News",
-     "link": "https://camboriu.news/agora-e-oficial-empresas-anunciam-desistencia-da-producao-da-turne-de-shakira-no-brasil-e-show-em-bc-segue-incerto/",
+     "titulo": "Cachê de Shakira foi pago, mas dívida com a produção comprometeu show, diz secretário de Turismo de BC",
+     "resumo": "Segundo Evandro Neiva, caminhões de fornecedores já estavam carregados para seguir a Balneário Camboriú, enquanto a equipe da cantora aguardava o posicionamento do palco Leia no Camboriú News",
+     "link": "https://camboriu.news/cache-de-shakira-foi-pago-mas-divida-com-a-producao-comprometeu-show-diz-secretario-de-turismo-de-bc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-16T20:51:59+00:00"
+     "data": "2026-12-17T17:29:48+00:00"
     },
     {
-     "titulo": "Grupo armado da Fronteira Oeste gaúcha tem alvos presos em Balneário Camboriú",
+     "titulo": "Procon orienta consumidores sobre ingressos do show cancelado de Shakira em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa3lKY2s4Ynk5Zmh2bTNTTEFhbDRJb3FYSDVXYjV6ZzBHVVJnNFdLOExoT0k1bFlrVGVkY3piTWZXbHppOXRldXJBSTRBLUlzOEt5bUNxUl92M2FoTlQzcGNwOHdxN25QdFlGSjJNMHNwNV9qTGZ1d0Rpdi1DVkJYa0otSjV3RGFTVVU2Y3N1S0V2YktoNzhEcHh2UGl4eTJZakl2aXNMQU1kZjFDdWNZTlN6Y2F2bUlJVTN3SQ?oc=5",
-     "fonte": "VipSocial",
-     "data": "2026-12-17T12:53:47+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHFQY20zNEg1aDU4REM1elhYdFJlV05nNVRNSGdRZDByMVUtaWdOTWRmU2hkOTd1aWxEcDNMRzYxUXIwelpvMHY2X21nbG42NXVKUmRqUTl2RjI3aUg4bWhhd2RlMFFtWURLWGh5cDNzSkhwM3dnb1I4bG5fM2JwVzlpdEVDMElFVVpJdkxCbml2RDFzQzhqOWRoZV9qTnhrNzA5U01YbjZXY2hEZUl1MTNjRWFxWlAyXzEtRXVDLW80OWh0clZtSzBaRQ?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-17T19:07:07+00:00"
     },
     {
-     "titulo": "Só falta a de carne e osso: Prefeitura de BC já preparou até estátua da Shakira, mas vinda da cantora segue incerta",
-     "resumo": "Escultura traz homenagem da prefeita Juliana Pavan e seria entregue à artista durante o Réveillon, cuja apresentação está ameaçada após a desistência de duas empresas organizadoras Leia no Camboriú News",
-     "link": "https://camboriu.news/so-falta-a-de-carne-e-osso-prefeitura-de-bc-ja-preparou-ate-estatua-da-shakira-mas-vinda-da-cantora-segue-incerta/",
+     "titulo": "Adeus, Shakira na Praia Central: prefeita descarta show na orla de Balneário Camboriú",
+     "resumo": "Juliana Pavan descarta espetáculo na faixa de areia, mas não elimina a possibilidade de a iniciativa privada realizar a apresentação em outro local Leia no Camboriú News",
+     "link": "https://camboriu.news/adeus-shakira-na-praia-central-prefeita-descarta-show-na-orla-de-balneario-camboriu/",
      "fonte": "Camboriú News",
-     "data": "2026-12-16T19:58:25+00:00"
+     "data": "2026-12-17T17:25:43+00:00"
     },
     {
-     "titulo": "Show da Shakira cancelado em Balneário Camboriú? Veja o que dizem produtoras e prefeitura",
+     "titulo": "Balneário Camboriú altera sentidos de ruas no Bairro dos Estados a partir desta sexta-feira",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYzNiVHlSTTlCMFlBX1dodWJuZElfVFFyb1EtMmZfQlRxWlpxclBkUnphZlVkeFB1Z0tWa295ZVhqYXhhOWdudkRHaF9xdDg1WHczQmx5VnJXV1BmQ3pPNk42cF9DNzBZQWdNelRja21DOXc2dmRmSmR6enp6VXc5bVZwdkhVcnJyNUh3V2RPU204UUVFYjNhRldkMXBRUTRpbFFja2FCTUgxeUpHX2VneU9JUnZaTXZDNlozRjVkejQtODRBM0t1VWNfT0RvX21nejBqc2J3?oc=5",
-     "fonte": "Estadão",
-     "data": "2026-12-17T12:44:50+00:00"
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRHpHWmtPR1p0ekdlenJVZk1wQnhUaVUyU0ZGLVF1OXdVN05YSVEwUzdEU0xHTURHM3pUX01hWGFqZ1pYaDZpNU9iRXpOckZrR2oxNVkyb0xwblFnZG1Vbzh1NVRFR0RSdi1pN2EtY3BseEx2bE82VVNZWkhuWjlESVNPa2JzajZVZjRzSVZoX2RQOTljV21LeTZRQXNpU0NDZzNBNjRfRG5ZM1JNckEtUXU2SmQ0dVZkMkk2NWRkMUN4ZmtuUnlN?oc=5",
+     "fonte": "No Ponto SC",
+     "data": "2026-12-17T19:03:24+00:00"
     },
     {
-     "titulo": "Shakira por um fio: documentos revelam que empresas desistiram do show e já notificaram a Prefeitura de BC",
-     "resumo": "Desistência foi comunicada oficialmente na segunda-feira (14), antes mesmo da divulgação dos rumores de cancelamento pelo Camboriú News Leia no Camboriú News",
-     "link": "https://camboriu.news/shakira-por-um-fio-documentos-revelam-que-empresas-desistiram-do-show-e-ja-notificaram-a-prefeitura-de-bc/",
+     "titulo": "Desfile de Natal do Hotel Sibara terá mais de 20 veículos decorados nesta sexta-feira em BC",
+     "resumo": "Cortejo percorrerá a Avenida Atlântica e contará com espetáculo natalino e apresentação da Orquestra Filarmônica Leia no Camboriú News",
+     "link": "https://camboriu.news/desfile-de-natal-do-hotel-sibara-tera-mais-de-20-veiculos-decorados-nesta-sexta-feira-em-bc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-16T18:11:28+00:00"
+     "data": "2026-12-17T16:19:17+00:00"
     },
     {
-     "titulo": "Praia cartão-postal de Balneário Camboriú terá 118% mais árvores, lixeiras subterrâneas e novas estruturas em megaobra de reurbanização",
+     "titulo": "Câmara de Balneário Camboriú aprova o Orçamento do município para 2027",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYWg2aU5qdHEzc2JydWE1RU1PekJtWXJRV2RmQ2dMMWZVckRHQWZvWndCZE1FRWRrS1NYalJDUmVCNUlYcWRJYTdoNUR0QTFZRTZ4TFFjcHdGOTc2ZVpVWklha05xQXFXRmpvT2tnSm51b0dRUlF6aWp6Tlp1N2VRLWVnUGxZTFNISGhVSjg2R1BLSTdlR3BXR0pkdV9xYm1RT0llUHFoRjExU3VXN3FvUWFIRVZpT2tyN0dCOFl1QTFpWl8xd2FUa2NYSjZqRUxZT2JxdUdVZ3dPN2taVnQtSzN4eUQwc1lSajJxVjlSc1BvLUc0djF0MWFwMEoxM2xW?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-17T12:43:32+00:00"
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXdUdWViS0NwcFRnN29uS202blU2S0thSzdVOHptQktEWDdVZWc0ZEFBT0ktRkJCdnhaNTN6azV3UHg0T1dKTkxIMWg3ajZFNDJaM3JneVo5b1E2bnhteGFZNnFkSUVHbWNaa1hYRlEyTzh3UjJGNnNiWHBjOWw4NmRmajRGR3otVDRrekVpdWU0Zi1rVDZmQ1JyelE5UUl0R01qNmhkVQ?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-17T18:47:00+00:00"
     },
     {
-     "titulo": "Show cancelado? Ingressos para Shakira em Balneário Camboriú somem do site e fãs relatam preocupação",
+     "titulo": "Estação Verão 2026/2027: Estado amplia atendimento do SAMU em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLW5KR1JXOU5ibnFaRzdROUU2R3prM3hTS29jcGJLNDUtRGJIUWtBTDRMNWZJNGppeTBBTHJWUHU4THlZdTB2NTBmSWQtSjRQNzZxdFN5X1pMSTFwSl9hdi1tWFJ4MjNndjg2WlRvYkgzdjVfVG1WS3lrZ3RneXRWamdmcTdrZHhma1p3cExUUFRyVjdjTGk4M2Vmd00zVmkzUnAyaDlTeXRNLV9CYXVQM3lsTmJlZ1hpMGQw0gHKAUFVX3lxTFAwVlFkemE3d3BtLXFNc1h5Smw3NU9yWVBTejJiTXpCTHNMWjQ4YXUyZ2JJZ29MRXg1Z1ZkaHQzeG5feDZVSF9zS0hkMVp0bURjc3dsUDZlUWc5bnRqUlR3TFBSYlBEczFZU1dUd0JkZ0s5Nm4tOHNhdG9NTTdxSkE4b3VDNnB5dFJtaEJRcFY4MlVqTnpSUFVmbnc2UzhINDdISlF4TWdZREVMUFN3TFRQOTBEcDQ5cHFEVVRlckk1clNpMXdVM0ZoT0E?oc=5",
-     "fonte": "G1",
-     "data": "2026-12-17T12:38:39+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUS03bldOWnRxSl9sVXZWY0drVENUNGp2Njc3SC1CNFZaeC1uMmFIMFZZWXJsZ3NqSVJvc3V2anlIVWl1OXJ6UEtkenZVZTFOZWZDRG9ZcFIwSWJtU1NzYWVKOGFjRG5IeUdrc2FaTmIyVF9VTjhTTy1ZX29qTnpCbUlWbDBsbmhMMS1MVnRBdTNZNi1KcVFPMVVBXzQwbGVyb01Uc0RVVTZJZDM4T2x5UVdlcE4zZWRqVEU5c2NlcjhCTmhOQTJ3Y0czLThTWVpOV2tkNndkREZoYllsMmZOVlVoNVJ5aE8xTFFGUWVnVHBoS2JUZm8tVlB6Zw?oc=5",
+     "fonte": "Portal SES/SC",
+     "data": "2026-12-17T18:43:47+00:00"
     },
     {
-     "titulo": "Câmara de BC aprova projeto que obriga Prefeitura a publicar currículo de secretários e gestores",
+     "titulo": "Show de Shakira no Réveillon não será realizado na praia de Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRFItUHBodFA0TXh1aVJ6clRsamVXZ2VaaWprYWNqUUZuSmkwc3lLUmd2clhuMHJicFlMb2wyMzNfb09LemdYSHVrcHgxYWVaWGRnOFRmQzRKRlZKM2lBdWpKQmo2VVRTaWdrc3QwbVdRa3I1YjRSWTVIWnZFU2FFakdfWjdlX1Roc2lUSm8wNVc3VTZkTjc2M2pEbW1kNTFGeGZRZ1VIbjFTLWUwREgxRTRja00tVnBNNzZLNWVGTFdJaXFjbzB4RHJPVzExSDN0aUE?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-17T12:36:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVEd6Q294ZkZKdnFVYWQ2c2hYVmlaSlFqN202djdTZ28wbjJwR2RqY0tWNWhXUV9NclVUVk1KYmE3YTZTWW02enZ6RnNEeTlHR2ZrVDdYOV9WajZwY2Rpd0ZqNjNYLWZZX3Y1RDAxYVBfcHJEY1h1QWxIRHBUZ0VHbHNrdnVXRF9wOEZrcl9XZUREVlo3RGZNLVhJbXRHemJnTXBsQUNOTTZqN2c5OE5YcktVQQ?oc=5",
+     "fonte": "VEJA",
+     "data": "2026-12-17T18:33:48+00:00"
     }
    ]
   }

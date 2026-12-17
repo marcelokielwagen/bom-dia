@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T00:04:39.977477+00:00",
+ "atualizado": "2026-12-17T05:51:16.384844+00:00",
  "ibovespa": {
   "pontos": 163610,
   "variacao": 0.7,
@@ -9,11 +9,6 @@
   "nome": "Quem Ama Cuida",
   "canal": "TV Globo",
   "exibicoes": [
-   {
-    "data": "2026-12-14",
-    "inicio": "21:30",
-    "duracao": 70
-   },
    {
     "data": "2026-12-15",
     "inicio": "21:30",
@@ -53,6 +48,11 @@
     "data": "2026-12-23",
     "inicio": "21:30",
     "duracao": 70
+   },
+   {
+    "data": "2026-12-24",
+    "inicio": "21:30",
+    "duracao": 70
    }
   ]
  },
@@ -63,7 +63,7 @@
    "grupo": "indices",
    "simbolo": "^GSPC",
    "preco": 6974.08,
-   "variacao": 1.17
+   "variacao": -0.15
   },
   {
    "id": "nasdaq",
@@ -79,15 +79,15 @@
    "grupo": "indices",
    "simbolo": "^DJI",
    "preco": 47916.42,
-   "variacao": 0.43
+   "variacao": -1.2
   },
   {
    "id": "nikkei",
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 58033.11,
-   "variacao": -0.28
+   "preco": 59638.98,
+   "variacao": 2.77
   },
   {
    "id": "dax",
@@ -1593,11 +1593,11 @@
      "data": "2026-12-16T19:10:41+00:00"
     },
     {
-     "titulo": "Avião que despencou do céu na Flórida desviou rota para evitar mau tempo, mas voou direto para região de turbulência, diz relatório",
-     "resumo": "Avião com 9 pessoas a bordo cai em avenida na Flórida O Learjet que caiu na Flórida em novembro com 9 pessoas a bordo havia mudado de rota para evitar as piores condições meteorológicas em seu trajeto original; no…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/16/aviao-que-despencou-do-ceu-na-florida-desviou-rota-para-evitar-mau-tempo-mas-voou-direto-para-regiao-de-turbulencia-diz-relatorio.ghtml",
+     "titulo": "Por dentro da última capital do mundo que segue dividida por arames farpados e torres de vigilância",
+     "resumo": "Grande parte da destruição da guerra ainda é visível em Nicósia até hoje Alamy via BBC Momentos depois de passar pelas desgastadas muralhas venezianas da cidade de Nicósia, sigo por uma série de alambrados com arame…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/17/por-dentro-da-ultima-capital-do-mundo-que-segue-dividida-por-arames-farpados-e-torres-de-vigilancia.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-16T21:37:16+00:00"
+     "data": "2026-12-17T04:00:01+00:00"
     },
     {
      "titulo": "Fumar maconha é provavelmente cancerígeno, alerta OMS",
@@ -1614,11 +1614,11 @@
      "data": "2026-12-16T20:27:36+00:00"
     },
     {
-     "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
-     "resumo": "A Argentina entrou recessão técnica no terceiro trimestre de 2026, conforme os dados divulgados nesta quarta-feira (16/12) pelo Instituto Nacional de Estadística y Censos de la República (Indec), o \"IBGE\" da Argentina.",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
+     "titulo": "Avião que despencou do céu na Flórida desviou rota para evitar mau tempo, mas voou direto para região de turbulência, diz relatório",
+     "resumo": "Avião com 9 pessoas a bordo cai em avenida na Flórida O Learjet que caiu na Flórida em novembro com 9 pessoas a bordo havia mudado de rota para evitar as piores condições meteorológicas em seu trajeto original; no…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/16/aviao-que-despencou-do-ceu-na-florida-desviou-rota-para-evitar-mau-tempo-mas-voou-direto-para-regiao-de-turbulencia-diz-relatorio.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-16T20:50:19+00:00"
+     "data": "2026-12-16T21:37:16+00:00"
     },
     {
      "titulo": "Montadoras alemãs ficam para trás na corrida dos carros elétricos",
@@ -1628,18 +1628,18 @@
      "data": "2026-12-16T21:21:00+00:00"
     },
     {
-     "titulo": "A história do casal que encontrou seu bebê no metrô e inspirou curta que pode representar o Brasil no Oscar 2027",
-     "resumo": "Curta de animação '18 Months', coprodução entre Brasil e Estados Unidos, foi um dos pré-selecionados para a disputa ao Oscar e conta a história dos pais que encontraram um bebê no metrô de Nova York.",
-     "link": "https://www.bbc.com/portuguese/articles/c60qjkkd7lpvo?at_medium=RSS&at_campaign=rss",
+     "titulo": "A próxima líder da Coreia do Norte?",
+     "resumo": "De acordo com a agência de espionagem da Coreia do Sul, Kim Ju-ae foi escolhida pelo pai para ser a sua sucessora.",
+     "link": "https://www.bbc.com/portuguese/watch/cv62pp4prj40o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-16T18:29:14+00:00"
+     "data": "2026-12-17T01:24:04+00:00"
     },
     {
-     "titulo": "Israel aprova expansão de assentamentos na Cisjordânia, considerados ilegais pela comunidade internacional",
-     "resumo": "O Conselho Superior de Planejamento de Israel aprovou, nesta quarta-feira (16), o avanço da construção de 3.104 casas na Cisjordânia ocupada, segundo a organização de monitoramento de assentamentos Peace Now.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/16/israel-aprova-expansao-de-assentamentos-na-cisjordania-considerados-ilegais-pela-comunidade-internacional.ghtml",
+     "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
+     "resumo": "A Argentina entrou recessão técnica no terceiro trimestre de 2026, conforme os dados divulgados nesta quarta-feira (16/12) pelo Instituto Nacional de Estadística y Censos de la República (Indec), o \"IBGE\" da Argentina.",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-16T20:44:57+00:00"
+     "data": "2026-12-16T20:50:19+00:00"
     }
    ]
   },
@@ -1648,60 +1648,60 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Defesa pede ao STF a redução de pena do general Braga Netto para 14 anos",
-     "resumo": "A defesa do general Braga Netto pediu nesta quarta-feira (16) que o Supremo Tribunal Federal (STF) reduza para 14 anos e 1 mês de prisão a pena pela condenação pela trama golpista com a aplicação da Lei da Dosimetria.",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml",
+     "titulo": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
+     "resumo": "O Senado aprovou nesta quarta-feira (16) dois projetos que mudam regras de cobrança dos impostos criados pela reforma tributária, o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS).",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/17/reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-16T23:29:10+00:00"
+     "data": "2026-12-17T04:17:54+00:00"
     },
     {
-     "titulo": "Com chuvas, Tietê transborda e trânsito ultrapassa 1,2 mil km em SP",
-     "resumo": "Como consequência das chuvas, a prefeitura suspendeu o rodízio municipal e o trânsito na marginal Tietê foi interrompido pela CET",
-     "link": "https://www.poder360.com.br/poder-brasil/com-chuvas-tiete-transborda-e-transito-ultrapassa-12-mil-km-em-sp/",
+     "titulo": "Janones diz que está conhecendo Marina Ruy Barbosa; atriz nega romance",
+     "resumo": "Deputado conta que os 2 começaram a conversar depois que ele defendeu a artista de críticas por apoiar o presidente Lula",
+     "link": "https://www.poder360.com.br/poder-gente/janones-diz-que-esta-conhecendo-marina-ruy-barbosa-atriz-nega-romance/",
      "fonte": "Poder360",
-     "data": "2026-12-16T23:51:16+00:00"
+     "data": "2026-12-17T03:11:44+00:00"
     },
     {
-     "titulo": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos, inclusive investigados",
-     "resumo": "",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml",
+     "titulo": "Defesa pede ao STF redução de pena do ex-presidente Jair Bolsonaro",
+     "resumo": "Após o Supremo Tribunal Federal (STF) dar aval à Lei da Dosimetria, a defesa de Jair Bolsonaro pediu à Corte a redução da pena do ex-presidente.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-16T21:41:22+00:00"
+     "data": "2026-12-17T03:23:56+00:00"
     },
     {
-     "titulo": "BYD cancela contrato com construtora após protesto em Camaçari",
-     "resumo": "Montadora paralisa obra e dá 48 horas para Falcão Engenharia solucionar queixas de trabalhadores chineses sobre salários atrasados e condições precárias",
-     "link": "https://www.poder360.com.br/poder-china/byd-cancela-contrato-com-construtora-apos-protesto-em-camacari/",
+     "titulo": "Grupo de trabalho conclui relatório sobre microrreatores nucleares",
+     "resumo": "Análise sobre a viabilidade de implantar a tecnologia foi entregue ao comitê chefiado pelo Gabinete de Segurança Institucional",
+     "link": "https://www.poder360.com.br/poder-energia/grupo-de-trabalho-conclui-relatorio-sobre-microrreatores-nucleares/",
      "fonte": "Poder360",
-     "data": "2026-12-16T23:50:58+00:00"
+     "data": "2026-12-17T02:25:46+00:00"
     },
     {
-     "titulo": "Nunes Marques atende pedido de Fachin e vai julgar caso de Deltan no TSE nesta quinta",
-     "resumo": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, decidiu colocar em julgamento na quinta-feira (17) a validade do registro de candidatura do senador eleito Deltan Dallagnol (Novo-PR).",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/16/nunes-marques-atende-pedido-de-fachin-e-vai-incluir-o-caso-do-deltan-na-pauta-de-quinta-do-tse.ghtml",
+     "titulo": "Câmara aprova projeto que reduz para 16 anos idade mínima para dirigir, mas exige acompanhamento",
+     "resumo": "A Câmara dos Deputados aprovou nesta quarta-feira (16) um projeto de lei que reduz de 18 para 16 anos a idade mínima para conduzir veículos.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/17/camara-aprova-projeto-que-reduz-para-16-anos-idade-minima-para-dirigir-mas-exige-acompanhamento.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-16T21:30:29+00:00"
+     "data": "2026-12-17T03:10:52+00:00"
     },
     {
-     "titulo": "Lula prepara troca de líderes no Congresso; veja quem pode assumir",
-     "resumo": "Alencar Santana (PT), Carlos Zarattini (PT) e Marcelo Castro (MDB) estão entre os cotados para assumir postos de articulação política",
-     "link": "https://www.poder360.com.br/poder-congresso/lula-prepara-troca-de-lideres-no-congresso-veja-quem-pode-assumir/",
+     "titulo": "Câmara aprova projeto que muda regras de custeio das baterias",
+     "resumo": "Relatório de Danilo Forte amplia alcance do texto e permite compensação por cortes de geração; proposta vai ao Senado",
+     "link": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-muda-regras-de-custeio-das-baterias/",
      "fonte": "Poder360",
-     "data": "2026-12-16T23:40:07+00:00"
+     "data": "2026-12-17T01:53:08+00:00"
     },
     {
-     "titulo": "Decisão de Fux sobre diplomação de Deltan é novo episódio da guerra de decisões individuais entre ministros do STF; entenda",
-     "resumo": "Fux suspende decisão de Dino e libera diplomação de Deltan pela Justiça Eleitoral A guerra de decisões individuais sobre a diplomação do senador eleito pelo Paraná Deltan Dallagnol (Novo) pode levar o presidente do…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/16/decisao-de-fux-sobre-diplomacao-de-deltan-e-novo-episodio-da-guerra-de-decisoes-individuais-entre-ministros-do-stf-entenda.ghtml",
+     "titulo": "Após pedido de Fachin, TSE deve julgar inegibilidade de Deltan Dallagnol nesta quinta",
+     "resumo": "O Trubunal Superior Eleitoral (TSE) deve julgar nesta quinta-feira (17) a validade do registro de candidatura do senador eleito Deltan Dallagnol (Novo-PR).",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-16T20:48:04+00:00"
+     "data": "2026-12-17T03:00:00+00:00"
     },
     {
-     "titulo": "Parecer do marco da IA mantém pagamento por direitos autorais",
-     "resumo": "Aguinaldo Ribeiro propõe conselho com 3 ministérios e ANPD; votação depende de conversa com Hugo Motta",
-     "link": "https://www.poder360.com.br/poder-congresso/parecer-do-marco-da-ia-mantem-pagamento-por-direitos-autorais/",
+     "titulo": "“Quero IA popular falando nós quer, nós vai”, diz Lula",
+     "resumo": "Presidente defendeu democratização de linguagem de IAs para que toda a população tenha acesso às ferramentas",
+     "link": "https://www.poder360.com.br/poder-governo/quero-ia-popular-falando-nos-quer-nos-vai-diz-lula/",
      "fonte": "Poder360",
-     "data": "2026-12-16T23:39:08+00:00"
+     "data": "2026-12-17T01:44:13+00:00"
     }
    ]
   },
@@ -1779,11 +1779,11 @@
      "data": "2026-12-16T23:18:08+00:00"
     },
     {
-     "titulo": "BNDES aprova R$2,05 bi para Iguá Saneamento em Sergipe",
+     "titulo": "Ações da Nidec disparam após resultados e revisão de lucros",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/bndes-aprova-r205-bi-para-igua-saneamento-em-sergipe-2155995",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-da-nidec-disparam-apos-resultados-e-revisao-de-lucros-93CH-2156130",
      "fonte": "Investing.com",
-     "data": "2026-12-16T23:14:03+00:00"
+     "data": "2026-12-17T05:34:33+00:00"
     },
     {
      "titulo": "Motiva (MOTV3) libera R$ 279 milhões aos acionistas em meio à crise com o governo de SP",
@@ -1807,11 +1807,11 @@
      "data": "2026-12-16T22:44:19+00:00"
     },
     {
-     "titulo": "SS&C, Miami International e KBR sobem com mudanças no S&P MidCap 400 e SmallCap 600",
+     "titulo": "Austrália - Ações fecharam o pregão em alta e o Índice S&P/ASX 200 avançou 0,03%",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/ssc-miami-international-e-kbr-sobem-com-mudancas-no-sp-midcap-400-e-smallcap-600-2155989",
+     "link": "https://br.investing.com/news/stock-market-news/australia--acoes-fecharam-o-pregao-em-alta-e-o-indice-spasx-200-avancou-003-2156126",
      "fonte": "Investing.com",
-     "data": "2026-12-16T23:08:46+00:00"
+     "data": "2026-12-17T05:30:22+00:00"
     },
     {
      "titulo": "IRB (IRBR3) desembarca na Suíça em busca de novos negócios; o que está em jogo?",
@@ -1835,11 +1835,11 @@
      "data": "2026-12-16T22:01:37+00:00"
     },
     {
-     "titulo": "Ações da HBT Financial sobem após aprovação de recompra de US$ 30 mi",
+     "titulo": "Por que as ações da IHI estão caindo hoje?",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-hbt-financial-sobem-apos-aprovacao-de-recompra-de-us-30-mi-2155964",
+     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-ihi-estao-caindo-hoje-93CH-2156125",
      "fonte": "Investing.com",
-     "data": "2026-12-16T22:33:28+00:00"
+     "data": "2026-12-17T05:22:08+00:00"
     }
    ]
   },
@@ -1848,6 +1848,13 @@
    "nome": "Blumenau",
    "noticias": [
     {
+     "titulo": "Eduardo Ribeiro estreia com pneu e vai às oitavas em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QU2pJaTdsVlZaS2FGWVBOUmd2VE5aWDNEeUNrWFMyZm5aX3VaNGhTd1RGVExVWUt0RElFdWw3YldkR1N6Mm5JeU9aMURDaHlBSUN1ZGlldWctcHRFTTk5Q0N5dFhRWFk4REE?oc=5",
+     "fonte": "Tenis News",
+     "data": "2026-12-17T00:53:54+00:00"
+    },
+    {
      "titulo": "Brasil coloca cinco tenistas nas oitavas do Challenger de Blumenau",
      "resumo": "",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlJHa2hfaG5oX1lGV3dQald4ZHI2bUkzWldiSV9IclZBQ3A0MVk3ZkwxWkRCdFRZanJIdy1RclJQNW44YVRsR0V4dkZNRkRXYU5qVEw3dTRoakdHeWFQUVBDSmlpc2hhZWNKaVo5Z21yNkJxdEpUYlhEdEgtT25lVDZUdU5KRmJONDZzQm5sVnVyOTV4MDJkWmxSc3pJZkZ1elViUm5Sb2g?oc=5",
@@ -1855,11 +1862,25 @@
      "data": "2026-12-16T23:11:59+00:00"
     },
     {
-     "titulo": "Polícia Civil indicia três pessoas da mesma família por maus-tratos contra cadela em Blumenau",
+     "titulo": "Câmara autoriza Prefeitura de Blumenau a fazer empréstimo de R$ 35,2 milhões no BNDES",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPalZTdGpPa0pfMGlZMy1md2VXNFAxUEhsbVliRHVHN29YVGY4Wll1SElnOHlkRTlGdWM3eER6cTVhdVpKWU5aNWdfVEtScjVxSHdhMTdQZ0RPRG9Ka0FmV3hfeFZOaXpmQkNyR054dm9MZmFmb3lZQ25pUmVUcGhrTHFKN28wMk10WHZMWl9qcThNdlN2SXVGTE5XX3FyVEFhRFF6SDNIMWs5U282YmpWLU54SUZlSS14V1otSVI1dGxoX1Z3U0Y0OWh2RXlEUQ?oc=5",
-     "fonte": "AJ Notícias",
-     "data": "2026-12-16T21:38:31+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYzVoc2kyQjJCOHdieEZvVGFjemxVUFZ0dTJacjhiQWM3VmRxd2x3TGtSVmdIWGtVV20tazdjcTVXNVhRdC14Y0c4VGpIWkhlUi1nUFhwdGJGQ1ZUTHY3cVBBRGpBWEJQUDlnUWU2NERfakhycm1jSHZaczFobDJmcDV1MmZsaXFfOVctbEswMXlUcXBIRWdqYVZrRFFoRXZDZnZ6czZsZ1JjcUpYa2xvYkFpUnczbkF5Wkp5cWJRWjNXMVF1U0l4RGtnbnM?oc=5",
+     "fonte": "O Auditório",
+     "data": "2026-12-16T22:25:29+00:00"
+    },
+    {
+     "titulo": "Foragido por estupro de vulnerável é preso no bairro Fidélis, em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbi1FZW5DVTFJaFh4MG5uekp3ODRnMVdBeDNBNFU4Zi02ZWMwS090bENraUNCQVMxR3NXYW5FTks1ZF85RXdlamNHOXJSNlZRbkNOOVhhd2w5dHI5dFQ5MmF5N2thTlVPenpqRDVZYTUxRnM3TGFqY29MR1lXYTV1YnpZM2RSNkttWVNkdEVNaWxObGpBSUg3SkI0ZnJKUDJKaHNvTktSLWQ5MmEzLXdfbnJoY3gwbWpKMG9reUJxYks?oc=5",
+     "fonte": "O Auditório",
+     "data": "2026-12-16T22:25:13+00:00"
+    },
+    {
+     "titulo": "Blumenau terá noite dedicada à era de ouro do rock internacional com clássicos dos anos 70 e 80",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6ank3T0NHcDRjckFTTVczdVlwSVdTWlI5VzhsMHQ5N3I5SzA1NjRWMUpEREhNbjdjbFhINTBoQ0F0LXJYM0tzbm1UendENkd0YlJNc25TMXc0R2ZaYXV5Nk82RjJtd0JmbVY0ZHBZOA?oc=5",
+     "fonte": "Farol Blumenau",
+     "data": "2026-12-16T21:01:51+00:00"
     },
     {
      "titulo": "Tanques para o tratamento de lodo da ETA 5 chegam a Blumenau - SAMAE",
@@ -1867,13 +1888,6 @@
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ0F2c3E0UzBubGRQX2F5S01ROGZiVTZqbjgyZ0s2bmpjNEtKcWEzYldRTVM3SWdFUV92Z0dRRTNfMmJwWlZ0YXpKLXM2MGdlU0lkbEhQZVVXU01OVnRkbWVHMWJNREZYSzNVaTJKaGpReG9EX2NRTlAzc0FaNWlZRGZIcjlObENRcnktU3JqZTh6NHY2UXF6emp3?oc=5",
      "fonte": "Blumenau",
      "data": "2026-12-16T20:59:05+00:00"
-    },
-    {
-     "titulo": "Blumenau terá noite dedicada à era de ouro do rock internacional com clássicos dos anos 70 e 80",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6ank3T0NHcDRjckFTTVczdVlwSVdTWlI5VzhsMHQ5N3I5SzA1NjRWMUpEREhNbjdjbFhINTBoQ0F0LXJYM0tzbm1UendENkd0YlJNc25TMXc0R2ZaYXV5Nk82RjJtd0JmbVY0ZHBZOA?oc=5",
-     "fonte": "Farol Blumenau",
-     "data": "2026-12-16T20:56:57+00:00"
     },
     {
      "titulo": "Câmara realiza última sessão do ano e aprova 11 projetos enviados pelo Executivo, entre eles, da dívida da FURB com o ISBBLU",
@@ -1888,20 +1902,6 @@
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVjdscFJuSWI2Q216V2JtOGw1bDFqcDRxUk1wUW90MmNQc0FkLW9HWEhPWEhVS3FwaWVBTHd3WFlwQWhrY3luZEQ3Z2FreHRYQUZSX0hIOWE0cmJRZWZpNlRfUEZTNnVoODJvNGNBR3BPaDJndzc0SHRsQVFnY09rTDBUZndMM3NqRlZER1RuLVRaRG5zWHJNU2JpMVJHUnMyLUlIcHJKS0dyU1NhZmxsVEVOVjUxZnJOcHlFcw?oc=5",
      "fonte": "Blog do Jaime",
      "data": "2026-12-16T20:50:00+00:00"
-    },
-    {
-     "titulo": "Duas pessoas ficam gravemente feridas em acidente entre carro e moto na BR-470, em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOEthbmJVTl9UcEFOSnFMS0owM3haQk4wM2xuMkxGSXQ5LXBXd3ctZW01TF9zNDFJdjFObXJrd2NVOGJEZmJJOWlYS3JRLWU3d2JtNkg3MjhnUS03SWpMVDBoX3NLTDVKUWNnSkkzTmNaSE9uODAzVE9mWjhacGRJMXBydnp4aTROT0tucENEV1N1VnJpZTRYZm5Pb01GZ3RTWklsendJRWJuVHR0TFlqdkxlUG1taWtVNEtaZklBMkVxNm1pRVFvVHpB?oc=5",
-     "fonte": "AJ Notícias",
-     "data": "2026-12-16T20:37:00+00:00"
-    },
-    {
-     "titulo": "Acidente deixa duas pessoas inconscientes e trava BR-470 em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa1AtRHBscG5FMUl1WnJxTkdZZ3JLcW92aGtpMDBiVWZRZmNBZ0FEMTh1NlpjYUdBcHFVRE5pQU04a0Z1RERvaWZvMnR3UndzS0NJMDlSTjNUb3ZkV1dCZGg0WUpZMDBwLW1iV3RjLU9LOGJvTnpxUVhJRFQ5SkdCd0JYRUVSVTc4Q2J1Y2w3YXFmQUJEb2lhOHN5VUhOR3NhYUE?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-16T20:32:32+00:00"
     }
    ]
   },
@@ -1917,11 +1917,11 @@
      "data": "2026-12-16T21:49:00+00:00"
     },
     {
-     "titulo": "Prefeitura nega cancelamento do show de Shakira no Réveillon",
+     "titulo": "Câmara aprova MP do Desenrola Brasil 3.0; texto segue para sanção presidencial",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR2NIamUyX1huQkVqdEFUU3pKMEo3MV9HZGc0UU1OX05zUDlFVHREOGlZVkowbmJCYjVPYUxSUV9DZHNYYXBvejJsNGxhSUJWOEw1Mmc2RUc5amoybzdLc0szcmxkTlJrQjRuYjgxUi1nenVUSWZBUDV6TnJvSDNuQU9abXowZG9JVV85S2lab0hJZkUxSjJXaTRfa2U0Y3dLQTJaUU1mNmRsVUM4bkpEem1tM0s1NElrb2hLLWc0WU80ZV9NMWc4?oc=5",
-     "fonte": "TV Sim Brasil",
-     "data": "2026-12-16T23:36:55+00:00"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWxDc3oyV0IzVG8yeTE0Y1RULVA3dllhLVhzeTBCZWlRUE5PSFA1MlMtTy10RkxBVC03RFJPN3NvVklRZHJmNVVIZXVLa20xYlhkNC1tOEFfUFo0NUV2TFZxb3RCVGVjVWxTUGFUMzdzQzE3RnBBVHUtV3ZfWFoxVE5vS0JaM2s2emdIbUE5OFA1V0s2bHNoUnZsZGNSb1VGSVlxdVF0RkxydGg0cVBLMw?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-17T04:58:00+00:00"
     },
     {
      "titulo": "Agora é oficial: empresas anunciam desistência da produção da turnê de Shakira no Brasil e show em BC segue incerto",
@@ -1931,11 +1931,11 @@
      "data": "2026-12-16T20:51:59+00:00"
     },
     {
-     "titulo": "Além de Shakira, contrato previa outro show na Praia Central de Balneário Camboriú",
+     "titulo": "Show de Shakira em Balneário Camboriú será cancelado? Entenda impasse na organização",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSnltbU1sWTRLaVNQckNYX3RMZXBCTmNSNXQzMkk3UnVEYURMd1Z1WWltRlpfSmlDWEN2VEN0bUlZWlVvWUFoWU44T2ZqOThyRVZOOHR4MFU3YVNBX285X0sxQmhQOTNKWVVod3Jmd0YzNVRnNU9DSHhkeERHdldrWlhqd1VTa2xVbkJfQjAtUlVKYl9xRzdrNDdLR0MwOG9HbG40d3NMMDNCeU9N?oc=5",
-     "fonte": "OCP News",
-     "data": "2026-12-16T23:28:39+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZzFQRnByUlFrcHFIT0NLNXN3UTZnczJDTGZnbm4wR3ZfUlpfdmZmRjhfX1R1ZDJZR3g5RWctWmx4bVZveXoyMmYxenQ0UkRtZHJPYzZvWkJEUDRNMDBkOFFGNkdVYWNyUFhxQ0FwR1hreE1xZUNXLVZVYUZoTUdrd3E1S0lxOVVSUFlzblFhZkFiQ3Y3OEI3dWpxOUhySmdDQy0wZDU3dmFDcUFkNWF3bmZUVmJHdlgxOXBYMDhzdjJvLVRyUkUtdjV2Nm5OY3loMl9jV2oyby1sS3pDbTBZT21BVzNaa3cxOGplRUFjWGNHNWNMT1VMRTlnVlA?oc=5",
+     "fonte": "GZH",
+     "data": "2026-12-17T03:19:59+00:00"
     },
     {
      "titulo": "Só falta a de carne e osso: Prefeitura de BC já preparou até estátua da Shakira, mas vinda da cantora segue incerta",
@@ -1945,11 +1945,11 @@
      "data": "2026-12-16T19:58:25+00:00"
     },
     {
-     "titulo": "Vai ter Shakira no Réveillon? Show em Balneário Camboriú fica em dúvida após impasse com produtora",
+     "titulo": "Verão em SC terá 2.334 guarda-vidas e reforço de policiais; Réveillon de BC terá atenção especial",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT0E0TVJjT1IyUEwwZmtXTVhqY245THV2VW9uY0NzWmhjWUZUSW1Ya0ZuMGxZN2t5eHpqNVpOcm50WDBGQjlzWVpId0tuSC1KNXMxMFJ4RkJDRVZMaFV2Tm8zaGJmSjhsXzdfXzhJQVUxTGQ3aE5wT2EwNU9vcnk5X2toZkQ1dEh2dGdTTXVSYVZJbURyS19NTGJfNndNSU5zQWVhdzRDMXYzbmtFQUsxYXo5UzdiWmJlSXVtWg?oc=5",
-     "fonte": "Exame",
-     "data": "2026-12-16T23:24:46+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVVA3aEhVejRRM24xYzIwbUpJb3VuOHpESHFTRXB0eW9yQzJMNDdYdFN2YlVsTWpOZVpjcEEtYlUyWWstV2t6c3p0QU9mZlRxTWdUc3VXVmo1YzQzLWQ3Y0NlZlBYZC1hTFNsa29ESzlHSmdtVUQ1R2p4a1pPSW1pRVBCbWZQWXZIdjNiVkpmNGZJYzZBVjI5MzJwbTlfNk9NcE1rX0tObmN3eTJEWGR0TzcwZGxuWERGTG45eU9RdUpZYVlSNUdNOXUxamNlTnJfeGlF?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-12-17T01:51:00+00:00"
     },
     {
      "titulo": "Shakira por um fio: documentos revelam que empresas desistiram do show e já notificaram a Prefeitura de BC",
@@ -1959,25 +1959,25 @@
      "data": "2026-12-16T18:11:28+00:00"
     },
     {
-     "titulo": "Show de Shakira em SC pode ser cancelado após desistência de empresa que alugou trecho da praia",
+     "titulo": "Médicos do SUS poderão usar receitas com desenhos a partir de janeiro",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QVlY5N0V0WHlIVlZOOXhtd0RodW1ON1BRbk14T1NvMjMwUENBSkItMmlGYzZlbUpEWkZ4ZW13QllfSk5zQVZqV1dMU1lFVVo2eUt4VlZzaFBoUkR4OE1BTmVRSE10NXcyc3c5Zm13?oc=5",
-     "fonte": "ICL Notícias",
-     "data": "2026-12-16T23:22:14+00:00"
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3c1Y3BJM3RjblRPWmJlT1hXeUg5VlRuYkU0X1lHZ0N5N0V3dWh3UUVJcXVZVDFSLTF0QkFTZ0VlZXFfRjl6R096UXlaUnRmNW5EZVVVM1UzQ0FhT2Q1bURwMkl1aGxha3ludTN6RFpXaWVMdlh4ZjBqUHQzX3I5SWI2bFpETWhJOTFseXRSLW9FMVYxdUVoWF9GVW1UYkZpUEstNHNR?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-17T00:58:00+00:00"
     },
     {
-     "titulo": "Show de Shakira em Balneário Camboriú pode ser cancelado; Entenda briga entre produtoras e prefeitura",
+     "titulo": "Show de Shakira no Réveillon de Balneário Camboriú foi cancelado?",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeUNWTWlQcEdPM25hdnFrckEwclR5d1VoTi1kN1dTSk5fQUhZWk1zRFNyYV85NUtXLWI1WG9wcXBkak9NLVJPZUdta2FETS1PaEVDajl2elhkUnVla1A3WDU0OXVhdW9XV3lyWlZZaGVFUXNCY21RMGIxMkFsc0hpbWF3M04xWDBnZ0tBNXQyNTd3SWEtQnBMOHFGbnpWeHZ3Q0Y5cm5rYUs2TUUyX2VOclFLcGsta09TMnFoakN0eVJONldCU2hkd2RIYXEtOTJHOG1wQWxLQ2tuVExycUVz?oc=5",
-     "fonte": "Infoverus",
-     "data": "2026-12-16T22:54:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYy1NMlJhTmx4NjlYemRscllHYzh1TEp5TTlwWlVjY0E3UHlKTlFpdnpTOXEzVGtkc1dvN3FGMV9vUmNNeDNNa0ZkQTV5dmZDRXd2OUZhTXIwaS1Lb1Fpdzkyay1tX2JEeDVMbzV5LXpVZmJmNTFTZ29lTExyX0FEbVg3Tlg3YU05R3E0ZlhlUkZwN3lfRHRpZ2dleFJ6WV9OOGow?oc=5",
+     "fonte": "UOL",
+     "data": "2026-12-17T00:40:00+00:00"
     },
     {
-     "titulo": "Sem palco montado e com vendas abertas: o que trava Shakira em BC",
+     "titulo": "Prefeitura nega cancelamento do show de Shakira no Réveillon",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzc2cVVqQ2dZSnFsc1ZIZzFuU3VVLWM1VE55TVE1T1BCTHhfN2ZNSjJrOVBzLVZSb1pzOUNSdHFGUENLckU3blV6R2F0QnhGQTBUMVppOWdDZThLM01GQkFpSWhaVE9JQ0gzdGJBVEJISUpsamRiV2RyRnRndkRFS2NWVFZrQXgzb3diTGYxRFlMems2UExnT3NtRTk2U1BF?oc=5",
-     "fonte": "Jornal Folha do Litoral",
-     "data": "2026-12-16T22:46:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR2NIamUyX1huQkVqdEFUU3pKMEo3MV9HZGc0UU1OX05zUDlFVHREOGlZVkowbmJCYjVPYUxSUV9DZHNYYXBvejJsNGxhSUJWOEw1Mmc2RUc5amoybzdLc0szcmxkTlJrQjRuYjgxUi1nenVUSWZBUDV6TnJvSDNuQU9abXowZG9JVV85S2lab0hJZkUxSjJXaTRfa2U0Y3dLQTJaUU1mNmRsVUM4bkpEem1tM0s1NElrb2hLLWc0WU80ZV9NMWc4?oc=5",
+     "fonte": "TV Sim Brasil",
+     "data": "2026-12-16T23:36:55+00:00"
     }
    ]
   }

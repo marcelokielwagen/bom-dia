@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="icons/icone-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script>/* Confere se existe versao mais nova do site; se existir, recarrega ignorando a copia guardada (atualizada por scripts/nova_versao.py) */
-(function(){var B="20261217194711";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregou";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
+(function(){var B="20261217195225";try{fetch("versao.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(v){if(v&&v.build&&v.build!==B){var k="bomdiaRecarregou";if(sessionStorage.getItem(k)===v.build)return;sessionStorage.setItem(k,v.build);location.replace(location.pathname+"?v="+v.build+location.hash)}}).catch(function(){})}catch(e){}})()</script>
 <title>Bom Dia</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff9a6b'/%3E%3Cstop offset='1' stop-color='%234b3f8a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23a)'/%3E%3Ccircle cx='32' cy='38' r='13' fill='%23ffd66b'/%3E%3Crect x='6' y='44' width='52' height='4' rx='2' fill='%23fff' opacity='.85'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -501,7 +501,7 @@ button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
     <div class="gm-leitura" id="gm-leitura"></div>
   </div>
 </div>
-<script src="frases.js?v=20261217194711"></script>
+<script src="frases.js?v=20261217195225"></script>
 <script>
 // Ao atualizar (ou voltar para a pagina), sempre comeca la em cima
 try { history.scrollRestoration = "manual"; } catch (e) {}
@@ -690,12 +690,31 @@ async function carregarMetar() {
 }
 function linhaMetar() {
   // boletim com mais de 2h30 nao vale como "agora": melhor nao mostrar
-  if (!metar || !ehLocal("bc") || Date.now() / 1000 - metar.hora > 2.5 * 3600) return "";
+  if (!metar || !metar.hora || !ehLocal("bc") || Date.now() / 1000 - metar.hora > 2.5 * 3600) return "";
   const hora = new Date(metar.hora * 1000).toLocaleTimeString("pt-BR", {timeZone: TZ, hour: "2-digit", minute: "2-digit"});
   const rumos = ["norte", "nordeste", "leste", "sudeste", "sul", "sudoeste", "oeste", "noroeste"];
   const vento = metar.vento_kmh == null ? "" : metar.vento_kmh === 0 ? ", sem vento"
     : `, vento ${metar.vento_graus == null ? "variável" : "de " + rumos[Math.round(metar.vento_graus / 45) % 8]} ${metar.vento_kmh} km/h`;
   return `<div class="atualizado">✈️ Medido no aeroporto de Navegantes às ${esc(hora)}: <b>${r0(metar.temp)}°</b>${esc(vento)}</div>`;
+}
+
+// Previsao da aviacao (TAF) do mesmo aeroporto: uma segunda opiniao, sem mexer nos numeros da Open-Meteo
+function linhaTaf() {
+  const t = metar && metar.taf, agora = Date.now() / 1000;
+  if (!t || !ehLocal("bc") || t.ate <= agora) return "";
+  const fmt = (s, o) => new Intl.DateTimeFormat("en-CA", {timeZone: TZ, ...o}).format(new Date(s * 1000));
+  const hh = s => fmt(s, {hour: "2-digit", hourCycle: "h23"}).slice(0, 2) + "h";
+  const dia = s => fmt(s, {year: "numeric", month: "2-digit", day: "2-digit"}) === HOJE ? "" : " de amanhã";
+  const temps = t.min != null && t.max != null ? `${r0(t.min)}° a ${r0(t.max)}°, ` : "";
+  const chuvas = t.chuva.filter(p => p.ate > agora);
+  const frases = chuvas.slice(0, 3).map(p => {
+    const nome = p.tipo + (p.perto ? " por perto" : ""), fem = p.possivel ? "possível" : "prevista";
+    const quando = p.de <= agora ? `até ${hh(p.ate)}${dia(p.ate)}` : `das ${hh(p.de)}${dia(p.de)} às ${hh(p.ate)}${dia(p.ate)}`;
+    return `${p.tipo === "trovoada" ? "⛈️" : "🌧️"} ${nome} ${fem} ${quando}`;
+  });
+  const titulo = `✈️ Previsão da aviação (Navegantes) até ${hh(t.ate)}${dia(t.ate)}: ${temps}`;
+  return frases.length ? `<div class="atualizado">${titulo}</div><div class="aviso-chuva" style="margin-top:8px">${esc(frases.join(" · "))}</div>`
+    : `<div class="atualizado">${titulo}sem chuva</div>`;
 }
 
 // Frase pratica sobre a chuva: "leve guarda-chuva a partir das 15h" etc.
@@ -759,7 +778,7 @@ function desenharDia(manter) {
         ${marTxt}
         ${sol}
       </div>
-      ${linhaMetar()}`;
+      ${linhaMetar()}${linhaTaf()}`;
   } else {
     const t = tempo(d.weather_code[i]);
     $("agora").innerHTML = `<div class="etiqueta" style="text-transform:capitalize">${nomeDia(diaSel,{weekday:"long",day:"numeric",month:"short"})} · ${esc(lugar().nome)}</div>
@@ -924,7 +943,7 @@ $("btn-onde").addEventListener("click", async () => {
 })();
 
 </script>
-<script src="radar.js?v=20261217194711"></script>
+<script src="radar.js?v=20261217195225"></script>
 <script>
 // ---------- Noticias (arquivo atualizado pelo GitHub a cada 3 horas) ----------
 const ICONE_CAT = {mundo: "🌍", politica: "🏛️", ti: "💻", acoes: "📈", blumenau: "📍", bc: "📍"};

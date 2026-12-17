@@ -22,6 +22,7 @@ jobs:
           python-version: "3.12"
       - run: pip install numpy pillow
       - run: python -I scripts/chuva.py "$RUNNER_TEMP/dados"
+      - run: python -I scripts/metar.py "$RUNNER_TEMP/dados"   # boletim do aeroporto de Navegantes
       # O arquivo vai para a branch "dados", sempre com um unico commit (sobrescrito),
       # para nao encher o historico do projeto de commits a cada 10 minutos.
       - name: Publicar na branch dados

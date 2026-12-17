@@ -6,6 +6,7 @@ Página do dia para **Blumenau** e **Balneário Camboriú**:
 |---|---|
 | Previsão de hoje hora a hora, gráfico da temperatura e a semana | [Open-Meteo](https://open-meteo.com/), buscada ao abrir a página (sempre atual) |
 | Chuva agora: mapa do radar (últimas 2 h + previsão de 2 h, com play e botão "Onde estou") e aviso "chuva chega em X min" (calculado na própria página) | [RainViewer](https://www.rainviewer.com/) + mapa do OpenStreetMap, buscado ao abrir a página |
+| Em Balneário Camboriú: temperatura e vento medidos no aeroporto de Navegantes | Boletim METAR (aviationweather.gov), lido pelo robô junto com a chuva |
 | Rio Itajaí-Açu em Blumenau, avisos do INMET e notícias de segurança em português | AlertaBlu, INMET e sites brasileiros, pelo robô |
 | Gráficos (dia, semana, mês, ano) ao tocar nos índices, bancos, dólar, euro e Bitcoin | Yahoo Finance, gravado pelo robô em `graficos.json` |
 | Ranking diário dos 10 países mais atacados (computador, navegação, e-mail, rede, ransomware) | Kaspersky Cyberthreat Map, lido pelo robô |

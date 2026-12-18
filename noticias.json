@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-18T17:43:59.271837+00:00",
+ "atualizado": "2026-12-18T21:59:02.975260+00:00",
  "ibovespa": {
-  "pontos": 164927,
-  "variacao": -0.06,
-  "hora": "2026-12-18T17:28:31+00:00"
+  "pontos": 165061,
+  "variacao": 0.02,
+  "hora": "2026-12-18T21:19:00+00:00"
  },
  "novela": {
   "nome": "Quem Ama Cuida",
@@ -62,24 +62,24 @@
    "nome": "S&P 500",
    "grupo": "indices",
    "simbolo": "^GSPC",
-   "preco": 7294.77,
-   "variacao": 1.36
+   "preco": 7301.33,
+   "variacao": 1.46
   },
   {
    "id": "nasdaq",
    "nome": "Nasdaq",
    "grupo": "indices",
    "simbolo": "^IXIC",
-   "preco": 24764.46,
-   "variacao": 1.41
+   "preco": 24888.18,
+   "variacao": 1.92
   },
   {
    "id": "dow",
    "nome": "Dow Jones",
    "grupo": "indices",
    "simbolo": "^DJI",
-   "preco": 49683.68,
-   "variacao": 1.45
+   "preco": 49574.63,
+   "variacao": 1.23
   },
   {
    "id": "nikkei",
@@ -102,24 +102,24 @@
    "nome": "Itaú",
    "grupo": "bancos",
    "simbolo": "ITUB4.SA",
-   "preco": 38.44,
-   "variacao": 0.34
+   "preco": 38.39,
+   "variacao": 0.21
   },
   {
    "id": "bbdc",
    "nome": "Bradesco",
    "grupo": "bancos",
    "simbolo": "BBDC4.SA",
-   "preco": 14.18,
-   "variacao": 0.57
+   "preco": 14.2,
+   "variacao": 0.71
   },
   {
    "id": "bbas",
    "nome": "Banco do Brasil",
    "grupo": "bancos",
    "simbolo": "BBAS3.SA",
-   "preco": 15.11,
-   "variacao": -0.4
+   "preco": 15.13,
+   "variacao": -0.26
   }
  ],
  "alertas": {
@@ -1586,60 +1586,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "Tabata Amaral: 'Tem desembargador que recebe R$ 500 mil por mês, mas a culpa é de quem ganha um salário mínimo?'",
-     "resumo": "Deputada evitar criticar petista por não indicar mulheres ao STF e espera contar com seu apoio para disputar a prefeitura de São Paulo em 2028.",
+     "titulo": "Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde",
+     "resumo": "Mangione se declarou culpado em agosto pelo assassinato de Brian Thompson, em dezembro de 2024. Thompson era CEO da UnitedHealthcare, uma das maiores empresas de plano de saúde dos EUA.",
+     "link": "https://www.bbc.com/portuguese/articles/cmly5y30n137o?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-12-18T21:49:26+00:00"
+    },
+    {
+     "titulo": "Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO",
+     "resumo": "A Justiça dos Estados Unidos condenou Luigi Mangione, de 28 anos, a 35 anos e 5 meses de prisão nesta sexta-feira (18) pelo assassinato de Brian Thompson, CEO da seguradora de saúde UnitedHealthcare.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-e-condenado-a-mais-de-35-anos-de-prisao-pelo-assassinato-do-ceo.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-12-18T21:28:49+00:00"
+    },
+    {
+     "titulo": "Empresas do exterior contratam paquistaneses sem direitos trabalhistas",
+     "resumo": "Firmas internacionais, como dos EUA e do Canadá, usam profissionais de TI no Paquistão para cortar custos trabalhistas ao suprimir direitos como aviso prévio e indenização por danos morais.",
+     "link": "https://www.dw.com/pt-br/empresas-do-exterior-contratam-paquistaneses-sem-direitos-trabalhistas/a-80265103?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-12-18T21:37:00+00:00"
+    },
+    {
+     "titulo": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
+     "resumo": "Deputada evitar criticar petista por não indicar mulheres ao Supremo e espera contar com seu apoio para disputar a Prefeitura de São Paulo em 2028.",
      "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-18T08:26:39+00:00"
+     "data": "2026-12-18T19:41:21+00:00"
     },
     {
-     "titulo": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
-     "resumo": "A alta cúpula do Exército dos Estados Unidos está discutindo e traçando um plano para uma possível operação militar em Cuba, revelou nesta sexta-feira (18) a TV CNN Internacional.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/18/exercito-eua-planeja-operacao-militar-cuba-diz-tv-havana-reforca-defesas.ghtml",
+     "titulo": "Sobe para 21 o número de mortos em deslizamento nos Andes peruanos",
+     "resumo": "Deslizamento de terra deixa mortos no Peru Pelo menos 21 pessoas morreram e 11 estão desaparecidas desde um deslizamento de lama que destruiu dezenas de casas na região de Huancavelica, nos Andes centrais do Peru…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/18/deslizamento-nos-andes-peruanos.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-18T17:03:43+00:00"
+     "data": "2026-12-18T20:16:39+00:00"
     },
     {
-     "titulo": "Os cartões de Natal macabros da era vitoriana",
-     "resumo": "Imagens de animais mortos ou de cenas de assassinatos acompanhadas de votos de boas festas eram uma tradição que evidenciava o humor negro do Reino Unido do século 19.",
-     "link": "https://www.dw.com/pt-br/os-cartões-de-natal-macabros-da-era-vitoriana/a-80263662?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Muito além da AfD na Alemanha: onde a ultradireita avança na Europa",
+     "resumo": "O partido AfD na Alemanha não está sozinho: em vários países europeus, partidos de ultradireita estão em ascensão ou até mesmo no poder. O que explica o seu sucesso e em que aspectos eles se diferenciam?",
+     "link": "https://www.dw.com/pt-br/muito-além-da-afd-na-alemanha-onde-a-ultradireita-avança-na-europa/a-80261357?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-18T17:09:00+00:00"
+     "data": "2026-12-18T21:22:00+00:00"
     },
     {
-     "titulo": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-     "resumo": "O presidente americano teve uma prévia esta semana de como será governar com um Congresso hostil a partir do próximo mês.",
-     "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
+     "titulo": "'Espere eu crescer que te mostro': menina que defendeu igualdade de gênero na TV nos anos 70 se torna advogada condecorada",
+     "resumo": "Polly Weitzman deu entrevista à BBC em 1971, aos 9 anos, defendendo que mulheres devem ter oportunidades iguais aos homens. Cinquenta e cinco anos depois, o vídeo viralizou.",
+     "link": "https://www.bbc.com/portuguese/articles/c3wy0y4nyyvro?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-18T11:25:23+00:00"
+     "data": "2026-12-18T19:35:58+00:00"
     },
     {
-     "titulo": "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
-     "resumo": "A Justiça dos Estados Unidos vai determinar, nesta sexta-feira (18), a sentença de Luigi Mangione, de 28 anos, pelo assassinato de Brian Thompson, CEO da seguradora de saúde UnitedHealthcare.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/18/luigi-mangione-sentenca.ghtml",
+     "titulo": "Presidente da Colômbia discursa em cabine à prova de balas após relatar tentativa de atentado",
+     "resumo": "O presidente da Colômbia, Abelardo de la Espriella, discursa protegido por uma estrutura de vidro à prova de balas em Fundación, no departamento de Magdalena, em 18 de dezembro de 2026.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/18/presidente-da-colombia-discursa-em-cabine-a-prova-de-balas-apos-tentativa-de-atentado.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-18T16:31:45+00:00"
-    },
-    {
-     "titulo": "Economia do Irã encolhe quase 11% com guerra e bloqueio dos EUA",
-     "resumo": "Segundo dados oficiais, queda semestralfoi puxada pelo recuo de 31,2% na extração de petróleo e gás natural. Inflação anual se aproxima de 86%, e país enfrenta crise energética.",
-     "link": "https://www.dw.com/pt-br/economia-do-irã-encolhe-quase-11-com-guerra-e-bloqueio-dos-eua/a-80263673?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-12-18T16:41:00+00:00"
-    },
-    {
-     "titulo": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
-     "resumo": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram suspensos e restabelecidos por decisões no TSE e STF.",
-     "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-12-18T12:03:05+00:00"
-    },
-    {
-     "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
-     "resumo": "A Câmara alta do Parlamento da Alemanha declarou nesta sexta-feira (18) ser a favor de uma proposta para análise do Alternativa para a Alemanha (AfD), o que abriu caminho para um eventual banimento do partido de extrema…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/18/parlamento-alemanha-favoravel-criar-comissao-que-pode-banir-afd-extrema-direita.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-12-18T13:28:35+00:00"
+     "data": "2026-12-18T19:55:15+00:00"
     }
    ]
   },
@@ -1648,6 +1648,34 @@
    "nome": "Política",
    "noticias": [
     {
+     "titulo": "Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’",
+     "resumo": "Sem citar Tarcísio, Lula diz que governador é 'plagiador de projetos' O presidente Luiz Inácio Lula da Silva (PT) criticou governadores que inauguram moradias financiadas pelo governo federal sem mencionar a…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-12-18T20:55:59+00:00"
+    },
+    {
+     "titulo": "Lula promete prótese, e mulher diz: “Em 2005, o senhor falou a mesma coisa”",
+     "resumo": "Em evento com catadores em São Paulo, presidente disse que mulher “vai ficar bonita” e “beijar” com o tratamento dental",
+     "link": "https://www.poder360.com.br/poder-governo/lula-promete-protese-e-mulher-diz-em-2005-o-senhor-falou-a-mesma-coisa/",
+     "fonte": "Poder360",
+     "data": "2026-12-18T21:46:14+00:00"
+    },
+    {
+     "titulo": "Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira",
+     "resumo": "O assessor-chefe-adjunto da Assessoria Especial da Presidência, Audo Faleiro, deve assumir o Ministério das Relações Exteriores no próximo governo no lugar de Mauro Vieira.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/18/audo-faleiro-deve-assumir-comando-do-itamaraty-no-lugar-de-mauro-vieira-no-novo-mandato-de-lula.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-12-18T18:58:58+00:00"
+    },
+    {
+     "titulo": "Mapfre renova patrocínio à Libertadores até 2030",
+     "resumo": "Acordo com a Conmebol inclui 5 novos torneios, entre eles a Libertadores Feminina e a Sub-20",
+     "link": "https://www.poder360.com.br/poder-sportsmkt/mapfre-renova-patrocinio-a-libertadores-ate-2030/",
+     "fonte": "Poder360",
+     "data": "2026-12-18T21:29:00+00:00"
+    },
+    {
      "titulo": "Dosimetria: Moraes reduz pena de prisão de 'Débora do Batom' para 9 anos e seis meses",
      "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta sexta-feira (18) para 9 anos e seis meses de prisão a pena a cabeleireira Débora Rodrigues dos Santos, conhecida como \"Débora do Batom\".",
      "link": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-reduz-para-9-anos-e-seis-meses-pena-de-prisao-para-debora-do-batom.ghtml",
@@ -1655,11 +1683,11 @@
      "data": "2026-12-18T17:14:18+00:00"
     },
     {
-     "titulo": "1 em cada 5 brasileiras já sofreu violência sexual, diz IBGE",
-     "resumo": "Pesquisa mostra que 4 milhões foram vítimas pela 1ª vez com até 9 anos; Norte e Centro-Oeste têm as maiores taxas",
-     "link": "https://www.poder360.com.br/poder-seguranca-publica/1-em-cada-5-brasileiras-ja-sofreu-violencia-sexual-diz-ibge/",
+     "titulo": "Corinthians encaminha patrocínio de R$ 24 milhões com a Ademicon",
+     "resumo": "Proposta estabelece R$ 8 milhões por ano para o espaço ocupado pela Broto Legal no peito do uniforme masculino",
+     "link": "https://www.poder360.com.br/poder-sportsmkt/corinthians-encaminha-patrocinio-de-r-24-milhoes-com-a-ademicon/",
      "fonte": "Poder360",
-     "data": "2026-12-18T17:40:54+00:00"
+     "data": "2026-12-18T20:57:41+00:00"
     },
     {
      "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
@@ -1669,39 +1697,11 @@
      "data": "2026-12-18T16:58:31+00:00"
     },
     {
-     "titulo": "Ao vivo: Tesouro Nacional apresenta plano anual da dívida pública",
-     "resumo": "Documento estabelece diretrizes para a gestão do endividamento federal e a emissão de títulos públicos em 2027",
-     "link": "https://www.poder360.com.br/poder-economia/ao-vivo-tesouro-nacional-apresenta-plano-anual-da-divida-publica/",
+     "titulo": "Lula anuncia R$ 274,8 milhões em ações para catadores",
+     "resumo": "Pacote inclui incentivos tributários, apoio a cooperativas, equipamentos e programa para fechamento de lixões",
+     "link": "https://www.poder360.com.br/poder-governo/lula-anuncia-r-2748-milhoes-em-acoes-para-catadores/",
      "fonte": "Poder360",
-     "data": "2026-12-18T17:30:19+00:00"
-    },
-    {
-     "titulo": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
-     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (18) que é necessário ajustar as contas e \"tomar cuidado\" com o Orçamento para que o Brasil possa voltar a crescer.",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-18T16:21:14+00:00"
-    },
-    {
-     "titulo": "Lula diz que políticas para catadores não avançaram como esperado",
-     "resumo": "No Natal dos Catadores, presidente defendeu moradia, trabalho e acesso à educação para pessoas em situação de rua",
-     "link": "https://www.poder360.com.br/poder-governo/lula-diz-que-politicas-para-catadores-nao-avancaram-como-esperado/",
-     "fonte": "Poder360",
-     "data": "2026-12-18T17:23:58+00:00"
-    },
-    {
-     "titulo": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
-     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) sancionou nesta sexta-feira (18) uma lei que amplia os benefícios fiscais para catadores de materiais recicláveis e empresas que compram esses produtos.",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-18T15:45:25+00:00"
-    },
-    {
-     "titulo": "A marca no botijão é ‘obrigação de fazer’, diz Sindigás",
-     "resumo": "Gravação em alto-relevo no corpo do recipiente indica a empresa que responde pela qualidade do produto e pelas condições de segurança",
-     "link": "https://www.poder360.com.br/conteudo-de-marca/a-marca-no-botijao-e-obrigacao-de-fazer-diz-sindigas/",
-     "fonte": "Poder360",
-     "data": "2026-12-18T17:00:04+00:00"
+     "data": "2026-12-18T20:42:38+00:00"
     }
    ]
   },
@@ -1717,11 +1717,11 @@
      "data": "2022-05-16T12:00:00+00:00"
     },
     {
-     "titulo": "Elizabeth Holmes pede anulação da condenação por fraude nos EUA",
-     "resumo": "Elizabeth Holmes, fundadora de uma startup do Vale do Silício que caiu em desgraça, pediu na quinta-feira (17) a anulação de sua condenação por quatro acusações de fraude contra os investidores que apoiaram sua empresa.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/18/elizabeth-holmes-pede-anulacao-condenacao-fraude.ghtml",
+     "titulo": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+     "resumo": "Projeto do data center em Campinas (SP) Terranova O Brasil perdeu cerca de US$ 5 bilhões (R$ 28,4 bilhões) em investimentos previstos para a construção de novos data centers nos últimos seis meses.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-18T09:51:59+00:00"
+     "data": "2026-12-18T21:40:12+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1731,13 +1731,6 @@
      "data": "2022-05-09T12:00:00+00:00"
     },
     {
-     "titulo": "O 'anjo da guarda' da bagagem: como os rastreadores podem salvar (ou não) sua viagem de fim de ano",
-     "resumo": "Close de uma mão segurando um conjunto de chaves de carro com vários chaveiros e um rastreador de objetos Pexels A exceção é o Moto Tag 2, da Motorola, que funciona com o ecossistema Android em geral usando a \"Rede…",
-     "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/o-anjo-da-guarda-da-bagagem-como-os-rastreadores-podem-salvar-ou-nao-sua-viagem-de-fim-de-ano.ghtml",
-     "fonte": "g1 Tecnologia",
-     "data": "2026-12-18T06:00:56+00:00"
-    },
-    {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
      "resumo": "Para contornar golpes, plataformas de autenticação precisam trabalhar com provas de vida.",
      "link": "https://www.thehack.com.br/fraudes-em-reconhecimento-facial-sim-elas-ja-existem/",
@@ -1745,11 +1738,11 @@
      "data": "2022-05-04T12:00:00+00:00"
     },
     {
-     "titulo": "iPhone Duo: tela fosca e visual de mini tablet acertam, mas software não está no nível do preço cobrado",
-     "resumo": "A VERDADE sobre o iPhone Duo! Com R$ 22 mil sobrando, você compra um carro popular usado ou um iPhone Duo, o novo celular dobrável da Apple? O Guia de Compras teve acesso a uma unidade do aparelho para entender se a…",
-     "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/iphone-duo-tela-fosca-e-visual-de-mini-tablet-acertam-mas-software-nao-esta-no-nivel-do-preco-cobrado.ghtml",
+     "titulo": "Elizabeth Holmes pede anulação da condenação por fraude nos EUA",
+     "resumo": "Elizabeth Holmes, fundadora de uma startup do Vale do Silício que caiu em desgraça, pediu na quinta-feira (17) a anulação de sua condenação por quatro acusações de fraude contra os investidores que apoiaram sua empresa.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/18/elizabeth-holmes-pede-anulacao-condenacao-fraude.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-18T05:00:00+00:00"
+     "data": "2026-12-18T09:51:59+00:00"
     },
     {
      "titulo": "SE Labs elege a plataforma Falcon, da CrowdStrike, como melhor proteção de endpoint de 2021",
@@ -1759,11 +1752,11 @@
      "data": "2022-02-24T12:02:52+00:00"
     },
     {
-     "titulo": "Mark Zuckerberg e Priscilla Chan têm quarto filho; bebê se chama Leo",
-     "resumo": "Mark Zuckerberg, CEO da Meta, e a médica Priscilla Chan tiveram seu quarto filho nesta quinta-feira (17). O bebê se chama Leo.",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/mark-zuckerberg-e-priscilla-chan-tem-quarto-filho-bebe-se-chama-leo.ghtml",
+     "titulo": "O 'anjo da guarda' da bagagem: como os rastreadores podem salvar (ou não) sua viagem de fim de ano",
+     "resumo": "Close de uma mão segurando um conjunto de chaves de carro com vários chaveiros e um rastreador de objetos Pexels A exceção é o Moto Tag 2, da Motorola, que funciona com o ecossistema Android em geral usando a \"Rede…",
+     "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/o-anjo-da-guarda-da-bagagem-como-os-rastreadores-podem-salvar-ou-nao-sua-viagem-de-fim-de-ano.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-17T22:10:02+00:00"
+     "data": "2026-12-18T06:00:56+00:00"
     }
    ]
   },
@@ -1772,25 +1765,25 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8 de janeiro",
-     "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou nesta sexta-feira (18) a revisão das penas de mais 30 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do…",
-     "link": "https://www.moneytimes.com.br/moraes-reduz-mais-30-penas-de-condenados-por-atos-golpistas-de-8-de-janeiro-mlem/",
+     "titulo": "Ibovespa fecha em leve alta de 0,02% com temores fiscais no radar; confira como foi a semana do índice",
+     "resumo": "O Ibovespa encerrou o pregão desta sexta-feira (18) no azul, estendendo os ganhos da véspera, em uma sequência de três dias de alta.",
+     "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-leve-alta-de-002-com-temores-fiscais-no-radar-davs/",
      "fonte": "Money Times",
-     "data": "2026-12-18T17:30:00+00:00"
+     "data": "2026-12-18T21:53:21+00:00"
     },
     {
-     "titulo": "Fiera Capital dispara 30% após fundador abrir mão do controle acionário",
+     "titulo": "Ibovespa fecha próximo da estabilidade em dia de ajustes; Petrobras avança",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/fiera-capital-dispara-30-apos-fundador-abrir-mao-do-controle-acionario-2157812",
+     "link": "https://br.investing.com/news/stock-market-news/ibovespa-fecha-proximo-da-estabilidade-em-dia-de-ajustes-petrobras-avanca-2157898",
      "fonte": "Investing.com",
-     "data": "2026-12-18T17:22:14+00:00"
+     "data": "2026-12-18T21:42:05+00:00"
     },
     {
-     "titulo": "Quem ganha mais com o novo Minha Casa, Minha Vida? Bancos apontam as construtoras favorecidas e veem ações baratas",
-     "resumo": "Itaú BBA e Santander avaliam como cada empresa se beneficia dos juros menores e do teto mais alto aprovados para o programa e mostram onde enxergam potencial de alta de até 97% The post Quem ganha mais com o novo Minha…",
-     "link": "https://www.seudinheiro.com/2026/empresas/minha-casa-minha-vida-mcmv-fica-mais-generoso-e-bancos-veem-as-construtoras-baratas-demais-depois-de-um-ano-de-queda-nas-acoes-mazv/",
+     "titulo": "Dividendos venceram as ações em 2026, mas o jogo pode mudar no próximo ano, segundo o Goldman Sachs",
+     "resumo": "Após um ano de desempenho superior ao das ações em mercados europeus, os dividendos devem enfrentar uma mudança na dinâmica em 2027 – e dois setores entram na berlinda The post Dividendos venceram as ações em 2026, mas…",
+     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/dividendos-venceram-as-acoes-em-2026-mas-o-jogo-pode-mudar-no-proximo-ano-segundo-o-goldman-sachs/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-18T16:27:56+00:00"
+     "data": "2026-12-18T21:39:41+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1800,25 +1793,25 @@
      "data": "2026-05-27T21:59:36+00:00"
     },
     {
-     "titulo": "Bolsas da Europa fecham em alta de olho na trajetória dos juros",
-     "resumo": "As bolsas europeias fecharam em alta nesta sexta-feira (18), estendendo os ganhos da véspera, enquanto os investidores avaliam as possíveis trajetórias dos juros na região, em meio aos esforços dos bancos centrais para…",
-     "link": "https://www.moneytimes.com.br/europa-18-12-26-davs/",
+     "titulo": "Bradesco (BBDC4): Trabuco já tem um sucessor; veja quem assume",
+     "resumo": "O Bradesco (BBDC4) bateu o martelo e elegeu Alexandre da Silva Glüher como presidente do conselho de administração, em substituição a Luiz Carlos Trabuco, que renunciou ao cargo após ser escolhido para comandar o…",
+     "link": "https://www.moneytimes.com.br/bradesco-bbdc4-trabuco-ja-tem-um-sucessor-veja-quem-assume/",
      "fonte": "Money Times",
-     "data": "2026-12-18T17:18:37+00:00"
+     "data": "2026-12-18T21:43:32+00:00"
     },
     {
-     "titulo": "Nike congela contratações e corta viagens enquanto vendas caem",
+     "titulo": "Ações de cannabis dos EUA despencam 20% após rejeição de reclassificação",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/nike-congela-contratacoes-e-corta-viagens-enquanto-vendas-caem-2157808",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-de-cannabis-dos-eua-despencam-20-apos-rejeicao-de-reclassificacao-2157924",
      "fonte": "Investing.com",
-     "data": "2026-12-18T17:16:19+00:00"
+     "data": "2026-12-18T21:41:17+00:00"
     },
     {
-     "titulo": "Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece com este fundo imobiliário?",
-     "resumo": "Após reação negativa do mercado, FII RECR11 cancelou captação de R$ 280 milhões, mas riscos na carteira de crédito seguem no radar The post Tombo de 25% na bolsa, emissão cancelada e crédito problemático: o que acontece…",
-     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/tombo-de-25-na-bolsa-emissao-cancelada-e-credito-problematico-o-que-esta-acontecendo-este-fundo-imobiliario-igdl/",
+     "titulo": "Dividendos em risco? Por que Safra perdeu encanto com Caixa Seguridade (CXSE3) e BB Seguridade (BBSE3)",
+     "resumo": "Enquanto a Caixa Seguridade enfrenta a desaceleração do crédito imobiliário, a BB Seguridade sofre com a fraqueza dos seguros rurais e prestamistas The post Dividendos em risco? Por que Safra perdeu encanto com Caixa…",
+     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/dividendos-em-risco-por-que-safra-perdeu-encanto-com-caixa-seguridade-cxse3-e-bb-seguridade-bbse3-rnda/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-18T15:51:51+00:00"
+     "data": "2026-12-18T20:43:47+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1828,18 +1821,18 @@
      "data": "2026-05-27T21:47:03+00:00"
     },
     {
-     "titulo": "Previdência privada: como encontrar o plano ideal para os seus objetivos",
-     "resumo": "Conheça as soluções de previdência privada do BTG Pactual e saiba como escolher um plano adequado ao seu perfil, aproveitar benefícios fiscais e as diferentes estratégias de investimento",
-     "link": "https://www.moneytimes.com.br/previdencia-privada-como-encontrar-o-plano-ideal-para-os-seus-objetivos-lbrdis634/",
+     "titulo": "Essa ação do agro pagará dividendos em todos os meses de 2027; veja o calendário",
+     "resumo": "A M. Dias Branco (MDIA3) anunciou nesta sexta-feira (18) a aprovação de seu calendário de pagamento de dividendos mensais para 2027, com distribuição de R$ 0,03 por ação a cada mês.",
+     "link": "https://www.moneytimes.com.br/essa-acao-do-agro-pagara-dividendos-em-todos-os-meses-de-2027-veja-o-calendario/",
      "fonte": "Money Times",
-     "data": "2026-12-18T17:00:00+00:00"
+     "data": "2026-12-18T21:36:27+00:00"
     },
     {
-     "titulo": "Reino Unido - Ações fecharam o pregão em alta e o Índice Investing.com Reino Unido 100 avançou 0,84%",
+     "titulo": "OpenAI diz que seus pesquisadores não conseguem explicar o que IA decide",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/reino-unido--acoes-fecharam-o-pregao-em-alta-e-o-indice-investingcom-reino-unido-100-avancou-084-2157804",
+     "link": "https://br.investing.com/news/stock-market-news/openai-diz-que-seus-pesquisadores-nao-conseguem-explicar-o-que-ia-decide-2157917",
      "fonte": "Investing.com",
-     "data": "2026-12-18T17:09:20+00:00"
+     "data": "2026-12-18T21:35:20+00:00"
     }
    ]
   },
@@ -1848,60 +1841,60 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "Com 680 mil visitantes, Oktoberfest Blumenau encerra 2026 com superávit milionário",
+     "titulo": "+Devs2Blu forma 100 novos profissionais para o mercado de tecnologia em Blumenau.",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWFiYk95VGZ4Z0dfZzJaZ2NCNmF3SlFhNkc3bjdfT3RRTzRtSmhpZ3o1ZmFPNDBUQ3luLWNfMnZXaG4xTXFwOTlMMmdrN3FqbGplOTVKeWp0aHVqc3dlN29IYmc5dGRDMzV4bUtCRHplX1NLdDVTSDFYT1lSdVFwb0VkTjRSLXpMbW1wVDdPRFlOQWtYQTBKbA?oc=5",
-     "fonte": "Testo Notícias",
-     "data": "2026-12-18T17:40:00+00:00"
-    },
-    {
-     "titulo": "Oktoberfest de Blumenau encerra edição de 2026 com saldo positivo de R$ 12,2 milhões",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcUVidHBzaENiT01IOTgxSzJMVWJTTkdIdld6T1dHZTB2ZHhGWGd1U2lsajd0aURzSUxXRjcxNHBkcGR2d3h1SFRLSjVmV3NwLU5BZEV6Q0NaR1Z0bGdHcF9fNnc3Wm90bHpOZTRoZG1mMzlmeXlicjZ3bXB6alJfUlVZNlpJWGNHR2swSEJXd2liLTN3S3k1bUVHRWFsY2ZlSEF3M09vQ041N0YxTVZLRjFVT09iUjY4aHVZ?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-12-18T17:34:48+00:00"
-    },
-    {
-     "titulo": "O que muda para o setor imobiliário quando ele tem uma representação forte.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVEI3X0R4aHJvS1lfZnQ5eFJHdmlfWlFJbkMzcUd2N3VJX1dVaGIwbktxSno3TXM4M3RTNjIzZGpOZW4yZzhnNWwxdkVDQll0T1RsM3ZOYjFueUhWZWYyT0RtMWxzaUhYV2JyQWItOElsWTVWU25UQ1VLMUNySTdabDBqQmtLWEpSS2c5djlERDFRWVktVEFJZENuSXNpa0hoRkN6Xw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS3YtMVVtWVNrS0hScm8zMnFrTmtZNDhuTzVfZGN6VWlxOGN2aHFlY2lGZGpLUTViSk1WVGFTZVI3NG41dDZWZnhHdU9obWJLd3hnZWpwUGlnQkNPNURkNXpXenZ1Z0dobDZKV0pmcUkteG50NTNIUUFhSnQ2WVkxY24zTVFja3lTQV9ueEFQQlBZaUNpZ2RHUndtTEY0ckNFVXlaU2VNVU9FeEk?oc=5",
      "fonte": "Blog do Jaime",
-     "data": "2026-12-18T17:20:47+00:00"
+     "data": "2026-12-18T21:00:00+00:00"
     },
     {
-     "titulo": "Oktoberfest de Blumenau fecha 2026 com superávit de R$ 12,2 milhões",
+     "titulo": "Parque Angelo Sartori, no Palmital, reabre neste sábado após tornado em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlBlMld4Y3V5R2ZiYkZwUFlpcnRKVGVLV2VWY2dkSkdGV2lzNHN0N3dhTEJnSXB3R19ieS1Wb1dCS3J3SVEzQ25uTmQzX3BOVmVnNE5xZGtPakNBeWdDT21CRUZDUmhyNXk5WGxBeWNOWElCc0JfaHo3bC1oNHNQR0pLb0FGQnpDcjhmS2dIVW9hQQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkFwRmIxRmtZbDVaSDIxWW85Z3REODFRck96S1ByOHBPSWM4dnVwbzlBTjhvMGtscHVuN2V0ZVI4eF9ReDBOUzlLdU5Oem8zTzNVaXZIMTRVX0dIRG55NEZaV2VjVGY1ZkJoNExJZGNjajI3QlRTc004TmF5RV9YdXdsRQ?oc=5",
      "fonte": "CLICSC",
-     "data": "2026-12-18T17:16:34+00:00"
+     "data": "2026-12-18T20:38:28+00:00"
     },
     {
-     "titulo": "CORRIDAS DO BEM SESI + SAÚDE 2027 - ETAPA BLUMENAU — Blumenau/SC, 16/05/2027",
+     "titulo": "Boscardin e D’Amorim caem nas quartas do Challenger de Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTHp0Yy1oV2Q0TkNvVEVoS014SDltREE4LWctVzRCRDk1WDlUVGVlSmt1UmprOTdrNXNBVE9vTFQzNzRQX1FXUXRlc3BZeWE4amROUXVZS1FqSFVOMHg3R2JsdDBCVl9wVm9OTGdPZUo1N3Y0Z0tCRFRsVWJYU2NSa0MxcDYzZHRNR3BacElza204emdENi1xRA?oc=5",
-     "fonte": "jornaldebarueri.com.br",
-     "data": "2026-12-18T17:08:39+00:00"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVdRd290STdpN3YwUjZUbEFJY01WdUZIekFjY25ZWDlPeFQyejZzY094ei1mdmpWUmZjczhMM3FZLUc4TVdmVWx4M0VLTmUxM0dLaG9YM0JqY1JNbkZtVmdXU3pHT0gzRWpPM25Ya1JXaHo3VmpxQWJNTVZGcjV0VDgzYzZZR1RrMVRHRWc0NXZuQjhSQkRFZGlsOGoyN1cyd2ppMEQ4RWtEOXF1ajl1R1NB?oc=5",
+     "fonte": "Olimpíada Todo Dia",
+     "data": "2026-12-18T20:28:39+00:00"
     },
     {
-     "titulo": "Blumenau: censo de restaurantes pode ser feito até sexta-feira",
+     "titulo": "Joinville e Blumenau promovem confraternizações em reconhecimento aos profissionais",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1BoYlpxNWwtZ0l1cVRKQzNGLS1WdjNQOUozOVJONEZVY2ZRUDRSeU9aV2dOSVRKRjRxMWZSZWx0cUszOEZ4ajBhMGMyYV9Ud3dMVk1SdGFBMUxOUy1yOEp3Szl5cGJfeks2RVBDV2ZHdzE1ZTByX3JqQXlPUEx3eDJPZ29oMmM4Ty1UZlM3akNCUmxC?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-18T17:07:21+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeThqVnlsSTBPYm5rSW5OelBaYkhtdXBuLXU4M3M3bmhGWm5ibDRVR0hoLXg0RWNUeEQ4Y1BlcUxqcHlvaTJ2Nk5sRjN6a2xEY3l1WUFhajZjRW5xVXE2aDV5RVZ3em9jdEZBd3hGTkhIOGZqckxIYTI0bkZaenpUb3Vkb1dBOU1wV1RNRVRzRzd0Y3R0eDV3WkxudmtNdlFMZGJMNUx2VWNURVlkamFfQ0dCS19xUnpIZEJhb3dSUWJpWUh1eXBVS0VHRC01eWF6?oc=5",
+     "fonte": "Tribunal de Justiça de Santa Catarina",
+     "data": "2026-12-18T20:12:00+00:00"
     },
     {
-     "titulo": "Upgrade Contador: Grupo ND e SCI formalizam parceria para evento de contabilidade em Blumenau",
+     "titulo": "Horário estendido e mais de R$ 310 mil em prêmios marcam a última semana de compras de Natal em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNamNJSEVxQXN6bDg2ZmtjU1plYWNBbnZ0YTF1TjhGeHlXTVlFbjRvRWt6dGtpX0tpNUZUU3FzTGctY2pIdXhaMVBFMkUxdHo5UEY5cUs0bV9mQU8zM3hLcnpqWWFpTy00QnA5RWhlZldaR0Z2ZGg5OXp0bVdyTVVPbU5mRHpodFdxOUxqOEJTLTNLc3lvNndEem05ekU3MHZRZjdqbWJwSm1fUVVhUkpaZFp6VEhLcFF1N08tYmdB?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-18T17:06:37+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMU4zSmhodU02Y1ZmOGlRQjF3bkdrRXRrSV9nUjFtMkRCN1p3SENuQ1QxYkYxRmVaNmlsems1b1VYdEtGTEpkbVlIbHZTYmFiVk4wUEJ4blJNVURlMXB4TGZTVDlodzF6ZkQ1ZktNaTF2bm9sMW1xVlptOVJDb1R4WUlxaVNiMjFXOFdkZEJzUnFqOHRZeDFlRXNxc08tc0FBUWFnZ3hpVmRTOF80LVFnQ2U1MjNXNWN5UHkyZUZ1ZFhWQUxrekozdXF1LXg1emVsSG9ZOHdn?oc=5",
+     "fonte": "Informe Blumenau",
+     "data": "2026-12-18T20:11:36+00:00"
     },
     {
-     "titulo": "POLÍCIA CIVIL PRENDE GRUPO INVESTIGADO POR FURTOS EM TRANSPORTE COLETIVO EM BLUMENAU.",
+     "titulo": "Coleta especial em Blumenau muda e, a partir de agora, será feita mediante agendamento.",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWlI4eFVacVEyblhVR21BT3Y0SXZFMVY3OGZOcl9LOGJGOHpCalp6SWJHYThYYmtES1hPV29pU0JNcDB5LTVhd2xkUHVQYWYwYm03eHNmVTE4dUE3WWU5elRBUGVOdzF5d3RTclY3UWJzVHZEaTVhdDhDWTZHMG9hRENTZ3Ffc1VmSHV0aHZEcVlueUg5Vzk5eU1QNnJzLXlJLVhMb2NWNjJpUHR2VFl3a0pR?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDJ2b2tPT1hrMVRQV2Z1SkhUY2xjS1dPNVp2bFRpN1FQcE9LQkNtN1NKdi1FejBiVjJRN3JuUVU2bEJlMzVtTFVZeHREUHFKRVlWd1R2cUxUcEthOWZDemYzaTl5ZkpreW9XSzQ4ZjZPSFE4SUkzeFNHVFdWNGM3Sm41d25WMUlfMW5wSzk1QVdDODNxb2NDb3JVX3poRzBEdkpFU3hjajFDY0xxOEpaWk13?oc=5",
      "fonte": "Blog do Jaime",
-     "data": "2026-12-18T17:00:00+00:00"
+     "data": "2026-12-18T20:00:00+00:00"
+    },
+    {
+     "titulo": "Câmara de Blumenau aprova pacote de medidas e encerra atividades legislativas de 2026",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkZGRUY0TzdDa2t4OEhiUlFjU01QQXFma0VBQmtZc3o5S0J0NGVfZUZvX2lUam9sZEw1WVc1YnJ5TWhWNUptR3B3M1BRc1ZmVVhXMTNhTmpQcU50RlZPcE5pZjNSenV0Z1V3WGdfemx2Zk5RWTI2SWZ0VXNaelMzZThtVEF3TGpFaGZpMUhPRDY5UUc1RGx5MGprak5wSWQ5VXY5aXI4eWdjSWphb2NMTW5ybHdtTmU5Wnl6VFRlVQ?oc=5",
+     "fonte": "Jornal de Pomerode",
+     "data": "2026-12-18T19:34:51+00:00"
+    },
+    {
+     "titulo": "Envelopes com dinheiro escondidos em geladeira aparecem em investigação sobre fraudes na Prefeitura de Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWjlBRVNaNUN5VnpLQjZJQ2t2SEdKeUxfdXlVeDFYU1JiMVF4SDl6ako2V2E2aXRrNHZCYUt3akNqbFotSW9fQk5kV3JoRzdYRlBoS2JVOS1MOGVyaEo4cV96N1NMVVpIMjN2ZFdTRVpuUTI4Skgwamw0ay10LXg0d0JsTmtwYkc1UnV1VGNzNjNSMXhvejBrT3FMeHpjaEZsR2tYalRoM0kwdkU1TmQwNkJkVzlPa21VQkliZE9hMlNNcHhta1B1QnB2Q0cwM1pNWTVrY0pqd25HSGN0Z3lOV09tTTNmblNhMG9LVkluMA?oc=5",
+     "fonte": "O Auditório",
+     "data": "2026-12-18T19:31:55+00:00"
     }
    ]
   },
@@ -1917,11 +1910,11 @@
      "data": "2026-12-18T03:00:38+00:00"
     },
     {
-     "titulo": "A cidade do prédio mais alto do Brasil também tem 3 praias com Bandeira Azul, de água clara e cercadas de mata, a 80 km de Florianópolis",
+     "titulo": "Conselho de Cultura realiza visita técnica ao desfile de Natal de Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMHRXSWNtWGU2WHk4TldtVXFNWkFhTFpUN2NlUEUyR0doU1JRTmJvQTdSVEtSUG0ta3NyZFJOR1hRN1F4LTJaZU1aSGd2QUNhMHhHSVV4a3JjLVpFUGhIajlmc2JGQmxSYXJZWi1WSjJVNGFhXzdPX2MtMV92akRTN3kzbUN2cnpzaDJiNmwyT0tjcllxM1BON3lLMGFWUzRBdmlhWi15SGF4Sl9SdkMyVFZJX2tCU0M0cWh2WEtlbHQ2REVUbnhsVTd1V3hPVHRwZlFsUi1pdFV1UUp0Tk9zYjRtaEJRUkVTSUFFQXVEVXU1eWZSVDRRQjMxQWNrVkdxSVZ1ZUhneUtDaE9VLXc?oc=5",
-     "fonte": "Correio Braziliense",
-     "data": "2026-12-18T17:30:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQWsxSmhVaHNKSzZUazJFYTRpeUtyeWxzSjk1VGJGTWNXNjVhVVZ6Um00LU9jRGxzbEcycU53eTZhM20wazl3cUV1ajk4UGl6U29HaGs3SjlMdmJVSGM3TEZvZ2VweEl2V3hMMUdiTjBBeUdxSTNicUJxdnhEOWtvWU9YdU1jbXZhQjRQSXJ1V2QyN2Z1T3FsaklERjctX21FV3pRZWZnR1lIMS1PQ05QdlRQY0NBeTA?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-18T21:30:00+00:00"
     },
     {
      "titulo": "Comparsas do tráfico atraíram homem para emboscada, esquartejaram corpo e jogaram membros em rio de SC",
@@ -1931,11 +1924,11 @@
      "data": "2026-12-18T02:58:05+00:00"
     },
     {
-     "titulo": "Sexta-feira de sol e fim de semana com previsão de temporais em Balneário Camboriú",
+     "titulo": "Balneário Camboriú abre inscrições para oficinas de férias gratuitas para crianças de 6 a 12 anos",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS3o4Yi03MlBKeFFXbjUwMmZPd2FjTzZZSmdSTzhmeDZvaW9MZ1J3R0hDaEV1ektoMmJGdXo5c2huWmVnaHZwOHVTcTAzbUlPVVB6b2lURlIyUEFLcmx6cGxQZzB2LXFFYnR1bmFKYXFuOXk5R0VOVXBkdzNsaFNDdk54RnppY29SaHJZdmhxMFFvbjQ5UWZzcl9qQ0s2eXdkTEJpTmpiRzhLRVdndFJsa2Nn?oc=5",
-     "fonte": "Página 3",
-     "data": "2026-12-18T17:25:12+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeXY3ZTlmNUpOTTUxY3dSaklBZFBUam9aUkUwbTVtemZzRDd1ZElyZzM0OWthOUhQVXlOWHlvU3huUUhpT2FiWkJSTXB2RzhYSHJ5RTE2Q2ZmRWxSdjVjY3dIazNvVTJvclJyWWZyTW1Kby1QbUxzc0xNeVA0dXJEdmJXMnZrX2h1QXlPR3FEX1VFWTFKSUp3?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-18T21:16:20+00:00"
     },
     {
      "titulo": "Grupo suspeito de financiar agiotagem com dinheiro do tráfico e cobrar juros de até 30% ao mês tem alvos presos em BC",
@@ -1945,11 +1938,11 @@
      "data": "2026-12-18T02:44:50+00:00"
     },
     {
-     "titulo": "Giro da Segurança: apreensão de drogas, acidentes e BMW removida em Balneário Camboriú",
+     "titulo": "Inversão das alças da BR-101 é concluída em Balneário Camboriú; veja as ruas que mudam de sentido",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemxWcU1QMDZvY3hoTjZyV0tNeTJZTGw3ZzIwTGtCWTRnQ1NsVEJXT3VJSkN2aFBCTndaTGtJcmIxRjlUN28wM3lxSm5KYnVwX1FtWDF5WlBFZDRfcENBNEJXejhMRHJzSTJmaXBPd0pIQThMNW04YnBlNGYyVC1FQ0J5dEZEU2NtVGMxd041OENrVVhFb2llZHVBRWVSd3dRMHljNld5S19RbjBVY2dzRUJ4R1UzdW44N1E?oc=5",
-     "fonte": "Página 3",
-     "data": "2026-12-18T17:25:12+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS1FKOW5tZnRHVU5DQ3FnS3Z1NlI4d2FqU252NTY1ODh4dEZIOHduQVVseGtwTzk4dVgwcXIxbURUeTRjUzdmd1Y5b19Ld0JLTnZldS02ZERzenU1ZDAtOEpMRl9wV3dIVVBxTkZ4OVZlNjlCeWp4NjlGaFhpcks4YlgxVExocm9XSEozWmFhSHAxZw?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-18T21:16:20+00:00"
     },
     {
      "titulo": "Facção de SC sequestrou, julgou e executou homem por descumprir regras do crime; quatro pegam 127 anos de prisão",
@@ -1959,25 +1952,25 @@
      "data": "2026-12-18T02:17:51+00:00"
     },
     {
-     "titulo": "Filha do humorista Renato Albani nasce em cesárea de emergência em Balneário Camboriú",
+     "titulo": "Show de Shakira em Balneário Camboriú é cancelado",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcmFGb2hCQWNwaHllT1VNYWxfdkZOM1VBNmJ4WVJyTVFVX09ERUJNSXZhYmhnbFRfZVl2SnlmaklqRXh5cWNXRldVYjlKUlRJSTNEdlhHNFVYQjlsSVNuNExXN1ZtTGdidlpKOUc4TC1ja0lXdERVV3Vpb0pCU1VmZ291U0FxU3JZT1NoaEpmTjRlR0pHRUVUcXU4Y2szN2tKMmdyV1pXUW43TEpHWW4tdjROTV9zVUhVYkRjY0FMUURRcWdybjJGb29mb2N2eWpUVzcyYkQ2ckh6M0FycWVHN2RNekN6TGJUTkE?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-18T17:18:18+00:00"
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFWWJJN1YyVENkMllGRXhadk9LZkJONXh2SkFMMWtWU2dZbGltYUxWSTQ5OERBemJCNFFsakNlOHc0cS12b0kyTFRGTERjbUdubGpiU09lVlJGcXBqdFdvVHJ2S0toMmVZbnV1TzBkd29tNUJ6cjFvYg?oc=5",
+     "fonte": "GPS Brasília",
+     "data": "2026-12-18T21:01:37+00:00"
     },
     {
-     "titulo": "Réveillon 2027: com show de Ana Castela, veja guia de festas em Florianópolis e Balneário Camboriú",
+     "titulo": "Procurado por homicídio com pena de 17 anos é preso pela PM perto do Morro do Boi, em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZE01SnNfQVFGUkxtLWVtTDlBY1RWM1d2a3plbVVlSGtUVHdybUJMdTU1blcwMlVQYmUwRlVoUjJ3YXBFbjRUQWF4YmotbFp3XzI0MWNqa1JBVVZfcWFuLUp5WXRhUjQ3bEx1ODFMUGMtcmx1b1N2Z1ZBS2NlaWJWWXYwYkowMW9RNmJ5QThOejRMUGZDQkQ0SzBEZWNEXzJ4T1NuNXd0NWlEWlVINjlrZ1daZG1UeENvNmJZc1dSTkzSAc8BQVVfeXFMTVZSbDJjN09OYmdzdFh2VTB1SmxXZ2U0WlpSWkQzYnZKek9ySWcyb1JaVjZOTUNad0xpTl9ub2VTN0hYZ0N4VmFoc0pYRDFCSnNRY01ZX1RlV2VQdGNGS1FJQml2WTRUc1E0UzFsa2x4Q0lrZUNvT2xocE5xSTVrRHhvSW5zdzl3eWFKdWhlSDhEQ0h0Si14cnJPMHYwVE5RQjVOc21FNjl0RlFPekhuZWQ3ZTk4aFNTcTJLNjRacXhDSVFZYTNKYjFnZXJZN0NJ?oc=5",
-     "fonte": "G1",
-     "data": "2026-12-18T17:10:51+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeTVqMXRTVHQyYlVtVG5mVGljZFNhRlRTUmRTOW8tU3dFRmgyVjRQbFZMRGNzM3Ezc21kZ0VkV29WZm5xUzEtNVhFQTRNdHhGWHBRems4Sm13OVBrNnVSZF9xZjNfdDBpY18za0FjVXJkYmNWcjdVVGNiZ3p3NWUtdmVGS0JWZ3JKZ29nc1pxSFZkQnV6Tlp2cGFPZTcyVHRGRzB4MlV1X0ZHYWtzZ1Qtdkg4NlV2NU5iMEJoWU9MUlpZeU9td1Q0ZWcwWnZsMlFFSWtld2NyenFYQWhB?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-12-18T20:50:10+00:00"
     },
     {
-     "titulo": "Moraes reduz mais 30 penas de condenados por atos golpistas de 8/1",
+     "titulo": "A equipe técnica de Shakira confirmou sua saída de Balneário Camboriú após o anúncio de que o show de Réveillon da colombiana não será mais realizado na Praia Central. Em relato ao @g1, nesta quinta-feira (17), um integrante da produção lamentou a",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1cwTlAxUzJaX19jcFVxaTBLcHNsSThDdEhhZTl0WThUX19WWWQ0a1Y1VlpCUG9mZWNJcC00WUlTOGoyTjdjbEJKODFOVmI5MUtSelVfeVVDVjlhQlktODItMjFSb2J5ZnM3WjN3UWpKb0RrelpId0tTRjhVRlRheFIwVUxPRllLZFdUdkp0SVlBY3lDYVdUMHYzWm9jMmxaVkE?oc=5",
-     "fonte": "Notícia Já",
-     "data": "2026-12-18T16:58:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qQjFvQ2NjdVF5WF8zUndHZWpGdTh5NGVURWhBWmVLLTk4UjU1Ri14UWFMV0J2UVVlVzNaTEpmSS1tRGZnODJ1Yk9YSmlPTVR1enc?oc=5",
+     "fonte": "Instagram",
+     "data": "2026-12-18T20:37:21+00:00"
     }
    ]
   }

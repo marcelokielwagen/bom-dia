@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T12:13:38.929723+00:00",
+ "atualizado": "2026-12-20T17:22:31.917582+00:00",
  "ibovespa": {
   "pontos": 165061,
   "variacao": 0.02,
@@ -157,27 +157,6 @@
  },
  "seguranca": [
   {
-   "titulo": "Governança de IA enfrenta escassez de profissionais",
-   "resumo": "Embora 92% das organizações utilizem inteligência artificial em pelo menos um processo de negócios, apenas 41% possuem um framework formal de governança, segundo pesquisa do Gartner com 697 líderes de IA, realizada em…",
-   "link": "https://www.cisoadvisor.com.br/gartner-escassez-profissionais-barreira-governanca-ia/",
-   "fonte": "CISO Advisor",
-   "data": "2026-12-18T16:02:45+00:00"
-  },
-  {
-   "titulo": "Atualização do PCI DSS: termina primeira rodada de consultas",
-   "resumo": "O PCI Security Standards Council (PCI SSC), fórum global responsável pelas principais regras de segurança da indústria de pagamentos, concluiu a primeira rodada de contribuições de stakeholders (Request for Comments –…",
-   "link": "https://www.cisoadvisor.com.br/pci-ssc-consulta-atualizar-pci-dss/",
-   "fonte": "CISO Advisor",
-   "data": "2026-12-18T15:48:35+00:00"
-  },
-  {
-   "titulo": "Industrial Security Summit estreia em maio de 2027 em SP",
-   "resumo": "A primeira edição do Industrial Security Summit, evento dedicado à cibersegurança de infraestruturas críticas na América Latina, acontece em 4 e 5 de maio de 2027, no SP Hall, em São Paulo.",
-   "link": "https://www.cisoadvisor.com.br/industrial-security-summit-estreia-maio-2027-sao-paulo/",
-   "fonte": "CISO Advisor",
-   "data": "2026-12-18T12:43:58+00:00"
-  },
-  {
    "titulo": "Samsung atualiza Galaxy Tab S10 e Tab S11 com patch de segurança de dezembro",
    "resumo": "Os modelos das linhas Galaxy Tab S10 e Tab S11 estão recebendo o patch de segurança de dezembro, que traz correções para quase 100 vulnerabilidades.",
    "link": "https://www.oficinadanet.com.br/samsung/74996-samsung-atualiza-galaxy-tab-s10-tab-s11-patch-dezembro",
@@ -190,6 +169,27 @@
    "link": "https://www.oficinadanet.com.br/samsung/74995-galaxy-a35-a36-a37-a55-recebem-patch-seguranca-dezembro",
    "fonte": "Oficina da Net",
    "data": "2026-12-18T11:24:52+00:00"
+  },
+  {
+   "titulo": "Galaxy Watch Ultra 2 começa a receber patch de segurança de novembro",
+   "resumo": "A Samsung liberou o patch de novembro para o Galaxy Watch Ultra 2. A atualização corrige diversas vulnerabilidades e aumenta a segurança do relógio.",
+   "link": "https://www.oficinadanet.com.br/samsung/74959-galaxy-watch-ultra-2-recebe-patch-seguranca-novembro",
+   "fonte": "Oficina da Net",
+   "data": "2026-12-17T12:02:00+00:00"
+  },
+  {
+   "titulo": "Samsung atualiza Galaxy A54, A56 e A57 com patch de segurança de dezembro",
+   "resumo": "Os Galaxy A54, A56 e A57 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
+   "link": "https://www.oficinadanet.com.br/samsung/74957-samsung-atualiza-galaxy-a54-a56-a57-patch-dezembro",
+   "fonte": "Oficina da Net",
+   "data": "2026-12-17T11:56:00+00:00"
+  },
+  {
+   "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
+   "resumo": "A maratona de três semanas vai oferecer, sem custo algum, o curso “Fundamentos em Cibersegurança” da Cisco Networking Academy.",
+   "link": "https://www.thehack.com.br/programa-gratuito-quer-capacitar-novos-talentos-em-ciberseguranca/",
+   "fonte": "The Hack",
+   "data": "2022-05-16T12:00:00+00:00"
   }
  ],
  "ataques": {
@@ -1566,53 +1566,53 @@
      "data": "2026-12-20T09:35:37+00:00"
     },
     {
-     "titulo": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
-     "resumo": "Autoridades judiciais do Irã proibiram as vendas e a distribuição do jogo \"Grand Theft Auto VI\" (GTA VI). A decisão foi motivada pelo conteúdo do game, que inclui violência e nudez, informou o órgão regulador de jogos…",
-     "link": "https://g1.globo.com/pop-arte/games/noticia/2026/12/20/ira-proibe-vendas-de-gta-vi-por-conteudo-de-violencia-e-nudez.ghtml",
+     "titulo": "Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?",
+     "resumo": "Yuandudu e Huanlili, as duas pandas gêmeas nascidas em cativeiro no zoológico de Beauval, na França, em 2021, embarcaram na quinta-feira (17) rumo à China.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/quem-ganha-mais-com-a-diplomacia-dos-pandas-a-china-ou-os-animais.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-20T11:16:21+00:00"
+     "data": "2026-12-20T16:46:31+00:00"
     },
     {
-     "titulo": "Premiê de Israel promete não ceder após protestos violentos",
-     "resumo": "Governo de Gadi Eisenkot responsabiliza oposição por violência em manifestações convocadas por Netanyahu, que contesta participação de partidos árabes-israelenses na coalizão governista.",
-     "link": "https://www.dw.com/pt-br/premiê-de-israel-promete-não-ceder-após-protestos-violentos/a-80267755?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Governo da Austrália vira alvo de hackers durante onda de ciberataques",
+     "resumo": "Departamento responsável por segurança cibernética teve que retirar parte dos serviços do ar. Autoridades atribuem à IA o desafio de conter ameaça, que afeta também supermercados e bancos.",
+     "link": "https://www.dw.com/pt-br/governo-da-austrália-vira-alvo-de-hackers-durante-onda-de-ciberataques/a-80268247?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-20T11:35:00+00:00"
+     "data": "2026-12-20T16:33:00+00:00"
     },
     {
-     "titulo": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
-     "resumo": "Cerca de 60 soldados ucranianos foram vítimas dessa tática, e várias das suspeitas eram menores de idade, segundo a polícia",
-     "link": "https://www.bbc.com/portuguese/articles/cvrllr86y3kwo?at_medium=RSS&at_campaign=rss",
+     "titulo": "'Cinderela da vida real': a menina pobre do País de Gales que se tornou princesa nórdica",
+     "resumo": "Na Suécia, Lilian May Davies é lembrada com carinho como a avó da nação. Em sua terra natal, poucos ouviram falar dela. Como uma menina que vivia na pobreza chegou a um palácio real?",
+     "link": "https://www.bbc.com/portuguese/articles/cwvg2gmdy3pdo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-20T10:51:02+00:00"
+     "data": "2026-12-20T16:31:19+00:00"
     },
     {
-     "titulo": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
-     "resumo": "",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/confrontos-durante-protesto-contra-novo-governo-de-israel-deixam-policiais-feridos.ghtml",
+     "titulo": "Dez anos após tragédia, polícia prende suspeito de planejar novo ataque a feira de Natal em Berlim",
+     "resumo": "A polícia de Berlim disse, neste domingo (20), ter detido um suspeito de islamismo radical durante a noite de sexta-feira para sábado (19).",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/dez-anos-apos-tragedia-policia-prende-suspeito-de-planejar-novo-ataque-a-feira-de-natal-em-berlim.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-20T10:39:31+00:00"
+     "data": "2026-12-20T16:32:23+00:00"
     },
     {
-     "titulo": "Sudão: refém de interesses internacionais em meio à guerra",
-     "resumo": "A paz no país africano, que enfrenta a pior crise humanitária do mundo pelo quarto ano consecutivo, ainda parece distante. Envolvimento de países estrangeiros no conflito dificulta prestação de ajuda.",
-     "link": "https://www.dw.com/pt-br/sudão-refém-de-interesses-internacionais-em-meio-à-guerra/a-80267154?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Polícia prende suspeito de planejar ataque a feira de Natal em Berlim",
+     "resumo": "Homem de origem síria teria violado proibição de visitar mercados, enquanto estava sob observação desde atentado a celebrações do Orgulho LGBT.",
+     "link": "https://www.dw.com/pt-br/polícia-prende-suspeito-de-planejar-ataque-a-feira-de-natal-em-berlim/a-80268180?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-19T22:23:00+00:00"
+     "data": "2026-12-20T15:56:00+00:00"
     },
     {
-     "titulo": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
-     "resumo": "Os ataques cibernéticos dispararam nos últimos dois meses, atingindo prestadores de serviços e grandes marcas",
-     "link": "https://www.bbc.com/portuguese/articles/cr4gnn1p5lp4o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+     "resumo": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
+     "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-19T17:34:10+00:00"
+     "data": "2026-12-20T15:50:46+00:00"
     },
     {
-     "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
-     "resumo": "Os Estados Unidos desejam mudar um governo de esquerda no continente americano. O país bloqueia seu comércio de petróleo. Propõe ao seu presidente o exílio na Turquia. E abre a possibilidade de uma intervenção militar.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/a-estrategia-de-pressao-maxima-de-trump-contra-cuba-e-por-que-e-diferente-do-que-fez-com-a-venezuela.ghtml",
+     "titulo": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
+     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo (20) que não tem nada contra o presidente dos Estados Unidos, Donald Trump, mas criticou o que chamou de \"lambeção\" entre chefes de Estado.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-20T10:28:16+00:00"
+     "data": "2026-12-20T14:48:38+00:00"
     }
    ]
   },
@@ -1621,60 +1621,53 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
-     "resumo": "A partir de 1º de janeiro de 2027, quem investir em novos títulos de renda fixa, como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA), terá de pagar Imposto de Renda (IR) sobre os…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+     "titulo": "Além de Deltan, outros cinco políticos foram diplomados e ainda podem perder os mandatos na Justiça",
+     "resumo": "Além do senador eleito pelo Paraná Deltan Dallagnol (Novo), ao menos outros cinco políticos que venceram as eleições de outubro foram diplomados e ainda podem perder seus mandatos por decisões da Justiça Eleitoral.",
+     "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/20/deltan-dallagnol-eleitos-diplomados-candidaturas-recurso-justica-eleitoral.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-20T08:00:00+00:00"
+     "data": "2026-12-20T16:17:35+00:00"
     },
     {
-     "titulo": "Governo abre consulta pública sobre mobilidade aérea avançada e drones",
-     "resumo": "Política Nacional recebe contribuições até 12 de fevereiro de 2027 e apresenta diretrizes para o transporte de passageiros e cargas",
-     "link": "https://www.poder360.com.br/poder-governo/governo-abre-consulta-publica-sobre-mobilidade-aerea-avancada-e-drones/",
+     "titulo": "De Pabllo Vittar a Nando Reis: saiba quem fará shows na posse de Lula",
+     "resumo": "Planalto anunciou mais 39 atrações neste domingo (20.dez.2026) para o festival de 5 de janeiro, em Brasília",
+     "link": "https://www.poder360.com.br/poder-governo/posse-de-lula-em-2027-tera-mais-de-70-artistas-em-festival/",
      "fonte": "Poder360",
-     "data": "2026-12-20T12:00:40+00:00"
+     "data": "2026-12-20T16:40:55+00:00"
     },
     {
-     "titulo": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
-     "resumo": "Fachin pede fim de guerra de liminares no caso Dallagnol. E faz um apelo pela contenção dos ministros do STF O julgamento do Tribunal Superior Eleitoral (TSE) sobre a inelegibilidade de Deltan Dallagnol (Novo), iniciado…",
-     "link": "https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml",
+     "titulo": "Ney Matogrosso, Pabllo Vittar e Alceu Valença: governo divulga lista completa de artistas da posse de Lula",
+     "resumo": "A primeira-dama Janja Lula da Silva anunciou neste domingo (20) novos nomes que participarão do Festival do Brasil, evento previsto para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro, na…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-20T08:00:00+00:00"
+     "data": "2026-12-20T15:40:54+00:00"
     },
     {
-     "titulo": "Após saída de Boulos e Erika Hilton, Sâmia diz que Psol não vai morrer",
-     "resumo": "Sem citar nomes, deputada afirma que mudança já era esperada e que novos líderes vão surgir dentro do partido",
-     "link": "https://www.poder360.com.br/poder-congresso/apos-saida-de-boulos-e-erika-hilton-samia-diz-que-psol-nao-vai-morrer/",
+     "titulo": "Saiba quem é Audo Faleiro, escolhido por Lula para comandar o Itamaraty",
+     "resumo": "Diplomata de carreira é próximo de Celso Amorim, assessorou Lula e participou de negociações internacionais do governo",
+     "link": "https://www.poder360.com.br/poder-governo/saiba-quem-e-audo-faleiro-escolhido-por-lula-para-comandar-o-itamaraty/",
      "fonte": "Poder360",
-     "data": "2026-12-20T12:00:01+00:00"
+     "data": "2026-12-20T16:32:42+00:00"
     },
     {
-     "titulo": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
-     "resumo": "Em poucos anos, enquanto o mundo entrava e saía de uma pandemia, o Banco de Brasília (BRB) passou de uma instituição financeira de pequeno porte, com atuação concentrada no Distrito Federal, a um banco com presença…",
-     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/20/brb-da-expansao-ao-colapso-entenda-como-o-banco-do-df-cresceu-entrou-em-crise-e-agora-tenta-se-salvar.ghtml",
+     "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
+     "resumo": "Lula anuncia Audo Faleiro para o Itamaraty; outros ministros seguem no cargo O presidente Luiz Inácio Lula da Silva (PT) confirmou neste domingo (20) que Esther Dweck continuará no Ministério da Gestão e da Inovação…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-20T05:00:00+00:00"
+     "data": "2026-12-20T15:19:24+00:00"
     },
     {
-     "titulo": "Brasil e França treinam operações aeronavais na Amazônia",
-     "resumo": "Militares dos 2 países trocaram experiências em Belém (PA) e simularam uma evacuação aeromédica a partir do Navio de Apoio Oceânico “Iguatemi”",
-     "link": "https://www.poder360.com.br/poder-brasil/brasil-e-franca-treinam-operacoes-aeronavais-na-amazonia/",
+     "titulo": "Lula tem 8 ministros confirmados; saiba como está a Esplanada",
+     "resumo": "Petista anuncia Audo Faleiro para o Itamaraty e confirma a permanência de Margareth Menezes, Esther Dweck e Luiz Marinho",
+     "link": "https://www.poder360.com.br/poder-governo/lula-tem-8-ministros-confirmados-saiba-como-esta-a-esplanada/",
      "fonte": "Poder360",
-     "data": "2026-12-20T11:50:43+00:00"
+     "data": "2026-12-20T16:10:57+00:00"
     },
     {
-     "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
-     "resumo": "As principais entidades empresariais do país apoiaram a decisão do governo federal de aceitar adiar o início da reforma tributária.",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-20T03:00:00+00:00"
-    },
-    {
-     "titulo": "Como o Brasil quer fazer as big techs pagarem por notícias com IA",
-     "resumo": "Novos recursos de IA do Google reduzem cliques em reportagens e reacendem debate sobre limites regulatórios e pagamento a veículos jornalísticos",
-     "link": "https://www.poder360.com.br/poder-midia/como-o-brasil-quer-fazer-as-big-techs-pagarem-por-noticias-com-ia/",
+     "titulo": "Vou anunciar todo mundo de uma vez, diz Lula sobre novos ministros",
+     "resumo": "Em live, petista anuncia Audo Faleiro para o Itamaraty e confirma a permanência de Margareth Menezes, Esther Dweck e Luiz Marinho",
+     "link": "https://www.poder360.com.br/poder-governo/vou-anunciar-todo-mundo-de-uma-vez-diz-lula-sobre-novos-ministros/",
      "fonte": "Poder360",
-     "data": "2026-12-20T11:20:12+00:00"
+     "data": "2026-12-20T15:55:11+00:00"
     }
    ]
   },
@@ -1683,13 +1676,6 @@
    "nome": "TI e Segurança",
    "noticias": [
     {
-     "titulo": "Governança de IA enfrenta escassez de profissionais",
-     "resumo": "Embora 92% das organizações utilizem inteligência artificial em pelo menos um processo de negócios, apenas 41% possuem um framework formal de governança, segundo pesquisa do Gartner com 697 líderes de IA, realizada em…",
-     "link": "https://www.cisoadvisor.com.br/gartner-escassez-profissionais-barreira-governanca-ia/",
-     "fonte": "CISO Advisor",
-     "data": "2026-12-18T16:02:45+00:00"
-    },
-    {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
      "resumo": "A maratona de três semanas vai oferecer, sem custo algum, o curso “Fundamentos em Cibersegurança” da Cisco Networking Academy.",
      "link": "https://www.thehack.com.br/programa-gratuito-quer-capacitar-novos-talentos-em-ciberseguranca/",
@@ -1697,18 +1683,11 @@
      "data": "2022-05-16T12:00:00+00:00"
     },
     {
-     "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
-     "resumo": "Nos últimos meses, empresas de diferentes setores em vários países comunicaram ataques hackers que podem ter exposto dados pessoais de milhares de pessoas. No Brasil, uma série de casos também chamou a atenção.",
-     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
+     "titulo": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
+     "resumo": "Após a devastadora avalanche ocorrida no Nepal em 2026, acreditava-se que houvesse centenas de sobreviventes presos no subsolo.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/20/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-20T03:00:01+00:00"
-    },
-    {
-     "titulo": "Atualização do PCI DSS: termina primeira rodada de consultas",
-     "resumo": "O PCI Security Standards Council (PCI SSC), fórum global responsável pelas principais regras de segurança da indústria de pagamentos, concluiu a primeira rodada de contribuições de stakeholders (Request for Comments –…",
-     "link": "https://www.cisoadvisor.com.br/pci-ssc-consulta-atualizar-pci-dss/",
-     "fonte": "CISO Advisor",
-     "data": "2026-12-18T15:48:35+00:00"
+     "data": "2026-12-20T13:42:41+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1718,18 +1697,11 @@
      "data": "2022-05-09T12:00:00+00:00"
     },
     {
-     "titulo": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
-     "resumo": "Observe a imagem abaixo. Cada logotipo representa uma organização atingida por um ataque cibernético desde o início de novembro.",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/19/como-ferramenta-de-ia-esta-turbinando-ataques-hackers-caos-na-ciberseguranca-chegou.ghtml",
+     "titulo": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+     "resumo": "Nos últimos meses, empresas de diferentes setores em vários países comunicaram ataques hackers que podem ter exposto dados pessoais de milhares de pessoas. No Brasil, uma série de casos também chamou a atenção.",
+     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-19T18:05:55+00:00"
-    },
-    {
-     "titulo": "Industrial Security Summit estreia em maio de 2027 em SP",
-     "resumo": "A primeira edição do Industrial Security Summit, evento dedicado à cibersegurança de infraestruturas críticas na América Latina, acontece em 4 e 5 de maio de 2027, no SP Hall, em São Paulo.",
-     "link": "https://www.cisoadvisor.com.br/industrial-security-summit-estreia-maio-2027-sao-paulo/",
-     "fonte": "CISO Advisor",
-     "data": "2026-12-18T12:43:58+00:00"
+     "data": "2026-12-20T03:00:01+00:00"
     },
     {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
@@ -1739,18 +1711,25 @@
      "data": "2022-05-04T12:00:00+00:00"
     },
     {
+     "titulo": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
+     "resumo": "Observe a imagem abaixo. Cada logotipo representa uma organização atingida por um ataque cibernético desde o início de novembro.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/19/como-ferramenta-de-ia-esta-turbinando-ataques-hackers-caos-na-ciberseguranca-chegou.ghtml",
+     "fonte": "g1 Tecnologia",
+     "data": "2026-12-19T18:05:55+00:00"
+    },
+    {
+     "titulo": "SE Labs elege a plataforma Falcon, da CrowdStrike, como melhor proteção de endpoint de 2021",
+     "resumo": "Conceituado laboratório independente também concedeu a classificação AAA, mais alta possível, em seu recente relatório sobre ferramentas corporativas de defesa.",
+     "link": "https://www.thehack.com.br/se-labs-elege-a-plataforma-falcon-da-crowdstrike-como-melhor-protecao-de-endpoint-de-2021/",
+     "fonte": "The Hack",
+     "data": "2022-02-24T12:02:52+00:00"
+    },
+    {
      "titulo": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
      "resumo": "O que é mais inteligente: a humanidade como um todo ou a tecnologia que criamos? Por enquanto, a humanidade. Pelo menos é o que afirma a maioria dos especialistas em inteligência artificial (IA) do mundo.",
      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/19/o-que-e-a-singularidade-da-ia-e-quando-saberemos-que-as-maquinas-superarao-os-humanos.ghtml",
      "fonte": "g1 Tecnologia",
      "data": "2026-12-19T17:18:39+00:00"
-    },
-    {
-     "titulo": "Agentes de IA confiáveis podem falhar em conjunto",
-     "resumo": "A Check Point Research (CPR), divisão de inteligência de ameaças da Check Point Software, identificou dez modos de falha em sistemas com vários agentes de inteligência artificial (IA), segundo pesquisa publicada ontem.",
-     "link": "https://www.cisoadvisor.com.br/agentes-de-ia-confiaveis-podem-falhar-em-conjunto/",
-     "fonte": "CISO Advisor",
-     "data": "2026-12-18T03:07:53+00:00"
     }
    ]
   },
@@ -1759,25 +1738,25 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Raízen (RAIZ55): venda de distribuição de combustíveis avança e empresa pode levantar até R$ 50 bi",
-     "resumo": "A Raízen (RAIZ55) escolheu contratar os bancos Moelis & Company e Citigroup para vender seu negócio de distribuição de combustíveis e lubrificantes, segundo duas pessoas familiarizadas com a transação.",
-     "link": "https://www.moneytimes.com.br/raizen-decide-contratar-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis-dizem-fontes/",
+     "titulo": "Lula anuncia permanência de 3 ministros e confirma Faleiro em Relações Exteriores",
+     "resumo": "O presidente Luiz Inácio Lula da Silva anunciou, neste domingo (20), a permanência de três ministros em seu próximo governo, que começa em janeiro de 2027.",
+     "link": "https://www.moneytimes.com.br/lula-anuncia-permanencia-de-3-ministros-veja-quais-rnda/",
      "fonte": "Money Times",
-     "data": "2026-12-20T11:40:14+00:00"
+     "data": "2026-12-20T15:48:19+00:00"
     },
     {
-     "titulo": "Ferramenta de hacking com IA chinesa impulsiona ataques a bancos globais",
+     "titulo": "Alphabet paga US$362 mi em impostos na UE fora da Irlanda, apesar de US$100 bi em vendas na Europa",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/ferramenta-de-hacking-com-ia-chinesa-impulsiona-ataques-a-bancos-globais-2158291",
+     "link": "https://br.investing.com/news/stock-market-news/alphabet-paga-us362-mi-em-impostos-na-ue-fora-da-irlanda-apesar-de-us100-bi-em-vendas-na-europa-2158342",
      "fonte": "Investing.com",
-     "data": "2026-12-20T11:01:29+00:00"
+     "data": "2026-12-20T16:14:22+00:00"
     },
     {
-     "titulo": "Quando começa a reforma tributária? Fazenda propõe nova data ao STF, mas tributaristas veem riscos jurídicos",
-     "resumo": "Proposta prevê mais dois meses de adaptação para empresas; se acordo for homologado, novos tributos começam a ser cobrados em março, e impostos atuais continuam em vigor até fevereiro The post Quando começa a reforma…",
-     "link": "https://www.seudinheiro.com/2026/economia/quando-comeca-a-reforma-tributaria-fazenda-propoe-nova-data-ao-stf-sama/",
+     "titulo": "Lula mantém Marinho no Trabalho e Margareth Menezes na Cultura; veja as outras escolhas para o novo governo",
+     "resumo": "Margareth Menezes, Luiz Marinho e Esther Dweck seguirão à frente de suas pastas no próximo mandato; presidente já confirmou oito nomes para a nova Esplanada The post Lula mantém Marinho no Trabalho e Margareth Menezes…",
+     "link": "https://www.seudinheiro.com/2026/politica/lula-mantem-marinho-no-trabalho-e-margareth-menezes-na-cultura-veja-as-outras-escolhas-para-o-novo-governo-sama/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-20T12:05:00+00:00"
+     "data": "2026-12-20T16:03:34+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1787,25 +1766,25 @@
      "data": "2026-05-27T21:59:36+00:00"
     },
     {
-     "titulo": "Adiamento da reforma tributária está sujeito a questionamentos, dizem tributaristas",
-     "resumo": "A decisão do governo de adiar por dois meses o início da reforma tributária, embora considerada necessária para a preparação das empresas, estará sujeita a contestações jurídicas, segundo advogados tributaristas.",
-     "link": "https://www.moneytimes.com.br/adiamento-da-reforma-tributaria-esta-sujeito-a-questionamentos-dizem-tributaristas/",
+     "titulo": "Lula quer investimento de até 21% do PIB e aposta em Trabuco na Fazenda: ‘surpresa extraordinária’",
+     "resumo": "O presidente Luiz Inácio Lula da Silva afirmou, neste domingo (20), que o Brasil precisa alcançar uma taxa de investimento equivalente a 20% a 21% do Produto Interno Bruto (PIB) para impulsionar o crescimento econômico…",
+     "link": "https://www.moneytimes.com.br/lula-quer-investimento-de-ate-21-do-pib-e-aposta-em-trabuco-na-fazenda-surpresa-extraordinaria/",
      "fonte": "Money Times",
-     "data": "2026-12-20T11:33:11+00:00"
+     "data": "2026-12-20T15:39:22+00:00"
     },
     {
-     "titulo": "5 grandes movimentos de analistas em IA: Anthropic é top pick, Microsoft vista como oportunidade de compra",
+     "titulo": "Famílias se preparam para o pior enquanto o resgate na mina de carvão na Índia entra na fase final",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/5-grandes-movimentos-de-analistas-em-ia-anthropic-e-top-pick-microsoft-vista-como-oportunidade-de-compra-2158279",
+     "link": "https://br.investing.com/news/stock-market-news/familias-se-preparam-para-o-pior-enquanto-o-resgate-na-mina-de-carvao-na-india-entra-na-fase-final-2158339",
      "fonte": "Investing.com",
-     "data": "2026-12-20T09:00:10+00:00"
+     "data": "2026-12-20T15:49:18+00:00"
     },
     {
-     "titulo": "Como construir uma carreira no país mais feliz do mundo? Brasileiros contam as vantagens e os desafios da Finlândia",
-     "resumo": "Segurança, respeito ao tempo livre e oportunidades em setores de tecnologia estão entre os atrativos, mas o inverno e a gastronomia ainda são desafios The post Como construir uma carreira no país mais feliz do mundo?…",
-     "link": "https://www.seudinheiro.com/2026/carreiras/como-construir-uma-carreira-no-pais-mais-feliz-do-mundo-brasileiros-contam-as-vantagens-e-os-desafios-da-finlandia-cbcb/",
+     "titulo": "Amil e J&F desembolsam R$ 15 milhões para patrocinar festival de posse de Lula; entenda o que as empresas ganham",
+     "resumo": "As companhias compraram cotas de patrocínio que garantem desde o direito de associar suas marcas aos palcos até espaço VIP, publicações nas redes sociais e ações com influenciadores The post Amil e J&F desembolsam R$ 15…",
+     "link": "https://www.seudinheiro.com/2026/empresas/amil-e-jf-desembolsam-r-15-milhoes-para-patrocinar-festival-de-posse-de-lula-entenda-o-que-as-empresas-ganham-sama/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-20T11:04:00+00:00"
+     "data": "2026-12-20T15:14:49+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1815,18 +1794,18 @@
      "data": "2026-05-27T21:47:03+00:00"
     },
     {
-     "titulo": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
-     "resumo": "O Ministério da Fazenda afirmou neste sábado, 19, que aceita proposta de acordo feita por entidades empresariais para adiar por dois meses o início da reforma tributária no País.",
-     "link": "https://www.moneytimes.com.br/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
+     "titulo": "Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados",
+     "resumo": "A semana de Natal (21 a 25 de dezembro) será mais curta para os mercados financeiros, mas não menos importante para os investidores.",
+     "link": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/",
      "fonte": "Money Times",
-     "data": "2026-12-20T11:28:24+00:00"
+     "data": "2026-12-20T14:40:00+00:00"
     },
     {
-     "titulo": "Wall Street aposta na recuperação das bolsas chinesas após forte queda em 2026",
+     "titulo": "Ações para acompanhar na semana de 21 a 25 de dezembro de 2026",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/wall-street-aposta-na-recuperacao-das-bolsas-chinesas-apos-queda-brutal-em-2026-2158236",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-para-acompanhar-na-semana-de-21-a-25-de-dezembro-de-2026-2158340",
      "fonte": "Investing.com",
-     "data": "2026-12-20T01:45:52+00:00"
+     "data": "2026-12-20T15:48:08+00:00"
     }
    ]
   },
@@ -1834,6 +1813,34 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Motorista é ejetado de caminhão que cai em ribanceira de 10 metros em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVRmcnRJd1RLSzlhaHQ3SGttT2ttNnNjZGktdjd4bFN1Q1NKNDl0Ry1mQlNHOE9uS25yVmd3R2lZdEpjMFBWNzU0THRYWXlGVDhRWWxBUzEzRE9KZm5zc1hLNmFXTEJwbUlkYlRHTkpldklEWWEybXdYT2t1Zk0zRWtyV2QyNlN3U2I0WkZkenM1bnMzUXo2VmpkLWlEVGd1WFRuaHd2eUQ?oc=5",
+     "fonte": "OCP News",
+     "data": "2026-12-20T16:44:49+00:00"
+    },
+    {
+     "titulo": "Fluminense bate a Apan Blumenau e fecha o ano invicto na Superliga B",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYUR0UEIySUJMMVcwREVQWUtNRzdVVUVWMkM2alZ1Ymt4TTlHMlFmY3o1N3hFTXFPQ3pIbWJSdG1yM0c0VU8yLUFBZ21uYUdPc0tqcTlPLVdTdnlTRUhNVDlMV04zM1p1eHNmQklXcmxHc1NZaE1ZeGllTHhGYnRGM0V5QVVGTGNXWEZ1bFZuM0xieDZsQkZ0eXR4UWs?oc=5",
+     "fonte": "O Fluminense",
+     "data": "2026-12-20T15:01:00+00:00"
+    },
+    {
+     "titulo": "Transporte coletivo de Blumenau terá horários ajustados durante as festas de fim de ano.",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZWtmVnpJRk5ZYjV2YzNmNV81ZDZmeTNodFFxR2VNcEF3TzhmUHZsV2tOOW4wNmF6X1oxdUIzZlZnTGR6Y1lsZDRsMFFUS0Q1ajhISTZyeHlTMV9aa2txWGtSUW9vYnF1QS03UjI4OWVGNEM0UEthZ3NYOFA4Ymx6Q01yX1BDUkZhQVVZSmtRbHdIUk9yY2NESDNSck1zdmhmQi1qMV81aS1BTk11ZHhTQUJCWDdaYWJq?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-12-20T15:00:00+00:00"
+    },
+    {
+     "titulo": "Caminhão cai em ribanceira de 10 metros e motorista é ejetado em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaGZmM3hpRnhyMGRXcFI1dl81MXpuOXNneVktYVVUS1JHVVVWaHA5VzAwTHN2UnNYcjJQUlctamx3NXFmdVNUVks4dEViaDlYS2xCTFlkUU9iM1FmajVuWVZWYzBEQmRMTmpTWHpzalpqT2hYRmdJNVRfaVFMTlN2dVphSUEyS2FoUWhFbjNWUUpRZUFON1VqbWtjeWwydXFMeG02Ymt4azJsNHF4SXVTcU1Ocw?oc=5",
+     "fonte": "AJ Notícias",
+     "data": "2026-12-20T13:21:48+00:00"
+    },
     {
      "titulo": "Sol e calor predominam neste domingo, com previsão de chuva e trovoadas à tarde em Blumenau",
      "resumo": "",
@@ -1861,34 +1868,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcUZjS2VxUEt1WmRra0M4WlJyZUpwLW1XYlAzSHFac2JDRF92Ri1uREd5RDN6Z1hJbTAtZDNUMHRkdHYwTGd1MkprdmhBOGZRNGU2dHlfWndQS3NQdnZES1ZXVlRkQUhDemNOTmJSN1FkTFk3R19iYUFPMTJnQjdiNXNQQUdZVlZDb0JjT05vXzlaQkFSOEpJNnQ3UXNiZDctaDVlaEdoWU45R09xZS1oblUybmozT2IzTUNydnhFTXc5U01xd2RlZWM4MzgyWEJIY0sxU0c5QURWelVoLWZSOHZOeXNsT1lqNXJ6V3Bvd0N4UXR5ckpCOGJ2MjZWQjA4M08xdERyMFA3a2fSAZoCQVVfeXFMUDdEYTNBS2hjZG9MTGpoS0ZXeGFUVFBrOEg5ekYxRkx5TXFoTzV6d2hxaTRiMmNNN0lZM01lR0ZKbDY0NERXWjZLMFBaeGtPcFBTSm9FWXd0c2F2cGxINDRNRXFKc3EyTTJOZ21lcGxVWEFmNWV4aGFmT0ctTkRLcGM1bGNOWm9JTjRSelRSckl4TTkwcGpvakNabzlGejZVaDNJZWRZTEYyTzBQYTV5Q0xQRTlpNllzay02cG5Eajk3c19PSmxIQlRPdzM3cnA3UXFSSmRMNGVfY2FLSzg0S3d5MVdXT0tDckNmTHg0Zjd1cW5fU1JmOXNMdmVxcGhrQkh1ck51ZjRvcXZrTm9peTdlSFBxcWdwOHNB?oc=5",
      "fonte": "G1",
      "data": "2026-12-20T05:14:09+00:00"
-    },
-    {
-     "titulo": "Concurso público da educação de Blumenau: salários de até R$ 5,1 mil e 18 vagas",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGdMVGVoRG04SFh1TkJQVGpGTnVRYXVKVzNWM3lMYlc1LVZYN2dtX3BwQms2Vm9KMTBnSnYwRkRyVE9GSnBlWHMyTEFfMVFyY2VEREJNUzJ4dnhwOGt4WVd4OE5VMGVZeUtkMDZ2LVZUWGdYM0Z1bmpnSXpzb2hJa0gzUi1RVXh2eFoydTkwckRuWUxhUXM1QW9jeWh5N1FSdHVub0hiaGxmeFpkSjZkS1lkU0phMklBWXJR?oc=5",
-     "fonte": "Única News",
-     "data": "2026-12-20T01:39:30+00:00"
-    },
-    {
-     "titulo": "Definidos os finalistas do Challenger de Blumenau, com rara coincidência",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhZFZaM1pBN2tvdmo4aG1yN1BmUVY0YTVGaThNd0JXZ1BNV2g1VmFzRF9DRkhsVEQyVER4cXZpZW9iWTF0LVl1ZEh4MjVtb3Fla2U2VVd4Rld2NUdTdVBCX0tSOHRVb3lmeGEtaklaOFBWeTNQdzNlYnlR?oc=5",
-     "fonte": "Tenis News",
-     "data": "2026-12-19T21:34:07+00:00"
-    },
-    {
-     "titulo": "Oktoberfest Blumenau 2026 registra superávit de R$12,2 milhões.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGJSbUlYYjczR0Q5TFlLVkVfNDhPTmxJYmpiTEhESk55TkxEQmdmaDJsWVp0SzRVblYtXzQ2TE00OGdHSDJFZnNTNEF0bmoySk1famMyTUVDMEJjX2hDOFNSak54VmtxX3dtR3d6a2MwQjlXV3ZaWFRLTnoyUmZMYzhTN3BsdnRmVXlHWHZGc0xyZw?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-19T19:00:00+00:00"
-    },
-    {
-     "titulo": "Casal de Blumenau celebra 70 anos de casamento e bodas de vinho",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdk1HcW80eVNwM0NvRzA4VUNvU2tfbjZPSEVQNEphemVIQ2UyRUd4RlhPVkl4WnNmYlJYZkN4enRpZS1XX1lRWWlzN3JseEVjYmktQndwcDRxR1RUbkNaSjBIczdkdnJ4dlFJRE1DODE0WjBNa19mZFg3X2pKTDFDdlc0cVA0SjRDVmRuZlFyS2Zza2EyQnBj?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-19T18:40:48+00:00"
     }
    ]
   },
@@ -1904,11 +1883,11 @@
      "data": "2026-12-19T21:28:17+00:00"
     },
     {
-     "titulo": "Vizinha de Balneário Camboriú ganha roda-gigante de 60 metros e R$ 60 milhões às vésperas do Natal",
+     "titulo": "Obras de novas unidades de saúde avançam em Balneário Camboriú: duas UBSs estão próximas da conclusão",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUEw3Z2p5blBFZklBODN0aEVqZEZPcWNRQjBXeWtRclp4dkJzSTlmTEFJeGd6NG9YbHFUSjhiM0xncHN3WFBaTkpDVWpfSWJDMVc1M0U3a1Z4WUtjQkF3UnFaMVdYT0dxOUFRd2VVQ0R2YnRzRUZUV1VQQUFJSTFLRUw1VmFtamVxMlotUmp4cVJINFEyZnduMnJlblZNRVlUdnJvektHZWJQNElYQWJyNWxRTDhJUWtBcEY3NXBCUjVpcDA?oc=5",
-     "fonte": "Exame",
-     "data": "2026-12-20T12:07:56+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORmlYckVtOHMxRzRmbmhhQVAtOElyV3hFY1ZUb2JScC11R0hlQzZycTFWeFpjaERFMDJub2tOVGJBNU5GWkxaLXpNOUhvMnEzb3BwakVScnhuU3hLYmVlSGNhc0RkdzI4X1R1R2JmUFBOcFFEU0VnckhYTWoxdnlLZTR4X3dncFZKbkZ2ZFJtYXk2aDlCRGRvVWhVSjBsZ2U0TG9veEt5OWJCV21aU0NvU3hYZFBzVFNGci03WmF5SHhseThpZTNLM3hn?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-20T16:31:01+00:00"
     },
     {
      "titulo": "Cancelamento da Shakira em BC: MP apura possíveis prejuízos aos cofres públicos e danos aos consumidores",
@@ -1918,11 +1897,11 @@
      "data": "2026-12-19T05:28:54+00:00"
     },
     {
-     "titulo": "Balneário Camboriú e Região Costa Verde & Mar serão divulgadas em mais de 20 destinos em 2027",
+     "titulo": "Surf de Balneário Camboriú retoma protagonismo e encerra 2026 com conquistas estaduais e nacionais",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQlo3V3RRTTJrZXp1VkFyM1ZuQzQxLTZhSjI0bGZsWDdhM2I5LTFNX0RialFQcGpUNV90azBoUUtHTVVxR1BteTdDU2NEYkZIRVQwMnJqeUZlbE5LMUI0cVpXamRRZlFIbnF6am4wOWtxYXRkVXM1WnVjOGpheGhMakpVUi1EWjZZd1I0aXhRTDZHLWl2WFhGQk1wdkxleTRyLXdMemV2RGo5c2dNWnZRbk5VUkZ3X1pLWGJqVzAyMnQ?oc=5",
-     "fonte": "Página 3",
-     "data": "2026-12-20T12:00:58+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdU05Y1F4dDBBTzQ0UGFEd09fV3R2cUhWRW9lU3g4cDJVNW1qYVdrTlpuSU53VENpM1FNTHE0dWx2ekVSMHdsbzQ0TE5mYk1MZWdhWVc4dThWbWl3ZkhhQnlHWHg3TVBQUXltYjlBYzNyYnhhOElnNWljWkF3d0x2UFZ5LTRSd1BaTGRSVndFNVdnYk1IN1VQSEQyZ08tbU9KWkJHRzFNQURfb0ZuYU5vR19XNHdqYnpmN0ZheVhfbERXRTN2Q3RZbUh0TC0?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-20T15:51:00+00:00"
     },
     {
      "titulo": "Fênix oficializa cancelamento de Shakira em Balneário Camboriú, mas não esclarece reembolso dos ingressos",
@@ -1932,11 +1911,11 @@
      "data": "2026-12-19T05:06:03+00:00"
     },
     {
-     "titulo": "Produtora oficializa cancelamento do show de Shakira em Balneário Camboriú",
+     "titulo": "As nove balsas para o show de fogos já estão em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3NVWUlLekVteHl5TUhWamg0dG9hZEpHYzgxRWZZenZtSzhBQnpHUklJV191cXdDTFZyaGFwOF9ld1hBYnEycTI2WnhIOVU5a2xIdnFYNHRHa0RzTWRqQ0w2V3hYMG43OG1aQXRPNlJudHRLOTR1OUlmTDZBTmxBSGU3NklqNG82b3JyUW16V3NvaEtQQ3RNNEw4NnIzWW1FeTl3UGhXaGNhOEZndlZBU0dTNNIBuAFBVV95cUxOYXIzUHRJdGxLMWRpd1pjWS1yekNlTDVDczkzandsVXJhTUZZWGs0M1dVRG53UDRnbkZyZWpycjZtYXZNMXoxN2pUeVlQaWNnZklNV2lXQ1pXM1dMdzRzbjhIODRwbkJoY1o3TUNzZ1dENFJKZURoQ1NJUUlMLUFzT3hBVlhPQkJvOXhpNmRsdllLOWdCV1pvVTh5amU0NlNhTkVvc1hnNjN0UTFyeElEY2VaQWdrSnRJ?oc=5",
-     "fonte": "O Cafezinho",
-     "data": "2026-12-20T11:25:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdEtMcHA1cktHWTU1QlZWS0s0Q1dVVTdXa0FaRDNPSzhibHFwUUQ5VEdEd2JJbjZ4YXBkNzJhODA0YmdPTl9PY0R3M0VRdUR4ZlNKZkM3cnVQMWhQSlQ5cnktd2YyZHBENlJmWmJXUjdmcVJhTXRURWdlZURTV3J6YW4yNm9SMFJ3ckpvUE9uRXFyWmp6NmhadkZocnQ1STgxNEE?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-20T15:44:00+00:00"
     },
     {
      "titulo": "Esquema de corrupção nos contratos de segurança após ataque a creche de Blumenau teria escondido dinheiro em geladeira",
@@ -1946,25 +1925,25 @@
      "data": "2026-12-18T03:00:38+00:00"
     },
     {
-     "titulo": "GCM Balneário Camboriú: edital com 90 vagas",
+     "titulo": "Queridinha dos turistas muda acessos à BR-101 poucos dias antes do Ano-Novo em SC; novos trajetos exigem atenção",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR21tZmhjMHNWSERBb0FMcUFmaE95RGt3SVRpSzNUZ2JKSTRfZkhCUEpjU1dXaEp3ajJCT2VMN1VIMmxJT1N2UHJWc2RXTjhINHg5VThkTmtlQjNueXllSWtSOUJEbnNCT0puaWt5WGFOMzczYVFwRnU4eXhqZEdfYU1UblBWcVk?oc=5",
-     "fonte": "Monster Concursos",
-     "data": "2026-12-20T10:27:06+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmlYWksyYi15T3Q5Wi1CTTBoOTRKb1JJN3dtMlEzMEdOaVRwbGpCRUthSHExQUE4VVRVcWJWMlNERWlUQ2xmRmhiSVd5RjFyLS01QWQyWEZRV2NVbXE0bVZQRHhMNUoxWC1JYWZiX0N3b2xrVExSdkpEb21TSEprNmtjQXgxcjdndnAzdjhhZ3RGdw?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-20T15:41:03+00:00"
     },
     {
-     "titulo": "Feira de Verão de Balneário Camboriú terá funcionamento diário até 10 de janeiro",
+     "titulo": "Nove balsas do show de fogos do Réveillon já estão em Balneário Camboriú e foram liberadas pela Marinha",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ19vdHVUVHhxeTR3eS1fTmZxWm9ZNHh6RkN6bkFldXFaUlYwaGI4OHVXU3M0MTlGbmhqSkFpbWdvV3V0ZkJJZzFlUExlLXRzNlJMMF9uZWhRVHp4Mjk5cW1tSlRJTXNrWkdfR2tVLXY5QzNRdGpMTkVxelltcTdaUzF0UHRVU3dXUGJUUHA4QllyUDcwTnZTc1hoaEpPb0dTVVg1Nl80eDVSTmYyQmZDQjlydUtoVUc5MlpkUldqcWsxekhTZFJIRDFrQnY?oc=5",
-     "fonte": "Santa Catarina em Pauta",
-     "data": "2026-12-20T10:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ1lKeXFxbmJrX0JzVllUajVrMUZMX0xwTVVZM3B0VlhNbDlGNVdJSGdUUjM2MkxiempfN2dRekdfTy1JVnZ1eklhRWlxNUk3UmNfRFZFWVdhWHRrYUVKWHRXc0l0TFctMFNheC1ka2RtbVBWTjFLN3M5c1lsZXI4MzNEYkhwVVJtZ0k3dU1VYUR0RUVVd2Q4?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-20T15:12:21+00:00"
     },
     {
-     "titulo": "A 10 km dos prédios de Balneário Camboriú, esta praia cercada de mata está entre as 33 de Santa Catarina com o selo internacional Bandeira Azul",
+     "titulo": "Após cancelamento do show da Shakira, Balneário Camboriú confirma apenas fogos de 15 minutos sem atração musical e prepara ação judicial contra empresa",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbmdjdllBU21GdFBjaS1kTFRCcWg4TTYwTWFzaThYRk1OMXBPaFowWmdQZGNVV082RkVRWFk4TkdnU240TS1zTGJMUW1DWW9PVF9odGswX3dIRjdsaWFOcVotMFdwanZ2SHowVEJCMlA2ZzZmdTJQLVdPUTNWS3RPTzZMYUdxM01lLXRDeE5QWmdjSEtBbUZmdFY2RW11OFRMWlNLMFlSb2VpY0xUUVZIX3c0QUktVG9sQ1MxRXN2ZkxiWElfSXFFN0RFaDhlVlBhb2l6a20zU01qd0Q0QnM4SXVvc2ZBV1VSQ3lTaHF6NFVONko4Q3F4LV84MWpGdWdmRmhWWTd6VHpqa1V5UDlFZlNMTzVnYllqZEE?oc=5",
-     "fonte": "Revista Oeste",
-     "data": "2026-12-20T08:45:18+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQblpPdzE0U1NCaFB3SFBWYXVJRWZ2aVdISVB4U3FmMkdqbV9PeU5qVi1RZmNRNkdPdmdWTzVlakxpdm5xOUs1djgxSTAwbmROYjN2VlpSYjBXN2Njd1J3OFc1TzI3cjBVTlFqZzBUMjRVYUpXUXdPUXBZbHRrS1VTcjF6RUVlS0l6YkRKS0xldXRwQQ?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-20T14:27:57+00:00"
     }
    ]
   }

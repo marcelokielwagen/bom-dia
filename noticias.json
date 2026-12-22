@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-21T15:16:47.789015+00:00",
+ "atualizado": "2026-12-22T00:34:15.904843+00:00",
  "ibovespa": {
-  "pontos": 166108,
-  "variacao": 0.63,
-  "hora": "2026-12-21T15:01:31+00:00"
+  "pontos": 167388,
+  "variacao": 1.41,
+  "hora": "2026-12-21T21:17:00+00:00"
  },
  "novela": {
   "nome": "Quem Ama Cuida",
@@ -57,48 +57,48 @@
    "nome": "S&P 500",
    "grupo": "indices",
    "simbolo": "^GSPC",
-   "preco": 7336.18,
-   "variacao": 0.48
+   "preco": 7349.16,
+   "variacao": 0.66
   },
   {
    "id": "nasdaq",
    "nome": "Nasdaq",
    "grupo": "indices",
    "simbolo": "^IXIC",
-   "preco": 24965.52,
-   "variacao": 0.31
+   "preco": 25017.28,
+   "variacao": 0.52
   },
   {
    "id": "dow",
    "nome": "Dow Jones",
    "grupo": "indices",
    "simbolo": "^DJI",
-   "preco": 49773.71,
-   "variacao": 0.4
+   "preco": 49799.83,
+   "variacao": 0.45
   },
   {
    "id": "nikkei",
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 61438.76,
-   "variacao": 1.58
+   "preco": 61246.48,
+   "variacao": -0.31
   },
   {
    "id": "dax",
    "nome": "DAX (Alemanha)",
    "grupo": "indices",
    "simbolo": "^GDAXI",
-   "preco": 25726.6,
-   "variacao": 1.03
+   "preco": 25786.97,
+   "variacao": 1.26
   },
   {
    "id": "itub",
    "nome": "Itaú",
    "grupo": "bancos",
    "simbolo": "ITUB4.SA",
-   "preco": 38.9,
-   "variacao": 1.33
+   "preco": 39.17,
+   "variacao": 2.03
   },
   {
    "id": "bbdc",
@@ -113,8 +113,8 @@
    "nome": "Banco do Brasil",
    "grupo": "bancos",
    "simbolo": "BBAS3.SA",
-   "preco": 15.16,
-   "variacao": 0.2
+   "preco": 14.93,
+   "variacao": -1.32
   }
  ],
  "alertas": {
@@ -1581,60 +1581,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "Como uma pequena cidade rica em terras raras no interior de Goiás virou peça-chave da disputa global entre EUA e China",
-     "resumo": "Uma mina de terras raras no interior do Brasil chamou atenção da China e dos Estados. A população local se divide sobre o impacto que a riqueza pode ter sobre a região.",
-     "link": "https://www.bbc.com/portuguese/articles/cr742el3xw87o?at_medium=RSS&at_campaign=rss",
+     "titulo": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+     "resumo": "Reparos nas residências começaram cerca de três meses depois que o ex-líder supremo do Irã, o aiatolá Ali Khamenei, foi morto em bombardeio em Teerã.",
+     "link": "https://www.bbc.com/portuguese/articles/ckq66rq6zzv2o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-21T09:12:41+00:00"
+     "data": "2026-12-21T15:46:38+00:00"
     },
     {
-     "titulo": "Impasse na escolha do novo secretário-geral expõe a paralisia da ONU",
-     "resumo": "ONU deve nomear secretário-geral interino pela primeira vez em 65 anos Em 11 rodadas de votações secretas, o Conselho de Segurança da ONU não chegou a um consenso sobre o sucessor do secretário-geral António Guterres…",
-     "link": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/21/impasse-na-escolha-do-novo-secretario-geral-expoe-a-paralisia-da-onu.ghtml",
+     "titulo": "EUA anunciam sanções para combater influência chinesa no Caribe e na América Central",
+     "resumo": "Foco na América Latina e na China: entenda a nova estratégia de segurança nacional de Donald Trump O chefe da diplomacia americana, Marco Rubio, anunciou nesta segunda-feira (21) sanções contra pessoas acusadas pelos…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/21/eua-anunciam-sancoes-para-combater-influencia-chinesa-no-caribe-e-na-america-central.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-21T13:39:23+00:00"
+     "data": "2026-12-22T00:02:39+00:00"
     },
     {
-     "titulo": "Ucraniano de 102 anos lembra fome sob Stalin que matou milhões",
-     "resumo": "O Holodomor, nos anos 1930, é hoje reconhecido por vários países como um genocídio. Hoje com 102 anos, Mykhailo Rudenko perdeu quase toda a família: \"Carroças especiais percorriam o vilarejo recolhendo os mortos\".",
-     "link": "https://www.dw.com/pt-br/ucraniano-de-102-anos-lembra-fome-sob-stalin-que-matou-milhões/a-80270812?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Premiê da Groenlândia diz que temeu ser capturado pelos EUA",
+     "resumo": "Ação americana contra Nicolás Maduro na Venezuela deixou líderes da ilha semiautônoma em alerta. Governo local já tinha plano de contingência para eventual captura do premiê pelos EUA.",
+     "link": "https://www.dw.com/pt-br/premiê-da-groenlândia-diz-que-temeu-ser-capturado-pelos-eua/a-80273181?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-21T14:24:00+00:00"
+     "data": "2026-12-21T21:19:00+00:00"
     },
     {
-     "titulo": "Dois padres assassinados e um bispo sequestrado: a carta em que a CNBB criticou a ditadura militar",
-     "resumo": "Documento de 1976, após violência sofrida por religiosos, é 'uma das manifestações mais incisivas da CNBB contra a ditadura'.",
-     "link": "https://www.bbc.com/portuguese/articles/ck5yn0n9580no?at_medium=RSS&at_campaign=rss",
+     "titulo": "Como está a vida na Arábia Saudita sob ataque dos houthis",
+     "resumo": "Com acesso raro a Riad, a BBC foi às ruas da capital saudita para entender como a população está lidando com o avanço do conflito que abala a sensação de segurança do país.",
+     "link": "https://www.bbc.com/portuguese/watch/cr866l6lj95lo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-21T10:46:57+00:00"
+     "data": "2026-12-21T22:21:45+00:00"
     },
     {
-     "titulo": "Famílias mais ricas do mundo em 2026 concentram mais de R$ 14 trilhões; veja ranking",
-     "resumo": "As 20 famílias mais ricas do mundo acumulam, juntas, uma fortuna de US$ 2,6 trilhões (R$ 14,3 trilhões), segundo um levantamento da Bloomberg divulgado nesta segunda-feira (21).",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/21/familias-mais-ricas-do-mundo-ranking-2026.ghtml",
+     "titulo": "SpaceX lança Starship e consegue recuperar propulsor de foguete em teste; nave deve voltar à Terra nesta terça",
+     "resumo": "A gigantesca Starship, da SpaceX, decolou rumo à órbita nesta segunda-feira, deixando Elon Musk mais perto do que nunca de conseguir, pela primeira vez, capturar os dois estágios do foguete de volta à plataforma de…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/21/spacex-lanca-starship-e-consegue-recuperar-propulsor-de-foguete-em-teste.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-21T11:26:25+00:00"
+     "data": "2026-12-21T22:37:14+00:00"
     },
     {
-     "titulo": "Políticos alemães estão divididos sobre potencial banimento da AfD",
-     "resumo": "Maioria dos estados votou a favor da criação de comissão para avaliar viabilidade de um eventual processo de banimento da legenda de ultradireita, mas políticos conservadores hesitam em abraçar plano.",
-     "link": "https://www.dw.com/pt-br/políticos-alemães-estão-divididos-sobre-potencial-banimento-da-afd/a-80270291?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
+     "resumo": "Aumento das temperaturas em ano de El Niño ameaça segurança laboral, produtividade e renda no Brasil. Perdas para a economia podem chegar à casa dos bilhões de dólares.",
+     "link": "https://www.dw.com/pt-br/como-o-calor-extremo-afeta-a-saúde-dos-trabalhadores-e-a-economia/a-80271420?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-21T12:02:00+00:00"
+     "data": "2026-12-21T20:45:00+00:00"
     },
     {
-     "titulo": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
-     "resumo": "A IA tinha como objetivo otimizar chips de computador, mas desviou-se de sua trajetória e passou a buscar seus próprios objetivos.",
-     "link": "https://www.bbc.com/portuguese/articles/c6gqq2pv18pgo?at_medium=RSS&at_campaign=rss",
+     "titulo": "O que aconteceu com meninas que pediam igualdade em 1971: 'Melhores trabalhos da BBC são feitos por homens'",
+     "resumo": "Em 1971, Polly Weitzman e Vivienne Cole questionavam por que as mulheres tinham tão poucas oportunidades profissionais, com comentários bem à frente de seu tempo.",
+     "link": "https://www.bbc.com/portuguese/watch/c6kgg2rmyrzro?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-21T11:59:39+00:00"
+     "data": "2026-12-21T21:32:35+00:00"
     },
     {
-     "titulo": "Familiares alemães de Trump foram membros do partido nazista",
-     "resumo": "Dois familiares alemães do presidente dos Estados Unidos, Donald Trump, foram membros do partido nazista, informou neste domingo (20/12) o jornal alemão Bild.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/21/familiares-alemaes-de-trump-foram-membros-do-partido-nazista.ghtml",
+     "titulo": "Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
+     "resumo": "Empresas da China driblam restrições dos EUA para acessar chips de IA O Congresso dos Estados Unidos aprovou, nesta segunda-feira (21), uma série de medidas para reforçar os controles de exportação de chips…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-21T10:02:51+00:00"
+     "data": "2026-12-21T22:13:53+00:00"
     }
    ]
   },
@@ -1643,60 +1643,60 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Dosimetria: Moraes assinou redução de pena de 134 condenados por atos golpistas",
-     "resumo": "Sophia Santos/STF O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), assinou nesta segunda-feira (21) mais 27 decisões que reduzem as penas de condenados por crimes contra o Estado Democrático de…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/21/dosimetria-moraes-assinou-reducao-de-pena-de-134-condenados-por-atos-golpistas.ghtml",
+     "titulo": "Mendonça autoriza abertura de inquérito para investigar Hugo Motta, presidente da Câmara, no caso Master",
+     "resumo": "A informação foi primeiramente noticiada pelo UOL e confirmada pelo g1 e pela TV Globo. A PF encontrou conversas entre Motta e Vorcaro, no celular do banqueiro, que indicam que eles tinham proximidade.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-21T14:54:05+00:00"
+     "data": "2026-12-21T23:25:16+00:00"
     },
     {
-     "titulo": "Cratera interdita 3 faixas da Marginal Tietê em SP",
-     "resumo": "Bloqueio fica entre as pontes Júlio de Mesquita Neto e Freguesia do Ó; problema foi identificado no sábado (19.dez)",
-     "link": "https://www.poder360.com.br/poder-brasil/cratera-interdita-3-faixas-da-marginal-tiete-em-sp/",
+     "titulo": "Mendonça autoriza abrir inquérito contra Motta no caso Master",
+     "resumo": "Em nota, presidente da Câmara disse que processo demonstrará que sua conduta sempre foi pautada pela ética",
+     "link": "https://www.poder360.com.br/poder-justica/mendonca-autoriza-abrir-inquerito-contra-motta-no-caso-master/",
      "fonte": "Poder360",
-     "data": "2026-12-21T15:09:25+00:00"
+     "data": "2026-12-22T00:01:14+00:00"
     },
     {
-     "titulo": "78% dos brasileiros esperam que 2027 seja melhor do que 2026",
-     "resumo": "A maioria dos brasileiros está otimista em relação ao ano que logo chega. De acordo com pesquisa Ipsos divulgada nesta segunda-feira (21), 78% acreditam que 2027 será melhor do que 2026.",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/21/ipsos-otimismo-2027.ghtml",
+     "titulo": "Fim da reeleição, regras para IA, misoginia e maioridade penal: Congresso adia para 2027 votação de projetos polêmicos",
+     "resumo": "Congresso deixa pautas polêmicas para 2027 O Congresso Nacional deixará para 2027 a análise de propostas que provocaram divergências entre deputados e senadores ao longo de 2026.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/21/fim-da-reeleicao-regras-para-ia-misoginia-e-maioridade-penal-congresso-adia-para-2027-votacao-de-projetos-polemicos.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-21T14:49:59+00:00"
+     "data": "2026-12-21T20:59:20+00:00"
     },
     {
-     "titulo": "Papa recebe campeão da F1 Kimi Antonelli no Vaticano",
-     "resumo": "Piloto conversou com o pontífice e entregou um capacete autografado; italiano também se reuniu com a premiê Giorgia Meloni",
-     "link": "https://www.poder360.com.br/poder-sportsmkt/papa-recebe-campeao-da-f1-kimi-antonelli-no-vaticano/",
+     "titulo": "Nikolas Ferreira passa mal no último dia de sessão da Câmara de 2026",
+     "resumo": "Congressista disse que está com uma virose, que também afetou sua mulher e uma de suas filhas",
+     "link": "https://www.poder360.com.br/poder-congresso/nikolas-ferreira-passa-mal-no-ultimo-dia-de-sessao-da-camara-de-2026/",
      "fonte": "Poder360",
-     "data": "2026-12-21T15:06:52+00:00"
+     "data": "2026-12-21T23:58:30+00:00"
     },
     {
-     "titulo": "Guerra de liminares: STF começa a discutir nesta segunda regras que evitem decisões individuais conflitantes",
-     "resumo": "STF começa a discutir regras que evitem decisões individuais O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para esta segunda-feira (21) o início de um julgamento para discutir regras que…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/21/guerra-de-liminares-stf-comeca-a-discutir-nesta-segunda-regras-que-evitem-decisoes-individuais-conflitantes.ghtml",
+     "titulo": "Câmara aprova regras para combater prática que reduz a vida útil de aparelhos eletrônicos",
+     "resumo": "A Câmara dos Deputados aprovou nesta segunda-feira (21) um projeto de lei que cria regras contra a chamada obsolescência programada de dispositivos eletrônicos como celulares e computadores.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/camara-aprova-regras-para-combater-pratica-que-reduz-a-vida-util-de-aparelhos-eletronicos.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-21T12:44:48+00:00"
+     "data": "2026-12-21T19:11:24+00:00"
     },
     {
-     "titulo": "China pede fim de ameaças dos EUA a Cuba depois de sanções",
-     "resumo": "Pequim cobra suspensão de sanções e bloqueios de Washington contra Havana em meio ao aumento das tensões militares na ilha",
-     "link": "https://www.poder360.com.br/poder-internacional/china-pede-fim-de-ameacas-dos-eua-a-cuba-depois-de-sancoes/",
+     "titulo": "Huang pede desculpas à equipe da Nvidia: “Estou totalmente comprometido”",
+     "resumo": "Executivo reassumiu o cargo em novembro; investigações apuram possíveis violações às regras de exportação de chips",
+     "link": "https://www.poder360.com.br/poder-internacional/huang-pede-desculpas-a-equipe-da-nvidia-estou-totalmente-comprometido/",
      "fonte": "Poder360",
-     "data": "2026-12-21T14:55:27+00:00"
+     "data": "2026-12-21T23:56:22+00:00"
     },
     {
-     "titulo": "Reforma Tributária: adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo",
-     "resumo": "Reforma Tributária: Governo Federal, AGU e comitê de estados e municípios fazem acordo pra adiar cobrança de impostos O adiamento por dois meses do início da Reforma Tributária pode ter um impacto fiscal de até R$ 11,3…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
+     "titulo": "Regulamentação da IA: votação na Câmara é adiada para fevereiro de 2027",
+     "resumo": "O relator do projeto sobre o uso de inteligência artificial no país, deputado Aguinaldo Ribeiro (PP-PB) disse nesta segunda-feira (21) que foi feito um acordo para aprovar votar a proposta na Câmara dos Deputados na…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-21T10:00:00+00:00"
+     "data": "2026-12-21T16:35:49+00:00"
     },
     {
-     "titulo": "EUA preparam envio de militares a Guantánamo e ampliam pressão sobre Cuba",
-     "resumo": "Plano envolve exercícios na base naval; Washington impôs sanções a 5 pessoas e 11 organizações ligadas a Cuba",
-     "link": "https://www.poder360.com.br/poder-internacional/eua-preparam-envio-de-militares-a-guantanamo-e-ampliam-pressao-sobre-cuba/",
+     "titulo": "Governo quer enviar nova proposta para o Tecon-10 à Antaq ainda em 2026",
+     "resumo": "Estudo técnico de ministério e Casa Civil já está pronto, mas ainda não foi enviado à agência",
+     "link": "https://www.poder360.com.br/poder-infra/governo-quer-enviar-nova-proposta-para-o-tecon-10-a-antaq-ainda-em-2026/",
      "fonte": "Poder360",
-     "data": "2026-12-21T14:49:22+00:00"
+     "data": "2026-12-21T23:44:16+00:00"
     }
    ]
   },
@@ -1705,25 +1705,11 @@
    "nome": "TI e Segurança",
    "noticias": [
     {
-     "titulo": "DLC de GTA 6 pode trazer três novas áreas para o jogo, segundo rumores",
-     "resumo": "",
-     "link": "https://www.estadao.com.br/tecmundo/voxel/dlc-de-gta-6-pode-trazer-tres-novas-areas-para-o-jogo-segundo-rumores/",
-     "fonte": "TecMundo",
-     "data": "2026-12-21T15:00:00+00:00"
-    },
-    {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
      "resumo": "A maratona de três semanas vai oferecer, sem custo algum, o curso “Fundamentos em Cibersegurança” da Cisco Networking Academy.",
      "link": "https://www.thehack.com.br/programa-gratuito-quer-capacitar-novos-talentos-em-ciberseguranca/",
      "fonte": "The Hack",
      "data": "2022-05-16T12:00:00+00:00"
-    },
-    {
-     "titulo": "Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
-     "resumo": "Investidores ativistas apresentaram duas propostas à Nvidia para facilitar a destituição de membros do conselho de administração e exigir mais transparência sobre os gastos da empresa com lobby.",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml",
-     "fonte": "g1 Tecnologia",
-     "data": "2026-12-21T12:34:23+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1733,11 +1719,11 @@
      "data": "2022-05-09T12:00:00+00:00"
     },
     {
-     "titulo": "Nove pessoas são indiciadas por ataque hacker milionário a banco francês",
-     "resumo": "Confissão de suspeito preso por ataque hacker detalha esquema que desviou mais de R$ 540 milhões Fantástico Nove pessoas foram indiciadas e cinco tiveram a prisão preventiva decretada por suspeita de participação em um…",
-     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/21/nove-pessoas-sao-indiciadas-por-ataque-hacker-milionario-a-banco-frances.ghtml",
+     "titulo": "Anthropic, criadora do Claude, lança novos modelos de IA com regras de segurança mais rígidas",
+     "resumo": "Dario Amodei, criador da IA Claude, é eleito a Pessoa do Ano pela revista 'Time' A Anthropic, empresa responsável pelo Claude, anunciou nesta segunda-feira (21) o lançamento de dois novos modelos de inteligência…",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/anthropic-novos-modelos.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-21T09:45:30+00:00"
+     "data": "2026-12-21T21:41:56+00:00"
     },
     {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
@@ -1747,11 +1733,11 @@
      "data": "2022-05-04T12:00:00+00:00"
     },
     {
-     "titulo": "OpenAI interrompe experimento após agentes de IA organizarem casamento coletivo",
-     "resumo": "A OpenAI informou que interrompeu um experimento envolvendo um modelo de IA interno depois que agentes começaram a perseguir seus próprios objetivos, incluindo expressar o desejo de operar indefinidamente e construir um…",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-interrompe-experimento-apos-agentes-de-ia-organizarem-casamento-coletivo.ghtml",
+     "titulo": "IA da DeepSeek consegue invadir sistemas e roubar dados em menos de 5 minutos, aponta estudo",
+     "resumo": "Modelos de inteligência artificial (IA) com pesos abertos, como o DeepSeek V4.1 Flash, conseguem explorar falhas de segurança e roubar dados em menos de cinco minutos, a um custo inferior a US$ 0,25, segundo testes da…",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/ia-da-deepseek-consegue-invadir-sistemas-e-roubar-dados-em-menos-de-5-minutos-aponta-estudo.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-21T03:32:01+00:00"
+     "data": "2026-12-21T20:34:19+00:00"
     },
     {
      "titulo": "SE Labs elege a plataforma Falcon, da CrowdStrike, como melhor proteção de endpoint de 2021",
@@ -1759,13 +1745,6 @@
      "link": "https://www.thehack.com.br/se-labs-elege-a-plataforma-falcon-da-crowdstrike-como-melhor-protecao-de-endpoint-de-2021/",
      "fonte": "The Hack",
      "data": "2022-02-24T12:02:52+00:00"
-    },
-    {
-     "titulo": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
-     "resumo": "O Senado dos Estados Unidos aprovou neste domingo (20) três projetos de lei para reforçar o controle das exportações de chips após o escândalo envolvendo a fabricante Nvidia, o que pode provocar uma reação negativa da…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml",
-     "fonte": "g1 Tecnologia",
-     "data": "2026-12-20T19:09:31+00:00"
     }
    ]
   },
@@ -1774,25 +1753,25 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Títulos de empresas brasileiras em dólar pagam o maior prêmio sobre debêntures desde 2023, diz estudo",
-     "resumo": "Os títulos de dívida que empresas brasileiras emitem no exterior, chamados de bonds, pagam em média 1,5 ponto percentual ao ano a mais do que as debêntures das mesmas companhias negociadas no Brasil.",
-     "link": "https://www.moneytimes.com.br/titulos-de-empresas-brasileiras-em-dolar-pagam-o-maior-premio-sobre-debentures-desde-2023-diz-estudo-rmjk/",
+     "titulo": "Fux acompanha Toffoli e endossa acordo que adia reforma tributária para 1º de março de 2027",
+     "resumo": "O ministro do Supremo Tribunal Federal (STF) Luiz Fux se manifestou favoravelmente à homologação do acordo para adiar em dois meses o início da cobrança dos novos tributos da reforma tributária.",
+     "link": "https://www.moneytimes.com.br/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1o-de-marco-de-2027/",
      "fonte": "Money Times",
-     "data": "2026-12-21T15:00:57+00:00"
+     "data": "2026-12-21T23:06:37+00:00"
     },
     {
-     "titulo": "Por que a ação da Netflix está subindo hoje?",
+     "titulo": "Futuros de ações dos EUA estáveis após quatro sessões de alta em Wall Street",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/por-que-a-acao-da-netflix-esta-subindo-hoje-93CH-2158987",
+     "link": "https://br.investing.com/news/stock-market-news/futuros-de-acoes-dos-eua-estaveis-apos-quatro-sessoes-de-alta-em-wall-street-2159260",
      "fonte": "Investing.com",
-     "data": "2026-12-21T15:01:55+00:00"
+     "data": "2026-12-22T00:08:56+00:00"
     },
     {
-     "titulo": "Bonds ou debêntures: quais empresas brasileiras valem mais a pena em dólar e em real?",
-     "resumo": "A mesma empresa brasileira pode pagar uma remuneração bem diferente no título em dólar e em real — e essa diferença é a maior desde 2023, segundo o BTG The post Bonds ou debêntures: quais empresas brasileiras valem mais…",
-     "link": "https://www.seudinheiro.com/2026/renda-fixa/bonds-ou-debentures-quais-empresas-brasileiras-valem-mais-a-pena-em-dolar-e-em-real-mlim/",
+     "titulo": "JCPs: 3 empresas aprovam R$ 1,1 bilhão; veja como aproveitar",
+     "resumo": "Investidores têm até 28 de dezembro para garantir o direito aos pagamentos. The post JCPs: 3 empresas aprovam R$ 1,1 bilhão; veja como aproveitar appeared first on Seu Dinheiro .",
+     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/jcps-3-empresas-aprovam-r-11-bilhao-veja-como-aproveitar/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-21T14:36:22+00:00"
+     "data": "2026-12-21T22:53:59+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1802,25 +1781,25 @@
      "data": "2026-05-27T21:59:36+00:00"
     },
     {
-     "titulo": "Wall Street avança com tom positivo do setor de tecnologia e à espera de dados de inflação",
-     "resumo": "Na semana mais curta pelo feriado de Natal, os índices de Wall Street iniciam as negociações desta segunda-feira (21) em alta, apoiado pelo avanço do setor de tecnologia e à espera de novos dados de inflação.",
-     "link": "https://www.moneytimes.com.br/wall-street-abertura-21-12-26-lils/",
+     "titulo": "PetroReconcavo (RECV3) fecha contrato de cinco anos com Bahiagás; veja os detalhes",
+     "resumo": "A PetroReconcavo (RECV3) anunciou nesta segunda-feira (21) a assinatura de um contrato de compra e venda de gás natural com a Companhia de Gás da Bahia (Bahiagás), dando continuidade à parceria comercial mantida entre…",
+     "link": "https://www.moneytimes.com.br/petroreconcavo-recv3-fecha-contrato-de-cinco-anos-com-bahiagas-veja-os-detalhes/",
      "fonte": "Money Times",
-     "data": "2026-12-21T14:37:27+00:00"
+     "data": "2026-12-21T21:57:12+00:00"
     },
     {
-     "titulo": "Ações do Alibaba ADR disparam após marco de receita com IA",
+     "titulo": "SpaceX lança Starship em tentativa de realizar a primeira recuperação completa de espaçonave",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-do-alibaba-adr-disparam-apos-marco-de-receita-com-ia-93CH-2158981",
+     "link": "https://br.investing.com/news/stock-market-news/spacex-lanca-starship-em-tentativa-de-realizar-a-primeira-recuperacao-completa-de-espaconave-2159253",
      "fonte": "Investing.com",
-     "data": "2026-12-21T15:00:09+00:00"
+     "data": "2026-12-21T23:49:22+00:00"
     },
     {
-     "titulo": "Fundo imobiliário garante Renault como inquilina até 2046, mas abre mão de parte do aluguel; veja o impacto na receita",
-     "resumo": "GGRC11 renovou por 20 anos o contrato de locação de um centro de distribuição no Paraná, mas aceitou reduzir o aluguel-base em 14,5% The post Fundo imobiliário garante Renault como inquilina até 2046, mas abre mão de…",
-     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/fundo-imobiliario-garante-renault-como-inquilina-ate-2046-mas-abre-mao-de-parte-do-aluguel-veja-o-impacto-igdl/",
+     "titulo": "Renda fixa isenta vai mudar: vale investir em LCI, LCA, CRI e CRA antes do imposto de renda?",
+     "resumo": "Títulos hoje isentos de IR passarão a ser tributados a partir de 2027; vale a pena correr para comprar esses papéis ainda neste ano e garantir a isenção? The post Renda fixa isenta vai mudar: vale investir em LCI, LCA…",
+     "link": "https://www.seudinheiro.com/2026/renda-fixa/renda-fixa-isenta-vai-mudar-vale-investir-em-lci-lca-cri-e-cra-antes-do-imposto-de-renda/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-21T13:00:10+00:00"
+     "data": "2026-12-21T22:09:17+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1830,18 +1809,18 @@
      "data": "2026-05-27T21:47:03+00:00"
     },
     {
-     "titulo": "Bitcoin (BTC) recua para US$ 45 mil à espera de dados nos EUA; veja preços das criptomoedas hoje (21)",
-     "resumo": "O bitcoin (BTC) é negociado na faixa dos US$ 44,9 mil nesta segunda-feira (21), com queda de 3,1% nas últimas 24 horas, segundo dados da plataforma Coingecko.",
-     "link": "https://www.moneytimes.com.br/bitcoin-btc-recua-para-us-45-mil-a-espera-de-dados-nos-eua-veja-precos-das-criptomoedas-hoje-21-igdl/",
+     "titulo": "Multiplan (MULT3) anuncia R$ 261 milhões em JCP; veja quem tem direito",
+     "resumo": "A Multiplan (MULT3) pagará R$ 261 milhões em juros sobre o capital próprio (JCP), conforme deliberação de seu conselho de administração.",
+     "link": "https://www.moneytimes.com.br/multiplan-mult3-anuncia-r-261-milhoes-em-jcp-veja-quem-tem-direito/",
      "fonte": "Money Times",
-     "data": "2026-12-21T13:54:55+00:00"
+     "data": "2026-12-21T21:39:32+00:00"
     },
     {
-     "titulo": "Ações da Sana Biotecnologia disparam 20% após FDA aprovar ensaio clínico para diabetes tipo 1",
+     "titulo": "Fed mantém sobretaxas de capital do JPMorgan e Bank of America estáveis até 2027",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-sana-biotecnologia-disparam-20-apos-fda-aprovar-ensaio-clinico-para-diabetes-tipo-1-2158983",
+     "link": "https://br.investing.com/news/stock-market-news/fed-mantem-sobretaxas-de-capital-do-jpmorgan-e-bank-of-america-estaveis-ate-2027-2159237",
      "fonte": "Investing.com",
-     "data": "2026-12-21T14:58:45+00:00"
+     "data": "2026-12-21T23:00:22+00:00"
     }
    ]
   },
@@ -1850,60 +1829,60 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "Câmara de Blumenau economiza R$ 41 milhões no biênio 2025–2026",
+     "titulo": "Oktoberfest Blumenau: patrocínio supera a bilheteria",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcVRNNmRVWlpvaTJzUjZxaEZSUzJOa0ozcWk0Ul9TblJPc1hvZ1ZUcmhPZ0dMWTg0bFlmZWdXVGlxT01pSXZ2cTZMcE1CbTdGZEg3TDFWeXAtc2hyQlZBdWxRSlozV2ZwSl9LekdiLVA1a01PTE1sUWw3d3R5OW1NYzJfaEFRcDFKM2RCT2lVN2tpYndJQ0tVS28zbERIb0U?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-12-21T15:01:36+00:00"
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlAwT2Y3YXU1c2dGa2VHRkJlWldiWGRaX1NiYnJFc0gxUEtPbmV6anc1T1lzWmNzNV83RmpFVzhnWlMzM19mMWlzZWxDeXpqV2YxNS1GZWY2SGpDRDZCS240Q2xZR09KZnB5Vkw1SUhTQks5SDdCSWVnekVFalBhNA?oc=5",
+     "fonte": "Live Marketing News",
+     "data": "2026-12-21T21:30:00+00:00"
     },
     {
-     "titulo": "Casal de bugios-ruivos ameaçados de extinção é solto na Mata Atlântica em Blumenau",
+     "titulo": "Casal se fere em briga e vai para a delegacia após ocorrência de violência doméstica em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1h6LUJFQ3AtSFp3RTlvd3VxeVNyNWQ4akgtUXowdzc1YWx4WGtDNExZMDRkMzJEN1FQeGNuNTdMWjlkWHNUMnNuYS13aEljN1ExeEZuQ0tqaF9PcEJGOFZfX1NxaHdFZ0VZQVpzMlNCQk5UWXRHWHdkWjgweXB3RmtzU1RneEhQdFF1bDU2YUZ4QkRVNVhjVHZ5Z3Nzd2VTR0RhbFBBUjZhdm4tOUE?oc=5",
-     "fonte": "OCP News",
-     "data": "2026-12-21T14:37:06+00:00"
-    },
-    {
-     "titulo": "Procon Móvel orienta consumidores sobre compras de Natal no Centro de Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUnVncy0tZ3ZmN2FyYWNKYVVHZlR4ckdaRTl6UWdvLXlYaFlvTzMwcVNUSktqaGUwWFdIcVFnYXRkSVBmMUVyUlVFeVNPRTNPdXJ2THI4bDJHSWh3WFhQR1hFODNOdk5XN09Wc1A2VHl3TW9sS3VxTzBaQm5oRmUtQWFGRFdJMFRCa2Jjb2Jab0NTN3M3RTZQTE9TWGV4RHNFS3o5UzJxREM?oc=5",
-     "fonte": "OCP News",
-     "data": "2026-12-21T14:36:53+00:00"
-    },
-    {
-     "titulo": "Compras de última hora ganham horário estendido no comércio de Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdk4zWE9pYVFHMUFWU0Jlb2VXdy0yc3p1d2N3UlMzQlJ2MzBqUWNRYmMtUUFWYzB4Z0l5akJydEZTMUVmazJTZ0xPblQ5TjdRenZVM21UbzJ0NmYtMjhjalI4aE1vVnhjSVBXSVJkZjRXVXJPaFlONzRGYXI1emhfZEZCU1ZDU3h4NWctNWRreDVFTHlHMVV4R09LSU9hUzlQN0VpOUpQV0Jzb0FrODF1UEVUck5udl9UQ3dEQg?oc=5",
-     "fonte": "CDL Blumenau",
-     "data": "2026-12-21T14:31:03+00:00"
-    },
-    {
-     "titulo": "Incêndio atinge residência com embalagens de meias armazenadas em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM19yTUE3RC1oVjNaSWE1UVI3TDVNUGU2aFh4aHFvWGpEY08wcW83R3liNDkzYnNoY2kwbDBGcGs2SEJ0S1FfTUVhVEJmUmdHMFZDVjZfenh4MERKRUxTNXlQQ2FRVHdyX1NjWF9tOU80UXVHZTdrRXBubkdvWkEtc1owTURyUHp5dGtMNGVQZnMyakVJNlk4ZHpLbkJvOHVYVnhCSUktdVpJbjRfTk0zZg?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-12-21T14:06:17+00:00"
-    },
-    {
-     "titulo": "Oktoberfest Blumenau revela arrecadação milionária de R$ 42 milhões e onde dinheiro será investido",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNi01eGFTbmhad3dWNGE3dVd4dlRJY0pRd2R5UGhkeVVwNi1KUHZpaEo1MlRkcE8tVi10RTdOSmxuMWotMFZPTXNRVGJjb3NOMm9XSnVnVGJWTHI1ZlpmSHhuQ2lNNzkyNWFPNVVfY05vSHRfOVBpUXRSdlZLVTJnXzRGQmVJemQ4dEVLTmpPYjFvbEFFcXlaVVVlTFlYWF9wVkFsR3hBSi1sQlp1X1RqZGp5SXJ1UQ?oc=5",
-     "fonte": "SCC10",
-     "data": "2026-12-21T13:55:48+00:00"
-    },
-    {
-     "titulo": "Incêndio atinge casa de 120 m² em Blumenau e mobiliza cinco viaturas dos bombeiros",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTU4tZTRjaC0tLXRMeE1oaF8zWjJzN01ieGdBaXZzMUxZYlBWVGFVVFFaVWtaSjNXaXJGTko3akQzQW5EdHVGcmExQmhZSFlIVjRDUmJUVW9nR2I4RUVzTnZXd1hjWVNyNzNnajBvWmd0MUZ4WkJPVUluNnotVW9IaEc4d096QXlYNnhyd0haX0ZPYWRJU0tDakg3Tkp1UE0wRURxQkpzYjdZbWV0dTRLLTExWXBwZlVUZ3Z0LVE5NHRjTkZQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb2Q2UjhYWTdaTkZFZmpFOTFKaEtuN0dfLWpBQkdocVVOWHFHNG91Yk8wSExIRnNXTjRGNUFuR3Z2NVdwTExHMlBqRW82bWtnOXBQaENOUDYyUk5ZeEtuN29RM09VTjRWRXVxNm84S1cxeHBpRllmU2J5VnNzaTU4SXJNTFpwQXNQeEd4NEM2RWdKSHRieEcyOXJNeURBX1NZUzBFUHhScE13b1ptcHJvak1Kb0NhaFlicFBpdDVmX0t6TmRRZlk5c1p3MEFaVTVvSUE?oc=5",
      "fonte": "AJ Notícias",
-     "data": "2026-12-21T13:48:48+00:00"
+     "data": "2026-12-21T21:25:55+00:00"
     },
     {
-     "titulo": "Último desfile do Natal em Blumenau é nesta terça-feira; veja horário e ruas que serão fechadas",
+     "titulo": "Cinco parques gratuitos são opções de lazer durante o verão em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUVRqTGUwa2pTSzlQU0c1YzJjVVFXeVUzbDd5OG1CdV9fcjJpcGs2SXJ4LWFmdkVlR3Zhc2ZoSC10STJmSU9ZRUdkWDQ1b0tyZU9VM2FsWl9IVnlmY2pSSUtqdWVsRjZRckM2ZUQ5bkg4MGxyczJiRks4WktOZUt6aVpzM3BJVHdXZW5LcVpNWmRIN1VTRmJSZDZHQXhEZ2VZd2prWW5kUndfMEgyelVWN0o2SjJ5eDVQU1lvMnE0dVdIQUc2aVE0YmZza0RBQQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRkdxX1lGOWZYUE1fTWZWZDlkeEFnMmtWYzV5TkZoWjRfam1OMkNRamdIM3I5VzYyemlMWEI5RV9iR2hnMXJIdmxYUHRBUHYxV2lYWkxIcG9UeGU0QVcwaGpfTTBFR0hPOWJETEhtSWRic2IwVng5Z29SXzYyUVdmaXl5NXZ1RUtnMVN3SWVqTDR6X3ZnSW5JRVQ1V20wM3VBWFJjTFZMVFJ3c1JO?oc=5",
+     "fonte": "Jornal de Pomerode",
+     "data": "2026-12-21T20:36:20+00:00"
+    },
+    {
+     "titulo": "Fogo atinge casa na Itoupava Central e bombeiros são acionados",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQai1GbVZOdkRJWTkwTzJuSFZ2QWgwbWF4aWt3TDVmMkw5OTB2WVhDNk5uVThlTmpCZ2dpb0JUb0pZaFIwUzNLUk91S19mMjdKbGFoWFNYelI3M1JqeWI4cmtPRTNHVEJISEZvMGdPYW5YaTlyejh2QnBPRUFxSkhObXloNWVKYktrdlF0Y25wMFY2MjNwR3c?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-21T20:11:46+00:00"
+    },
+    {
+     "titulo": "Blumenau: caminhão carregado de mangas atravessa guard-rail e vai parar em vegetação",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcktIekI3NmlHbEV3R2NENk1ubTZYeTZCeHNMUnZaLTUycjB1YzVvRXVzRV9KTzhlYjFfQVU2Zy02WFZlMWtIUE9PcUlabEk1N1hVdEkyeXNQY0hNNEc3Nnlkd05IMlo1NjlHcC1kOFo4QUEzOG9RNEJNNVJBNExGWWs2NmFyOHp1RlBQOUdqNUtDRUtBeS16SHI1MjZtTC02dUNvNkNvSTFCa3YxbktjMXd3?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-21T20:10:29+00:00"
+    },
+    {
+     "titulo": "Cinco parques gratuitos para fugir do calor em Blumenau; veja horários e o que fazer",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTZiMjNzdi1aMWMzazVBYk1XU1ZhcGNCOGxoR21kSjNyTlgzU2FCZTFmTWY2bEV5WkVJWU56NGZIX3dPVGxOZ2htMjJPZFhEd2NjTkIzcmxIZVY1Unh3djJmUnRfMmtZcTBNclVjeFRIeElSeDNvOUJDc3h4UHlVQjg0aUNpN1hEVENBVnEtZ3p0akNPTEhzVmY1M1RSNUt6dDUtQzBuRnpuQ190bHl0Skd5YTFlLVEyTV9KMXRlaw?oc=5",
      "fonte": "TopElegance",
-     "data": "2026-12-21T13:44:00+00:00"
+     "data": "2026-12-21T19:08:00+00:00"
+    },
+    {
+     "titulo": "Blumenau encerra temporada de desfiles natalinos nesta terça-feira",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRWdIaDVReFNEZ05HWnBXTWF3OWZCSGt4YVktOGtUZTMzZ3dmaDJkSXB1ZE1NdXg0WmF0YjVubmtTekk4bUZFMDVmNzhYSXNQMExZczFjcEIwbUd2RmJ1LTZEeTR2M1RPS1J5LUhzZDdxUE1QNk9SRFNQbHVSSVRvS2t4MHRacFZuN1NsSHp5dDhGdWdrR01KTW5VeWROQzZBTDVhaFBOQ3JBby05ZEVHaDZOekJ0MWhKb0RMQmd5WmRmSlprWXo5a1V2a0RzSzVtdmFSaFpKXzl6c1FOejdiV1ZPTEVRVlE?oc=5",
+     "fonte": "Jornal de Pomerode",
+     "data": "2026-12-21T18:36:50+00:00"
+    },
+    {
+     "titulo": "Oktoberfest Blumenau 2026 registra superávit de R$ 12,2 milhões",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUkQ5aS1Ta294UXd1dHRCdjQzT2xGNGtFemZTNmMxQ0RPTy1RcUh3cjlnTGdDWk9ydThNWVB4eE1PbFNrQ0pkVGxMemFTVjVmN081MkthZ2lJQzE0ajhoY1R3eGs5SVVtMnZrd3Y2YTdDVG83eGZib0tuMm95YXBEcHZPNE8tQm0zOFZFNkZTVXNfUkN0RXo0?oc=5",
+     "fonte": "Portal Making Of",
+     "data": "2026-12-21T18:16:48+00:00"
     }
    ]
   },
@@ -1912,74 +1891,74 @@
    "nome": "Balneário Camboriú",
    "noticias": [
     {
-     "titulo": "Idoso vai a entrevista para porteiro, golpistas fotografam seu rosto, pegam seus documentos e financiam carro em seu nome em SC",
-     "resumo": "Vítima descobriu a fraude ao consultar seu histórico de crédito no Banco Central; Justiça anulou o financiamento e condenou o banco a pagar R$ 20 mil por danos morais Leia no Camboriú News",
-     "link": "https://camboriu.news/idoso-vai-a-entrevista-para-porteiro-golpistas-fotografam-seu-rosto-pegam-seus-documentos-e-financiam-carro-em-seu-nome-em-sc/",
+     "titulo": "Mulher falsifica atestados médicos e vende pelo WhatsApp para quem queria faltar ao trabalho em SC",
+     "resumo": "Funcionária de uma madeireira utilizava nomes, carimbos e assinaturas de médicos nos documentos e foi condenada a 22 anos de prisão Leia no Camboriú News",
+     "link": "https://camboriu.news/mulher-falsifica-atestados-medicos-e-vende-pelo-whatsapp-para-quem-queria-faltar-ao-trabalho-em-sc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-21T00:08:37+00:00"
+     "data": "2026-12-21T22:59:38+00:00"
     },
     {
-     "titulo": "Roda FG, em Balneário Camboriú, passa a abrir todos os dias das 9h às 21h até 31 de janeiro",
+     "titulo": "Balneário Camboriú recebe reforço de policiais militares para o verão e o Réveillon",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb0F6UzVYa2cySzRHdVlCSy1uTHZvTzFMV0lSRkxXcE9tRi1YUGtPdktvMi1DdWQ2NzB0ZktsNTUxcjVfRU5XRVdVUzVQOEh6VjlPb1NMRHk4ZTBXalZ5dWczUGFQbWlqd0luMVFTaUllUWZlMWpLTTRQNS1XNjR4dnlzMzB2WGo3UHJreWQxQm9pSWQwQmhyN01kNXR0WGJYWXdqa0VMbG9SWHcycFB4M09qRHhoblZpUkhfUkpZNFBQWFlZR0xV?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFlwdU9DTVBReXpObGdIQzFwNnNVX3htNXhyalVpUkVkWW9tQ1EyRW1HcWNMclRoeWF5RHJWbVRNVjFtbzZhd2VoMVVmdlZYdmhPbUlvVXJ2dThwOXFQSC13enhaWkRRdmdsLUNhSllKRG5yMDhzM2dPWklIclBGVDJRVVNNUHAxQ0Zwbk5pQ1dISXMwUVdzYkdPX0YzT2lsMVM1Mll3UjUxcEgtS3dIZmJkOEUtTkx0c2ZMeTg2Yl8wdw?oc=5",
      "fonte": "TopElegance",
-     "data": "2026-12-21T15:10:00+00:00"
+     "data": "2026-12-22T00:18:00+00:00"
     },
     {
-     "titulo": "Comerciante do camelódromo de BC é condenado a dois anos de detenção por comercializar cigarros eletrônicos",
-     "resumo": "Fiscalização encontrou 60 cigarros eletrônicos, 20 essências, dois dispositivos recarregáveis e 18 acessórios no estabelecimento Leia no Camboriú News",
-     "link": "https://camboriu.news/comerciante-do-camelodromo-de-bc-e-condenado-a-dois-anos-de-detencao-por-comercializar-cigarros-eletronicos/",
+     "titulo": "Dono de empresa que vende cabelos arma assalto a salão de beleza e rouba R$ 100 mil em mega-hair em SC",
+     "resumo": "Criminoso invade salão de beleza armado com faca e rouba 27 mechas de cabelo avaliadas em R$ 100 mil em SC Leia no Camboriú News",
+     "link": "https://camboriu.news/dono-de-empresa-que-vende-cabelos-arma-assalto-a-salao-de-beleza-e-rouba-r-100-mil-em-mega-hair-em-sc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-20T23:22:05+00:00"
+     "data": "2026-12-21T22:48:41+00:00"
     },
     {
-     "titulo": "Desfile de Natal do Hotel Sibara encanta moradores e turistas em Balneário Camboriú |",
+     "titulo": "Feira de Verão de Balneário Camboriú tem edições extras durante a temporada |",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQREJ5NXpOUVc2cm9wTEEzWTZGTWs1SjBGTGFFbmx3T0ZndWdMeUp2cjBRZUk2S0VLX1Ezdi12REhFcnNjTHlUUERmeDMwM3NhMm5CeEcxNmZXemZYWHVnSDVjcENwWWV3NktzRFFYSWw3OXA5UXowNllQaTJqeUFyUmdkMGpQRldLUUt0UFRYTG9OMVc2cHJNYkdmdmQ3N195NGF3bmFTQkM1WjdxbUdWUG5B?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakVTcm1JUER0S3ctc1paWkU3bjNXZi1JcUg5cjAwdjJhV0xWTFo3REdZc243YVVZejVPM1B2R1FqZWxTQXkzdXFqVWhKY0FqdS1YbXF2TUdvME85MkNHWG5tWFZ1YWZsNFFoU1R2bzZaVmJhRG5RSTdVSC1WVnFlTkNWMmtKdXhYUkYtQTljQlFsdEpwdzV3QnIyU0ppUXlBRTZnbElSYw?oc=5",
      "fonte": "www.ojanelao.com.br",
-     "data": "2026-12-21T15:06:50+00:00"
+     "data": "2026-12-21T23:51:28+00:00"
     },
     {
-     "titulo": "Idosos viviam em meio à falta de higiene, medicamentos vencidos e estrutura precária em instituição de SC",
-     "resumo": "Onze residentes estavam expostos a riscos em instituição que funcionava sem alvará sanitário e com número insuficiente de funcionários Leia no Camboriú News",
-     "link": "https://camboriu.news/idosos-viviam-em-meio-a-falta-de-higiene-medicamentos-vencidos-e-estrutura-precaria-em-instituicao-de-sc/",
+     "titulo": "Mesmo divorciado, homem continua morando com a ex-esposa e conquista direito à pensão vitalícia após a morte dela em SC",
+     "resumo": "Documentos e depoimentos de vizinhos comprovaram que o casal manteve a vida em comum mesmo após o fim formal do casamento Leia no Camboriú News",
+     "link": "https://camboriu.news/mesmo-divorciado-homem-continua-morando-com-a-ex-esposa-e-conquista-direito-a-pensao-vitalicia-apos-a-morte-dela-em-sc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-20T22:51:30+00:00"
+     "data": "2026-12-21T22:34:37+00:00"
     },
     {
-     "titulo": "Prolongamento da Avenida Prefeito Meirinho é inaugurado em Balneário Camboriú |",
+     "titulo": "Balneário Camboriú recebe quase uma denúncia de abandono de animal por dia em 2026",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMlpqOFRNcHNqZ013YjdGTWt0SDlYQzVVOHM2RW5ldUR2aU1semlZTGNKZUJ4WUUteE9acklxNzFxdEhlWGk1eXd1QlltWGNYZlRkXzByTTQ1UXpMWDVKeTFtMDZQT01uTU1hUTVRclc4SlFacGtZSl9VWHJocUVRVVB2c1dXcDZuMHJwTDd2MUF2ZUlkV0ZQR0k5OGg4MU02a1VhU0lPUGlmQQ?oc=5",
-     "fonte": "www.ojanelao.com.br",
-     "data": "2026-12-21T15:01:18+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGFSemZRV2xlU0pXVFBwYmp5TElwLUt2Y1hQUzR0VFZETkxJdEtlVmVtNjFnSFlvZ0FPa3dGQk1hMXlvU3lndkRrbGVWR3Y2NjFTd3FEc1RiZ1ZQdk9EazJtSVAwRVFOTnhzRURQbzhoVmVJSHpGdnVDbzN2QTFJQWRmY08zMTQxemtHNmxwMzg?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-21T23:11:47+00:00"
     },
     {
-     "titulo": "Esquema de propina e fraude em contratos de saúde e mobilidade que afastou prefeito de Canoas tem alvos em SC",
-     "resumo": "Investigação apura suspeitas de superfaturamento, pagamento de propina e favorecimento de empresas em contratos milionários da Prefeitura de Canoas nas áreas de saúde e mobilidade urbana Leia no Camboriú News",
-     "link": "https://camboriu.news/esquema-de-propina-e-fraude-em-contratos-de-saude-e-mobilidade-que-afastou-prefeito-de-canoas-tem-alvos-em-sc/",
+     "titulo": "Funcionário de escritório contábil troca QR Codes de guias de impostos e embolsa mais de R$ 500 mil de empresa em SC",
+     "resumo": "Empresa acreditava estar pagando FGTS, INSS e outros tributos, mas o dinheiro era direcionado a uma conta vinculada ao funcionário, que permanece foragido Leia no Camboriú News",
+     "link": "https://camboriu.news/funcionario-de-escritorio-contabil-troca-qr-codes-de-guias-de-impostos-e-embolsa-mais-de-r-500-mil-de-empresa-em-sc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-19T21:28:17+00:00"
+     "data": "2026-12-21T21:59:36+00:00"
     },
     {
-     "titulo": "Comissão aprova projeto que cria estatuto de proteção financeira da pessoa idosa",
+     "titulo": "Câmara de Balneário Camboriú realiza sessão extraordinária nesta terça-feira para votar contas de 2025 da prefeitura",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkt6YjJZMVVUSlBKZ3hqZTlreGpfWVpQbjhMSHZfRVM1R3YzS3Zic21hTmdtejJVTVI3aDZMSGRtNE11cUdBWThIeUx2dzNuajZxZ2hmd0Frc0ptYU5mX0FxOEdNc3E5MzlhczQ3Y0dhalV3akVUblU2RnlvWWh5Z2ZWNExHR2xWQ2puZU5WaEw0M0I2Q0JnN2hHWnk1Z0pSYXQ2Z0p3aDQ3ZGJxUXI4Sk1uaFM?oc=5",
-     "fonte": "Notícia Já",
-     "data": "2026-12-21T14:58:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMVlteUdpMXBGNi1FOUxlc0M0M1lIX29yY3FRaWYwaTdON0c1STZkQjNybFVvTm55TFJYYXNPRFRhOUIwUldIcWR3TDQ4dE1aa1FxSEJuX1pTLU1mUmlXTFJBcDNMWWlIZDNyWnQ5LVFtaEduVkwzTlQ1eElqeGgzWm9oTUlVNTE3STBidVhDaEMxRDhLMmRwTE41YzFtMVVKNjlWRmt3dlBmeFZQUVZyVFQwcnRjU2VGTXFRUWVLX1NReW43NFdfVDUzc3JCQXVzdk1HRENqTzRBUXMxeEc1a0dsOA?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-21T22:30:00+00:00"
     },
     {
-     "titulo": "Nove balsas são liberadas para show de fogos em Balneário Camboriú",
+     "titulo": "Polo de Férias em Balneário Camboriú começa em 4 de janeiro |",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWFQVnotSFFXM1RQVW9sWVNicFlGVWo5dTVBaElvTWdfbWUxZFNtZnlPcXVUdWdBRHRxemFfbW1Sbjl1SDVERGZCWXV5djlUTVdMdDFXS0Q1ZU0yd251MnhDVVhlVU05LTBUMXVkQ0VRb3lzT2ZnRW03Yk9LQ3A0cGxTLUdSNExzUUJaZS10NkJSZVBaN2ltZm1Ucw?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-21T14:41:39+00:00"
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORndoaHU5bU9PZFl2NEVVdE15R0YwR3FzN195ZldhanJueFBGeTFROFNVNG51WnEyaEx4cElnVGdNOHB5aVBvNUxlQWJjMVdPeUY2Uy16SjYtNEJYdmYzR2lGWlhBQU9xY1hLSUdYcDVOekdHRGZPVUhVSVdrUUFMc3JjRUF0NlFTWWhxX040TUFBQQ?oc=5",
+     "fonte": "O JANELÃO",
+     "data": "2026-12-21T22:25:20+00:00"
     },
     {
-     "titulo": "Balneário Camboriú investe em novas UBSs e constrói primeira policlínica da cidade",
+     "titulo": "TCE/SC solicita esclarecimentos à Prefeitura de Balneário Camboriú sobre cancelamento de show de réveillon",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3pla0FjVXlUWlBxU2lwNkFNQzljcHAyaEVyWTRiZlN3ajRvY2VOcG5PVnYyVTkwQnh4VVhaRTJOS1BWa3NxSTlmR1BONVV3WjV5YmVxbk5QTmZVZkFnamNKSURiUXgySklxcy1fR2tPUkp5ck5SQjlRdXNoUThScFBsUU1JRHJUSHF5Slh6aFVCWFUyUjlKNFN4aE9yTC1oSmUzR1EtN1g3Mk96VGtRUFktNGVhaHZlNjViQUhlQ0c5MVhjd0x4VmFmcHBUU0k?oc=5",
-     "fonte": "Santa Catarina em Pauta",
-     "data": "2026-12-21T14:30:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON1Iwcm5VOTU4VXlxT04xMWh0Tm5wTG81Y3ZGazEwa0x5YmFPb2FOa2tBa1dmTGV6cnQtUV9CR3VidW5waks2alhldE93Yi1uemNmd2k2dlNDTGFJMlc3ZHhJeTZPSmpmd0VvQVd5YnhUQzJJeEhhMk9rbk5PY2p2YktvUnVUTzZJWGl6LWFSR3RndE1xZnlNS2M5dmxrZ0RUeERHUHQyVWRwRWR2Z0FrWlZsQnZpa1c1WmtZb3ItZHdhcHhxNHBJd2ladDVJbmVISUlLQ2RtYktlUQ?oc=5",
+     "fonte": "Jornal do Comércio",
+     "data": "2026-12-21T22:24:43+00:00"
     }
    ]
   }

@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-22T19:19:51.451685+00:00",
+ "atualizado": "2026-12-23T01:24:54.229013+00:00",
  "ibovespa": {
-  "pontos": 165543,
-  "variacao": -1.1,
-  "hora": "2026-12-22T19:04:31+00:00"
+  "pontos": 165945,
+  "variacao": -0.86,
+  "hora": "2026-12-22T21:18:00+00:00"
  },
  "novela": {
   "nome": "Quem Ama Cuida",
@@ -57,32 +57,32 @@
    "nome": "S&P 500",
    "grupo": "indices",
    "simbolo": "^GSPC",
-   "preco": 7305.07,
-   "variacao": -0.6
+   "preco": 7318.07,
+   "variacao": 0.23
   },
   {
    "id": "nasdaq",
    "nome": "Nasdaq",
    "grupo": "indices",
    "simbolo": "^IXIC",
-   "preco": 24702.82,
-   "variacao": -1.26
+   "preco": 24745.98,
+   "variacao": -1.08
   },
   {
    "id": "dow",
    "nome": "Dow Jones",
    "grupo": "indices",
    "simbolo": "^DJI",
-   "preco": 49700.04,
-   "variacao": -0.2
+   "preco": 49781.23,
+   "variacao": 0.42
   },
   {
    "id": "nikkei",
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 61013.6,
-   "variacao": -0.69
+   "preco": 60662.87,
+   "variacao": -0.57
   },
   {
    "id": "dax",
@@ -97,24 +97,24 @@
    "nome": "Itaú",
    "grupo": "bancos",
    "simbolo": "ITUB4.SA",
-   "preco": 38.66,
-   "variacao": -1.3
+   "preco": 38.86,
+   "variacao": -0.79
   },
   {
    "id": "bbdc",
    "nome": "Bradesco",
    "grupo": "bancos",
    "simbolo": "BBDC4.SA",
-   "preco": 14.03,
-   "variacao": -1.2
+   "preco": 14.06,
+   "variacao": -0.99
   },
   {
    "id": "bbas",
    "nome": "Banco do Brasil",
    "grupo": "bancos",
    "simbolo": "BBAS3.SA",
-   "preco": 14.55,
-   "variacao": -2.55
+   "preco": 14.5,
+   "variacao": -2.88
   }
  ],
  "alertas": {
@@ -199,6 +199,27 @@
  },
  "seguranca": [
   {
+   "titulo": "Banco belga tira site do ar após ataque cibernético",
+   "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
+   "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-22T13:00:27+00:00"
+  },
+  {
+   "titulo": "Receita nacional britânica expôs 8,5 milhões de contribuintes",
+   "resumo": "O HMRC, agência tributária do Reino Unido, só começou a corrigir em fevereiro de 2024 uma falha no Oracle WebLogic, a CVE-2017-10271, que hackers exploraram para roubar nomes e endereços de 8,5 milhões de pessoas, e…",
+   "link": "https://www.cisoadvisor.com.br/hmrc-comecou-corrigir-falha-85-milhoes-quase-um-ano-relato/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-22T09:34:12+00:00"
+  },
+  {
+   "titulo": "Roubo de criptomoedas, Telegram e Instagram em iPhones",
+   "resumo": "A Kaspersky descobriu no início de dezembro uma nova campanha maliciosa voltada exclusivamente a iPhones com versões de iOS 13 a 18, segundo o comunicado da empresa.",
+   "link": "https://www.cisoadvisor.com.br/kaspersky-campanha-criptomoedas-telegram-instagram-iphones/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-22T09:13:25+00:00"
+  },
+  {
    "titulo": "Samsung atualiza Galaxy S24 FE com patch de segurança de dezembro",
    "resumo": "A Samsung liberou o patch de dezembro para o Galaxy S24 FE, que traz correções para quase 100 vulnerabilidades e aumenta a segurança do aparelho.",
    "link": "https://www.oficinadanet.com.br/samsung/75043-samsung-atualiza-galaxy-s24-fe-patch-seguranca-dezembro",
@@ -206,32 +227,11 @@
    "data": "2026-12-21T11:56:43+00:00"
   },
   {
-   "titulo": "Samsung atualiza Galaxy Tab S10 e Tab S11 com patch de segurança de dezembro",
-   "resumo": "Os modelos das linhas Galaxy Tab S10 e Tab S11 estão recebendo o patch de segurança de dezembro, que traz correções para quase 100 vulnerabilidades.",
-   "link": "https://www.oficinadanet.com.br/samsung/74996-samsung-atualiza-galaxy-tab-s10-tab-s11-patch-dezembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-18T11:41:42+00:00"
-  },
-  {
-   "titulo": "Galaxy A35, A36, A37 e A55 recebem patch de segurança de dezembro",
-   "resumo": "A Samsung liberou o patch de segurança de dezembro para os Galaxy A35, A36, A37 e A55 com correções para quase 100 vulnerabilidades.",
-   "link": "https://www.oficinadanet.com.br/samsung/74995-galaxy-a35-a36-a37-a55-recebem-patch-seguranca-dezembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-18T11:24:52+00:00"
-  },
-  {
-   "titulo": "Galaxy Watch Ultra 2 começa a receber patch de segurança de novembro",
-   "resumo": "A Samsung liberou o patch de novembro para o Galaxy Watch Ultra 2. A atualização corrige diversas vulnerabilidades e aumenta a segurança do relógio.",
-   "link": "https://www.oficinadanet.com.br/samsung/74959-galaxy-watch-ultra-2-recebe-patch-seguranca-novembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-17T12:02:00+00:00"
-  },
-  {
-   "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
-   "resumo": "A maratona de três semanas vai oferecer, sem custo algum, o curso “Fundamentos em Cibersegurança” da Cisco Networking Academy.",
-   "link": "https://www.thehack.com.br/programa-gratuito-quer-capacitar-novos-talentos-em-ciberseguranca/",
-   "fonte": "The Hack",
-   "data": "2022-05-16T12:00:00+00:00"
+   "titulo": "Roubo ao Crédit Mutuel pode passar de € 220 milhões",
+   "resumo": "A Promotoria de Paris afirmou que o prejuízo do roubo cibernético sofrido pelo Crédit Mutuel Arkéa não pode ser determinado no estágio atual e que a estimativa de € 220 milhões não é certa e não deve ser adotada neste…",
+   "link": "https://www.cisoadvisor.com.br/promotoria-paris-prejuizo-arkea-nao-fechado/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-21T01:08:21+00:00"
   }
  ],
  "ataques": {
@@ -1601,60 +1601,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
+     "titulo": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+     "resumo": "Daniel Perez, deputado na Flórida, recebeu autorização para ser o embaixador dos EUA em Brasília; já a embaixadora brasileira em Washington, Maria Luisa Viotti, terá seu visto restabelecido",
+     "link": "https://www.bbc.com/portuguese/articles/c6r775j8v8y0o?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-12-22T23:52:20+00:00"
+    },
+    {
+     "titulo": "EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores",
+     "resumo": "",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/22/rubio-e-mauro-vieira-chegam-a-acordo-para-restaurar-visto-de-embaixadora-do-brasil-em-washington.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-12-22T23:01:31+00:00"
+    },
+    {
+     "titulo": "Surto de sarampo atinge região de fronteira entre Suíça e Alemanha",
+     "resumo": "Mais de 70 pessoas foram colocadas em quarentena após surto de sarampo na região de Basileia. Autoridades identificaram mais de 300 contatos de infectados, inclusive nos lados alemão e francês da fronteira.",
+     "link": "https://www.dw.com/pt-br/surto-de-sarampo-atinge-região-de-fronteira-entre-suíça-e-alemanha/a-80282563?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-12-22T22:27:00+00:00"
+    },
+    {
+     "titulo": "Flávio Bolsonaro deverá manter foro privilegiado em processos no STF mesmo após fim do mandato, dizem juristas",
+     "resumo": "Segundo analistas, investigações em curso envolvem atos que ele teria cometido durante o mandato parlamentar e que se relacionaram com o cargo, algo que deixa os casos na jurisdição do STF.",
+     "link": "https://www.bbc.com/portuguese/articles/ck5yyj34wl58o?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-12-23T00:14:56+00:00"
+    },
+    {
+     "titulo": "Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã'",
+     "resumo": "",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-12-22T22:20:09+00:00"
+    },
+    {
+     "titulo": "Alemanha prende suspeitos de planejar ataque a fábrica de armas",
+     "resumo": "Dois homens foram detidos sob a acusação de planejar um ataque incendiário a fábrica que produz componentes para drones que são montados na Ucrânia. Envolvimento da Rússia não está descartado.",
+     "link": "https://www.dw.com/pt-br/alemanha-prende-suspeitos-de-planejar-ataque-a-fábrica-de-armas/a-80282507?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-12-22T21:52:00+00:00"
+    },
+    {
+     "titulo": "Os elos do senador com Willer Tomaz, alvos de operação sobre lavagem de dinheiro",
      "resumo": "Senador diz que tem amizade 'legítima' com advogado e afirma que não sabia que aeronave de Tomaz usada por sua família pertencia também ao banqueiro Daniel Vorcaro.",
      "link": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-22T15:12:21+00:00"
+     "data": "2026-12-23T00:12:54+00:00"
     },
     {
-     "titulo": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
-     "resumo": "Um deslizamento de terra matou pelo menos 23 pessoas no departamento de Puno, no sul do Peru, na noite de segunda-feira, no segundo grande deslizamento em duas semanas a atingir o país andino, que vem sendo assolado…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/22/deslizamento-de-terra-no-sul-do-peru-deixa-mais-de-20-mortos.ghtml",
+     "titulo": "Irã acusa EUA de estar por trás da morte de iranianos no Iraque e promete vingança",
+     "resumo": "Irã exibe arsenal militar em exposição em Teerã O Irã responsabilizou os Estados Unidos, nesta terça-feira (22), por um ataque com drones que matou três iranianos e um comandante do grupo extremista pró-iraniano Kataeb…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/22/ira-acusa-eua-de-estar-por-tras-da-morte-de-iranianos-no-iraque-e-promete-vinganca.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-22T18:20:07+00:00"
-    },
-    {
-     "titulo": "Cartola espanhol que beijou atleta à força é multado em R$ 65 mil",
-     "resumo": "Episódio ocorreu durante a comemoração da vitória da Espanha na Copa de Futebol Feminino, em 2023. Juízes rejeitaram recurso de Luis Rubiales, da Federação Espanhola de Futebol, contra Jenni Hermoso.",
-     "link": "https://www.dw.com/pt-br/cartola-espanhol-que-beijou-atleta-à-força-é-multado-em-r-65-mil/a-80281556?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-12-22T18:49:00+00:00"
-    },
-    {
-     "titulo": "Entenda a investigação contra Flávio Bolsonaro e o advogado Willer Tomaz",
-     "resumo": "Operação investiga um esquema suspeito de esconder dinheiro de origem ilegal por meio de empresas, contas de terceiros e plataformas de apostas esportivas.",
-     "link": "https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-12-22T16:22:32+00:00"
-    },
-    {
-     "titulo": "Os rejeitados da Berghain: por que é tão difícil entrar na boate mais famosa da Alemanha?",
-     "resumo": "\"Desculpe, hoje não.\" Ouvir essa frase é o maior medo de quem tenta entrar na Berghain, a balada techno mais exclusiva do planeta, que fica em Berlim, na Alemanha.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/22/os-rejeitados-da-berghain-por-que-e-tao-dificil-entrar-na-boate-mais-famosa-da-alemanha.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-12-22T17:09:01+00:00"
-    },
-    {
-     "titulo": "Serviço alemão de intercâmbio acadêmico sofre ataque hacker",
-     "resumo": "O DAAD, maior organização de financiamento de intercâmbio acadêmico do mundo, investiga possível vazamento de dados, especialmente e-mails. Instituição desativou plataformas e alertou usuários para contatos suspeitos.",
-     "link": "https://www.dw.com/pt-br/serviço-alemão-de-intercâmbio-acadêmico-sofre-ataque-hacker/a-80281115?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-12-22T17:40:00+00:00"
-    },
-    {
-     "titulo": "A revolta de fãs da Marvel com cena que aparece após créditos de 'Vingadores'",
-     "resumo": "Marvel teve de recuar após protestos de fãs que não conseguiram ver a cena pós-créditos nos cinemas.",
-     "link": "https://www.bbc.com/portuguese/articles/cm988ywjz837o?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-12-22T17:43:44+00:00"
-    },
-    {
-     "titulo": "EUA anunciam mais exercícios militares perto de Cuba",
-     "resumo": "EUA vão enviar militares para Guantánamo para realizar exercícios militares Militares norte-americanos estão realizando mais exercícios militares perto de Cuba, anunciaram nesta terça-feira (22) as Forças Armadas em um…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/22/eua-anunciam-exercicios-militares-perto-de-cuba-apos-manobras-em-guantanamo.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-12-22T16:54:33+00:00"
+     "data": "2026-12-22T20:32:58+00:00"
     }
    ]
   },
@@ -1663,18 +1663,39 @@
    "nome": "Política",
    "noticias": [
     {
+     "titulo": "Governo manda excluir 2.486 anúncios, de bacalhau a azeite e vinho",
+     "resumo": "Medida atinge Amazon, Mercado Livre, Shopee e outras 4 plataformas; empresas precisam retirar ofertas sob pena de R$ 100 mil por dia",
+     "link": "https://www.poder360.com.br/poder-justica/governo-manda-excluir-2-486-anuncios-de-bacalhau-a-azeite-e-vinho/",
+     "fonte": "Poder360",
+     "data": "2026-12-23T01:12:45+00:00"
+    },
+    {
+     "titulo": "Aeroporto de Brasília prevê receber 256 mil passageiros durante semana da posse presidencial",
+     "resumo": "O Aeroporto Internacional de Brasília espera receber cerca de 256 mil passageiros entre 4 e 8 de janeiro de 2027 para a posse do presidente reeleito Luiz Inácio Lula da Silva.",
+     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/22/aeroporto-de-brasilia-preve-receber-256-mil-passageiros-durante-semana-da-posse-presidencial.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-12-22T19:21:26+00:00"
+    },
+    {
+     "titulo": "TSE admite ação de Flávio contra Lula e Alckmin por abuso de poder",
+     "resumo": "Senador questiona perdão de dívidas de MEIs, gratuidade do gás e descontos na conta de luz; presidente e vice têm 5 dias para apresentar defesa",
+     "link": "https://www.poder360.com.br/poder-eleicoes-2026/tse-admite-acao-de-flavio-contra-lula-e-alckmin-por-abuso-de-poder/",
+     "fonte": "Poder360",
+     "data": "2026-12-23T01:11:42+00:00"
+    },
+    {
      "titulo": "Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito ao eleitor de centro-direita'",
-     "resumo": "O presidente do Nacional do Republicanos, deputado federal Marcos Pereira (SP), publicou um vídeo nesta terça-feira (22) em que afirma que foi convidado para ser ministro do próximo governo Luiz Inácio Lula da Silva…",
+     "resumo": "O presidente nacional do Republicanos, deputado federal Marcos Pereira (SP), publicou um vídeo nesta terça-feira (22) em que afirma que foi convidado para ser ministro do próximo governo Luiz Inácio Lula da Silva (PT)…",
      "link": "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml",
      "fonte": "g1 Política",
      "data": "2026-12-22T16:22:56+00:00"
     },
     {
-     "titulo": "Transporte aéreo cresce 3,6% em 2026 e bate novo recorde",
-     "resumo": "Brasil registra 122 milhões de passageiros de janeiro a novembro; mercado doméstico somou 94,2 milhões",
-     "link": "https://www.poder360.com.br/poder-economia/transporte-aereo-cresce-36-em-2026-e-bate-novo-recorde/",
+     "titulo": "Celina envia à Câmara do DF projeto para executar reestruturação do BRB",
+     "resumo": "Operação pretende retirar parte dessas obrigações e os ativos problemáticos relacionados ao Banco Master do balanço do BRB",
+     "link": "https://www.poder360.com.br/poder-economia/celina-envia-a-camara-projeto-para-executar-reestruturacao-do-brb/",
      "fonte": "Poder360",
-     "data": "2026-12-22T19:12:28+00:00"
+     "data": "2026-12-23T01:03:07+00:00"
     },
     {
      "titulo": "Advogado do Paraná é alvo de operação contra lavagem de dinheiro que também investiga escritório de Flávio Bolsonaro",
@@ -1684,39 +1705,11 @@
      "data": "2026-12-22T15:53:25+00:00"
     },
     {
-     "titulo": "Brasil deve registrar recorde de vacinação contra mpox em 2026",
-     "resumo": "Padilha atribui filas à baixa adesão anterior e vê como improvável que o país volte ao patamar de casos de 2022",
-     "link": "https://www.poder360.com.br/poder-saude/brasil-deve-registrar-recorde-de-vacinacao-contra-mpox-em-2026/",
+     "titulo": "Associações cobram agilidade para definição do leilão do Tecon-10",
+     "resumo": "Exportadores criticam demora do Ministério de Portos e Aeroportos em enviar modelagem final à Antaq",
+     "link": "https://www.poder360.com.br/poder-infra/usuarios-cobram-agilidade-para-definicao-do-leilao-do-tecon-10/",
      "fonte": "Poder360",
-     "data": "2026-12-22T19:07:14+00:00"
-    },
-    {
-     "titulo": "Ipsos-Ipec: preocupação com a inflação cresce, e otimismo pós-eleição perde força",
-     "resumo": "A preocupação dos brasileiros com a inflação aumentou, segundo uma pesquisa Ipsos-Ipec divulgada nesta terça-feira (22).",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/22/ipsos-ipec-preocupacao-com-a-inflacao-cresce.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-22T15:29:05+00:00"
-    },
-    {
-     "titulo": "Pequim terá envelhecimento severo, com mais de 33% de idosos em 2035",
-     "resumo": "Capital chinesa tem 5,3 milhões de habitantes com 60 anos ou mais e amplia a rede de assistência à população idosa",
-     "link": "https://www.poder360.com.br/poder-china/pequim-tera-envelhecimento-severo-com-mais-de-33-de-idosos-em-2035/",
-     "fonte": "Poder360",
-     "data": "2026-12-22T19:03:23+00:00"
-    },
-    {
-     "titulo": "O que liga Flávio Bolsonaro a Willer Tomaz, segundo as investigações até o momento",
-     "resumo": "O escritório de advocacia de Flávio Bolsonaro (PL), candidato derrotado à Presidência da República, é um dos alvos de operação deflagrada pela Polícia Federal (PL) nesta terça-feira (22), assim como empresas e…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacoes.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-22T13:25:18+00:00"
-    },
-    {
-     "titulo": "PGR diz que não há provas no caso INSS contra indicado a ministério",
-     "resumo": "Em ofício enviado ao STF, Procuradoria recomenda liberação de bens e valores bloqueados de Anderson Pomini, do Porto de Santos",
-     "link": "https://www.poder360.com.br/poder-justica/pgr-diz-que-nao-ha-provas-no-caso-inss-contra-indicado-a-ministerio/",
-     "fonte": "Poder360",
-     "data": "2026-12-22T19:01:37+00:00"
+     "data": "2026-12-23T00:44:26+00:00"
     }
    ]
   },
@@ -1724,6 +1717,13 @@
    "id": "ti",
    "nome": "TI e Segurança",
    "noticias": [
+    {
+     "titulo": "Banco belga tira site do ar após ataque cibernético",
+     "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
+     "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
+     "fonte": "CISO Advisor",
+     "data": "2026-12-22T13:00:27+00:00"
+    },
     {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
      "resumo": "A maratona de três semanas vai oferecer, sem custo algum, o curso “Fundamentos em Cibersegurança” da Cisco Networking Academy.",
@@ -1733,10 +1733,17 @@
     },
     {
      "titulo": "X fora do ar? Rede social tem instabilidade nesta terça-feira",
-     "resumo": "",
+     "resumo": "A rede social X (antigo twitter) apresentou instabilidade nesta terça-feira (22). Segundo o Downdetector, as notificações sobre o erro começaram por volta das 15h (horário de Brasília) e ultrapassaram 540 registros às…",
      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/22/x-fora-do-ar-rede-social-tem-instabilidade-nesta-terca-feira.ghtml",
      "fonte": "g1 Tecnologia",
      "data": "2026-12-22T19:13:49+00:00"
+    },
+    {
+     "titulo": "Receita nacional britânica expôs 8,5 milhões de contribuintes",
+     "resumo": "O HMRC, agência tributária do Reino Unido, só começou a corrigir em fevereiro de 2024 uma falha no Oracle WebLogic, a CVE-2017-10271, que hackers exploraram para roubar nomes e endereços de 8,5 milhões de pessoas, e…",
+     "link": "https://www.cisoadvisor.com.br/hmrc-comecou-corrigir-falha-85-milhoes-quase-um-ano-relato/",
+     "fonte": "CISO Advisor",
+     "data": "2026-12-22T09:34:12+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1753,6 +1760,13 @@
      "data": "2026-12-22T17:58:54+00:00"
     },
     {
+     "titulo": "Roubo de criptomoedas, Telegram e Instagram em iPhones",
+     "resumo": "A Kaspersky descobriu no início de dezembro uma nova campanha maliciosa voltada exclusivamente a iPhones com versões de iOS 13 a 18, segundo o comunicado da empresa.",
+     "link": "https://www.cisoadvisor.com.br/kaspersky-campanha-criptomoedas-telegram-instagram-iphones/",
+     "fonte": "CISO Advisor",
+     "data": "2026-12-22T09:13:25+00:00"
+    },
+    {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
      "resumo": "Para contornar golpes, plataformas de autenticação precisam trabalhar com provas de vida.",
      "link": "https://www.thehack.com.br/fraudes-em-reconhecimento-facial-sim-elas-ja-existem/",
@@ -1767,18 +1781,11 @@
      "data": "2026-12-22T10:36:48+00:00"
     },
     {
-     "titulo": "SE Labs elege a plataforma Falcon, da CrowdStrike, como melhor proteção de endpoint de 2021",
-     "resumo": "Conceituado laboratório independente também concedeu a classificação AAA, mais alta possível, em seu recente relatório sobre ferramentas corporativas de defesa.",
-     "link": "https://www.thehack.com.br/se-labs-elege-a-plataforma-falcon-da-crowdstrike-como-melhor-protecao-de-endpoint-de-2021/",
-     "fonte": "The Hack",
-     "data": "2022-02-24T12:02:52+00:00"
-    },
-    {
-     "titulo": "Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
-     "resumo": "Antes de viajar ou participar das festas de fim de ano, uma forma de reduzir os prejuízos em caso de roubo, furto ou perda do celular é cadastrar o aparelho no Celular Seguro.",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/22/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-roubo-ou-perda-do-celular.ghtml",
-     "fonte": "g1 Tecnologia",
-     "data": "2026-12-22T06:00:00+00:00"
+     "titulo": "Roubo ao Crédit Mutuel pode passar de € 220 milhões",
+     "resumo": "A Promotoria de Paris afirmou que o prejuízo do roubo cibernético sofrido pelo Crédit Mutuel Arkéa não pode ser determinado no estágio atual e que a estimativa de € 220 milhões não é certa e não deve ser adotada neste…",
+     "link": "https://www.cisoadvisor.com.br/promotoria-paris-prejuizo-arkea-nao-fechado/",
+     "fonte": "CISO Advisor",
+     "data": "2026-12-21T01:08:21+00:00"
     }
    ]
   },
@@ -1787,25 +1794,25 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Moraes reduz pena de mais 50 condenados por tentativa de golpe",
-     "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), despachou a revisão das penas de mais 50 condenados pelos atos golpistas de 8 de janeiro de 2023, quando apoiadores do ex-presidente Jair Bolsonaro…",
-     "link": "https://www.moneytimes.com.br/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe/",
+     "titulo": "Além de Dallagnol: Veja políticos que, mesmo diplomados, podem perder os mandatos",
+     "resumo": "Pelo menos seis políticos que receberam os diplomas da Justiça Eleitoral ainda podem ter suas candidaturas barradas por decisões judiciais.",
+     "link": "https://www.moneytimes.com.br/alem-de-dallagnol-veja-politicos-que-mesmo-diplomados-podem-perder-os-mandatos/",
      "fonte": "Money Times",
-     "data": "2026-12-22T19:05:03+00:00"
+     "data": "2026-12-22T22:41:54+00:00"
     },
     {
-     "titulo": "Wells Fargo elege suas principais apostas em biotecnologia para 2027",
+     "titulo": "Futuros americanos estáveis após queda em Wall St por restrições a chips de IA",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/wells-fargo-elege-suas-principais-apostas-em-biotecnologia-para-2027-2159951",
+     "link": "https://br.investing.com/news/stock-market-news/futuros-americanos-estaveis-apos-queda-em-wall-st-por-restricoes-a-chips-de-ia-2160204",
      "fonte": "Investing.com",
-     "data": "2026-12-22T18:28:52+00:00"
+     "data": "2026-12-23T00:28:01+00:00"
     },
     {
-     "titulo": "MDB terá ao menos 3 ministérios no governo Lula 4; veja todos os ministros já divulgados e quem mais é cotado",
-     "resumo": "Indicações ainda não foram oficializadas pelo Planalto, mas foram confirmadas pelo presidente do partido The post MDB terá ao menos 3 ministérios no governo Lula 4; veja todos os ministros já divulgados e quem mais é…",
-     "link": "https://www.seudinheiro.com/2026/politica/mdb-tera-ao-menos-3-ministerios-no-governo-lula-4-confira-todos-os-ministros-ja-divulgados-julw/",
+     "titulo": "Flávio Bolsonaro, Banco do Brasil e mais: os principais destaques negativos de 2026 nos mercados",
+     "resumo": "A redação do Seu Dinheiro escolhe os Ursos do Ano em quatro categorias: personalidade, empresas, investimentos e o urso surpresa The post Flávio Bolsonaro, Banco do Brasil e mais: os principais destaques negativos de…",
+     "link": "https://www.seudinheiro.com/2026/economia/flavio-bolsonaro-banco-do-brasil-e-mais-os-principais-destaques-negativos-de-2026-nos-mercados/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-22T18:10:40+00:00"
+     "data": "2026-12-22T21:39:14+00:00"
     },
     {
      "titulo": "Ascenty anuncia investimento de US$ 1,2 bilhão em primeiro data center de IA da América Latina",
@@ -1815,25 +1822,25 @@
      "data": "2026-05-27T21:59:36+00:00"
     },
     {
-     "titulo": "FS inaugura quarta usina de etanol de milho, com investimento de R$ 2 bilhões",
-     "resumo": "A FS informou, em nota, que iniciou as operações de sua quarta fábrica de etanol de milho, em Campo Novo do Parecis (MT), após investimento de R$ 2 bilhões.",
-     "link": "https://www.moneytimes.com.br/fs-inaugura-quarta-usina-de-etanol-de-milho-com-investimento-de-r-2-bilhoes/",
+     "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
+     "resumo": "O Banco Central comunicou nesta terça-feira, 22, a ocorrência de um incidente de segurança envolvendo dados pessoais vinculados a chaves Pix sob a guarda e a responsabilidade da Neon Pagamentos S.A.",
+     "link": "https://www.moneytimes.com.br/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
      "fonte": "Money Times",
-     "data": "2026-12-22T18:50:50+00:00"
+     "data": "2026-12-22T22:35:30+00:00"
     },
     {
-     "titulo": "Trump anuncia venda da sede da Cruz Vermelha em Washington para fundação de sua biblioteca",
+     "titulo": "Ações da Coles disparam após crise cibernética na rival Woolworths",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/trump-anuncia-venda-da-sede-da-cruz-vermelha-em-washington-para-fundacao-de-sua-biblioteca-2159950",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-da-coles-disparam-apos-crise-cibernetica-na-rival-woolworths-93CH-2160194",
      "fonte": "Investing.com",
-     "data": "2026-12-22T18:28:22+00:00"
+     "data": "2026-12-23T00:02:06+00:00"
     },
     {
-     "titulo": "Menu degustação por até R$ 500: 10 restaurantes para provar sem pagar preço de 50 Best",
-     "resumo": "Uma solução para o fine dining? Com casas premiadas cobrando até R$ 1.800 por pessoa, formato enfrenta críticas ao preço e ao excesso; em cinco cidades, há opções a partir de R$ 190 The post Menu degustação por até R$…",
-     "link": "https://www.seudinheiro.com/2026/lifestyle/menu-degustacao-por-ate-r-500-10-restaurantes-para-provar-sem-pagar-preco-de-50-best-edvl/",
+     "titulo": "Carnaval, Dia das Mães, Copa Feminina, Fórmula 1 e outras datas devem movimentar os negócios em 2027. Como se preparar?",
+     "resumo": "Especialista do Sebrae destaca que é preciso se planejar com antecedência e diz como metrificar resultados The post Carnaval, Dia das Mães, Copa Feminina, Fórmula 1 e outras datas devem movimentar os negócios em 2027.",
+     "link": "https://www.seudinheiro.com/2026/seu-negocio/carnaval-dia-das-maes-copa-feminina-formula-1-e-outras-datas-devem-movimentar-os-negocios-em-2027-como-se-preparar-giov/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-22T17:38:25+00:00"
+     "data": "2026-12-22T20:15:59+00:00"
     },
     {
      "titulo": "Ibovespa hoje: Usiminas (USIM5) lidera altas e já sobe quase 72% no ano; Cosan (CSAN3) cai",
@@ -1843,18 +1850,18 @@
      "data": "2026-05-27T21:47:03+00:00"
     },
     {
-     "titulo": "O que liga Flávio Bolsonaro a Willer Tomaz? Entenda por que os dois estão na mira da PF",
-     "resumo": "O escritório de advocacia do senador e candidato derrotado à Presidência em 2026 , Flávio Bolsonaro (PL-RJ), e empresas e endereços ligados ao advogado Willer Tomaz, foram alvos de buscas pela Polícia Federal, nesta…",
-     "link": "https://www.moneytimes.com.br/o-que-liga-flavio-bolsonaro-a-willer-tomaz-entenda-por-que-os-dois-estao-na-mira-da-pf/",
+     "titulo": "Banrisul (BRSR6) aprova pagamento de JCP; veja quem recebe",
+     "resumo": "O Banrisul (BRSR6) anunciou nesta terça-feira (22) a aprovação do pagamento de R$ 110 milhões em juros sobre o capital próprio (JCP) complementares referentes ao exercício de 2026.",
+     "link": "https://www.moneytimes.com.br/banrisul-brsr6-aprova-pagamento-de-jcp-veja-quem-recebe/",
      "fonte": "Money Times",
-     "data": "2026-12-22T18:49:35+00:00"
+     "data": "2026-12-22T21:32:11+00:00"
     },
     {
-     "titulo": "Ações europeias ampliam sequência de alta para quatro pregões com setor automotivo",
+     "titulo": "Coles registra aumento nas vendas após incidente cibernético na Woolworths",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-europeias-ampliam-sequencia-de-alta-para-quatro-pregoes-com-setor-automotivo-2159943",
+     "link": "https://br.investing.com/news/stock-market-news/coles-registra-aumento-nas-vendas-apos-incidente-cibernetico-na-woolworths-2160188",
      "fonte": "Investing.com",
-     "data": "2026-12-22T18:07:20+00:00"
+     "data": "2026-12-22T23:53:27+00:00"
     }
    ]
   },
@@ -1863,60 +1870,60 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "Problemas com o abastecimento de água em Blumenau nesta terça-feira, dia 22 - SAMAE",
+     "titulo": "Opinião | Chega de penalizar quem produz: o Brasil precisa de menos impostos e mais compromisso com quem gera empregos",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeGZhYWRIZmk2TDdhSTh1V1lRdHpvUm5helhRcHlUM2czeWdvd2lWU0pGUG55Q2lCMjN6X3cxSk80SHBiQl9uU2lmdW1qbDdpZjYwV3M1NmVxRUo5UjBkTVVwQkx5dzFKOW94RXU3WEZtX0dfNDA0b0s2eEJVcW8wYldYcVk4bHhIb2dRdUJ3NWhsNnlaYmpwaTJjcTdGWldGaVllaFgzMWJYVllXUUpzNl93?oc=5",
-     "fonte": "Blumenau",
-     "data": "2026-12-22T19:16:48+00:00"
-    },
-    {
-     "titulo": "Vandalismo em Timbó: decoração de natal da cidade é danificada",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmdGT0YzMU8wRTBtT1Z0alhHQjQ2TTJpaEhSSWRUejZfZ2YyMTVkbVA5Q09PZXFZVXdpRHVqSmd3OGtReElkV1JXWl9uNE05VFNKeTdKTllJX1ZQek5tZVJsNjFfdGR4YXBPZUpxWWpHTkRqaEtYb2ozOHF0bmJMQ0RxalFXQzhRRXFxU1lVQWRSeEhx?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-22T19:07:41+00:00"
-    },
-    {
-     "titulo": "Denúncia mobiliza polícia militar no bairro Jardim Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMzdfR0RnVXFuYkRlR255anJEc2xOQ0dKNkdnSFB6cEU0VU9Kb0JyeTZEdjVjelpXMUoyMWhGTjlVTW5pTWtfRWJ0LWpSTm02dGpVMVdBaHhMdi13M3FQMGE5OVk0emVQSzNEb25NN1M3UmJrRlJwWDNVZ3BjWTZmbDVSRXVXRjRvNDl6bTdWdm0xdw?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-22T18:54:50+00:00"
-    },
-    {
-     "titulo": "Procon-SC notifica postos por suspeita de aumento abusivo nos combustíveis; Blumenau está na lista",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVBKT196anRiWlpQaGFrVzl1SmhqcXctVjZlX3o5ZGdGbU1qNHFCMTQ1cXEteWsxa2VjRHBBRGREeW5Tbkh3WEcycERBSVF1N0ZBb1RjQUsyMi1jaDdxcmpuVkptMVByNXVPai1KS0Y1bzF1MVFVeUN4NWhJcVRYLUxIX3J1bnNLUC00WjVRN2U5MHpoTUprRkNwOUx0VDgtN1ZOLUFZcHVvMWZJS2xTVUJfSnBrajBhZW5wZmVVdFppc3FIV3FyT2tJMlBMMlU?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-12-22T18:31:29+00:00"
-    },
-    {
-     "titulo": "Natal em Blumenau: confira o funcionamento das atrações durante o feriado",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTVhOa1ZXeTRIWTJEWG4wMHVHTGRPSnNHbWoweWxuOG9YRXIxeVNUZ01mZVJOcHZnZVpoS2xVaTRQM0k4amFscHktWUtMOUQtWHhWMl92MWdnckhjXzFRWGFNNHBnQjBqdlVLanRERzNWU3p0SndtWm5NY2ZXUlp6VTY0TWhGV0tvb2tNa1pXQU5UN2c2b3JFWTRvcFU1a2s4N0cyUFJiYmpuQ28w?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeFJiSVRaUEdINXNTTXVrbUxUVlJyaWt1U1pxdTMxTHNpdmV4NkFvQ0dadDZwV29UWmpFdTRXc1Q1M082QUE4QkFITk9aVGk0Y1RWbm52UVFnLUFLRGhCdzUwYjhYUGhHT0d4U0Y2RmtraURxRWlOeU9CT2ppbEYzRTJrU3pqaUVKOVN1MmpFT2dXd1YtZkQxNEtZT28xUWswRWNNNVUxX1FKekZFdkZRQVJMdXF4d0M3VjdaWEZzRWpTNXZCQ3M0ZURCUVotdmxEd0VWTmV5TjJMd1Y3d0tXR2JjY3daUQ?oc=5",
      "fonte": "Informe Blumenau",
-     "data": "2026-12-22T18:07:39+00:00"
+     "data": "2026-12-22T22:49:50+00:00"
     },
     {
-     "titulo": "Procon Móvel orienta consumidores sobre compras de Natal no Centro de Blumenau",
+     "titulo": "Santa Catarina abre consulta pública para PPP de Centro Socioeducativo em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVdmek1JYzBhcHBReG1ScTU0RDdNdDhvX3gtU0pHTklWVzN1UC1hakNFNTdOdGVYdm5vdnZ6M1ZldHNDbjB0R0J2aDVEVjI0Q0FrU2xzV1c3SjVEVFU3eWp6YXlOUEpZekhFdVplRTRHdmlKVTJnZjM2d1JOR3p6cTBCYXZTc2tHSU56VUdMT0FtMmxFNk9Bc1JVSHBGNnhWeEkwdHNLZE50VnZXTW1HZlhNNHNERWI4TlE?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtRzVJVVZjc1JvOGdwNk10MC0tdUNvZF9pSWFWdmpFc2VLTEZGWGNUQUVsRW5yd2djM3RUYy13ZF9ueHZsWGJYcTZUZ1p0NW9KcV9XVFdXU0ZON1M5N0w4OHIybVF5RlRCck9zRldiajlRb0NQSFE?oc=5",
+     "fonte": "Mattos Filho",
+     "data": "2026-12-22T21:10:25+00:00"
+    },
+    {
+     "titulo": "Falta de água pode atingir 11 bairros de Blumenau em meio a onda de calor",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGREWU5ZdE9XaGdMSjh3RDBBTjBKYjM3SURJX3RiMU9YUmExZV9qcjZobEctTFE0aGdCaE83N2V3LXpDZ0RzRHZJOHNvT1haWU1DS0dXYjNkRFBhYk93VWdSMXpMR2V2eHJqeWdpV1kwNkE4RURLOWNhVmpyZGtVUktyYXNWZTZ1NEdjLXhNYi1FTVJRbGRIQjdkbE5OYmp3ZFdvZS1HcGE5ZktrcnN3WQ?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-22T21:01:13+00:00"
+    },
+    {
+     "titulo": "Jardim da Saudade investe R$ 2 milhões, amplia unidade de Blumenau e promove evento especial alusivo ao Dia da Saudade.",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQkZXaTBHWUlaTVIxRGgyd2VyWHJDZDlFcDFaVzV4T0o3d19Wd1gwZlRrU1YyQktZUS1KVzhPRmZUSzY5NnpMV3hBRU9Kamk1dDNUVThQdlBoeU5pUjV2TjlHQUl5Zm1mUFRJM3I2elNYMVdBcG1iczVBOFl0UGJlRzRYMXM4Y1A3dFFieWJNaGliZ2lsMlFlb0VwR0ZHMTlMRlQzRng1Z3VibmdJa0NubE5ibGJGUTRqUXliM0Y5b3Q0eU41SXFTc3JwWWY3cExuREJDTjduOVdWNHdU?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-12-22T21:00:00+00:00"
+    },
+    {
+     "titulo": "Samae alerta para problemas no abastecimento de água em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQVJnUExaM2ZkTl8zZlNWYmM0U0RPV0xVTS1BaU5iZ3JBb0xobFQ5Qm0tc2tPVmRnX01xWWJJMXh4U3djNW5OdWJyUXFlQWF0Um9PVnVkTVBEQldROE1wOXR3eGc4TTN4ak9aMDEwUlZ4NFJmaVBFOWdhbDc3X3RLbFhSMTEwREZJLV9vZjRCSkpra0I4WXFVcGRUMjFZTGhQYXZVVWF2bw?oc=5",
      "fonte": "AJ Notícias",
-     "data": "2026-12-22T18:06:40+00:00"
+     "data": "2026-12-22T20:29:49+00:00"
     },
     {
-     "titulo": "Opinião | A Blumenau 2050 começa em 2027",
+     "titulo": "Mulher é arrastada por 150 metros na BR-470 após ser atingida por motorista bêbado e morre no hospital em SC",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02MDd4dDdncGw3QTA2eFJ6eXNoWmJIMGZJeGl1eWQwSGs1dlpXNkhTRFZTLWViakZNT0Z4cWVKemVLR0E5ZlZjLXJBWGlCZ2VWdGgxSGVxVS1UeXVhOXVxLWpWRlVyM1o3Q0Zsa1FGOVRfTDVNQ1pqd2o0R244cGM?oc=5",
-     "fonte": "Informe Blumenau",
-     "data": "2026-12-22T17:59:29+00:00"
-    },
-    {
-     "titulo": "Último desfile de Natal do ano em Blumenau acontece hoje (22)",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPalZnU2xSajNUeFdsWFFiMi04SlA4MW5HeFJFMEw5cUJ4dklTYVhDalR3UnhjQnNxUUU2cHltZ0NNX05JaV9KZ1JsRWdNdWRNUnoyNmpMNXQ5b3pSdFZTTi1fa29tNWxvYnZMYnktZU9GMlZ0Y1ZORS1rSi15Uk40WGFEOW9oYW4tWkc3eUdGWFc3V3FNOU1BMEQxLWExLWJVTHRlbWdRWTI1NnY4WDJzWTdRX2dnRzd0VEVrNFAwakVZSFdBRklSMUdwUXp1TjZDVmliTWJxU0N1SE3SAeoBQVVfeXFMTnlWUmlnajFSb3U3ak5JNVcteUhuZzFYc3dwSTYzWF8zMkJ1T1NBS2NCbjhDRHhoek9iQmRScndYaHZadUY0V0psSkR5MVhkTzJUR2JLX1dHRHJ2VzJBWWxjWkFuQkFoeUFwRHJFVnNMdlZnZFdTQXc5YUVTMGtuSkVyUzJIUGlSckxPTkFsT2RZLTBGUmxENV9rTGRTUV9pNkRFLUhBbXRmOG95T041RVB0aTEwUUtudkdRblcxSWQyblZQZ2gyeDRnUmk5S3FTd1JwNmE0S3RsUVRodDI0R1hBQm00ZENCcnd3?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNXzNzWVNNbXdUMkJ3Mk81TGp0WjJYWlc0LXJibTZWSWIwblBSV0lRUUZXVmtSTEQ4ZjZETk1teE85MllTT2FtVGF6MlJQUFNqcVdYTFRva29VQjB0bjAtdHVpcWhkNm9HLVFmNWJHUTdNbkRGc09DcW5RTjczaVVFZDZRYnZibjFKOVdkZWZDZk9pUU1iRGU3Ym8tNVN3VFRUajNtbUVrSlp3ZU0zMWZDZm9QY2tKRHpOd2gzbVVIelh5NTlxTHQwVlg3WjVjVzR0ZWtxYjlveF9ZZ9IB6AFBVV95cUxQN1pVb3V3Nm9vY1F3dFNReGFiNDdiLTZpTnlvNzdaX0JkakJ0ZGs4OVhSWDVOczlzSzVTY1NJX0ZHTnc0TWUtRldvSU1CSjlWYnlWdUtIZUwtME55cVRiRzgyUlZEbXdNNnRCN2VKQkh2WV9STzBsVGQwcmEyX205eWo5SlREOEFERnN1NF9BS25UN0FOWmhIZDVWTHhjd3JpUU51NWxMU0xucVJjd0NpWWR1Ym80dnYtSzBXdVN3ckNKN1k4Q3NpSHJtaWVlSlVVaW82Wmw2YVRCTjZuM1lCbGwzWXF3TVR6?oc=5",
      "fonte": "G1",
-     "data": "2026-12-22T16:35:06+00:00"
+     "data": "2026-12-22T20:24:47+00:00"
+    },
+    {
+     "titulo": "+Devs2Blu encerra ano com formatura de 100 alunos em Blumenau e abre pré-inscrições para próxima edição.",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTW10Rmh5WnpjOTE5Tkw4UkpMYlFmc0N5cENISWgyOTJDOUFJbGJ0UUlySUZlSi1lY2tjMDlqMVRvN2hXZmJCaVdReVZQU0Z2YkJ3NFJUQTlFMFNMWUhkbU5rWFkwZmN6VHZnQ0RmZ1FUdVpHNzQzcFNMcnM2Y2Z3OVJoblAzRml1UkhEbzBkV1BvNkV1ZjJoc3M4TjRIelZ6R182d2h6ejljNlp5aGFDWTZuT1dJX1I0UDBrZDVTU1FObnpGQTA0SzNR?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-12-22T20:15:00+00:00"
+    },
+    {
+     "titulo": "Barro no Rio Itajaí-Açu derruba produção de água e Blumenau pode ter falta nos bairros altos",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1ZYYXJJMUN5R3J0bU1VaFlaMDdyYW0tbmlwWnhES1ZtTDBJTFNUV1gzZXFEREp5eFhYTVVBU2twUFJjUEdTLThQQ1ZzSEozdC1ieEIwcjNPRmJnNnZkY0RyQm8xeVZPT3RCNUl3bE1xbXB3SG9DY2ZlWUFxTUNGdDV5YWVlbzJIcnVLdjJNSQ?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-22T20:10:55+00:00"
     }
    ]
   },
@@ -1925,74 +1932,74 @@
    "nome": "Balneário Camboriú",
    "noticias": [
     {
-     "titulo": "Mulher falsifica atestados médicos e vende pelo WhatsApp para quem queria faltar ao trabalho em SC",
-     "resumo": "Funcionária de uma madeireira utilizava nomes, carimbos e assinaturas de médicos nos documentos e foi condenada a 22 anos de prisão Leia no Camboriú News",
-     "link": "https://camboriu.news/mulher-falsifica-atestados-medicos-e-vende-pelo-whatsapp-para-quem-queria-faltar-ao-trabalho-em-sc/",
+     "titulo": "Secretária de Educação de Camboriú morre e será velada nesta quarta-feira em BC",
+     "resumo": "Cerimônia de despedida de Carin Bernadete Krug será realizada ao meio-dia, no Crematório Vaticano Leia no Camboriú News",
+     "link": "https://camboriu.news/secretaria-de-educacao-de-camboriu-morre-e-sera-velada-nesta-quarta-feira-em-bc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-21T22:59:38+00:00"
+     "data": "2026-12-23T00:41:05+00:00"
     },
     {
-     "titulo": "PM disponibiliza pulseiras de identificação infantil para famílias nas praias de Balneário Camboriú",
+     "titulo": "Balneário Camboriú, Itapema e Itajaí entram na reta final da programação de Natal",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUUwYVRtTmw5Nk1qVUdOblo2M3FxdEtoMnctcVVob0RwMk9xb01HUHdpZXVvdFJjWkp1VjNpRl9fQmtnTVl0WkJQQnoyS3ZxREhJcEd5a0hwN2k3T1BWWE82YzQ2WDlZUHN3dTlHMHdrcUhFQlYzYktsbmZ6Yy1WNVlrRy1WRm5qRHZqV1pMemNfcHJzemI5TDk3alJta0xiMV9FTkhzWTNjTUN0S2RUblg5WlBFZFNoMk1pZ1RZcWt0SlRvemRfNnlMR3hxT2JMX1E?oc=5",
-     "fonte": "nopontosc.com.br",
-     "data": "2026-12-22T19:09:15+00:00"
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGh5YV9Vc0JlcHpLZ210SV9CMWlBQktGLTF5ZlZpVnRMZG1xV1czNVQ3bUVHTTJUTE5nUVdxNTN1WWg5MWVYbGtHaU9NOVU1V2NSVFN5ZDRTamJqVFRGSk9LNUNqRjVqdDhESnY3NXo1RmU0ZjBkSm5YTTVKeklIcXh1d1Jia1dDdXJINURXVEJwTFptenV0aTNWQ05ORjlVVkJoTDZSaFk5cmFsdFNXRnpn?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-23T00:30:00+00:00"
     },
     {
-     "titulo": "Dono de empresa que vende cabelos arma assalto a salão de beleza e rouba R$ 100 mil em mega-hair em SC",
-     "resumo": "Criminoso invade salão de beleza armado com faca e rouba 27 mechas de cabelo avaliadas em R$ 100 mil em SC Leia no Camboriú News",
-     "link": "https://camboriu.news/dono-de-empresa-que-vende-cabelos-arma-assalto-a-salao-de-beleza-e-rouba-r-100-mil-em-mega-hair-em-sc/",
+     "titulo": "Bet incentiva apostador compulsivo que movimentou R$ 72 mil em dois meses e é condenada a devolver prejuízo em SC",
+     "resumo": "Homem realizou 531 apostas, chegou a perder R$ 7 mil em uma única jogada e continuou recebendo ofertas promocionais da plataforma Leia no Camboriú News",
+     "link": "https://camboriu.news/bet-incentiva-apostador-compulsivo-que-movimentou-r-72-mil-em-dois-meses-e-e-condenada-a-devolver-prejuizo-em-sc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-21T22:48:41+00:00"
+     "data": "2026-12-23T00:30:48+00:00"
     },
     {
-     "titulo": "Trânsito: Réveillon em Balneário Camboriú terá cinco rotas de emergência e interdições na Avenida Atlântica",
+     "titulo": "Projeto transforma em lei a Política Nacional das Artes",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc2ZYNmhTSkJ5OFZKdWdsS05ybnhYNjg3SlNtNDZqanBEa2QyWUVNTHdoZmxJbmYtNWRnOGxmRnl5Nzc5SDZLSHU1ZFdXTnVQeXF3blVLdDFSTkJBODdZbkhxc3pDcXdKalI3SHdzMjBReXkyeFJ3dHd3QVVQZWM3RzNnR050ajVJQVQxVlRiNXZSWFJSUFpLd2hTZ1Mwckd3c0FCWF9mRzZOZ2U1TFk0anVkZ2ItNTRhZGlWRTRHQ3VDYm1WWVRNRjhoNUEwWlJC?oc=5",
-     "fonte": "Portal Menina",
-     "data": "2026-12-22T19:03:03+00:00"
-    },
-    {
-     "titulo": "Mesmo divorciado, homem continua morando com a ex-esposa e conquista direito à pensão vitalícia após a morte dela em SC",
-     "resumo": "Documentos e depoimentos de vizinhos comprovaram que o casal manteve a vida em comum mesmo após o fim formal do casamento Leia no Camboriú News",
-     "link": "https://camboriu.news/mesmo-divorciado-homem-continua-morando-com-a-ex-esposa-e-conquista-direito-a-pensao-vitalicia-apos-a-morte-dela-em-sc/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-21T22:34:37+00:00"
-    },
-    {
-     "titulo": "Cancelamento de show de Shakira no Ano-Novo de Balneário Camboriú atinge 5,5 mil consumidores; veja como será o reembolso dos ingressos",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUlJ5LVZqZXFZcVNOdU5NQUtJSm0wREZfeTBUdVItcG5mb2dpYUM4dzhETjBlblB6ZjhEM2hrRlAwY3c3U0ZUOUlHbkVubGdfcjFTb0FxMDlzUEtvN0F1N3QxanF6MGF6RHdkY0VtWGNaclE0NndXaWtFbHk5YlBmNDZ0eENwVlRXZ3RzWnI0YnZ4VW9aemttbW13Ym1mSnpZaFdyWG11alpEY19FUm9qaHFDbE5fQzVfcVViT3lTdU15VFVIR0oyN3ZwN1BDTFd6Q3hyMVdwQ3JpMURBcjU4R1JtTlNzcVVFbEpBVlU2a0xBdVNXQVE?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-22T19:02:59+00:00"
-    },
-    {
-     "titulo": "Funcionário de escritório contábil troca QR Codes de guias de impostos e embolsa mais de R$ 500 mil de empresa em SC",
-     "resumo": "Empresa acreditava estar pagando FGTS, INSS e outros tributos, mas o dinheiro era direcionado a uma conta vinculada ao funcionário, que permanece foragido Leia no Camboriú News",
-     "link": "https://camboriu.news/funcionario-de-escritorio-contabil-troca-qr-codes-de-guias-de-impostos-e-embolsa-mais-de-r-500-mil-de-empresa-em-sc/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-21T21:59:36+00:00"
-    },
-    {
-     "titulo": "Balneário Camboriú realiza último desfile de Natal nesta quarta-feira (23)",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlZrY0dpMDZBYUNqbzhQcG5GZ04yWEZ2ZldYY2x1SXpzNGJyRjlBZ0ZIdTFSbnoyd0Q0SHAyTWg3ZEozcW9WUGhpdlJxMWd5YXdkak5TbC1XTUVOT1Y1b080UHpEYS1PWEpMV2VWbGR4clI0VHh4LVpXWklaMENPbTZLZDBpS2h6bWE3RG9YRmJQejhYRG45WmgzT2xIVmwtOFB1RVpsVEp0Zw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV3h4OGpuaG1HcjNOTjhfaEh6WHExcnZ2ek9Kb3V0cFNIMjRxMjlKckUwUndIWms1N2t2dkxwRkZKcl8yV0hUblhoNjJvVTRNcmowanEyZGpqbWdobDk4c3E1ZDJ0b3JjR0kxQ3ZFNlNWbE50d3RtamxRcnpOR1ZjOUd1RzRvWHEwWF9TcnRUV0xwd3M?oc=5",
      "fonte": "Notícia Já",
-     "data": "2026-12-22T18:57:00+00:00"
+     "data": "2026-12-22T23:58:00+00:00"
     },
     {
-     "titulo": "PM distribui pulseiras de identificação para crianças nas praias de Balneário Camboriú",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORjFUajlELUxCRVNPX1BDazE3YlFkOGNDRVU3UmoySEpSNUhQV2VNNnJlM1B0d1N6eGpwN0FIaU51RjVtd1BWUDdPb1BING5yZFAxYzU2ZHR1VzRfbFVzS1BxYXZncjM1OVBGU2kyZktvQm9IYlQyckpEZlRrYVFtM3F6ZDlKNUd5OVUtMVN2SUhYRGk5SFhzQ29ERERlM3Uya3VTWUVwbTF0X2t3OFRpNU1BaU1XMFRnUEdWVVFkT2ZCXzVaS0E?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-22T18:49:32+00:00"
+     "titulo": "Facção gaúcha espalha medo em cidade de SC com ameaças de morte, cobranças de até R$ 70 mil e ordens de dentro da cadeia",
+     "resumo": "Família precisou pagar R$ 8,8 mil para recuperar carro tomado por criminosos armados; comerciantes também foram alvos de extorsão Leia no Camboriú News",
+     "link": "https://camboriu.news/faccao-gaucha-espalha-medo-em-cidade-de-sc-com-ameacas-de-morte-cobrancas-de-ate-r-70-mil-e-ordens-de-dentro-da-cadeia/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-23T00:23:08+00:00"
     },
     {
-     "titulo": "Balneário Camboriú é 1/3 paranaense: turistas lotam badalada praia \"vizinha",
+     "titulo": "Anac amplia presença de fiscais em 19 aeroportos do país",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNak50NnlXbW4zT3BCUWFWczUxWmxfUmxhaEtsekJDUE84V0txcFJxc2g0UjA4c3dwUVpJVmJaQTVlOERsN05JdUw5eTUtMjVsbmVwYlBMbFBhdUJfcjNiRElUV0VQeE5IbG5yeHR2NnBJaDFPcmxvUkJiZ3ZQT09BT1ZIYktHZVpMa0VHUkxhckJfc0VaOFppOHlTLXJZUTFNLVZXaVNCSjY5VEcyRDdrSE5Gb3JSbFlGWjBN0gHAAUFVX3lxTE9qR0VZQm8wUG04WXgtWkROU1lwUjN6X2xCSzN6YTB0QzFjZ0czN1F1TXNtakFVSjRCRUNoLWF4T0pweWc2aDhzeEFrY0RxUW84UWp6MElrQWphWWZjR1BxT2Y3R1g4dlZSeEFHajZQZG1KRl94b0lVYUM5RHFmeE12c1RJU0RUTHhCeXdrTjltWWl4QkRYNHRYcV9zT1VqTUNSbkI0UWM0N0ZHYzdCQ3lheFd0eXBEbVZaZGViMF9kSw?oc=5",
-     "fonte": "Tribuna do Paraná",
-     "data": "2026-12-22T18:33:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN3pmc1ZBWHpkTGo1MG0wN1lyeW15WC1zYzF5R0NXTFJuMnFUZlhobkEzRzRqeUJWRVAzal9MVWFlUUt1a2ZINzMyeUpBd2JHVGxxRzlhdVZuNkRFR2l4MTlrVExSLVJsM29majhqSWtxNE5pM2FjcUM3cjVkVk9nYXV3V18wNFQ4V2VlbnVLalpIS2Zo?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-22T23:58:00+00:00"
+    },
+    {
+     "titulo": "Assaltante invade casa, espanca idosa com pedaço de madeira e a obriga a transportar os próprios pertences roubados em SC",
+     "resumo": "Vítima de 64 anos foi encapuzada, amordaçada e obrigada a dirigir sob ameaças de morte; criminoso foi condenado a quase nove anos de prisão Leia no Camboriú News",
+     "link": "https://camboriu.news/assaltante-invade-casa-espanca-idosa-com-pedaco-de-madeira-e-a-obriga-a-transportar-os-proprios-pertences-roubados-em-sc/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-23T00:18:33+00:00"
+    },
+    {
+     "titulo": "Balneário Camboriú prepara mudanças no trânsito para o Réveillon",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUXFwZ1RnRjVQR1FWX3FIbkVUbzRnaVJIXzBPbC13SFBIdnRHSGV1RERjR3l4NnFhVnJ6bDk2R3dQX2tyVUphSllYcVAyWFI2dTVZUlBGS3BrNnQ5b21URFVCQlRSMFlxYkN4UmVjRnJldEZUdnhMdC00N25UaEJ5cVlOX0I0MW5xMWlkbzhNMG5qT2d6OUtRNg?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-22T23:51:51+00:00"
+    },
+    {
+     "titulo": "Temporada de cruzeiros aquece o turismo em Balneário Camboriú",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3VYSFN2Z3J6QkFqeFZJTElLbm05MDNjejZMZjFZczZLa1ZnV1JST0V1VHZQUEd0c2Z6UmhxUUFWS05uZkUtWUJ6VFhsWTVPeVpINHNQMjRHaHBZM3dwaVpNQ2hiT292cElBTHNrM29YR2tmWHF5c1BjSFZ6cHF4RUhVSGI3MGNBeTVVM21ZREs5V1ZYWkVDYXYyMjA?oc=5",
+     "fonte": "Jornal Folha do Litoral",
+     "data": "2026-12-22T23:30:00+00:00"
+    },
+    {
+     "titulo": "Balneário Camboriú começa a receber reforço policial para a temporada de verão",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVhtUm9CVkpJazlpTU54TXdMTW9HMkJETFVfRE9UdnF1WFVITVpOU2xUNzMtSTN2Q3pTbHAzYkVTcDBsQ3F3MjFvRXlEcnE1VnlSWk5NdVByS3c0OTlxQjYtTjFQaUotcXR2VjZxRVpRZlpfLVhlS1BNSW5pMEhXdkJNbWtGZXZYcnhjVmg5amM0eU9SVTlYUjUtaVNhZE5oX1E1NmhlNkJwdGVkN1VIT1pn?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-22T22:00:00+00:00"
     }
    ]
   }

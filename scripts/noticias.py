@@ -1,6 +1,6 @@
 """Baixa as noticias por categoria (RSS) e grava noticias.json.
 
-Roda sozinho no GitHub (Actions) a cada 3 horas. So usa a biblioteca padrao.
+Roda sozinho no GitHub (Actions) algumas vezes por dia e, com o PC ligado, de hora em hora (scripts/robo_pc.py). So usa a biblioteca padrao.
 Uso local: python -I scripts/noticias.py noticias.json
 
 Para trocar ou acrescentar sites, edite a lista CATEGORIAS abaixo.
@@ -16,11 +16,16 @@ import sys
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from http.client import IncompleteRead
 from pathlib import Path
 
-PROMO = r"promo|oferta|cupom|desconto|menor pre[cç]o|black friday|baixou|barato|pre[cç]o no ch[aã]o"
+PROMO = r"promo|oferta|cupom|desconto|(?:menor|melhor) pre[cç]o|custo-benef|black friday|baixou|barato|pre[cç]o no ch[aã]o"
+
+
+LOTERIA = r"mega-?sena|quina|lotof[aá]cil|lotomania|dia de sorte|timemania|dupla sena|super sete|loteria"
 
 
 def gnews(busca):
@@ -41,15 +46,15 @@ CATEGORIAS = [
     ]),
     ("ti", "TI e Segurança", 10, [
         ("CISO Advisor", "https://www.cisoadvisor.com.br/feed/", None),
-        ("TecMundo", "https://rss.tecmundo.com.br/feed", "!" + PROMO),
-        ("The Hack", "https://thehack.com.br/feed/", None),
+        ("Tecnoblog", "https://tecnoblog.net/feed/", "!" + PROMO),
+        ("Minuto da Segurança", "https://minutodaseguranca.blog.br/feed/", None),
         ("g1 Tecnologia", "https://g1.globo.com/rss/g1/tecnologia/", "!" + PROMO),
     ]),
     ("acoes", "Ações e Mercado", 10, [
         ("Money Times", "https://www.moneytimes.com.br/feed/", None),
         ("Investing.com", "https://br.investing.com/rss/news_25.rss", None),
         ("Seu Dinheiro", "https://www.seudinheiro.com/feed/", None),
-        ("E-Investidor", "https://einvestidor.estadao.com.br/feed/", None),
+        ("InfoMoney", "https://www.infomoney.com.br/feed/", "!" + LOTERIA),
     ]),
     # Noticias da cidade: a pagina mostra so a da cidade escolhida (ids = "blumenau" e "bc")
     ("blumenau", "Blumenau", 8, [
@@ -62,6 +67,7 @@ CATEGORIAS = [
     ]),
 ]
 POR_FONTE = 4
+IDADE_MAX = timedelta(days=3)  # noticia mais velha que isso nao entra
 TAM_RESUMO = 220
 CABECALHO = {"User-Agent": "Mozilla/5.0 (bom-dia)", "Accept": "application/rss+xml,application/xml,text/xml,*/*"}
 
@@ -110,6 +116,24 @@ def data_iso(texto):
     return d.astimezone(timezone.utc).isoformat()
 
 
+def recente(data):
+    """True se a noticia tem data e e dos ultimos dias (IDADE_MAX)."""
+    return bool(data) and datetime.now(timezone.utc) - datetime.fromisoformat(data) <= IDADE_MAX
+
+
+COMUNS = set("para pela pelo como mais sobre apos após entre quem qual veja diz esta este essa esse com que dos das uma nos nas por".split())
+
+
+def palavras(titulo):
+    return {w for w in re.findall(r"\w+", titulo.lower()) if len(w) > 2 and w not in COMUNS}
+
+
+def repetida(titulo, vistos):
+    """True se ja entrou uma noticia com titulo muito parecido (a mesma noticia em outro site)."""
+    a = palavras(titulo)
+    return any(len(a & b) >= 3 and len(a & b) / min(len(a), len(b)) >= 0.6 for b in vistos)
+
+
 def filho(el, nome):
     """Acha o primeiro filho pelo nome local (ignora namespaces)."""
     for c in el:
@@ -123,12 +147,31 @@ _cache = {}
 
 def baixar(url):
     if url not in _cache:
-        req = urllib.request.Request(url, headers=CABECALHO)
-        dados = urllib.request.urlopen(req, timeout=25).read()
-        if dados[:2] == b"\x1f\x8b":  # alguns sites (g1) mandam compactado sem pedir
-            dados = gzip.decompress(dados)
-        _cache[url] = dados
+        try:
+            req = urllib.request.Request(url, headers=CABECALHO)
+            try:
+                dados = urllib.request.urlopen(req, timeout=25).read()
+            except IncompleteRead:  # a conexao caiu no meio: tenta mais uma vez
+                dados = urllib.request.urlopen(req, timeout=25).read()
+            if dados[:2] == b"\x1f\x8b":  # alguns sites (g1) mandam compactado sem pedir
+                dados = gzip.decompress(dados)
+            _cache[url] = dados
+        except Exception as e:  # guarda a falha tambem, para nao esperar de novo pelo mesmo site
+            _cache[url] = e
+    if isinstance(_cache[url], Exception):
+        raise _cache[url]
     return _cache[url]
+
+
+def adiantar(urls):
+    """Baixa varios enderecos ao mesmo tempo; quem falhar e tratado depois, por quem for usar."""
+    def tentar(url):
+        try:
+            baixar(url)
+        except Exception:
+            pass
+    with ThreadPoolExecutor(8) as ex:
+        list(ex.map(tentar, urls))
 
 
 def ler_google(url, por_veiculo=2, maximo=8):
@@ -149,6 +192,8 @@ def ler_google(url, por_veiculo=2, maximo=8):
     saida, contagem, vistos = [], {}, set()
     for x in itens:
         chave = x["titulo"].lower()[:50]
+        if not recente(x["data"]):
+            continue
         if contagem.get(x["fonte"], 0) >= por_veiculo or chave in vistos:
             continue
         contagem[x["fonte"]] = contagem.get(x["fonte"], 0) + 1
@@ -174,6 +219,9 @@ def ler_fonte(nome, url, filtro):
             achou = re.search(filtro.lstrip("!"), titulo, re.I)
             if bool(achou) == filtro.startswith("!"):
                 continue
+        data = data_iso(filho(it, "pubDate") or filho(it, "date"))
+        if not recente(data):
+            continue
         resumo = resumir(limpar(sem_legenda(filho(it, "description"))))
         if resumo.lower().startswith(titulo.lower()[:40]):
             resumo = ""
@@ -182,28 +230,33 @@ def ler_fonte(nome, url, filtro):
             "resumo": resumo,
             "link": link,
             "fonte": nome,
-            "data": data_iso(filho(it, "pubDate") or filho(it, "date")),
+            "data": data,
         })
         if len(saida) >= POR_FONTE:
             break
     return saida
 
 
-def montar_categoria(fontes, total, ja_usados):
-    por_fonte = []
+def montar_categoria(fontes, total, vistos, antigas):
+    """antigas = noticias que ja estavam no arquivo. Se um site recusar este robo (o GitHub e bloqueado
+    por alguns), valem as que o outro robo tinha conseguido, enquanto forem recentes."""
+    por_fonte, nomes = [], {nome for nome, _, _ in fontes}
     for nome, url, filtro in fontes:
         try:
             por_fonte.append(ler_fonte(nome, url, filtro))
         except Exception as e:  # uma fonte fora do ar nao derruba as outras
             print(f"Falhou {nome}: {e}", file=sys.stderr)
+            google = "news.google.com" in url  # no Google Noticias a fonte gravada e o veiculo
+            por_fonte.append([n for n in antigas if recente(n.get("data")) and
+                              (n["fonte"] not in nomes if google else n["fonte"] == nome)])
     # intercala as fontes: 1a de cada, 2a de cada...
     lista = []
     for i in range(max([len(x) for x in por_fonte] or [0])):
         for itens in por_fonte:
-            if i < len(itens) and itens[i]["link"] not in ja_usados:
-                ja_usados.add(itens[i]["link"])
+            if len(lista) < total and i < len(itens) and not repetida(itens[i]["titulo"], vistos):
+                vistos.append(palavras(itens[i]["titulo"]))
                 lista.append(itens[i])
-    return lista[:total]
+    return lista
 
 
 def ibovespa():
@@ -275,11 +328,14 @@ def novela():
 CIDADES_IBGE = {"blumenau": "4202404", "bc": "4202008"}  # codigos do IBGE de cada cidade
 
 
+AVISOS_INMET = "https://apiprevmet3.inmet.gov.br/avisos/ativos"
+
+
 def alertas_inmet():
     """Avisos oficiais do INMET (chuva forte, tempestade etc.) que valem para cada cidade.
     Avisos do mesmo tipo e gravidade em dias seguidos viram um so (do primeiro ao ultimo dia)."""
     try:
-        dados = json.loads(baixar("https://apiprevmet3.inmet.gov.br/avisos/ativos"))
+        dados = json.loads(baixar(AVISOS_INMET))
         saida = {}
         for cidade, ibge in CIDADES_IBGE.items():
             grupos = {}
@@ -394,14 +450,20 @@ def graficos():
     para os graficos da pagina. O navegador nao consegue pedir isso direto ao Yahoo, entao o robo grava em graficos.json."""
     pedidos = [("^BVSP", "Ibovespa", 2)] + [(simb, nome, 2) for _, nome, _, simb in BOLSAS] + SERIES_EXTRAS + \
               [("BTC-USD", "Bitcoin (dólar)", 2)]
-    bruto = {}
-    for simbolo, nome, _ in pedidos:
-        bruto[simbolo] = {}
-        for periodo, intervalo in PERIODOS:
-            try:
-                bruto[simbolo][periodo] = serie_yahoo(simbolo, periodo, intervalo)
-            except Exception as e:
-                print(f"Falhou grafico {nome} {periodo}: {e}", file=sys.stderr)
+    bruto = {simbolo: {} for simbolo, _, _ in pedidos}
+
+    def buscar(pedido):
+        simbolo, nome, periodo, intervalo = pedido
+        try:
+            return simbolo, periodo, serie_yahoo(simbolo, periodo, intervalo)
+        except Exception as e:
+            print(f"Falhou grafico {nome} {periodo}: {e}", file=sys.stderr)
+            return simbolo, periodo, None
+
+    with ThreadPoolExecutor(4) as ex:  # poucos por vez, para o Yahoo nao recusar
+        for simbolo, periodo, serie in ex.map(buscar, [(s, n, p, i) for s, n, _ in pedidos for p, i in PERIODOS]):
+            if serie:
+                bruto[simbolo][periodo] = serie
     series = {}
     for simbolo, nome, casas in pedidos:
         if simbolo == "BTC-USD":
@@ -474,20 +536,23 @@ def ataques_kaspersky(antigo):
 
 
 def main(destino):
-    usados, categorias = set(), []
-    for cid, nome, total, fontes in CATEGORIAS:
-        noticias = montar_categoria(fontes, total, usados)
-        print(f"{nome}: {len(noticias)} noticias")
-        categorias.append({"id": cid, "nome": nome, "noticias": noticias})
-    if not any(c["noticias"] for c in categorias):
-        print("Nenhuma noticia baixada; mantendo o arquivo anterior.", file=sys.stderr)
-        return 1
     antigo = {}  # se alguma fonte cair, mantem o que ja estava no arquivo
     try:
         with open(destino, encoding="utf-8") as f:
             antigo = json.load(f)
     except (OSError, ValueError):
         pass
+    adiantar({url for _, _, _, fontes in CATEGORIAS for _, url, _ in fontes} | {url for _, url, _ in FONTES_SEGURANCA} |
+             {GRADE_GLOBO, AVISOS_INMET, RIO_URL})
+    antigas = {c["id"]: c["noticias"] for c in antigo.get("categorias", [])}
+    vistos, categorias = [], []
+    for cid, nome, total, fontes in CATEGORIAS:
+        noticias = montar_categoria(fontes, total, vistos, antigas.get(cid, []))
+        print(f"{nome}: {len(noticias)} noticias")
+        categorias.append({"id": cid, "nome": nome, "noticias": noticias})
+    if not any(c["noticias"] for c in categorias):
+        print("Nenhuma noticia baixada; mantendo o arquivo anterior.", file=sys.stderr)
+        return 1
     nov = novela() or antigo.get("novela")
     bol = bolsas() or antigo.get("bolsas")
     alertas = alertas_inmet() or antigo.get("alertas")

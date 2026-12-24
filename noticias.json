@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T12:24:56.669291+00:00",
+ "atualizado": "2026-12-24T13:24:39.951240+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -149,13 +149,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.36,
-  "leitura": "2026-12-24 09:00",
+  "nivel": 1.31,
+  "leitura": "2026-12-24 10:00",
   "estagio": "Normalidade",
   "tendencia": "descendo",
-  "variacao3h": -0.37,
+  "variacao3h": -0.3,
   "historico": [
-   1.51,
    1.47,
    1.41,
    1.4,
@@ -178,11 +177,26 @@
    1.73,
    1.61,
    1.45,
-   1.36
+   1.36,
+   1.31
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
+  {
+   "titulo": "Agentes de IA contra 130 fornecedores de defesa",
+   "resumo": "A empresa de monitoramento Hunt.io descobriu quatro diretórios expostos de operadores onde agentes de IA conduziram a maior parte do ciclo de ataque contra alvos de defesa, aeroespacial e pesquisa nacional nos Estados…",
+   "link": "https://www.cisoadvisor.com.br/hunt-io-agentes-ia-130-fornecedores-defesa-aeroespaciais/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:29:38+00:00"
+  },
+  {
+   "titulo": "Correio americano confirma ataque cibernético",
+   "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
+   "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:18:09+00:00"
+  },
   {
    "titulo": "Galaxy A27 e A34 recebem patch de segurança de dezembro",
    "resumo": "Os Galaxy A27 e A34 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
@@ -196,6 +210,13 @@
    "link": "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones",
    "fonte": "Oficina da Net",
    "data": "2026-12-23T00:19:27+00:00"
+  },
+  {
+   "titulo": "Banco belga tira site do ar após ataque cibernético",
+   "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
+   "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-22T13:00:27+00:00"
   }
  ],
  "ataques": {
@@ -1634,11 +1655,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Postos terão até 2031 para modernizar bombas de combustíveis",
-     "resumo": "Novas regras buscam combater fraudes; 96% das bombas precisam ser adequadas",
-     "link": "https://www.poder360.com.br/poder-energia/postos-terao-ate-2031-para-modernizar-bombas-de-combustiveis/",
+     "titulo": "Zelensky pede que Rússia prolongue cessar-fogo até janeiro",
+     "resumo": "Presidente ucraniano defende trégua ininterrupta até o Natal ortodoxo; Kremlin diz que não há novas decisões sobre o acordo",
+     "link": "https://www.poder360.com.br/poder-internacional/zelensky-pede-que-russia-prolongue-cessar-fogo-ate-janeiro/",
      "fonte": "Poder360",
-     "data": "2026-12-24T12:23:43+00:00"
+     "data": "2026-12-24T13:17:22+00:00"
     },
     {
      "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
@@ -1648,11 +1669,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Bill Gates indica 5 livros para ler neste fim de ano",
-     "resumo": "Lista do cofundador da Microsoft reúne obras sobre ciência, liderança, a trajetória empresarial de Steve Jobs e relações humanas",
-     "link": "https://www.poder360.com.br/poder-cultura/bill-gates-indica-5-livros-para-ler-neste-fim-de-ano/",
+     "titulo": "Maioria crê que Lula cumprirá só parte das promessas, diz Datafolha",
+     "resumo": "Pesquisa mostra que 21% esperam que o petista cumpra a maioria dos compromissos de campanha e 25% acreditam que não cumprirá nenhum",
+     "link": "https://www.poder360.com.br/poder-governo/maioria-cre-que-lula-cumprira-so-parte-das-promessas-diz-datafolha/",
      "fonte": "Poder360",
-     "data": "2026-12-24T12:18:11+00:00"
+     "data": "2026-12-24T13:01:13+00:00"
     },
     {
      "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
@@ -1662,11 +1683,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Sam Altman propõe agência federal para regular IA nos EUA",
-     "resumo": "CEO da OpenAI defende órgão para estabelecer padrões de segurança, limitar capacidades de sistemas e coordenar regras internacionais",
-     "link": "https://www.poder360.com.br/poder-tech/sam-altman-propoe-agencia-federal-para-regular-ia-nos-eua/",
+     "titulo": "Número de petições no Supremo cresce 108% em 6 anos",
+     "resumo": "Por outro lado, houve queda de 31,25% na quantidade de inquéritos recebidos, categoria de processo com controles mais rígidos",
+     "link": "https://www.poder360.com.br/poder-justica/numero-de-peticoes-no-supremo-cresce-108-em-6-anos/",
      "fonte": "Poder360",
-     "data": "2026-12-24T11:54:24+00:00"
+     "data": "2026-12-24T13:00:35+00:00"
     },
     {
      "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
@@ -1676,11 +1697,11 @@
      "data": "2026-12-23T23:08:47+00:00"
     },
     {
-     "titulo": "EUA e China prorrogam acordo comercial de Busan por 6 meses",
-     "resumo": "Trégua tarifária será mantida até julho de 2027, apesar das tensões no setor de tecnologia",
-     "link": "https://www.poder360.com.br/poder-internacional/eua-e-china-prorrogam-acordo-comercial-de-busan-por-6-meses/",
+     "titulo": "Expectativa negativa para 4º mandato de Lula é recorde, diz Datafolha",
+     "resumo": "Pesquisa mostra que 35% esperam uma gestão ruim ou péssima, maior percentual entre presidentes eleitos na série histórica do instituto; 43% projetam um governo ótimo ou bom",
+     "link": "https://www.poder360.com.br/poder-governo/expectativa-negativa-para-4o-mandato-de-lula-e-recorde-diz-datafolha/",
      "fonte": "Poder360",
-     "data": "2026-12-24T11:11:56+00:00"
+     "data": "2026-12-24T12:55:01+00:00"
     }
    ]
   },
@@ -1710,11 +1731,11 @@
      "data": "2026-12-24T06:00:00+00:00"
     },
     {
-     "titulo": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-     "resumo": "Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia.",
-     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+     "titulo": "Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade",
+     "resumo": "A Justiça da Holanda determinou nesta quinta-feira (24) que a Meta suspenda imediatamente as vendas de seus óculos inteligentes no país.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/24/justica-da-holanda-manda-meta-suspender-vendas-de-oculos-inteligentes-por-risco-a-privacidade.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-24T08:00:00+00:00"
+     "data": "2026-12-24T13:03:03+00:00"
     },
     {
      "titulo": "Correio americano confirma ataque cibernético",
@@ -1738,11 +1759,11 @@
      "data": "2026-12-23T18:08:20+00:00"
     },
     {
-     "titulo": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
-     "resumo": "O presidente dos Estados Unidos, Donald Trump, não quis dizer se assinará um projeto de lei que reforçaria os controles sobre as exportações de chips avançados de IA, mas afirmou posteriormente que o país deveria vender…",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
+     "titulo": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+     "resumo": "Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia.",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-23T12:11:03+00:00"
+     "data": "2026-12-24T08:00:00+00:00"
     },
     {
      "titulo": "Banco belga tira site do ar após ataque cibernético",
@@ -1765,18 +1786,46 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips",
-     "resumo": "As bolsas da Ásia fecharam em alta generalizada nesta quinta-feira, 24, impulsionadas pela expectativa de que o presidente dos EUA, Donald Trump, vete um projeto de lei que restringiria as exportações de chips avançados…",
-     "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
+     "titulo": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
+     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) iniciará seu quarto mandato sob um cenário de maior desconfiança da população.",
+     "link": "https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/",
      "fonte": "Money Times",
-     "data": "2026-12-24T11:55:22+00:00"
+     "data": "2026-12-24T13:00:34+00:00"
     },
     {
-     "titulo": "As melhores ações de mídia e entretenimento interativo dos EUA segundo o Citi",
+     "titulo": "Tribunal holandês ordena que Meta pare de vender óculos inteligentes",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/as-melhores-acoes-de-midia-e-entretenimento-interativo-dos-eua-segundo-o-citi-2161062",
+     "link": "https://br.investing.com/news/stock-market-news/tribunal-holandes-ordena-que-meta-pare-de-vender-oculos-inteligentes-2161087",
      "fonte": "Investing.com",
-     "data": "2026-12-24T11:49:26+00:00"
+     "data": "2026-12-24T12:47:13+00:00"
+    },
+    {
+     "titulo": "CSN (CSNA3) vende ações em siderúrgica alemã avaliada em R$ 3,3 bilhões",
+     "resumo": "Transação representa mais um passo importante no programa de desinvestimentos e no ajuste da estrutura de capital da siderúrgica brasileira The post CSN (CSNA3) vende ações em siderúrgica alemã avaliada em R$ 3,3…",
+     "link": "https://www.seudinheiro.com/2026/empresas/csn-csna3-vende-acoes-em-siderurgica-alema-avaliada-em-r-33-bilhoes-julw/",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-24T12:31:29+00:00"
+    },
+    {
+     "titulo": "Grande SP: adolescente sobrevive a deslizamento; pai, mãe e avó morrem soterrados",
+     "resumo": "Apenas uma adolescente de 17 anos, identificada como Heloísa, foi resgatada com vida. The post Grande SP: adolescente sobrevive a deslizamento; pai, mãe e avó morrem soterrados appeared first on InfoMoney .",
+     "link": "https://www.infomoney.com.br/brasil/grande-sp-adolescente-sobrevive-a-deslizamento-pai-mae-e-avo-morrem-soterrados/",
+     "fonte": "InfoMoney",
+     "data": "2026-12-24T13:16:53+00:00"
+    },
+    {
+     "titulo": "Câmara do DF aprova projeto que cria empresa estatal para socorrer BRB",
+     "resumo": "A Câmara Legislativa do Distrito Federal (CLDF) aprovou, em segundo turno, o projeto de lei enviado pelo governo de Celina Leão (PP) que autoriza a criação de uma empresa pública distrital para assumir, administrar e…",
+     "link": "https://www.moneytimes.com.br/cldf-aprova-em-2o-turno-projeto-que-cria-empresa-para-socorrer-brb-com-17-votos-favoraveis/",
+     "fonte": "Money Times",
+     "data": "2026-12-24T12:30:00+00:00"
+    },
+    {
+     "titulo": "Arábia Saudita - Ações fecharam o pregão em queda e o Índice Tadawul All Share recuou 0,09%",
+     "resumo": "",
+     "link": "https://br.investing.com/news/stock-market-news/arabia-saudita--acoes-fecharam-o-pregao-em-queda-e-o-indice-tadawul-all-share-recuou-009-2161086",
+     "fonte": "Investing.com",
+     "data": "2026-12-24T12:45:21+00:00"
     },
     {
      "titulo": "Nature, brut, seco ou doce? Entenda os tipos de espumante e qual deles escolher para as festas",
@@ -1786,53 +1835,25 @@
      "data": "2026-12-24T12:01:00+00:00"
     },
     {
-     "titulo": "Bitcoin sobe acima de US$ 48 mil com petróleo e menor receio com computação quântica",
-     "resumo": "O sentimento dos investidores também foi impulsionado pela recuperação das ações de inteligência artificial The post Bitcoin sobe acima de US$ 48 mil com petróleo e menor receio com computação quântica appeared first on…",
-     "link": "https://www.infomoney.com.br/mercados/bitcoin-sobe-acima-de-us-48-mil-com-petroleo-e-menor-receio-com-computacao-quantica/",
+     "titulo": "EUA: tempestade de inverno causa transtornos em viagens; leste deverá ter inundações",
+     "resumo": "A umidade proveniente do Golfo do México e do Oceano Atlântico está elevando os níveis de vapor de água na atmosfera a patamares próximos aos recordes para o final de dezembro The post EUA: tempestade de inverno causa…",
+     "link": "https://www.infomoney.com.br/mundo/eua-tempestade-de-inverno-causa-transtornos-em-viagens-leste-devera-ter-inundacoes/",
      "fonte": "InfoMoney",
-     "data": "2026-12-24T12:21:30+00:00"
+     "data": "2026-12-24T13:07:30+00:00"
     },
     {
-     "titulo": "Catherine Pollard é a 1ª mulher da história a assumir o comando da ONU",
-     "resumo": "Catherine Pollard obteve aprovação na quarta-feira, 23, para liderar a ONU como secretária-geral interina por um período de dois meses.",
-     "link": "https://www.moneytimes.com.br/catherine-pollard-e-a-1a-mulher-da-historia-a-assumir-o-comando-da-onu/",
+     "titulo": "Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips",
+     "resumo": "As bolsas da Ásia fecharam em alta generalizada nesta quinta-feira, 24, impulsionadas pela expectativa de que o presidente dos EUA, Donald Trump, vete um projeto de lei que restringiria as exportações de chips avançados…",
+     "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
      "fonte": "Money Times",
-     "data": "2026-12-24T11:50:22+00:00"
+     "data": "2026-12-24T11:55:22+00:00"
     },
     {
-     "titulo": "Por que as ações da USA Rare Earth estão caindo hoje?",
+     "titulo": "Michael Burry aposta em construtora britânica Barratt Redrow",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-usa-rare-earth-estao-caindo-hoje-93CH-2161060",
+     "link": "https://br.investing.com/news/stock-market-news/michael-burry-aposta-em-construtora-britanica-barratt-redrow-2161081",
      "fonte": "Investing.com",
-     "data": "2026-12-24T11:49:22+00:00"
-    },
-    {
-     "titulo": "Vai à praia neste verão? Entenda o que significa a Bandeira Azul, que já está em 63 pontos do país",
-     "resumo": "Número é recorde no Brasil, e a lista ainda inclui 12 marinas; veja o que a bandeira exige, até onde ela vale e onde encontrá-la nesta temporada The post Vai à praia neste verão? Entenda o que significa a Bandeira Azul…",
-     "link": "https://www.seudinheiro.com/2026/lifestyle/vai-a-praia-neste-verao-entenda-o-que-significa-a-bandeira-azul-que-ja-esta-em-63-praias-do-pais-edvl/",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-24T11:16:00+00:00"
-    },
-    {
-     "titulo": "S&P 500 caminha para 2ª semana seguida de ganhos com recuperação de ações de IA",
-     "resumo": "Uma recuperação impulsionada pela tecnologia gerou uma forte virada para as ações, depois que o S&P 500 quase apagou seus ganhos para 2026 no início deste mês The post S&P 500 caminha para 2ª semana seguida de ganhos…",
-     "link": "https://www.infomoney.com.br/mercados/wall-street-sp-500-2a-semana-seguida-de-ganhos-com-recuperacao-de-acoes-de-ia/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-24T12:14:46+00:00"
-    },
-    {
-     "titulo": "CSN (CSNA3) vende ações da Stahlwerk Thüringen à Megasa por 550 milhões de euros",
-     "resumo": "A CSN (CSNA3) informou nesta quarta-feira, 23, que assinou um contrato para a venda da totalidade das ações da Stahlwerk Thüringen GmbH (SWT).",
-     "link": "https://www.moneytimes.com.br/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/",
-     "fonte": "Money Times",
-     "data": "2026-12-24T11:18:16+00:00"
-    },
-    {
-     "titulo": "Ações da MP Materials recuam após trégua comercial EUA-China",
-     "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-mp-materials-recuam-apos-tregua-comercial-euachina-93CH-2161059",
-     "fonte": "Investing.com",
-     "data": "2026-12-24T11:49:14+00:00"
+     "data": "2026-12-24T12:31:52+00:00"
     }
    ]
   },
@@ -1841,18 +1862,39 @@
    "nome": "Blumenau",
    "noticias": [
     {
+     "titulo": "Blumenau segue com água fraca em 12 bairros; Samae manda caminhões-pipa",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZW9xWWYxVkhMd3Y5cTFfeXVKU1pRbDZYdDRlZlVLaFlNNmZXNm0tTXBaeF9mbTNkTHA3ZmdVQjVMTFYzLVJvMVZpOURkTm9FZzJ0MUdCYkxvNFE2YnJNeGtKQTN0NUpiUmZ0MS1CdDl0VC1tUHVvQVJXcTg1dEhXZkNpRVNhZw?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-24T13:11:51+00:00"
+    },
+    {
+     "titulo": "Falta de água em Blumenau: Abastecimento em Blumenau nesta quinta-feira, dia 24.",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXdEekt5UGN4RmpuYndvR05oOFNQTHVOQzZES09uOGlXMWdSU2tfZVdBN3QwY3Z6TUJ4Y0VIM2txLUp2Y1lOWGdhQkJtaWJOUnBzbzR1MVlLTmhybk5FbTY5a09tY0s4eFFvTktGbkNieG8yeFBRTjBMdWxfRllfS3M0UlcwTjA1bVdsYk1NVEx3dk1IekpVTE9DUjAyWTN4YUs5ZjcyQkM?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-12-24T13:00:00+00:00"
+    },
+    {
+     "titulo": "Dupla é presa após roubo a residência em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUDB0S0lLRGhKNjJqMlV1VDNMR3ZTd3VJRER6X3RBOXpzWDJoVnJhRnpvcmtVLUdKSEVvVTRibVJBaGJBVlVSZTQyS09xd1lMZjhGeWRJblY3NXpYTV9QR3J0bHM5TlVpUk4wWFJSRi1COFRnTENfdlQtT0l5NEg5R2VQbEJqdk5JWTFNSXM1dw?oc=5",
+     "fonte": "Jornal de Pomerode",
+     "data": "2026-12-24T12:37:03+00:00"
+    },
+    {
+     "titulo": "Veja os acidentes atendidos pela Guarda de Trânsito de Blumenau, nas últimas 24h (das 5h do dia 23/12/26 às 5h do dia 24/12/26).",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeG9DV09XODd5M21xc1YzcThneGtjbnRVbnBBcUpiZjJSUkZxZ0hRc0ZicGdrZVA1R2FKNm5sZjN5NEVwVmtqbTlMM01iOFREVW53eHZIV1JyaHlnN0plQWo4Wi1jb01qNXJXYkMzR3NZMmlzdUE1RzZaaHcyallfc0FWNFJQZ3R3dnRFLV9rTmt0ZjgwZ2JDbFQzcUozYkRGN1BPcUtVaS0tRjRHMHNMbFk5ZFlsNWpMaDZYVFk3Zmc4cUxla3NSOElUczJsd3loaDVVWlhmU3VfcDY4TXZZYUlHOWJHNDQ?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-12-24T12:15:00+00:00"
+    },
+    {
      "titulo": "Terror em Blumenau: casal é amarrado durante assalto e criminosos são presos após troca de tiros com a PM",
      "resumo": "",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMzEwZGNWQ3FfU2J1LWVuZUFoeThJbzdCdXdvdlFHY2tHbWZXV0hfY0JaLXBNb25pN3ljLTNGSmVBRDAwUXVOS3I1c0VnYUtadlctQ0xpRmtlYWl3cE5CUl9qTHNtN0JSQlpEck9VbzhhQk9CdVpvekFZZzQzTU5SX19DNGZleF9OQndlM3RoX2tPVHdESkxnbGNDMVpFN2dSdjBOemZ6QUwzeWhkbDhUZkpZQWk2bHloVy1rai13UWNteUVwVHlKNjg0MnZRVmZBaGN3dG4xYnRDMFFX?oc=5",
      "fonte": "AJ Notícias",
      "data": "2026-12-24T12:05:19+00:00"
-    },
-    {
-     "titulo": "Blumenau pode registrar 41°C nesta quinta-feira em meio à onda de calor",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGNMS0pGN1R3WngzZzY3OUtrWmdHMURRdmVUaUZDc2xNSy1xTXhvdEwyUTU1SDFVbm13M2d6X192Y3c1N25IMGIwRUNBMW5qTkZkSTFGNlFmOXBvMVVnNDlJSWtGTVYyOHRBS3B3V2VyMmZSUE9oN0p4VkZSZGZaODZ1aFdtcXRNMmloX0dkSzl6TmZ0cW9NSG9yQ3hoVmM2WFl5dGxnTDZ2UnNiRHdDUw?oc=5",
-     "fonte": "AJ Notícias",
-     "data": "2026-12-24T11:46:18+00:00"
     },
     {
      "titulo": "Uma noite de luz, música e fé: um vídeo especial de Natal em Blumenau",
@@ -1867,34 +1909,6 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX05JZWU2NzBKcEZKUXlfUVVRamczWUZ1T3oxemRnOUxwRV9iUE1GRjlJM0cybVQyN3pZRDRvNUlxMlpsU3E2TUgtb2RoQVVwMndTZXZCZVFLWHZjTXZiTG9iSDd3S3BDQWdtSXJqc2JFV29pWEw2Nkc3RndkUVgwYnEta1VXRVpEV1hmQzFZZkJRcmdtSVl5bFAwUll5YTZtQ3hERGZZTExDeGQ4NlJOQTVXNlR5YlMwY3lMOTNPRk1JSzRLTEYwckJVai1yOVFEc3pF?oc=5",
      "fonte": "Jornal do Comércio",
      "data": "2026-12-24T11:00:22+00:00"
-    },
-    {
-     "titulo": "Coleta especial em Blumenau muda e, a partir de agora, será feita mediante agendamento.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWlptN1d0S29nSUc4cjBjZlFVTnozcklrM093ZEtWcE9ZLVJGVnZ5eWRFZU5SbklWcmFiSy16Ql85QmFMQUN2SnZYWmJMOVktZndDd1ZMY3dyRUtrcF9KOVFLTE9DN2pYUFVCcExqLVdLWnI1b3habVpqdXF1Ym5UNE43amItQmp1MEFhU01ycExUQThsZldTMW5zaHNRbUdsUjJrUkdFcVRKbDdpa01ZMm1QRnU?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-24T10:30:00+00:00"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para Blumenau (SC): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQamhvV0hvU0xMYVctX1NJeEg4bGxEWU83WndNMjloUzdBcmhZZzhvcU1RM2lSdEtlMWRkZWFHT0tzdXA5d2tXdDdqTmc3MHV4cDEtb2dKYzg5eGk2bHY5MlFjUm1rNEQxR0dMOXllcnNpQ0Zwb1dyM0hsTVJCRjI1SFdXUmFQd0VmY1JkZS0zVmVuODRWUWNhaGpJUU5PVERvU3dpOXJRRjhoX190dFJTWU8xS1B2QXVuNnJKaF9IY1ZfaUxhbk42bk5vYVowQ1hfdmlDMmd1Q18yS0tTb3BENnRadDhZVWc3UktETUFoWE5SZjBQQ09EbmxVdDVoYklWZVozaV9uTlM1VVFoS3RyWXB5SWtXU3RoQ1lWZjFyLUF2V0NtV1hOdDgxVkxIRWdHZDFqYU1B0gHEAkFVX3lxTFBtRXB2WlpaMEFybXIwQWdZTi04SUdxX1lvVnJXU2JIM0FHWmVrZ1BMaTF6MU1lc0tYZkpHMXFNYXd5Tl9ibjc4ZDlmVTNTM2hUSXBuMGZhQWEzZkVKR0E0TkNZYmp2X3FEcGdNdzhXZXNBdkdteW1zN2p4UTFRVzRIM3lIcUszQUt0WmV2R3RzVmowZUZCT29qaGd1MXNwTXpzN0Yzb1hFVHZTbkRQNExLYkx2YlNpUmh1YmI5S1F2ZU1XZTZmSmQ4bmpJNXprbVRaX3c2Qml0REVGOGl2N1lDX1JsR0QyOGlmLTVYcXlMWGRIY0FRSHh4eWNkSnpiM3p3NmhKcVhIb0FJUXA4dzZoeTJqb1JsSUFDOHFUc3JvQU5CTXJMRGhrVC1jMEt3Z1FYWUlEMkNKcUN1MzBybU1fQjFsYQ?oc=5",
-     "fonte": "G1",
-     "data": "2026-12-24T05:13:24+00:00"
-    },
-    {
-     "titulo": "Lotofácil 3862: aposta de Blumenau acerta e leva R$ 413 mil",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51QnJxS0lhemhsQktmamdlX1YtdDZmQnRtMFVhaXRkMUpMcnc2UlVJWXZVR3gzNy1xeEQwTjVqTm9ja0Rmc2VObXlURlR2SjJDWm5uRDFwWkY2Njg?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-24T04:24:08+00:00"
-    },
-    {
-     "titulo": "Trilha atrás de shopping e refúgios naturais para fugir do calor: veja o que fazer em Blumenau no verão e conheça cinco parques de entrada gratuita",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZlVQbUdINTZxb2xHWEFXYzFlSXlTeVIxT2dUV2tRWVljNkpwUm5FSGRfMDg1SW9rVnczQ3U4SEVJSmFkdkRVTl80dFRNMTdhN3hZX05oSUhILWFITnFrMlBJQUxEN2t2bFYwLXVLaDE5UVV4bFNaeEpkUmZtX0VraG1ScDVuYWFMVTgxRGpCVDBOVGJkajBhRzVuWE1YVVA1SGhJbC1EU01KbEI1UXNvdURFRmNIZGZVTXNFOGtvYjNjbE1jWTgzR2hoeU9aLTZyeW9HRmJick1hM01IOTFLQU0yVVNac0NIMzNBTkVTUm9rdFBjQnRVMDc2Q3ctcHAxbnJfcGZoR2s?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-24T00:57:10+00:00"
     }
    ]
   },
@@ -1917,11 +1931,11 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Balneário Camboriú arrecada R$ 190,7 milhões em ISS e tem saldo recorde de empresas",
+     "titulo": "Balneário Camboriú registra recorde na abertura de empresas e crescimento de 11,48% na arrecadação do ISS",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMkJtSW9NMlV6cm9GeklsYnhQa2hUN0NjN3ZGME5TRWhnWlFQZGhjVXdYcG5BTTRUWWpWRk93aWRwaEJ4T1BXSkU2all3M3ZfWTFlcEZLUDJFNHdZV0ljZGpYYjJwVFg0a0J5TXBCd09NTDlqRzc4ZXlqaFBVU1U0WHZzMDdMa28?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-24T12:13:17+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVVlpU0txV1VYckdlWUlLQW1tV1hiWWZyZkQ1NFg4SElNQThWSExyZENmamxqR05Pd2NnZkc3Vk1ZT0U1cmZuTURFSEd5TS1DRWVXRHVHNDE4N2lMVXNpbGNFTktjVVdwLUl5VXJhTjYzOXpjb01SNkxvNDQ5MS1WMi1rYzJETU5PR1JlaWJZWG1kR05pU0JuSDUyeXY1eGtSdTRhbE9IZUJzLUU2SGRjSGNHQzJfMGhhd1cxVDdIV0lxV2E1c2JkTGN5SDktSjZOWV91aw?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-24T13:17:00+00:00"
     },
     {
      "titulo": "Homem é preso por furto em creche de Balneário Camboriú",
@@ -1938,11 +1952,11 @@
      "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "Balneário Camboriú registra sensação térmica de 47,6°C nesta quarta-feira",
+     "titulo": "Balneário Camboriú registra quase 10 mil novas empresas e aumento de 11,48% no ISS",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWlsdW5CYTU1ajNqczRzeDU4Z1ByY2Z4eXBVcW45QU5LM0xZTmpGSmdfeGdWVTlGb2d0ejZTVmVudEdOZktySFZrZklSY1VuZHhpc2pZUS04LUpLbmNfTERiaDYzLUNaRVlOZU9BNXQtQUw4ZFFHd1ZNMVNCZnRGeENLVWdYOVNDYlc1eGZUSk91Y0U3eWNoM0FtalFlVGJSODV5SEtGV2kxX1U?oc=5",
-     "fonte": "Notícia Já",
-     "data": "2026-12-24T12:11:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYWVVeGNLcTlwWFEyQ3ZvVXY0aDFFOFJTa0pZMl9QbkttQXZGX1ZtdWR1RXpaTDd1d3BUZGVIcS1DTTd6Y0x4c3JGUTFPQ2FtRkhlY0w4b1gwMi1MU1FBTWtYeWM0Qm1IelJLYmpwQzByY2JUNzF0bVBQdktlT2E4dFFIb3BaVFlsaWxmV0t4Y21pWHJ0bHNabXhlazN3bE1yTHZxcTZhc0RjS2JBQVdpNkxZT3VvdVZRdFZsNDBralZOOWVQSnN5THpkTl8?oc=5",
+     "fonte": "Santa Catarina em Pauta",
+     "data": "2026-12-24T13:08:00+00:00"
     },
     {
      "titulo": "Navio com quase 4 mil passageiros chega a BC na véspera de Natal",
@@ -1959,11 +1973,11 @@
      "data": "2026-12-24T02:45:59+00:00"
     },
     {
-     "titulo": "Pátio de veículos apreendidos tem quase 1,5 mil carros e motos no Bairro Tabuleiro",
+     "titulo": "Navegantes, Balneário Piçarras, BC, Penha e Itajaí têm pontos próprios pra banho",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdDhaWFZSUzV1b2pMeFd5T0ZSek5oeUlEcUd3azIzSXhOTnhTbHhOU01CNTVQeG5zM0YycW9xdDRtM244MEZsOU14VGNJVmNiSU5vdDJyb2JWcXN5UkJTa0I3SVNDeHR0Wm51bWpZRDIyZ1piZHhna0p6QmItUGY4Vl9kblRqcGo0RllQS2h6MXZqVHJERXgwdW0weUtfVVZJUXMzOVI0bVhGZjJ5TnhXOA?oc=5",
-     "fonte": "Página 3",
-     "data": "2026-12-24T12:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNnFTQndfYW1oTXdnYU1TT2YwVUZWYXdvZlU1V0Y0TTVxTzFNNjNVSzJCaFY2czhKaEVqNVR1NWFJNnl3cDRJTDBLMktWRk5PbHliLU1xa2tGamhYNl9ZTV9ramp2MklwMzVBZ3RWZmhxMHQxRld2aHh4VksxWmVnLVBMVkJuT1RBYmJyVDlxVzZpMkllNzBSYUF5bkduSWU2Q2Y0Yjc3Yjg2cXY4ZUVIdHFmQQ?oc=5",
+     "fonte": "Nos Bastidores do Pier",
+     "data": "2026-12-24T12:59:13+00:00"
     },
     {
      "titulo": "PM apreende 260 frascos de lança-perfume e prende mulher em Camboriú",

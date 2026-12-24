@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T11:24:28.766251+00:00",
+ "atualizado": "2026-12-24T12:24:56.669291+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -128,20 +128,10 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-25 00:00",
-    "fim": "2026-12-26 23:59",
+    "inicio": "2026-12-26 00:00",
+    "fim": "2026-12-28 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
-    ]
-   },
-   {
-    "tipo": "Tempestade",
-    "severidade": "Perigo",
-    "cor": "#F96602",
-    "inicio": "2026-12-26 00:00",
-    "fim": "2026-12-26 23:59",
-    "riscos": [
-     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
     ]
    }
   ],
@@ -150,32 +140,21 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-25 00:00",
-    "fim": "2026-12-26 23:59",
+    "inicio": "2026-12-26 00:00",
+    "fim": "2026-12-28 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
-    ]
-   },
-   {
-    "tipo": "Tempestade",
-    "severidade": "Perigo",
-    "cor": "#F96602",
-    "inicio": "2026-12-26 00:00",
-    "fim": "2026-12-26 23:59",
-    "riscos": [
-     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
     ]
    }
   ]
  },
  "rio": {
-  "nivel": 1.45,
-  "leitura": "2026-12-24 08:00",
+  "nivel": 1.36,
+  "leitura": "2026-12-24 09:00",
   "estagio": "Normalidade",
   "tendencia": "descendo",
   "variacao3h": -0.37,
   "historico": [
-   1.57,
    1.51,
    1.47,
    1.41,
@@ -198,25 +177,12 @@
    1.82,
    1.73,
    1.61,
-   1.45
+   1.45,
+   1.36
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
-  {
-   "titulo": "Agentes de IA contra 130 fornecedores de defesa",
-   "resumo": "A empresa de monitoramento Hunt.io descobriu quatro diretórios expostos de operadores onde agentes de IA conduziram a maior parte do ciclo de ataque contra alvos de defesa, aeroespacial e pesquisa nacional nos Estados…",
-   "link": "https://www.cisoadvisor.com.br/hunt-io-agentes-ia-130-fornecedores-defesa-aeroespaciais/",
-   "fonte": "CISO Advisor",
-   "data": "2026-12-24T00:29:38+00:00"
-  },
-  {
-   "titulo": "Correio americano confirma ataque cibernético",
-   "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
-   "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
-   "fonte": "CISO Advisor",
-   "data": "2026-12-24T00:18:09+00:00"
-  },
   {
    "titulo": "Galaxy A27 e A34 recebem patch de segurança de dezembro",
    "resumo": "Os Galaxy A27 e A34 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
@@ -230,13 +196,6 @@
    "link": "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones",
    "fonte": "Oficina da Net",
    "data": "2026-12-23T00:19:27+00:00"
-  },
-  {
-   "titulo": "Banco belga tira site do ar após ataque cibernético",
-   "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
-   "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
-   "fonte": "CISO Advisor",
-   "data": "2026-12-22T13:00:27+00:00"
   }
  ],
  "ataques": {
@@ -1613,11 +1572,11 @@
      "data": "2026-12-24T09:49:03+00:00"
     },
     {
-     "titulo": "Quem são os cristãos que não comemoram o Natal?",
-     "resumo": "Se é praticamente consenso que Jesus existiu enquanto figura histórica, da mesma forma se entende que a data de seu nascimento é incerta. Não há nenhum documento ou texto antigo no qual conste seu aniversário.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/quem-sao-os-cristaos-que-nao-comemoram-o-natal.ghtml",
+     "titulo": "De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender",
+     "resumo": "Merry Christmas, Feliz Navidad, Joyeux Noël, 聖誕快樂, Frohe Weihnachten! Ou... Feliz Natal para você! Muitas tradições relativas ao Natal e ao Ano Novo podem ser encontradas em todo o mundo, como o Papai Noel e seu casaco…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/de-monstros-a-caixoes-as-tradicoes-de-natal-e-ano-novo-que-vao-te-surpreender.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-24T10:31:36+00:00"
+     "data": "2026-12-24T11:37:21+00:00"
     },
     {
      "titulo": "Steinmeier: \"Democracia alemã é mais forte do que muitos pensam\"",
@@ -1627,18 +1586,11 @@
      "data": "2026-12-24T11:02:00+00:00"
     },
     {
-     "titulo": "De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender",
-     "resumo": "Natal é muito mais que apenas o Papai Noel! A BBC mostra como pessoas de todo o mundo comemoram as festas de final de ano.",
-     "link": "https://www.bbc.com/portuguese/articles/cmlyy6dwxlxlo?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-12-24T11:18:31+00:00"
-    },
-    {
-     "titulo": "Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
-     "resumo": "Basta passear no mês de dezembro por qualquer um dos concorridos bairros da capital japonesa, Tóquio, para perceber que o Natal está chegando.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/como-e-o-natal-no-japao-onde-a-noite-de-24-de-dezembro-parece-o-dia-dos-namorados.ghtml",
+     "titulo": "Quem são os cristãos que não comemoram o Natal?",
+     "resumo": "Se é praticamente consenso que Jesus existiu enquanto figura histórica, da mesma forma se entende que a data de seu nascimento é incerta. Não há nenhum documento ou texto antigo no qual conste seu aniversário.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/quem-sao-os-cristaos-que-nao-comemoram-o-natal.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-24T09:00:00+00:00"
+     "data": "2026-12-24T10:31:36+00:00"
     },
     {
      "titulo": "Como a inteligência artificial impulsionou as fake news em 2026",
@@ -1655,11 +1607,18 @@
      "data": "2026-12-24T10:44:45+00:00"
     },
     {
-     "titulo": "Atentado a bomba deixa ao menos 27 mortos no Paquistão",
-     "resumo": "Pelo menos 27 pessoas morreram e 37 ficaram feridas em um suposto atentado suicida no noroeste do Paquistão nesta quinta-feira (24), segundo as autoridades locais.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/atentado-a-bomba-no-paquistao.ghtml",
+     "titulo": "Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
+     "resumo": "Basta passear no mês de dezembro por qualquer um dos concorridos bairros da capital japonesa, Tóquio, para perceber que o Natal está chegando.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/como-e-o-natal-no-japao-onde-a-noite-de-24-de-dezembro-parece-o-dia-dos-namorados.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-24T08:02:38+00:00"
+     "data": "2026-12-24T09:00:00+00:00"
+    },
+    {
+     "titulo": "Finlândia abate objeto voador proveniente da Rússia",
+     "resumo": "Artefato foi neutralizado a mais de 200 quilômetros da fronteira. Autoridades não detalharam se era drone ou míssil, nem se carregava explosivos. Tensão no espaço aéreo tornou-se comum por causa da guerra na Ucrânia.",
+     "link": "https://www.dw.com/pt-br/finlândia-abate-objeto-voador-proveniente-da-rússia/a-80289957?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-12-23T21:03:00+00:00"
     }
    ]
   },
@@ -1675,25 +1634,25 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "EUA e China prorrogam acordo comercial de Busan por 6 meses",
-     "resumo": "Trégua tarifária será mantida até julho de 2027, apesar das tensões no setor de tecnologia",
-     "link": "https://www.poder360.com.br/poder-economia/eua-e-china-prorrogam-acordo-comercial-de-busan-por-6-meses/",
+     "titulo": "Postos terão até 2031 para modernizar bombas de combustíveis",
+     "resumo": "Novas regras buscam combater fraudes; 96% das bombas precisam ser adequadas",
+     "link": "https://www.poder360.com.br/poder-energia/postos-terao-ate-2031-para-modernizar-bombas-de-combustiveis/",
      "fonte": "Poder360",
-     "data": "2026-12-24T11:11:56+00:00"
+     "data": "2026-12-24T12:23:43+00:00"
     },
     {
      "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
-     "resumo": "Agora no g1 A 12 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) já anunciou 18 nomes que vão compor o primeiro escalão do governo federal no próximo mandato, a partir de 5 de janeiro.",
+     "resumo": "Agora no g1 Governo Lula define novos nomes para ministérios e anuncia equipe econômica A 12 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) já anunciou 18 nomes que vão compor o primeiro…",
      "link": "https://g1.globo.com/politica/noticia/2026/12/24/lula-ja-anunciou-18-ministros-do-proximo-governo-veja-nomes-confirmados-pelo-presidente.ghtml",
      "fonte": "g1 Política",
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Sobe para 3 o número de mortos em desabamento em Franco da Rocha",
-     "resumo": "Corpo de Reginaldo de Oliveira Silva, de 45 anos, foi localizado na madrugada desta 5ª feira (24.dez)",
-     "link": "https://www.poder360.com.br/poder-brasil/sobe-para-3-o-numero-de-mortos-em-desabamento-em-franco-da-rocha/",
+     "titulo": "Bill Gates indica 5 livros para ler neste fim de ano",
+     "resumo": "Lista do cofundador da Microsoft reúne obras sobre ciência, liderança, a trajetória empresarial de Steve Jobs e relações humanas",
+     "link": "https://www.poder360.com.br/poder-cultura/bill-gates-indica-5-livros-para-ler-neste-fim-de-ano/",
      "fonte": "Poder360",
-     "data": "2026-12-24T10:57:49+00:00"
+     "data": "2026-12-24T12:18:11+00:00"
     },
     {
      "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
@@ -1703,11 +1662,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Fazenda na China usa LEDs para antecipar colheita de uvas",
-     "resumo": "Projeto de 20 hectares no sul do país recorre a luzes vermelha e azul para compensar dias curtos e colher a fruta em abril de 2027",
-     "link": "https://www.poder360.com.br/poder-china/fazenda-na-china-usa-leds-para-antecipar-colheita-de-uvas/",
+     "titulo": "Sam Altman propõe agência federal para regular IA nos EUA",
+     "resumo": "CEO da OpenAI defende órgão para estabelecer padrões de segurança, limitar capacidades de sistemas e coordenar regras internacionais",
+     "link": "https://www.poder360.com.br/poder-tech/sam-altman-propoe-agencia-federal-para-regular-ia-nos-eua/",
      "fonte": "Poder360",
-     "data": "2026-12-24T09:00:51+00:00"
+     "data": "2026-12-24T11:54:24+00:00"
     },
     {
      "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
@@ -1717,11 +1676,11 @@
      "data": "2026-12-23T23:08:47+00:00"
     },
     {
-     "titulo": "Vai viajar? Mapa mostra trechos mais mortais das rodovias federais",
-     "resumo": "Levantamento do Poder360 mapeou mais de 212 mil acidentes em 3 anos; consulte os registros por rodovia e Estado",
-     "link": "https://www.poder360.com.br/poder-brasil/vai-viajar-mapa-mostra-trechos-mais-mortais-das-rodovias-federais/",
+     "titulo": "EUA e China prorrogam acordo comercial de Busan por 6 meses",
+     "resumo": "Trégua tarifária será mantida até julho de 2027, apesar das tensões no setor de tecnologia",
+     "link": "https://www.poder360.com.br/poder-internacional/eua-e-china-prorrogam-acordo-comercial-de-busan-por-6-meses/",
      "fonte": "Poder360",
-     "data": "2026-12-24T09:00:37+00:00"
+     "data": "2026-12-24T11:11:56+00:00"
     }
    ]
   },
@@ -1737,11 +1696,11 @@
      "data": "2026-12-24T00:29:38+00:00"
     },
     {
-     "titulo": "Claro, TIM e Vivo reforçam redes para as festas de fim de ano",
-     "resumo": "Operadoras terão equipes de plantão para monitorar a conexão durante o Natal e o Réveillon. Claro, TIM e Vivo reforçam redes para as festas de fim de ano",
-     "link": "https://tecnoblog.net/noticias/claro-tim-e-vivo-reforcam-redes-para-as-festas-de-fim-de-ano/",
+     "titulo": "Galaxy Watch 9 (44 mm) chega a 57% OFF e traz novo Snapdragon Wear Elite",
+     "resumo": "Galaxy Watch 9 BT (44 mm) com treinos especializados e chip Snapdragon atinge o menor preço que já vimos, com desconto de 57% no Pix no Mercado Livre Galaxy Watch 9 (44 mm) chega a 57% OFF e traz novo Snapdragon Wear…",
+     "link": "https://tecnoblog.net/achados/galaxy-watch-9-44-mm-chega-a-57-off-e-traz-novo-snapdragon-wear-elite/",
      "fonte": "Tecnoblog",
-     "data": "2026-12-23T20:31:25+00:00"
+     "data": "2026-12-24T12:05:49+00:00"
     },
     {
      "titulo": "Por quanto tempo as empresas podem guardar seus dados pessoais?",
@@ -1765,11 +1724,11 @@
      "data": "2026-12-24T00:18:09+00:00"
     },
     {
-     "titulo": "Calor faz venda de ar-condicionado saltar 85% na web; buscas sobem 30%",
-     "resumo": "Dados exclusivos mostram aceleração nos últimos dois dias. No Google, as buscas pelo produto subiram 120% no Rio de Janeiro em 90 dias. Calor faz venda de ar-condicionado saltar 85% na web; buscas sobem 30%",
-     "link": "https://tecnoblog.net/noticias/calor-faz-venda-de-ar-condicionado-saltar-85-na-web-buscas-sobem-30/",
+     "titulo": "Claro, TIM e Vivo reforçam redes para as festas de fim de ano",
+     "resumo": "Operadoras terão equipes de plantão para monitorar a conexão durante o Natal e o Réveillon. Claro, TIM e Vivo reforçam redes para as festas de fim de ano",
+     "link": "https://tecnoblog.net/noticias/claro-tim-e-vivo-reforcam-redes-para-as-festas-de-fim-de-ano/",
      "fonte": "Tecnoblog",
-     "data": "2026-12-23T19:16:22+00:00"
+     "data": "2026-12-23T20:31:25+00:00"
     },
     {
      "titulo": "ARTEX: arquivos revelam operação automatizada de coleta de credenciais",
@@ -1793,11 +1752,11 @@
      "data": "2026-12-22T13:00:27+00:00"
     },
     {
-     "titulo": "Governo lança plataforma gratuita para encontrar editais de pesquisa",
-     "resumo": "Ferramenta usa IA para cruzar o perfil acadêmico de pesquisadores com chamadas de financiamento. Governo lança plataforma gratuita para encontrar editais de pesquisa",
-     "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
+     "titulo": "Calor faz venda de ar-condicionado saltar 85% na web; buscas sobem 30%",
+     "resumo": "Dados exclusivos mostram aceleração nos últimos dois dias. No Google, as buscas pelo produto subiram 120% no Rio de Janeiro em 90 dias. Calor faz venda de ar-condicionado saltar 85% na web; buscas sobem 30%",
+     "link": "https://tecnoblog.net/noticias/calor-faz-venda-de-ar-condicionado-saltar-85-na-web-buscas-sobem-30/",
      "fonte": "Tecnoblog",
-     "data": "2026-12-23T18:36:35+00:00"
+     "data": "2026-12-23T19:16:22+00:00"
     }
    ]
   },
@@ -1806,18 +1765,46 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "CSN (CSNA3) vende ações da Stahlwerk Thüringen à Megasa por 550 milhões de euros",
-     "resumo": "A CSN (CSNA3) informou nesta quarta-feira, 23, que assinou um contrato para a venda da totalidade das ações da Stahlwerk Thüringen GmbH (SWT).",
-     "link": "https://www.moneytimes.com.br/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/",
+     "titulo": "Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips",
+     "resumo": "As bolsas da Ásia fecharam em alta generalizada nesta quinta-feira, 24, impulsionadas pela expectativa de que o presidente dos EUA, Donald Trump, vete um projeto de lei que restringiria as exportações de chips avançados…",
+     "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
      "fonte": "Money Times",
-     "data": "2026-12-24T11:18:16+00:00"
+     "data": "2026-12-24T11:55:22+00:00"
     },
     {
-     "titulo": "Por que as ações da Abivax estão subindo hoje?",
+     "titulo": "As melhores ações de mídia e entretenimento interativo dos EUA segundo o Citi",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-abivax-estao-subindo-hoje-93CH-2161033",
+     "link": "https://br.investing.com/news/stock-market-news/as-melhores-acoes-de-midia-e-entretenimento-interativo-dos-eua-segundo-o-citi-2161062",
      "fonte": "Investing.com",
-     "data": "2026-12-24T09:19:12+00:00"
+     "data": "2026-12-24T11:49:26+00:00"
+    },
+    {
+     "titulo": "Nature, brut, seco ou doce? Entenda os tipos de espumante e qual deles escolher para as festas",
+     "resumo": "Sommeliers explicam o que cada classificação diz sobre o açúcar, por que o seco é mais doce que o brut e qual estilo servir em cada momento das festas The post Nature, brut, seco ou doce? Entenda os tipos de espumante e…",
+     "link": "https://www.seudinheiro.com/2026/lifestyle/nature-brut-seco-ou-doce-entenda-os-tipos-de-espumante-e-qual-deles-escolher-para-as-festas-edvl/",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-24T12:01:00+00:00"
+    },
+    {
+     "titulo": "Bitcoin sobe acima de US$ 48 mil com petróleo e menor receio com computação quântica",
+     "resumo": "O sentimento dos investidores também foi impulsionado pela recuperação das ações de inteligência artificial The post Bitcoin sobe acima de US$ 48 mil com petróleo e menor receio com computação quântica appeared first on…",
+     "link": "https://www.infomoney.com.br/mercados/bitcoin-sobe-acima-de-us-48-mil-com-petroleo-e-menor-receio-com-computacao-quantica/",
+     "fonte": "InfoMoney",
+     "data": "2026-12-24T12:21:30+00:00"
+    },
+    {
+     "titulo": "Catherine Pollard é a 1ª mulher da história a assumir o comando da ONU",
+     "resumo": "Catherine Pollard obteve aprovação na quarta-feira, 23, para liderar a ONU como secretária-geral interina por um período de dois meses.",
+     "link": "https://www.moneytimes.com.br/catherine-pollard-e-a-1a-mulher-da-historia-a-assumir-o-comando-da-onu/",
+     "fonte": "Money Times",
+     "data": "2026-12-24T11:50:22+00:00"
+    },
+    {
+     "titulo": "Por que as ações da USA Rare Earth estão caindo hoje?",
+     "resumo": "",
+     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-usa-rare-earth-estao-caindo-hoje-93CH-2161060",
+     "fonte": "Investing.com",
+     "data": "2026-12-24T11:49:22+00:00"
     },
     {
      "titulo": "Vai à praia neste verão? Entenda o que significa a Bandeira Azul, que já está em 63 pontos do país",
@@ -1827,53 +1814,25 @@
      "data": "2026-12-24T11:16:00+00:00"
     },
     {
-     "titulo": "Itamaraty repudia possibilidade de ação militar dos EUA em Cuba",
-     "resumo": "Na segunda, 21, a presidente do México, Claudia Sheinbaum, já havia se manifestado de forma contrária a uma intervenção militar The post Itamaraty repudia possibilidade de ação militar dos EUA em Cuba appeared first on…",
-     "link": "https://www.infomoney.com.br/mundo/itamaraty-repudia-possibilidade-de-acao-militar-dos-eua-em-cuba/",
+     "titulo": "S&P 500 caminha para 2ª semana seguida de ganhos com recuperação de ações de IA",
+     "resumo": "Uma recuperação impulsionada pela tecnologia gerou uma forte virada para as ações, depois que o S&P 500 quase apagou seus ganhos para 2026 no início deste mês The post S&P 500 caminha para 2ª semana seguida de ganhos…",
+     "link": "https://www.infomoney.com.br/mercados/wall-street-sp-500-2a-semana-seguida-de-ganhos-com-recuperacao-de-acoes-de-ia/",
      "fonte": "InfoMoney",
-     "data": "2026-12-24T11:22:40+00:00"
+     "data": "2026-12-24T12:14:46+00:00"
     },
     {
-     "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
-     "resumo": "A Agência Nacional de Energia Elétrica (Aneel) anunciou nesta quarta-feira, 23, a manutenção da bandeira tarifária verde para a conta de energia em janeiro de 2027.",
-     "link": "https://www.moneytimes.com.br/janeiro-tera-bandeira-tarifaria-verde-sem-custo-extra-na-conta-de-luz/",
+     "titulo": "CSN (CSNA3) vende ações da Stahlwerk Thüringen à Megasa por 550 milhões de euros",
+     "resumo": "A CSN (CSNA3) informou nesta quarta-feira, 23, que assinou um contrato para a venda da totalidade das ações da Stahlwerk Thüringen GmbH (SWT).",
+     "link": "https://www.moneytimes.com.br/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/",
      "fonte": "Money Times",
-     "data": "2026-12-24T11:14:01+00:00"
+     "data": "2026-12-24T11:18:16+00:00"
     },
     {
-     "titulo": "Ações da Andrada Mining disparam 40% após proposta de aquisição",
+     "titulo": "Ações da MP Materials recuam após trégua comercial EUA-China",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-andrada-mining-disparam-40-apos-proposta-de-aquisicao-93CH-2161032",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-da-mp-materials-recuam-apos-tregua-comercial-euachina-93CH-2161059",
      "fonte": "Investing.com",
-     "data": "2026-12-24T09:17:04+00:00"
-    },
-    {
-     "titulo": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa",
-     "resumo": "Levantamento da Quantum mostra as 10 maiores pagadoras do índice, mas quem lidera em bilhões não é quem deu o maior retorno ao acionista.",
-     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-24T11:00:00+00:00"
-    },
-    {
-     "titulo": "Congresso cria comissão para monitorar proteção de dados, IA e segurança cibernética",
-     "resumo": "A Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER) terá 22 integrantes The post Congresso cria comissão para monitorar proteção de dados, IA e segurança…",
-     "link": "https://www.infomoney.com.br/politica/congresso-cria-comissao-para-monitorar-protecao-de-dados-ia-e-seguranca-cibernetica/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-24T11:19:16+00:00"
-    },
-    {
-     "titulo": "O ano em que tudo deu certo para Petrobras (PETR4): o que explica o salto de 40% das ações em 2026?",
-     "resumo": "Tudo que poderia dar certo, deu. Assim pode ser resumido o ano de 2026 da Petrobras (PETR4). Foram recordes de todo lado: tanto na produção própria, quanto nos preços internacionais do petróleo — já que a cotação do…",
-     "link": "https://www.moneytimes.com.br/o-ano-em-que-tudo-deu-certo-para-petrobras-petr4-por-que-as-acoes-da-petroleira-saltaram-cerca-de-40-em-2026-bdap/",
-     "fonte": "Money Times",
-     "data": "2026-12-24T11:00:00+00:00"
-    },
-    {
-     "titulo": "Abivax sobe após submeter pedido de aprovação do obefazimod ao FDA",
-     "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/abivax-sobe-apos-submeter-pedido-de-aprovacao-do-obefazimod-ao-fda-2161029",
-     "fonte": "Investing.com",
-     "data": "2026-12-24T08:58:02+00:00"
+     "data": "2026-12-24T11:49:14+00:00"
     }
    ]
   },
@@ -1881,6 +1840,27 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Terror em Blumenau: casal é amarrado durante assalto e criminosos são presos após troca de tiros com a PM",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMzEwZGNWQ3FfU2J1LWVuZUFoeThJbzdCdXdvdlFHY2tHbWZXV0hfY0JaLXBNb25pN3ljLTNGSmVBRDAwUXVOS3I1c0VnYUtadlctQ0xpRmtlYWl3cE5CUl9qTHNtN0JSQlpEck9VbzhhQk9CdVpvekFZZzQzTU5SX19DNGZleF9OQndlM3RoX2tPVHdESkxnbGNDMVpFN2dSdjBOemZ6QUwzeWhkbDhUZkpZQWk2bHloVy1rai13UWNteUVwVHlKNjg0MnZRVmZBaGN3dG4xYnRDMFFX?oc=5",
+     "fonte": "AJ Notícias",
+     "data": "2026-12-24T12:05:19+00:00"
+    },
+    {
+     "titulo": "Blumenau pode registrar 41°C nesta quinta-feira em meio à onda de calor",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGNMS0pGN1R3WngzZzY3OUtrWmdHMURRdmVUaUZDc2xNSy1xTXhvdEwyUTU1SDFVbm13M2d6X192Y3c1N25IMGIwRUNBMW5qTkZkSTFGNlFmOXBvMVVnNDlJSWtGTVYyOHRBS3B3V2VyMmZSUE9oN0p4VkZSZGZaODZ1aFdtcXRNMmloX0dkSzl6TmZ0cW9NSG9yQ3hoVmM2WFl5dGxnTDZ2UnNiRHdDUw?oc=5",
+     "fonte": "AJ Notícias",
+     "data": "2026-12-24T11:46:18+00:00"
+    },
+    {
+     "titulo": "Uma noite de luz, música e fé: um vídeo especial de Natal em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnc4dFBYRkU1cXZWblkyeWlFY1cxakQ2ZWpkdHg5T2p5M3N6ckRRZXRNX21xa2NmNjRleDNMajB3a1VjZnlPb2IzUWxrdVBWbURBZzJtOVZGNVlXMTBYV1RDZjdiRzVqSzRYQURydjVzVlBsajlwWG9NQlJpTGZ2RjNDSkJYWTBDbVBnV2I5TFJ3QjNkOWZ6dEJIbXJ5dw?oc=5",
+     "fonte": "OBlumenauense",
+     "data": "2026-12-24T11:19:44+00:00"
+    },
     {
      "titulo": "Lotofácil premia nove apostas com mais de R$ 412 mil cada; Blumenau está entre as cidades ganhadoras",
      "resumo": "",
@@ -1915,27 +1895,6 @@
      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZlVQbUdINTZxb2xHWEFXYzFlSXlTeVIxT2dUV2tRWVljNkpwUm5FSGRfMDg1SW9rVnczQ3U4SEVJSmFkdkRVTl80dFRNMTdhN3hZX05oSUhILWFITnFrMlBJQUxEN2t2bFYwLXVLaDE5UVV4bFNaeEpkUmZtX0VraG1ScDVuYWFMVTgxRGpCVDBOVGJkajBhRzVuWE1YVVA1SGhJbC1EU01KbEI1UXNvdURFRmNIZGZVTXNFOGtvYjNjbE1jWTgzR2hoeU9aLTZyeW9HRmJick1hM01IOTFLQU0yVVNac0NIMzNBTkVTUm9rdFBjQnRVMDc2Q3ctcHAxbnJfcGZoR2s?oc=5",
      "fonte": "ND Mais",
      "data": "2026-12-24T00:57:10+00:00"
-    },
-    {
-     "titulo": "Natal em Blumenau: parque Vila Germânica tem oficinas e decoração",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT2pYcVVxamY2RHBDTGU5dmJ2SnlzSWw5c04wV3o2eWNCN2V5M3NHd3IzUkpqRFFneDVDQ2ZHZkZRMUxkXzFmVnNUTVdTYjZfZkgzM2JObTBGOEpSMlBZNnQzSEUwbmV1UUVkb3hMeUhIYmo0ejM0RGpGSEVZVUdZQ1p4M1I2VWJfTTBfRkIwRUFOWVhsVkw4Rw?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-24T00:00:41+00:00"
-    },
-    {
-     "titulo": "Da primeira Oktoberfest à Festitália, exposição gratuita revisita as festas de Blumenau até janeiro",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkpwYVlLemhyZWtqV1NpR0hkQVZqUHF5SDk1YkhYbW9GNkJBRUxZY2Ztelc0LVp5M2tsVFlyeWNKaWZ5WW5TS3FNaHlsOFNWS2VJZy1oVXVod0ptdlF4NV9nSnU0ZmVrQmcwRjdBS090REZSN1phUE9fWHU3WVRya0lSOWIxcmRvOGY2ZWJHZmNNaDdLUU1WTGQyMWhQT2NtdUNwR2hLS3I4Njd6SEo4anNBT1U3b0liV01LLUFlcXo?oc=5",
-     "fonte": "Site GLP4",
-     "data": "2026-12-23T23:39:32+00:00"
-    },
-    {
-     "titulo": "Água ainda falta em 11 bairros de Blumenau, mesmo com o rio menos barrento",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTEpsQThoUXRHV2VVdmlBX0F1OUxfZFdaNEs5X3lpRW9MOHZvdjhSUGJHSTYzVTg1M053UURyd2Z0cGVRYVMyd1JBcmswaUgtdkQwVnEza2xlZW1VRHJQbEZNbWFLcHd6cGVXcVo0QTl6ZDIzRUY4VWhMRklvU29rNHhJcElhMlU?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-23T23:17:50+00:00"
     }
    ]
   },
@@ -1958,11 +1917,11 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Balneário Camboriú: GPS que mostra onde está o Papai Noel tem 72 mil visualizações nos desfiles",
+     "titulo": "Balneário Camboriú arrecada R$ 190,7 milhões em ISS e tem saldo recorde de empresas",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQemZ1QUdVNnJpRmM1S2lYSGgxNHBOM2drSHpraFZtVjRQeGZBQkdDZHRaUFFZNGhtczRoREpUWjhTOUt2eUNYbjlWTk02NmlITktGMm43Q1dCb2VHWFlkWjQ1LW5kS3M1MTZ4U2Q0eWFONzdTc0VRbVA2RHl2Vjdscml3ZDhOZ2RyTjNFRnZWRVNQSkt2THc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMkJtSW9NMlV6cm9GeklsYnhQa2hUN0NjN3ZGME5TRWhnWlFQZGhjVXdYcG5BTTRUWWpWRk93aWRwaEJ4T1BXSkU2all3M3ZfWTFlcEZLUDJFNHdZV0ljZGpYYjJwVFg0a0J5TXBCd09NTDlqRzc4ZXlqaFBVU1U0WHZzMDdMa28?oc=5",
      "fonte": "CLICSC",
-     "data": "2026-12-24T10:24:44+00:00"
+     "data": "2026-12-24T12:13:17+00:00"
     },
     {
      "titulo": "Homem é preso por furto em creche de Balneário Camboriú",
@@ -1979,11 +1938,11 @@
      "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "Shakira vende apenas 5,5 mil ingressos e Réveillon vira fiasco",
+     "titulo": "Balneário Camboriú registra sensação térmica de 47,6°C nesta quarta-feira",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORXdrblFjLVlERFo1UWdmNTVmLUpCbGFqR2ZPRDZvcXpDMHNUc0xaOFBuZkNxcXpVNFBqejJ3RzRqMFVUcWlFN3VOekFpRV8xTXlIVjNwSkdheHlLN2IxdTZmbkdzRWp2TnJVQUphZjNJUU90ZEMtZWl6bldEem1QVGNaazBRUmpUbEhOaTQ5WmpSR1pMMUFhMVU1cmZ6VktTS1RfN096c1prTjVaS2dHOTZKdUNGUVdFdWFtdEFQQklOdEnSAcgBQVVfeXFMUFRVY2JHOXJ2Z1l6NWg2WHZtOEVMVk9nX1kxdThPS1ZqSVdPRzlNQXhxanVGdklkdm45LS1WcEVwR2luY3ZoUzU1QklEdS0zNDM0S2lDTnU0ajRjQWx4cThEa2l0VEhyVGFRSVBDaUdnaU5PbDBIc1NFa3lIYmVJSGhYMXRBd3VPdkRfX3dudmZzVUprQTRudkpJS21tc1drdjh1OFgzYWVRblhsRUU0dUQ3WFg4OHZlWmF5cy10cFZDUHVrOW9zdGM?oc=5",
-     "fonte": "O Dia",
-     "data": "2026-12-24T10:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWlsdW5CYTU1ajNqczRzeDU4Z1ByY2Z4eXBVcW45QU5LM0xZTmpGSmdfeGdWVTlGb2d0ejZTVmVudEdOZktySFZrZklSY1VuZHhpc2pZUS04LUpLbmNfTERiaDYzLUNaRVlOZU9BNXQtQUw4ZFFHd1ZNMVNCZnRGeENLVWdYOVNDYlc1eGZUSk91Y0U3eWNoM0FtalFlVGJSODV5SEtGV2kxX1U?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-24T12:11:00+00:00"
     },
     {
      "titulo": "Navio com quase 4 mil passageiros chega a BC na véspera de Natal",
@@ -2000,11 +1959,11 @@
      "data": "2026-12-24T02:45:59+00:00"
     },
     {
-     "titulo": "Os melhores e piores horários para pegar a BR-101 no Natal e Ano Novo",
+     "titulo": "Pátio de veículos apreendidos tem quase 1,5 mil carros e motos no Bairro Tabuleiro",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMS1ZLVZ0Y1otcE1JUGtmQ0dBR2M5MWI2Ukd0V1dyM1czVWY1dXhNaUNRUURUVklLZDZsM0VlZ3FCZHZ1amZTdGRtWVpIRlVZMkhKYVRBREw0aTlsLWNLaGNnOXhEVzd1WVVPUlRKZ0p5TU1ZOUJLbWRXbzRTajAzVTRJdHFfY2lBdmR3TDU5NTFrWVhkcklVSl9ZTldJVjMzTC03aXJRNkVnQQ?oc=5",
-     "fonte": "NSC Total",
-     "data": "2026-12-24T10:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdDhaWFZSUzV1b2pMeFd5T0ZSek5oeUlEcUd3azIzSXhOTnhTbHhOU01CNTVQeG5zM0YycW9xdDRtM244MEZsOU14VGNJVmNiSU5vdDJyb2JWcXN5UkJTa0I3SVNDeHR0Wm51bWpZRDIyZ1piZHhna0p6QmItUGY4Vl9kblRqcGo0RllQS2h6MXZqVHJERXgwdW0weUtfVVZJUXMzOVI0bVhGZjJ5TnhXOA?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-24T12:00:00+00:00"
     },
     {
      "titulo": "PM apreende 260 frascos de lança-perfume e prende mulher em Camboriú",

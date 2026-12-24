@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T16:58:02.613662+00:00",
+ "atualizado": "2026-12-24T17:54:34.621041+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -62,24 +62,24 @@
    "nome": "S&P 500",
    "grupo": "indices",
    "simbolo": "^GSPC",
-   "preco": 7429.09,
-   "variacao": 0.69
+   "preco": 7422.15,
+   "variacao": 0.59
   },
   {
    "id": "nasdaq",
    "nome": "Nasdaq",
    "grupo": "indices",
    "simbolo": "^IXIC",
-   "preco": 25220.77,
-   "variacao": 0.77
+   "preco": 25162.45,
+   "variacao": 0.53
   },
   {
    "id": "dow",
    "nome": "Dow Jones",
    "grupo": "indices",
    "simbolo": "^DJI",
-   "preco": 50495.08,
-   "variacao": 0.78
+   "preco": 50479.09,
+   "variacao": 0.74
   },
   {
    "id": "nikkei",
@@ -149,13 +149,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.17,
-  "leitura": "2026-12-24 13:00",
+  "nivel": 1.16,
+  "leitura": "2026-12-24 14:00",
   "estagio": "Normalidade",
   "tendencia": "descendo",
-  "variacao3h": -0.14,
+  "variacao3h": -0.09,
   "historico": [
-   1.41,
    1.51,
    1.56,
    1.5,
@@ -178,7 +177,8 @@
    1.31,
    1.25,
    1.19,
-   1.17
+   1.17,
+   1.16
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
@@ -1600,18 +1600,18 @@
      "data": "2026-12-24T16:45:19+00:00"
     },
     {
-     "titulo": "Um Natal de muitas línguas e tradições em Berlim",
-     "resumo": "De refugiados sírios a estudantes coreanos e fiéis vietnamitas, cristãos de diferentes origens encontram nas igrejas da capital alemã um espaço para celebrar o Natal, preservar suas tradições e construir novos laços.",
-     "link": "https://www.dw.com/pt-br/um-natal-de-muitas-línguas-e-tradições-em-berlim/a-80292880?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Adolescente \"surfa\" em trem-bala por 150 quilômetros na Alemanha",
+     "resumo": "Menor de 17 anos viajou de Hamburgo a Hannover agarrado ao engate de um trem de alta velocidade.",
+     "link": "https://www.dw.com/pt-br/adolescente-surfa-em-trem-bala-por-150-quilômetros-na-alemanha/a-80293186?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-24T16:06:00+00:00"
+     "data": "2026-12-24T17:40:00+00:00"
     },
     {
-     "titulo": "'Não vamos refazer os filmes', diz ator da nova série de 'Harry Potter'",
-     "resumo": "Nick Frost, que interpreta o personagem Hagrid, diz que a prioridade da HBO é adaptar os livros de J. K. Rowling, não os filmes da franquia.",
-     "link": "https://www.bbc.com/portuguese/watch/cw800l3zv52yo?at_medium=RSS&at_campaign=rss",
+     "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
+     "resumo": "A decisão judicial põe fim à batalha legal de nove anos entre o presidente do Grupo SK e sua ex-mulher.",
+     "link": "https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-24T16:55:06+00:00"
+     "data": "2026-12-24T17:05:54+00:00"
     },
     {
      "titulo": "Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso",
@@ -1621,11 +1621,11 @@
      "data": "2026-12-24T15:54:33+00:00"
     },
     {
-     "titulo": "Como são as ceias de Natal pelo Brasil",
-     "resumo": "Peru se consolidou nos últimos anos como um prato tradicional no Natal brasileiro. No entanto, as tradições são variadas pelo país, indo do tambaqui assado à farofa de cuscuz.",
-     "link": "https://www.dw.com/pt-br/como-são-as-ceias-de-natal-pelo-brasil/a-71070187?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "China e Estados Unidos prorrogam trégua em guerra comercial",
+     "resumo": "Países anunciam prorrogação de trégua comercial por mais seis meses, até julho de 2027, mantendo tarifas alfandegárias em níveis mais baixos e flexibilizando restrições às exportações.",
+     "link": "https://www.dw.com/pt-br/china-e-estados-unidos-prorrogam-trégua-em-guerra-comercial/a-80292961?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-24T15:58:00+00:00"
+     "data": "2026-12-24T17:17:00+00:00"
     },
     {
      "titulo": "Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano",
@@ -1648,23 +1648,37 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Gonet pede que Fachin reassuma todos os processos do caso Master no STF",
+     "titulo": "Gonet pede que Fachin reassuma relatoria de todos os processos do caso Master no STF",
      "resumo": "O procurador-geral da República, Paulo Gonet, pediu que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reassuma a relatoria e a supervisão de todos os processos relacionados ao caso Master na…",
      "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
      "fonte": "g1 Política",
      "data": "2026-12-24T16:16:50+00:00"
     },
     {
-     "titulo": "Governo concentra Bolsa Família em 4 dias úteis em 2027",
-     "resumo": "Novo modelo substitui prazo de 10 dias; transição vale em janeiro e fevereiro, e regra definitiva começa em março",
-     "link": "https://www.poder360.com.br/poder-brasil/governo-concentra-bolsa-familia-em-4-dias-uteis-em-2027/",
+     "titulo": "PGR pede que Fachin volte a ser relator do caso Master no STF",
+     "resumo": "O presidente da Corte devolveu o caso ao relator, André Mendonça, em 10 de dezembro, após assumir a relatoria em setembro",
+     "link": "https://www.poder360.com.br/poder-justica/pgr-pede-que-fachin-volte-a-ser-relator-do-caso-master-no-stf/",
      "fonte": "Poder360",
-     "data": "2026-12-24T16:54:35+00:00"
+     "data": "2026-12-24T17:19:45+00:00"
     },
     {
      "titulo": "Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes",
      "resumo": "Lula anuncia Audo Faleiro para o Itamaraty; outros ministros seguem no cargo O futuro ministro das Relações Exteriores, Audo Faleiro, tem afirmado reservadamente a interlocutores que pretende reformular a comunicação do…",
      "link": "https://g1.globo.com/politica/noticia/2026/12/24/futuro-ministro-quer-reformular-comunicacao-do-itamaraty-e-dar-declaracoes-periodicas-sobre-temas-relevantes.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-12-24T03:00:00+00:00"
+    },
+    {
+     "titulo": "Governo concentra Bolsa Família em 4 dias úteis em 2027",
+     "resumo": "Novo modelo substitui prazo de 10 dias; transição vale em janeiro e fevereiro, e regra definitiva começa em março",
+     "link": "https://www.poder360.com.br/poder-governo/governo-concentra-bolsa-familia-em-4-dias-uteis-em-2027/",
+     "fonte": "Poder360",
+     "data": "2026-12-24T16:54:35+00:00"
+    },
+    {
+     "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
+     "resumo": "Agora no g1 Governo Lula define novos nomes para ministérios e anuncia equipe econômica A 12 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) já anunciou 18 nomes que vão compor o primeiro…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/24/lula-ja-anunciou-18-ministros-do-proximo-governo-veja-nomes-confirmados-pelo-presidente.ghtml",
      "fonte": "g1 Política",
      "data": "2026-12-24T03:00:00+00:00"
     },
@@ -1676,9 +1690,9 @@
      "data": "2026-12-24T16:46:37+00:00"
     },
     {
-     "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
-     "resumo": "Agora no g1 Governo Lula define novos nomes para ministérios e anuncia equipe econômica A 12 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) já anunciou 18 nomes que vão compor o primeiro…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/24/lula-ja-anunciou-18-ministros-do-proximo-governo-veja-nomes-confirmados-pelo-presidente.ghtml",
+     "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
+     "resumo": "",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/24/reajuste-salarios-governadores.ghtml",
      "fonte": "g1 Política",
      "data": "2026-12-24T03:00:00+00:00"
     },
@@ -1688,20 +1702,6 @@
      "link": "https://www.poder360.com.br/poder-sportsmkt/santos-gremio-e-mais-3-clubes-tem-10-dias-para-evitar-transfer-ban/",
      "fonte": "Poder360",
      "data": "2026-12-24T16:38:29+00:00"
-    },
-    {
-     "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
-     "resumo": "",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/24/reajuste-salarios-governadores.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-24T03:00:00+00:00"
-    },
-    {
-     "titulo": "Bolsonaro pede a Moraes autorização para visita de Silas Malafaia",
-     "resumo": "O ministro, que é relator do processo, deve definir dia e hora para as visitas, mas ele ainda não se manifestou sobre a solicitação",
-     "link": "https://www.poder360.com.br/poder-justica/bolsonaro-pede-a-moraes-autorizacao-para-visita-de-silas-malafaia/",
-     "fonte": "Poder360",
-     "data": "2026-12-24T16:24:05+00:00"
     }
    ]
   },
@@ -1793,25 +1793,25 @@
      "data": "2026-12-24T14:54:46+00:00"
     },
     {
-     "titulo": "Ações da Anthropic superam US$ 2 trilhões com agentes de IA trabalhando entre si",
+     "titulo": "Ford reverte alerta de recall e avisa sobre risco de vazamento de escapamento em movimento",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-anthropic-superam-us-2-trilhoes-com-agentes-de-ia-trabalhando-entre-si-2161184",
+     "link": "https://br.investing.com/news/stock-market-news/ford-reverte-alerta-de-recall-e-avisa-sobre-risco-de-vazamento-de-escapamento-em-movimento-2161203",
      "fonte": "Investing.com",
-     "data": "2026-12-24T16:32:59+00:00"
+     "data": "2026-12-24T17:39:12+00:00"
     },
     {
-     "titulo": "Eneva (ENEV3) emitirá R$ 3 bilhões em debêntures, mas apenas poucos poderão investir",
-     "resumo": "Recursos captados serão utilizados para investimentos em centrais de geração termelétrica; veja o prazo e a remuneração dos papéis The post Eneva (ENEV3) emitirá R$ 3 bilhões em debêntures, mas apenas poucos poderão…",
-     "link": "https://www.seudinheiro.com/2026/renda-fixa/eneva-enev3-emitira-r-3-bilhoes-em-debentures-mas-apenas-poucos-poderao-investir-julw/",
+     "titulo": "DAS-MEI: boleto mensal do microempreendedor fica pelo menos R$ 7,10 mais caro em 2027. Veja os novos valores",
+     "resumo": "O valor é atualizado de acordo com o salário mínimo e, a partir de 2027, tem cobrança de CBS e IBS; entenda como deve ficar com o adiamento da reforma tributária The post DAS-MEI: boleto mensal do microempreendedor fica…",
+     "link": "https://www.seudinheiro.com/2026/seu-negocio/das-mei-o-boleto-mensal-do-microempreendedor-fica-pelo-menos-r-710-mais-caro-em-2027-veja-os-novos-valores-giov/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-24T14:45:00+00:00"
+     "data": "2026-12-24T17:02:00+00:00"
     },
     {
-     "titulo": "Sensação térmica no Rio pode chegar a 44°C e SP deve registrar novo recorde de calor",
-     "resumo": "Na quarta, o Instituto Nacional de Meteorologia (Inmet) emitiu um aviso de grande perigo por conta do calor extremo que atinge diversas regiões do Brasil The post Sensação térmica no Rio pode chegar a 44°C e SP deve…",
-     "link": "https://www.infomoney.com.br/brasil/sensacao-termica-no-rio-pode-chegar-a-44c-e-sp-deve-registrar-novo-recorde-de-calor/",
+     "titulo": "Gripe aviária: França volta a ficar livre da doença, diz ministra da Agricultura",
+     "resumo": "Na mensagem, Annie Genevard pediu a manutenção dos esforços para proteger as granjas ao longo da temporada The post Gripe aviária: França volta a ficar livre da doença, diz ministra da Agricultura appeared first on…",
+     "link": "https://www.infomoney.com.br/economia/gripe-aviaria-franca-volta-a-ficar-livre-da-doenca-diz-ministra-da-agricultura/",
      "fonte": "InfoMoney",
-     "data": "2026-12-24T16:17:26+00:00"
+     "data": "2026-12-24T17:53:21+00:00"
     },
     {
      "titulo": "Quem é Jack Rocha, futura ministra da Igualdade Racial?",
@@ -1821,18 +1821,25 @@
      "data": "2026-12-24T14:50:00+00:00"
     },
     {
-     "titulo": "Mizuho reafirma Marriott Vacations como destaque no setor de lazer",
+     "titulo": "Orange e Morrison assinam acordos finais para joint venture de data centers na França",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/mizuho-reafirma-marriott-vacations-como-destaque-no-setor-de-lazer-2161182",
+     "link": "https://br.investing.com/news/stock-market-news/orange-e-morrison-assinam-acordos-finais-para-joint-venture-de-data-centers-na-franca-2161202",
      "fonte": "Investing.com",
-     "data": "2026-12-24T16:27:20+00:00"
+     "data": "2026-12-24T17:39:07+00:00"
     },
     {
-     "titulo": "Governo confirma valor do salário mínimo em 2027; veja quanto ficou",
-     "resumo": "Decreto foi publicado em 23 de dezembro e confirma a expectativa anterior para o valor do benefício The post Governo confirma valor do salário mínimo em 2027; veja quanto ficou appeared first on Seu Dinheiro .",
-     "link": "https://www.seudinheiro.com/2026/economia/governo-confirma-valor-do-salario-minimo-em-2027-veja-quanto-ficou/",
+     "titulo": "Melhor que ‘tentar a sorte’ na Mega da Virada? Conheça estratégia que busca potencializar ganhos da sua carteira de ações",
+     "resumo": "Chances de acertar na Mega da Virada podem ser de 1 em 50 milhões; quem não quiser depender apenas da sorte, pode conhecer estratégia que busca de R$ 6 mil a até R$ 34 mil com ações The post Melhor que ‘tentar a sorte’…",
+     "link": "https://www.seudinheiro.com/2026/financas-pessoais/melhor-que-tentar-a-sorte-na-mega-da-virada-conheca-estrategia-que-busca-potencializar-ganhos-da-sua-carteira-de-acoes-lbrdbb124/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-24T13:52:57+00:00"
+     "data": "2026-12-24T17:00:00+00:00"
+    },
+    {
+     "titulo": "Nova variante da covid se espalha no Brasil, segundo Fiocruz; número de casos cresce",
+     "resumo": "Análises de sequenciamento genético mostram a presença da variante em todos os Estados das regiões Sul, Sudeste e Centro-Oeste The post Nova variante da covid se espalha no Brasil, segundo Fiocruz; número de casos…",
+     "link": "https://www.infomoney.com.br/saude/nova-variante-da-covid-se-espalha-no-brasil-segundo-fiocruz-numero-de-casos-cresce/",
+     "fonte": "InfoMoney",
+     "data": "2026-12-24T17:50:22+00:00"
     },
     {
      "titulo": "Governo oficializa prorrogação por mais 60 dias do imposto de 12% sobre exportações de petróleo",
@@ -1842,18 +1849,11 @@
      "data": "2026-12-24T14:30:00+00:00"
     },
     {
-     "titulo": "Ações da WhiteFiber caem 10% após alerta sobre perspectivas de serviços em nuvem",
+     "titulo": "Por que as ações da MARA Holdings estão subindo hoje?",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-whitefiber-caem-10-apos-alerta-sobre-perspectivas-de-servicos-em-nuvem-2161178",
+     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-mara-holdings-estao-subindo-hoje-93CH-2161195",
      "fonte": "Investing.com",
-     "data": "2026-12-24T16:12:25+00:00"
-    },
-    {
-     "titulo": "CSN (CSNA3) vende ações em siderúrgica alemã avaliada em R$ 3,3 bilhões",
-     "resumo": "Transação representa mais um passo importante no programa de desinvestimentos e no ajuste da estrutura de capital da siderúrgica brasileira The post CSN (CSNA3) vende ações em siderúrgica alemã avaliada em R$ 3,3…",
-     "link": "https://www.seudinheiro.com/2026/empresas/csn-csna3-vende-acoes-em-siderurgica-alema-avaliada-em-r-33-bilhoes-julw/",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-24T12:31:29+00:00"
+     "data": "2026-12-24T17:13:00+00:00"
     }
    ]
   },
@@ -1861,6 +1861,27 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Calor castiga Papai Noel na Vila Germânica e profissional precisa de cadeira de rodas em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaEs4M3RLV1hMVzNFUlIxbFJyRER5Q2hMS0tHSlV0cHZxWWhjRGI0eGdLYWpvR3JxQjcwSFV3MjQ5d05RTHpaRGNKTFB1XzhZM3kxVDV5dVZ4aVh2RlNBbGNhMEU5TXFlYmZPS2RRRmJWdnRzMHJZRkh6QUo1MDl1TWRzb1U3LXJDN2ZXRmxkZWh3NG1DcVVBUU9WWTZ4V3FJTTBHaUhGcDhJVXdncF9VQXdZcnRYQURVYjRxMGFEQmlnZWxFV1lWV2VjVDdoRWs4S2ZuNldLYWFoNUtiT0ljMlBnMEI?oc=5",
+     "fonte": "São Joaquim Online",
+     "data": "2026-12-24T17:27:54+00:00"
+    },
+    {
+     "titulo": "Nem Papai Noel resistiu ao calor: vídeo mostra personagem sendo retirado de cadeira de rodas",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1lnOGdBQ0VmMzcyV1ZKd1FKM04wMklaSlJLN1N3ZHVFUjBBNzhvcllMNjNUbUtEUTNQbFhfVkpkZThGM1BpT19TUElkbG1kVDF5dEN6dWctaDQ0Q05qRnJ6YThWbU1PVmtQdWg5T2tSZ0RYYWQ4N2xkMXpqTkc3RkFYY2ZJZ1lnNldOVXJndHlFSk1NWm5oT2N1c2hXNjRsZHlsNkZqVUhOTDg?oc=5",
+     "fonte": "Mais Goiás",
+     "data": "2026-12-24T17:09:27+00:00"
+    },
+    {
+     "titulo": "Oktoberfest Blumenau tem superávit milionário e já define investimentos para 2027",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXFEMjNpalNwN3I0dnB6T1VrcTlOdC1yM0ZOMkhfbmI2aUZuMGVtRlFVOHpUTTdhMlROcElNaUQtWFFZVzFWaFVOTFpvNWJOUWtUS0tJTWY5dTlESVQ0UmIwOUpnQUtEOS03elUyOG9EaUpCdmdMbUlQTWZnNzgwZW95NjVOLTJfcWhfTDFwcnhZd3RzQjFVcWxfb3VlQnljT0hfM21uSkZ1TFE?oc=5",
+     "fonte": "OCP News",
+     "data": "2026-12-24T17:00:43+00:00"
+    },
     {
      "titulo": "Papai Noel passa mal por causa do calor durante evento de Natal em SC; VÍDEO",
      "resumo": "",
@@ -1895,27 +1916,6 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGFlN01oSm5zc3FTUlpmaHRzdy04X1BGc2FKNmwtTEprdENaN3NTdk1zZU5hQ05JcDRzd1lmR1BvYzdqanVuZXc1dk0yaFJOQzBQWGdXQnFkZlR1S2RkSlozYWhnWUZwc2Q4S3JkaG94a1RKaS1xOXRjWWZoenRyTFZ6LVNfS1NqaVhvcUN1NlRNU0VrOVMtTg?oc=5",
      "fonte": "ND Mais",
      "data": "2026-12-24T15:38:00+00:00"
-    },
-    {
-     "titulo": "Mercado de Natal reúne 23 expositores até 10 de janeiro na Vila Germânica.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGhLOXZfUWJKTTdYamRkWmJKNmdKckJPbndCRWxhd0puSy1Gdy1CRGdNanlvczNoQjRxelpuY0NvVHZJVHdlZTVuZldaNV9vdFc1YnE1VFo0Sm9KTklic2JSdE1rVmtxczc5dzNxZTBSdHF4MnBLdG1hNnQ0V0I5RGlnQ2lRamZmVDdTTlBCZnNkbjZfNTNvczZLVkM0UnR3S2IyWF93?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-24T15:15:00+00:00"
-    },
-    {
-     "titulo": "Abastecimento de água segue irregular em 12 bairros de Blumenau na véspera de Natal",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUTBJUFYxeThJdVphZVNvNW5NbFRFbERmd3p1VC1yVk1vRHMzeXFIY191YTVMUU9pdXJTa0N5NjBFNXZWRzJ4dzJZTkItMnF6cHFfdVBuVmZSeEJaV09PVHZPQUxpamE3R2ZLMlhPamNOMWFzV3pLaktrdm5zY0xFRzZCdXZHampMSi1Qbmdza0hTeHJuMndzR2dsSl9uMGJvTWtPa0VqY29aZlozR1U0VVFiY2NNOVJhdll0cQ?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-12-24T14:37:03+00:00"
-    },
-    {
-     "titulo": "Homem tenta fugir da PM após episódios de violência psicológica contra companheira e acaba preso em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYWdmTm5HNy01UUVmeTNtYVNqRnhmWExRc2Q4X1UzRVlKS3VRU0p4TWF5QVpSWkRxeURKYTcyRXl1cy1TOWRvR3VLVHlLdmZ0ZW9mZDBJRXplZ3FqM0tvZHhKbVYwYkRCcFZoeVNXU3B1RTVkQlAzR0ZpTTk1TmtEWFF3R0pNbFJLT211ZUVhNEttTWs5cUpXeTc3Rk9jRU1wa1RheHIwX25RS0J4OG1KNDlZMWhYdDdtSVFGREhtWUQ4Yko5Y3JmcS1saVlnRDU0X09QdDFCQnZhV0xuVmZuU0xn?oc=5",
-     "fonte": "AJ Notícias",
-     "data": "2026-12-24T14:04:34+00:00"
     }
    ]
   },
@@ -1938,11 +1938,11 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Réveillon de BC terá 20 minutos de fogos, com queima nos molhes e no topo de quatro arranha-céus",
+     "titulo": "Réveillon de Balneário Camboriú terá 20 minutos de fogos e novidades de norte a sul da Praia Central - Top Society",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOemhsUVFFbXdOZEZCdzNzbGJINkp2cDVBM1BaRWxMWEktVzR3WkUyUnV2TzhETF9vYVBhb1ZlVnRBQjJzX2k1YUxrQ3ZSY3JqRUVXdXJ1UTVnVUQ2V19hbVhRdEhCdE1tUkQyQ0hlWDRCdVdTLVlHWVlHcVRqQ2o1Nnk0a0p0eGtKNkdVZjRTTl9ZZ2FfODNSZThuX2VyTXZ1YmphM0EzZVRiWG8yV3gwOUNQTTJEZUxfbVpRb2ZrVURjeGU1T2FRNjZQTmQ?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-24T16:53:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMmlUc1VsV1pPOVNUeWdIYk93cDZvLTdIZVFibTFrNWtXU0lja2pQNndXN3VLWjdJMHNuVDVrbTZIRWtrOVhnVDFSZHN3VGZVWWhxOXdjc2ZHSXU0OVlvS3prcEJUbWtjTmNURjB2clJwa3JKelBtbHR2clJyTzFLeVVzMzZ3Vko1TVh0YjdiUFhTMU1hSEVTNEVZWjdlUUxtREp6cW5XWEhVM3FKS3RSbWdVVlZ2ZmRlcjVqXy1rMk1rTVZnMVE?oc=5",
+     "fonte": "Karla Cruz",
+     "data": "2026-12-24T17:12:05+00:00"
     },
     {
      "titulo": "Torcedor desafia policial para briga durante jogo entre Criciúma e Vasco e acaba proibido de frequentar estádios",
@@ -1952,11 +1952,11 @@
      "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "Fogos da virada em Balneário Camboriú vão durar 20 minutos e sair também dos molhes",
+     "titulo": "Réveillon de BC terá 20 minutos de fogos com queima inédita nos molhes",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHZnSTg0bkhXUFZOYndRdGhuUXk5YXowUURsTktBNjBwR1VXam1EWWdvcm5ScGFrZm4zUjhtbm5Qb2d3TTNpSndWWXJMeGhXd3NoNDY4R05faFJIazhNLWdZQUtzaWpUYWZTalhIS1NwbmNuTnRMdUV1X1BFRjFZbE16NjZ0UWpmUndlMzk5U2kyNmtLaXZ6TG1YMUk2dw?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-24T16:29:41+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGVmUzZYOVZqUHJ1X3pHN1k5Y2RZaUdmUTNLdHV3Zl8xV0E0Yk9LR0hOWlZfWGo2cW51MDBJbzJ4QUZVdWdYVU0tRHFvRy1FZV8zanExWXc2aHZBU3FkLWRseGkzM0EtM2VDalhJYnh5T2h3WmNFeWxqbjF1dUZueXJHZ0dKQkFqLWlrVnI5MUZuQ1J1VEF0VzViLVpyNkZHRmp6Q2owMF9zUQ?oc=5",
+     "fonte": "DIARINHO",
+     "data": "2026-12-24T17:05:08+00:00"
     },
     {
      "titulo": "Homem é preso suspeito de agredir duas adolescentes em loja de BC",
@@ -1973,13 +1973,6 @@
      "data": "2026-12-24T02:45:59+00:00"
     },
     {
-     "titulo": "Festa de Réveillon de Balneário Camboriú terá reforço que virá do alto de seus arranha-céus",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWElGXzdfMUt3SUNSdHVPd2hvUzV0c0lwSnItWGRXWC1mSXRORjFKTlZTbjBnQUFJSWJmbE1RTGlETHM3SGRPSmRoOVRLMl9KUDVlUE0zb3lGZmpHbDh3Nm5jQ3JvX2NQeUVISnFPMmtzZW4yLWd1b1JFZUZaSVNzYXgzelNNWkVOcmdQbXZfUHkta3JXLXFuSjdrR3JsX19sdzYwSFpnUVVIZWdhWEpUMVRZNHVOYjNHSUlDOHQ1MjA0SkVxSWtCX0NNWHJVTkE?oc=5",
-     "fonte": "NSC Total",
-     "data": "2026-12-24T16:22:12+00:00"
-    },
-    {
      "titulo": "Motorista abandona carro após bater em poste na Avenida Atlântica em BC",
      "resumo": "Um motorista deixou o carro na Avenida Atlântica, em Balneário Camboriú, após bater em um poste de iluminação pública perto da Rua 2400. A colisão ocorreu na madrugada desta quinta-feira (24), véspera de Natal.",
      "link": "https://www.bcnoticias.com.br/carro-poste-avenida-atlantica-bc/",
@@ -1992,6 +1985,13 @@
      "link": "https://camboriu.news/advogado-transmite-audiencia-sob-segredo-de-justica-ao-vivo-no-instagram-e-tem-multa-aumentada-em-sc/",
      "fonte": "Camboriú News",
      "data": "2026-12-24T02:23:14+00:00"
+    },
+    {
+     "titulo": "Fogos da virada em Balneário Camboriú vão durar 20 minutos e sair também dos molhes",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHZnSTg0bkhXUFZOYndRdGhuUXk5YXowUURsTktBNjBwR1VXam1EWWdvcm5ScGFrZm4zUjhtbm5Qb2d3TTNpSndWWXJMeGhXd3NoNDY4R05faFJIazhNLWdZQUtzaWpUYWZTalhIS1NwbmNuTnRMdUV1X1BFRjFZbE16NjZ0UWpmUndlMzk5U2kyNmtLaXZ6TG1YMUk2dw?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-24T16:29:41+00:00"
     }
    ]
   }

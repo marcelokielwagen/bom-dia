@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T17:54:34.621041+00:00",
+ "atualizado": "2026-12-24T18:44:14.711252+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -62,24 +62,24 @@
    "nome": "S&P 500",
    "grupo": "indices",
    "simbolo": "^GSPC",
-   "preco": 7422.15,
-   "variacao": 0.59
+   "preco": 7430.93,
+   "variacao": 0.71
   },
   {
    "id": "nasdaq",
    "nome": "Nasdaq",
    "grupo": "indices",
    "simbolo": "^IXIC",
-   "preco": 25162.45,
-   "variacao": 0.53
+   "preco": 25187.15,
+   "variacao": 0.63
   },
   {
    "id": "dow",
    "nome": "Dow Jones",
    "grupo": "indices",
    "simbolo": "^DJI",
-   "preco": 50479.09,
-   "variacao": 0.74
+   "preco": 50539.15,
+   "variacao": 0.86
   },
   {
    "id": "nikkei",
@@ -184,20 +184,6 @@
  },
  "seguranca": [
   {
-   "titulo": "Agentes de IA contra 130 fornecedores de defesa",
-   "resumo": "A empresa de monitoramento Hunt.io descobriu quatro diretórios expostos de operadores onde agentes de IA conduziram a maior parte do ciclo de ataque contra alvos de defesa, aeroespacial e pesquisa nacional nos Estados…",
-   "link": "https://www.cisoadvisor.com.br/hunt-io-agentes-ia-130-fornecedores-defesa-aeroespaciais/",
-   "fonte": "CISO Advisor",
-   "data": "2026-12-24T00:29:38+00:00"
-  },
-  {
-   "titulo": "Correio americano confirma ataque cibernético",
-   "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
-   "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
-   "fonte": "CISO Advisor",
-   "data": "2026-12-24T00:18:09+00:00"
-  },
-  {
    "titulo": "Galaxy A27 e A34 recebem patch de segurança de dezembro",
    "resumo": "Os Galaxy A27 e A34 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
    "link": "https://www.oficinadanet.com.br/samsung/75117-galaxy-a27-a34-recebem-patch-seguranca-dezembro",
@@ -210,13 +196,6 @@
    "link": "https://www.oficinadanet.com.br/iphone/75110-ios-27-3-1-fecha-brecha-usada-em-ataque-contra-iphones",
    "fonte": "Oficina da Net",
    "data": "2026-12-23T00:19:27+00:00"
-  },
-  {
-   "titulo": "Banco belga tira site do ar após ataque cibernético",
-   "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
-   "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
-   "fonte": "CISO Advisor",
-   "data": "2026-12-22T13:00:27+00:00"
   }
  ],
  "ataques": {
@@ -1586,6 +1565,27 @@
    "nome": "Mundo",
    "noticias": [
     {
+     "titulo": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
+     "resumo": "Especulações sobre uma possível intervenção militar dos EUA em Cuba ganharam força nas últimas semanas, após relatos de que militares americanos estavam realizando exercícios nas proximidades das águas cubanas.",
+     "link": "https://www.bbc.com/portuguese/articles/cwdrrjvp5j4xo?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-12-24T18:21:11+00:00"
+    },
+    {
+     "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
+     "resumo": "Uma amarga batalha judicial de divórcio envolvendo o presidente de uma das maiores empresas da Coreia do Sul chegou ao fim depois que a Suprema Corte do país rejeitou seu recurso contra o acordo com sua ex-mulher.",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-12-24T18:12:14+00:00"
+    },
+    {
+     "titulo": "Em crise, cidades alemãs criam taxa de embalagens para reforçar caixa",
+     "resumo": "Várias governos municipais da Alemanha têm recorrido ao aumento ou criação de impostos para tapar déficits orçamentários. E uma cobrança sobre embalagens de comida para viagem tem irritado comerciantes e consumidores",
+     "link": "https://www.dw.com/pt-br/em-crise-cidades-alemãs-criam-taxa-de-embalagens-para-reforçar-caixa/a-80293188?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-12-24T18:08:00+00:00"
+    },
+    {
      "titulo": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
      "resumo": "Formação tem, de um lado, a economista Laura Carvalho, da FEA-USP e que trabalhou em campanha de Guilherme Boulos à prefeitura de São Paulo e, de outro, Samuel Pessôa, mais alinhado às demandas do mercado financeiro.",
      "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
@@ -1593,32 +1593,18 @@
      "data": "2026-12-24T09:49:03+00:00"
     },
     {
+     "titulo": "Adolescente viaja 150 km agarrado a trem-bala na Alemanha",
+     "resumo": "Um adolescente de 17 anos viajou de Hamburgo a Hannover, percurso de 150 quilômetros, agarrado ao engate de um trem de alta velocidade (ICE).",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/adolescente-viaja-150-km-agarrado-a-trem-bala-na-alemanha.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-12-24T18:04:03+00:00"
+    },
+    {
      "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
      "resumo": "Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base de glifosato, o…",
      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
      "fonte": "g1 Mundo",
      "data": "2026-12-24T16:45:19+00:00"
-    },
-    {
-     "titulo": "Adolescente \"surfa\" em trem-bala por 150 quilômetros na Alemanha",
-     "resumo": "Menor de 17 anos viajou de Hamburgo a Hannover agarrado ao engate de um trem de alta velocidade.",
-     "link": "https://www.dw.com/pt-br/adolescente-surfa-em-trem-bala-por-150-quilômetros-na-alemanha/a-80293186?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-12-24T17:40:00+00:00"
-    },
-    {
-     "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-     "resumo": "A decisão judicial põe fim à batalha legal de nove anos entre o presidente do Grupo SK e sua ex-mulher.",
-     "link": "https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-12-24T17:05:54+00:00"
-    },
-    {
-     "titulo": "Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso",
-     "resumo": "O governo Trump não confirmou o motivo específico que levou a cantora Simone Mendes e sua família a terem a entrada negada nos Estados Unidos esta semana, mas citou \"indícios de informações falsas\" ao responder o g1…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/simone-mendes-barrada-nos-eua-governo-trump-cita-indicios-de-informacoes-falsas-ao-comentar-o-caso.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-12-24T15:54:33+00:00"
     },
     {
      "titulo": "China e Estados Unidos prorrogam trégua em guerra comercial",
@@ -1633,13 +1619,6 @@
      "link": "https://www.bbc.com/portuguese/articles/cqrkk4m4dnr2o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
      "data": "2026-12-24T16:38:29+00:00"
-    },
-    {
-     "titulo": "França reforça segurança no Natal e Ano-Novo diante de ameaça terrorista",
-     "resumo": "O governo francês decidiu reforçar a segurança em igrejas, outros locais de culto e mercados de Natal durante as festas de fim de ano.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/franca-reforca-seguranca-no-natal-e-ano-novo-diante-de-ameaca-terrorista.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-12-24T15:18:38+00:00"
     }
    ]
   },
@@ -1655,11 +1634,11 @@
      "data": "2026-12-24T16:16:50+00:00"
     },
     {
-     "titulo": "PGR pede que Fachin volte a ser relator do caso Master no STF",
-     "resumo": "O presidente da Corte devolveu o caso ao relator, André Mendonça, em 10 de dezembro, após assumir a relatoria em setembro",
-     "link": "https://www.poder360.com.br/poder-justica/pgr-pede-que-fachin-volte-a-ser-relator-do-caso-master-no-stf/",
+     "titulo": "Comediante Léo Lins ironiza atuação e falas políticas de Pavanato",
+     "resumo": "Humorista satirizou posições do deputado federal eleito, que defendeu a liberdade de expressão; show de stand-up foi realizado em São Paulo",
+     "link": "https://www.poder360.com.br/poder-brasil/comediante-leo-lins-ironiza-atuacao-e-falas-politicas-de-pavanato/",
      "fonte": "Poder360",
-     "data": "2026-12-24T17:19:45+00:00"
+     "data": "2026-12-24T18:41:25+00:00"
     },
     {
      "titulo": "Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes",
@@ -1669,11 +1648,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Governo concentra Bolsa Família em 4 dias úteis em 2027",
-     "resumo": "Novo modelo substitui prazo de 10 dias; transição vale em janeiro e fevereiro, e regra definitiva começa em março",
-     "link": "https://www.poder360.com.br/poder-governo/governo-concentra-bolsa-familia-em-4-dias-uteis-em-2027/",
+     "titulo": "Lucas Pavanato ironiza MBL durante stand-up: “Baixo nível”",
+     "resumo": "Deputado federal aproveitou participação em programa de humor para referenciar movimento do qual fez parte",
+     "link": "https://www.poder360.com.br/poder-gente/lucas-pavanato-ironiza-mbl-durante-stand-up-baixo-nivel/",
      "fonte": "Poder360",
-     "data": "2026-12-24T16:54:35+00:00"
+     "data": "2026-12-24T18:33:42+00:00"
     },
     {
      "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
@@ -1683,11 +1662,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Celina diz ter pedido a Mendonça audiência sobre ativos do BRB",
-     "resumo": "Governadora do DF defende que o banco público tenha prioridade no ressarcimento de credores do Master por ter sofrido fraude",
-     "link": "https://www.poder360.com.br/poder-economia/celina-diz-ter-pedido-a-mendonca-audiencia-sobre-ativos-do-brb/",
+     "titulo": "Justiça da Holanda suspende venda de óculos inteligentes da Meta",
+     "resumo": "Tribunal considera que dispositivos facilitam gravações sem consentimento; empresa afirma que recorrerá da decisão",
+     "link": "https://www.poder360.com.br/poder-internacional/justica-da-holanda-suspende-venda-de-oculos-inteligentes-da-meta/",
      "fonte": "Poder360",
-     "data": "2026-12-24T16:46:37+00:00"
+     "data": "2026-12-24T18:26:37+00:00"
     },
     {
      "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
@@ -1697,11 +1676,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Santos, Grêmio e mais 3 clubes têm 10 dias para evitar transfer ban",
-     "resumo": "Julgamento da Agência Nacional de Regulação e Sustentabilidade do Futebol atinge também Goiás, Vitória e Fortaleza",
-     "link": "https://www.poder360.com.br/poder-sportsmkt/santos-gremio-e-mais-3-clubes-tem-10-dias-para-evitar-transfer-ban/",
+     "titulo": "Valor do BRB vai diminuir R$ 20 bilhões, diz Celina Leão",
+     "resumo": "Operação de socorro isola ativos do Master em empresa pública; banco cai de R$ 80 bilhões para R$ 60 bilhões e fica sob controle distrital",
+     "link": "https://www.poder360.com.br/poder-economia/valor-do-brb-vai-diminuir-r-20-bilhoes-diz-celina-leao/",
      "fonte": "Poder360",
-     "data": "2026-12-24T16:38:29+00:00"
+     "data": "2026-12-24T18:13:16+00:00"
     }
    ]
   },
@@ -1759,13 +1738,6 @@
      "data": "2026-12-23T18:08:20+00:00"
     },
     {
-     "titulo": "Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade",
-     "resumo": "A Justiça da Holanda determinou nesta quinta-feira (24) que a Meta suspenda imediatamente as vendas de seus óculos inteligentes no país.",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/24/justica-da-holanda-manda-meta-suspender-vendas-de-oculos-inteligentes-por-risco-a-privacidade.ghtml",
-     "fonte": "g1 Tecnologia",
-     "data": "2026-12-24T13:03:03+00:00"
-    },
-    {
      "titulo": "Banco belga tira site do ar após ataque cibernético",
      "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
      "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
@@ -1778,6 +1750,13 @@
      "link": "https://tecnoblog.net/guias/melhor-monitor-240-hz/",
      "fonte": "Tecnoblog",
      "data": "2026-12-24T14:33:12+00:00"
+    },
+    {
+     "titulo": "W3C redefine senhas após invasão a sistemas internos por falha em validador HTML",
+     "resumo": "O invasor entrou por um serviço de validação de HTML, acessou sistemas internos e copiou o diretório de credenciais de contas; o consórcio diz que os padrões publicados não foram alterados.",
+     "link": "https://minutodaseguranca.blog.br/w3c-invasao-validador-html-senhas/",
+     "fonte": "Minuto da Segurança",
+     "data": "2026-12-23T18:01:34+00:00"
     }
    ]
   },
@@ -1793,11 +1772,11 @@
      "data": "2026-12-24T14:54:46+00:00"
     },
     {
-     "titulo": "Ford reverte alerta de recall e avisa sobre risco de vazamento de escapamento em movimento",
+     "titulo": "Trump deve sancionar em breve controles de exportação de chips, diz NBC News",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/ford-reverte-alerta-de-recall-e-avisa-sobre-risco-de-vazamento-de-escapamento-em-movimento-2161203",
+     "link": "https://br.investing.com/news/stock-market-news/trump-deve-sancionar-em-breve-controles-de-exportacao-de-chips-diz-nbc-news-2161212",
      "fonte": "Investing.com",
-     "data": "2026-12-24T17:39:12+00:00"
+     "data": "2026-12-24T18:14:03+00:00"
     },
     {
      "titulo": "DAS-MEI: boleto mensal do microempreendedor fica pelo menos R$ 7,10 mais caro em 2027. Veja os novos valores",
@@ -1807,11 +1786,11 @@
      "data": "2026-12-24T17:02:00+00:00"
     },
     {
-     "titulo": "Gripe aviária: França volta a ficar livre da doença, diz ministra da Agricultura",
-     "resumo": "Na mensagem, Annie Genevard pediu a manutenção dos esforços para proteger as granjas ao longo da temporada The post Gripe aviária: França volta a ficar livre da doença, diz ministra da Agricultura appeared first on…",
-     "link": "https://www.infomoney.com.br/economia/gripe-aviaria-franca-volta-a-ficar-livre-da-doenca-diz-ministra-da-agricultura/",
+     "titulo": "China pede diálogo com EUA sobre chips e confirma extensão da trégua até julho",
+     "resumo": "A declaração ocorre em meio aos esforços para estabilizar as relações econômicas entre os dois países The post China pede diálogo com EUA sobre chips e confirma extensão da trégua até julho appeared first on InfoMoney .",
+     "link": "https://www.infomoney.com.br/economia/china-pede-dialogo-com-eua-sobre-chips-e-confirma-extensao-da-tregua-ate-julho/",
      "fonte": "InfoMoney",
-     "data": "2026-12-24T17:53:21+00:00"
+     "data": "2026-12-24T18:41:10+00:00"
     },
     {
      "titulo": "Quem é Jack Rocha, futura ministra da Igualdade Racial?",
@@ -1821,11 +1800,11 @@
      "data": "2026-12-24T14:50:00+00:00"
     },
     {
-     "titulo": "Orange e Morrison assinam acordos finais para joint venture de data centers na França",
+     "titulo": "S&P 500 e ações de chips recuam após Trump anunciar assinatura de lei de exportação",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/orange-e-morrison-assinam-acordos-finais-para-joint-venture-de-data-centers-na-franca-2161202",
+     "link": "https://br.investing.com/news/stock-market-news/sp-500-e-acoes-de-chips-recuam-apos-trump-anunciar-assinatura-de-lei-de-exportacao-2161207",
      "fonte": "Investing.com",
-     "data": "2026-12-24T17:39:07+00:00"
+     "data": "2026-12-24T18:05:13+00:00"
     },
     {
      "titulo": "Melhor que ‘tentar a sorte’ na Mega da Virada? Conheça estratégia que busca potencializar ganhos da sua carteira de ações",
@@ -1835,11 +1814,11 @@
      "data": "2026-12-24T17:00:00+00:00"
     },
     {
-     "titulo": "Nova variante da covid se espalha no Brasil, segundo Fiocruz; número de casos cresce",
-     "resumo": "Análises de sequenciamento genético mostram a presença da variante em todos os Estados das regiões Sul, Sudeste e Centro-Oeste The post Nova variante da covid se espalha no Brasil, segundo Fiocruz; número de casos…",
-     "link": "https://www.infomoney.com.br/saude/nova-variante-da-covid-se-espalha-no-brasil-segundo-fiocruz-numero-de-casos-cresce/",
+     "titulo": "Pressão alta pode afetar a visão: conheça quatro sinais de alerta",
+     "resumo": "Nos estágios iniciais, os vasos podem apresentar estreitamento sem provocar sintomas The post Pressão alta pode afetar a visão: conheça quatro sinais de alerta appeared first on InfoMoney .",
+     "link": "https://www.infomoney.com.br/saude/pressao-alta-pode-afetar-a-visao-conheca-quatro-sinais-de-alerta/",
      "fonte": "InfoMoney",
-     "data": "2026-12-24T17:50:22+00:00"
+     "data": "2026-12-24T18:30:00+00:00"
     },
     {
      "titulo": "Governo oficializa prorrogação por mais 60 dias do imposto de 12% sobre exportações de petróleo",
@@ -1849,11 +1828,11 @@
      "data": "2026-12-24T14:30:00+00:00"
     },
     {
-     "titulo": "Por que as ações da MARA Holdings estão subindo hoje?",
+     "titulo": "Ford alerta que vazamento de gás ligado a 2 mortes em SUVs Bronco e Escape também pode ocorrer com veículo em movimento",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-mara-holdings-estao-subindo-hoje-93CH-2161195",
+     "link": "https://br.investing.com/news/stock-market-news/ford-alerta-que-vazamento-de-gas-ligado-a-2-mortes-em-suvs-bronco-e-escape-tambem-pode-ocorrer-com-veiculo-em-movimento-2161205",
      "fonte": "Investing.com",
-     "data": "2026-12-24T17:13:00+00:00"
+     "data": "2026-12-24T17:56:03+00:00"
     }
    ]
   },
@@ -1938,25 +1917,11 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Réveillon de Balneário Camboriú terá 20 minutos de fogos e novidades de norte a sul da Praia Central - Top Society",
+     "titulo": "21 coisas para fazer em Balneário Camboriú e região neste feriadão de Natal",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMmlUc1VsV1pPOVNUeWdIYk93cDZvLTdIZVFibTFrNWtXU0lja2pQNndXN3VLWjdJMHNuVDVrbTZIRWtrOVhnVDFSZHN3VGZVWWhxOXdjc2ZHSXU0OVlvS3prcEJUbWtjTmNURjB2clJwa3JKelBtbHR2clJyTzFLeVVzMzZ3Vko1TVh0YjdiUFhTMU1hSEVTNEVZWjdlUUxtREp6cW5XWEhVM3FKS3RSbWdVVlZ2ZmRlcjVqXy1rMk1rTVZnMVE?oc=5",
-     "fonte": "Karla Cruz",
-     "data": "2026-12-24T17:12:05+00:00"
-    },
-    {
-     "titulo": "Torcedor desafia policial para briga durante jogo entre Criciúma e Vasco e acaba proibido de frequentar estádios",
-     "resumo": "Homem também resistiu à abordagem policial após a partida e desferiu chutes contra um dos agentes responsáveis pela segurança Leia no Camboriú News",
-     "link": "https://camboriu.news/torcedor-desafia-policial-para-briga-durante-jogo-entre-criciuma-e-vasco-e-acaba-proibido-de-frequentar-estadios/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-24T02:57:26+00:00"
-    },
-    {
-     "titulo": "Réveillon de BC terá 20 minutos de fogos com queima inédita nos molhes",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaGVmUzZYOVZqUHJ1X3pHN1k5Y2RZaUdmUTNLdHV3Zl8xV0E0Yk9LR0hOWlZfWGo2cW51MDBJbzJ4QUZVdWdYVU0tRHFvRy1FZV8zanExWXc2aHZBU3FkLWRseGkzM0EtM2VDalhJYnh5T2h3WmNFeWxqbjF1dUZueXJHZ0dKQkFqLWlrVnI5MUZuQ1J1VEF0VzViLVpyNkZHRmp6Q2owMF9zUQ?oc=5",
-     "fonte": "DIARINHO",
-     "data": "2026-12-24T17:05:08+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0hlTHVDdFl0NDlNVEZPRnZDejdxVHNjYzZHb1lSTlhGVXl3OFpBdGlGRnJGTHdwRGM1Ni1QYmotZkpYV01IZWNWUDVJb05DdW9MenNERmxwQldrWUxlSXplWnI4dlAxMkxSa2l1UDlnOXBRN3RCTGJYbFpLSlAwdlh6a0x0OVpJNHJFNU5XcE9MQmVMYWNUOVgwQmJyY09VUFc2b1BfdXNydw?oc=5",
+     "fonte": "BC Notícias",
+     "data": "2026-12-24T18:19:00+00:00"
     },
     {
      "titulo": "Homem é preso suspeito de agredir duas adolescentes em loja de BC",
@@ -1966,11 +1931,18 @@
      "data": "2026-12-24T15:32:35+00:00"
     },
     {
-     "titulo": "Adolescentes pedem corrida por aplicativo, ferem motorista com faca, exigem Pix de R$ 200 e roubam carro em SC",
-     "resumo": "Grupo formado por três rapazes e uma moça expulsou a vítima do veículo e acabou apreendido após perseguição policial Leia no Camboriú News",
-     "link": "https://camboriu.news/adolescentes-pedem-corrida-por-aplicativo-ferem-motorista-com-faca-exigem-pix-de-r-200-e-roubam-carro-em-sc/",
+     "titulo": "Torcedor desafia policial para briga durante jogo entre Criciúma e Vasco e acaba proibido de frequentar estádios",
+     "resumo": "Homem também resistiu à abordagem policial após a partida e desferiu chutes contra um dos agentes responsáveis pela segurança Leia no Camboriú News",
+     "link": "https://camboriu.news/torcedor-desafia-policial-para-briga-durante-jogo-entre-criciuma-e-vasco-e-acaba-proibido-de-frequentar-estadios/",
      "fonte": "Camboriú News",
-     "data": "2026-12-24T02:45:59+00:00"
+     "data": "2026-12-24T02:57:26+00:00"
+    },
+    {
+     "titulo": "Fogos em Balneário Camboriú: empresas pagam 5 min extras",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGR5NW1idkVvdl9namdtUnc0OURGdENGQWp6N29JYlNKVXR1T3lVR05Tam9pTVQzSnVvMmpjaHNwWGZOcXZGYmtzN2NiNUx1U0xWWm9BSlJHTzBxd1p4ay05SDhCd1NMUGlFTFZVeGRuTFlCTU8waGJqdWllQU4xVDhNUy1zSjJDeE1TaGYzMURRZmZWNEJnV1ZPMXFmVjRLZU1Jdg?oc=5",
+     "fonte": "Live Marketing News",
+     "data": "2026-12-24T18:16:00+00:00"
     },
     {
      "titulo": "Motorista abandona carro após bater em poste na Avenida Atlântica em BC",
@@ -1980,18 +1952,25 @@
      "data": "2026-12-24T15:07:16+00:00"
     },
     {
+     "titulo": "Adolescentes pedem corrida por aplicativo, ferem motorista com faca, exigem Pix de R$ 200 e roubam carro em SC",
+     "resumo": "Grupo formado por três rapazes e uma moça expulsou a vítima do veículo e acabou apreendido após perseguição policial Leia no Camboriú News",
+     "link": "https://camboriu.news/adolescentes-pedem-corrida-por-aplicativo-ferem-motorista-com-faca-exigem-pix-de-r-200-e-roubam-carro-em-sc/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-24T02:45:59+00:00"
+    },
+    {
+     "titulo": "Réveillon de Balneário Camboriú terá 20 minutos de fogos e novidades de norte a sul da Praia Central - Top Society",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMmlUc1VsV1pPOVNUeWdIYk93cDZvLTdIZVFibTFrNWtXU0lja2pQNndXN3VLWjdJMHNuVDVrbTZIRWtrOVhnVDFSZHN3VGZVWWhxOXdjc2ZHSXU0OVlvS3prcEJUbWtjTmNURjB2clJwa3JKelBtbHR2clJyTzFLeVVzMzZ3Vko1TVh0YjdiUFhTMU1hSEVTNEVZWjdlUUxtREp6cW5XWEhVM3FKS3RSbWdVVlZ2ZmRlcjVqXy1rMk1rTVZnMVE?oc=5",
+     "fonte": "Karla Cruz",
+     "data": "2026-12-24T17:12:05+00:00"
+    },
+    {
      "titulo": "Advogado transmite audiência sob segredo de Justiça ao vivo no Instagram e tem multa aumentada em SC",
      "resumo": "Live durou mais de uma hora e divulgou até o depoimento de uma testemunha; Justiça manteve a condenação e aumentou as penalidades financeiras Leia no Camboriú News",
      "link": "https://camboriu.news/advogado-transmite-audiencia-sob-segredo-de-justica-ao-vivo-no-instagram-e-tem-multa-aumentada-em-sc/",
      "fonte": "Camboriú News",
      "data": "2026-12-24T02:23:14+00:00"
-    },
-    {
-     "titulo": "Fogos da virada em Balneário Camboriú vão durar 20 minutos e sair também dos molhes",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHZnSTg0bkhXUFZOYndRdGhuUXk5YXowUURsTktBNjBwR1VXam1EWWdvcm5ScGFrZm4zUjhtbm5Qb2d3TTNpSndWWXJMeGhXd3NoNDY4R05faFJIazhNLWdZQUtzaWpUYWZTalhIS1NwbmNuTnRMdUV1X1BFRjFZbE16NjZ0UWpmUndlMzk5U2kyNmtLaXZ6TG1YMUk2dw?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-24T16:29:41+00:00"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T08:04:35.835488+00:00",
+ "atualizado": "2026-12-24T09:04:44.147584+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -95,7 +95,7 @@
    "grupo": "indices",
    "simbolo": "^GDAXI",
    "preco": 26305.62,
-   "variacao": 2.01
+   "variacao": 1.41
   },
   {
    "id": "itub",
@@ -169,13 +169,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.78,
-  "leitura": "2026-12-24 04:00",
+  "nivel": 1.82,
+  "leitura": "2026-12-24 05:00",
   "estagio": "Normalidade",
   "tendencia": "subindo",
-  "variacao3h": 0.44,
+  "variacao3h": 0.42,
   "historico": [
-   1.93,
    1.85,
    1.75,
    1.66,
@@ -198,7 +197,8 @@
    1.34,
    1.4,
    1.56,
-   1.78
+   1.78,
+   1.82
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
@@ -241,22 +241,22 @@
  ],
  "ataques": {
   "fonte": "Kaspersky Cyberthreat Map",
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "tipos": {
    "oas": {
     "w": {
      "top": [
       [
        "TM",
-       9.26
+       9.1
       ],
       [
        "MN",
-       6.93
+       6.92
       ],
       [
        "MM",
-       6.42
+       6.37
       ],
       [
        "BI",
@@ -264,76 +264,76 @@
       ],
       [
        "CM",
-       5.36
+       5.23
       ],
       [
        "CG",
-       5.32
+       5.2
       ],
       [
        "UZ",
-       4.9
-      ],
-      [
-       "CN",
-       4.8
-      ],
-      [
-       "BJ",
-       4.8
+       4.87
       ],
       [
        "AF",
+       4.84
+      ],
+      [
+       "BJ",
        4.78
       ],
       [
-       "TD",
-       4.76
+       "CN",
+       4.77
       ],
       [
        "KZ",
-       4.62
+       4.7
+      ],
+      [
+       "TD",
+       4.67
       ],
       [
        "ML",
-       4.4
+       4.35
       ],
       [
-       "YE",
+       "CF",
        4.24
       ],
       [
-       "KG",
-       4.19
+       "YE",
+       4.22
       ]
      ],
      "br": {
-      "pos": 97,
+      "pos": 99,
       "de": 160,
-      "pct": 1.61
+      "pct": 1.54
      }
     },
     "m": {
      "top": [
       [
        "TM",
-       20.66
+       20.63
       ],
       [
        "BI",
-       14.09
+       14.03
       ],
       [
        "CN",
-       13.05
+       13.0
       ],
       [
        "TD",
-       11.53
+       11.46
       ],
       [
        "AF",
-       11.36
+       11.34
       ],
       [
        "CG",
@@ -341,45 +341,45 @@
       ],
       [
        "CF",
-       11.09
+       11.17
       ],
       [
        "CM",
-       10.83
+       10.76
       ],
       [
        "MN",
-       10.7
+       10.68
       ],
       [
        "MM",
-       10.48
+       10.53
       ],
       [
        "ML",
-       10.21
+       10.16
       ],
       [
        "UZ",
-       9.92
+       9.87
       ],
       [
        "DZ",
-       9.15
+       9.14
       ],
       [
        "BJ",
-       9.15
+       9.12
       ],
       [
-       "MZ",
-       8.97
+       "YE",
+       8.96
       ]
      ],
      "br": {
-      "pos": 111,
+      "pos": 114,
       "de": 160,
-      "pct": 3.48
+      "pct": 3.45
      }
     }
    },
@@ -388,76 +388,76 @@
      "top": [
       [
        "AL",
-       5.42
+       5.47
       ],
       [
        "LK",
-       3.68
-      ],
-      [
-       "HU",
-       3.25
+       3.54
       ],
       [
        "BD",
-       3.21
+       3.33
       ],
       [
-       "GR",
-       3.15
+       "HU",
+       3.2
       ],
       [
        "SI",
-       3.1
+       3.19
+      ],
+      [
+       "GR",
+       3.12
       ],
       [
        "RW",
-       3.06
+       3.01
       ],
       [
        "BE",
-       2.98
-      ],
-      [
-       "SK",
-       2.96
+       2.97
       ],
       [
        "NP",
-       2.95
+       2.94
       ],
       [
        "BY",
+       2.92
+      ],
+      [
+       "SK",
        2.9
       ],
       [
-       "ME",
-       2.85
+       "RS",
+       2.88
       ],
       [
-       "RS",
-       2.84
+       "ME",
+       2.87
       ],
       [
        "HR",
-       2.84
+       2.85
       ],
       [
-       "PE",
-       2.82
+       "IS",
+       2.78
       ]
      ],
      "br": {
-      "pos": 89,
+      "pos": 92,
       "de": 160,
-      "pct": 1.81
+      "pct": 1.76
      }
     },
     "m": {
      "top": [
       [
        "AL",
-       12.97
+       12.94
       ],
       [
        "BD",
@@ -465,43 +465,47 @@
       ],
       [
        "LK",
-       8.0
+       8.05
       ],
       [
        "GR",
-       7.47
+       7.45
       ],
       [
        "IS",
-       7.39
+       7.38
+      ],
+      [
+       "HU",
+       7.2
       ],
       [
        "BY",
        7.2
       ],
       [
-       "HU",
-       7.18
-      ],
-      [
        "BZ",
-       7.03
+       7.04
       ],
       [
        "PE",
-       7.0
-      ],
-      [
-       "SI",
        6.98
       ],
       [
        "RW",
-       6.94
+       6.96
+      ],
+      [
+       "SI",
+       6.91
       ],
       [
        "BE",
-       6.77
+       6.74
+      ],
+      [
+       "RS",
+       6.71
       ],
       [
        "NP",
@@ -509,17 +513,13 @@
       ],
       [
        "IN",
-       6.69
-      ],
-      [
-       "HR",
-       6.67
+       6.7
       ]
      ],
      "br": {
-      "pos": 91,
+      "pos": 93,
       "de": 160,
-      "pct": 4.7
+      "pct": 4.67
      }
     }
    },
@@ -528,138 +528,138 @@
      "top": [
       [
        "BA",
-       1.87
+       1.8
       ],
       [
        "GR",
-       1.53
-      ],
-      [
-       "RS",
-       1.32
-      ],
-      [
-       "BG",
-       1.11
-      ],
-      [
-       "MX",
-       1.07
-      ],
-      [
-       "SI",
-       1.05
-      ],
-      [
-       "MY",
-       1.04
-      ],
-      [
-       "AE",
-       1.04
-      ],
-      [
-       "TN",
-       0.97
+       1.48
       ],
       [
        "MK",
-       0.96
+       1.34
+      ],
+      [
+       "SI",
+       1.31
+      ],
+      [
+       "RS",
+       1.2
+      ],
+      [
+       "BG",
+       1.12
+      ],
+      [
+       "AE",
+       0.99
+      ],
+      [
+       "MY",
+       0.98
+      ],
+      [
+       "MX",
+       0.98
+      ],
+      [
+       "TN",
+       0.94
       ],
       [
        "KE",
-       0.84
-      ],
-      [
-       "TR",
-       0.81
+       0.79
       ],
       [
        "PT",
-       0.81
+       0.78
+      ],
+      [
+       "TR",
+       0.75
       ],
       [
        "QA",
-       0.8
+       0.75
       ],
       [
-       "RO",
-       0.74
+       "MU",
+       0.7
       ]
      ],
      "br": {
-      "pos": 82,
+      "pos": 96,
       "de": 159,
-      "pct": 0.18
+      "pct": 0.12
      }
     },
     "m": {
      "top": [
       [
        "RS",
-       4.76
+       4.58
       ],
       [
        "BA",
-       3.93
+       3.68
       ],
       [
        "MK",
-       3.62
+       3.39
       ],
       [
        "HR",
-       3.25
+       3.18
       ],
       [
        "ME",
-       3.06
+       3.09
       ],
       [
        "ZA",
-       3.04
+       3.01
       ],
       [
        "GR",
-       3.04
+       2.98
       ],
       [
        "SI",
-       2.61
+       2.57
       ],
       [
        "PT",
-       2.26
+       2.25
       ],
       [
        "MY",
-       2.25
+       2.23
       ],
       [
        "AE",
-       2.25
+       2.2
       ],
       [
        "MX",
-       2.04
+       2.05
       ],
       [
        "TN",
-       1.89
+       1.85
       ],
       [
        "HU",
-       1.82
+       1.77
       ],
       [
        "UY",
-       1.8
+       1.73
       ]
      ],
      "br": {
-      "pos": 71,
+      "pos": 72,
       "de": 160,
-      "pct": 0.65
+      "pct": 0.62
      }
     }
    },
@@ -668,46 +668,46 @@
      "top": [
       [
        "SZ",
-       6.58
+       6.55
       ],
       [
        "KR",
-       2.69
-      ],
-      [
-       "EG",
-       0.91
+       2.67
       ],
       [
        "GH",
-       0.83
+       0.89
+      ],
+      [
+       "EG",
+       0.89
       ],
       [
        "IR",
-       0.73
-      ],
-      [
-       "ET",
        0.69
       ],
       [
-       "JO",
-       0.68
+       "NA",
+       0.66
       ],
       [
-       "DO",
+       "JO",
+       0.65
+      ],
+      [
+       "ET",
        0.64
       ],
       [
        "MC",
+       0.63
+      ],
+      [
+       "DO",
        0.62
       ],
       [
-       "NA",
-       0.61
-      ],
-      [
-       "HK",
+       "BD",
        0.6
       ],
       [
@@ -715,21 +715,21 @@
        0.58
       ],
       [
-       "BD",
-       0.56
+       "HK",
+       0.58
       ],
       [
        "SA",
-       0.54
+       0.47
       ],
       [
        "CN",
-       0.48
+       0.47
       ]
      ],
      "br": {
-      "pos": 59,
-      "de": 158,
+      "pos": 60,
+      "de": 159,
       "pct": 0.19
      }
     },
@@ -737,23 +737,23 @@
      "top": [
       [
        "SZ",
-       7.67
+       7.68
       ],
       [
        "KR",
-       3.47
+       3.46
       ],
       [
        "EG",
-       1.83
-      ],
-      [
-       "GH",
-       1.56
+       1.82
       ],
       [
        "NA",
-       1.52
+       1.56
+      ],
+      [
+       "GH",
+       1.51
       ],
       [
        "ET",
@@ -764,20 +764,16 @@
        1.31
       ],
       [
-       "GQ",
-       1.28
-      ],
-      [
        "SR",
-       1.22
+       1.23
       ],
       [
        "TN",
-       1.18
+       1.19
       ],
       [
        "QA",
-       1.08
+       1.06
       ],
       [
        "HK",
@@ -785,11 +781,15 @@
       ],
       [
        "JO",
-       1.05
+       1.04
+      ],
+      [
+       "GQ",
+       1.02
       ],
       [
        "OM",
-       0.98
+       0.94
       ],
       [
        "MC",
@@ -797,7 +797,7 @@
       ]
      ],
      "br": {
-      "pos": 64,
+      "pos": 62,
       "de": 160,
       "pct": 0.41
      }
@@ -808,7 +808,7 @@
      "top": [
       [
        "UY",
-       0.43
+       0.46
       ],
       [
        "YE",
@@ -816,27 +816,27 @@
       ],
       [
        "CN",
-       0.19
-      ],
-      [
-       "TM",
-       0.17
+       0.2
       ],
       [
        "AF",
-       0.17
+       0.18
       ],
       [
        "KR",
+       0.17
+      ],
+      [
+       "TM",
        0.16
       ],
       [
-       "IR",
-       0.13
+       "HK",
+       0.14
       ],
       [
-       "HK",
-       0.13
+       "SG",
+       0.12
       ],
       [
        "PK",
@@ -847,12 +847,8 @@
        0.12
       ],
       [
-       "SG",
+       "IR",
        0.11
-      ],
-      [
-       "RS",
-       0.1
       ],
       [
        "IT",
@@ -863,12 +859,16 @@
        0.1
       ],
       [
+       "RS",
+       0.09
+      ],
+      [
        "BA",
        0.09
       ]
      ],
      "br": {
-      "pos": 39,
+      "pos": 43,
       "de": 152,
       "pct": 0.06
      }
@@ -877,7 +877,7 @@
      "top": [
       [
        "UY",
-       0.86
+       0.88
       ],
       [
        "YE",
@@ -885,7 +885,7 @@
       ],
       [
        "TM",
-       0.66
+       0.65
       ],
       [
        "AF",
@@ -897,7 +897,7 @@
       ],
       [
        "IR",
-       0.48
+       0.47
       ],
       [
        "KR",
@@ -912,16 +912,16 @@
        0.34
       ],
       [
+       "HK",
+       0.32
+      ],
+      [
        "MC",
        0.31
       ],
       [
-       "HK",
-       0.31
-      ],
-      [
        "IQ",
-       0.3
+       0.29
       ],
       [
        "TJ",
@@ -932,12 +932,12 @@
        0.27
       ],
       [
-       "MK",
+       "CM",
        0.25
       ]
      ],
      "br": {
-      "pos": 48,
+      "pos": 49,
       "de": 158,
       "pct": 0.15
      }
@@ -945,70 +945,70 @@
    }
   },
   "ontem": {
-   "data": "2026-12-22",
+   "data": "2026-12-23",
    "tipos": {
     "oas": {
      "w": {
       "top": [
        [
         "TM",
-        9.25
+        9.26
        ],
        [
         "MN",
-        6.97
+        6.93
        ],
        [
         "MM",
-        6.5
+        6.42
        ],
        [
         "BI",
-        6.19
+        6.07
        ],
        [
         "CM",
-        5.43
+        5.36
        ],
        [
         "CG",
-        5.39
+        5.32
        ],
        [
         "UZ",
-        4.93
-       ],
-       [
-        "TD",
-        4.93
-       ],
-       [
-        "BJ",
-        4.89
+        4.9
        ],
        [
         "CN",
-        4.82
+        4.8
+       ],
+       [
+        "BJ",
+        4.8
        ],
        [
         "AF",
-        4.81
+        4.78
+       ],
+       [
+        "TD",
+        4.76
        ],
        [
         "KZ",
-        4.61
-       ],
-       [
-        "CF",
-        4.49
+        4.62
        ],
        [
         "ML",
-        4.45
+        4.4
        ],
        [
         "YE",
-        4.31
+        4.24
+       ],
+       [
+        "KG",
+        4.19
        ]
       ]
      },
@@ -1016,63 +1016,63 @@
       "top": [
        [
         "TM",
-        20.52
+        20.66
        ],
        [
         "BI",
-        13.85
+        14.09
        ],
        [
         "CN",
-        13.08
+        13.05
        ],
        [
         "TD",
-        11.44
+        11.53
        ],
        [
         "AF",
-        11.39
-       ],
-       [
-        "CF",
-        11.1
+        11.36
        ],
        [
         "CG",
-        11.03
+        11.17
+       ],
+       [
+        "CF",
+        11.09
        ],
        [
         "CM",
-        10.75
+        10.83
        ],
        [
         "MN",
-        10.66
+        10.7
        ],
        [
         "MM",
-        10.46
+        10.48
        ],
        [
         "ML",
-        10.12
+        10.21
        ],
        [
         "UZ",
-        9.91
+        9.92
        ],
        [
         "DZ",
-        9.17
+        9.15
        ],
        [
         "BJ",
-        9.09
+        9.15
        ],
        [
-        "YE",
-        8.9
+        "MZ",
+        8.97
        ]
       ]
      }
@@ -1082,7 +1082,7 @@
       "top": [
        [
         "AL",
-        5.46
+        5.42
        ],
        [
         "LK",
@@ -1090,31 +1090,31 @@
        ],
        [
         "HU",
-        3.29
+        3.25
        ],
        [
         "BD",
-        3.24
+        3.21
        ],
        [
         "GR",
-        3.17
+        3.15
        ],
        [
         "SI",
-        3.06
+        3.1
        ],
        [
         "RW",
-        3.05
+        3.06
        ],
        [
         "BE",
-        2.97
+        2.98
        ],
        [
         "SK",
-        2.95
+        2.96
        ],
        [
         "NP",
@@ -1122,11 +1122,11 @@
        ],
        [
         "BY",
-        2.87
+        2.9
        ],
        [
-        "PE",
-        2.86
+        "ME",
+        2.85
        ],
        [
         "RS",
@@ -1134,10 +1134,10 @@
        ],
        [
         "HR",
-        2.82
+        2.84
        ],
        [
-        "DZ",
+        "PE",
         2.82
        ]
       ]
@@ -1146,15 +1146,15 @@
       "top": [
        [
         "AL",
-        13.07
+        12.97
        ],
        [
         "BD",
-        8.56
+        8.55
        ],
        [
         "LK",
-        7.95
+        8.0
        ],
        [
         "GR",
@@ -1162,11 +1162,11 @@
        ],
        [
         "IS",
-        7.33
+        7.39
        ],
        [
         "BY",
-        7.19
+        7.2
        ],
        [
         "HU",
@@ -1178,31 +1178,31 @@
        ],
        [
         "PE",
-        7.01
+        7.0
        ],
        [
         "SI",
-        6.96
-       ],
-       [
-        "BE",
-        6.95
+        6.98
        ],
        [
         "RW",
-        6.85
+        6.94
+       ],
+       [
+        "BE",
+        6.77
        ],
        [
         "NP",
-        6.7
+        6.71
+       ],
+       [
+        "IN",
+        6.69
        ],
        [
         "HR",
         6.67
-       ],
-       [
-        "IN",
-        6.65
        ]
       ]
      }
@@ -1211,64 +1211,64 @@
      "w": {
       "top": [
        [
-        "RS",
-        2.12
-       ],
-       [
         "BA",
-        2.01
+        1.87
        ],
        [
         "GR",
-        1.64
+        1.53
        ],
        [
-        "MY",
-        1.09
-       ],
-       [
-        "AE",
-        1.07
+        "RS",
+        1.32
        ],
        [
         "BG",
-        1.06
+        1.11
        ],
        [
         "MX",
-        1.02
+        1.07
        ],
        [
-        "MK",
-        1.01
+        "SI",
+        1.05
        ],
        [
-        "PT",
-        0.96
+        "MY",
+        1.04
        ],
        [
-        "HR",
-        0.96
+        "AE",
+        1.04
        ],
        [
         "TN",
-        0.93
+        0.97
        ],
        [
-        "QA",
-        0.89
+        "MK",
+        0.96
        ],
        [
         "KE",
-        0.87
+        0.84
        ],
        [
         "TR",
-        0.83
+        0.81
        ],
        [
-        "ME",
-        0.82
+        "PT",
+        0.81
+       ],
+       [
+        "QA",
+        0.8
+       ],
+       [
+        "RO",
+        0.74
        ]
       ]
      },
@@ -1276,51 +1276,55 @@
       "top": [
        [
         "RS",
-        4.72
+        4.76
        ],
        [
         "BA",
-        3.92
+        3.93
        ],
        [
         "MK",
-        3.61
+        3.62
        ],
        [
         "HR",
-        3.22
+        3.25
        ],
        [
         "ME",
-        3.03
+        3.06
        ],
        [
         "ZA",
-        3.01
+        3.04
        ],
        [
         "GR",
-        3.01
+        3.04
        ],
        [
         "SI",
-        2.54
+        2.61
        ],
        [
         "PT",
-        2.25
+        2.26
        ],
        [
         "MY",
-        2.24
+        2.25
        ],
        [
         "AE",
-        2.24
+        2.25
        ],
        [
         "MX",
-        1.98
+        2.04
+       ],
+       [
+        "TN",
+        1.89
        ],
        [
         "HU",
@@ -1328,10 +1332,6 @@
        ],
        [
         "UY",
-        1.8
-       ],
-       [
-        "TN",
         1.8
        ]
       ]
@@ -1342,62 +1342,62 @@
       "top": [
        [
         "SZ",
-        6.55
+        6.58
        ],
        [
         "KR",
-        2.72
-       ],
-       [
-        "GH",
-        0.91
+        2.69
        ],
        [
         "EG",
         0.91
        ],
        [
-        "IR",
-        0.77
+        "GH",
+        0.83
        ],
        [
-        "JO",
-        0.72
+        "IR",
+        0.73
        ],
        [
         "ET",
         0.69
        ],
        [
+        "JO",
+        0.68
+       ],
+       [
         "DO",
-        0.66
-       ],
-       [
-        "NA",
-        0.63
-       ],
-       [
-        "QA",
-        0.62
-       ],
-       [
-        "HK",
-        0.62
-       ],
-       [
-        "BD",
-        0.59
+        0.64
        ],
        [
         "MC",
-        0.57
+        0.62
+       ],
+       [
+        "NA",
+        0.61
+       ],
+       [
+        "HK",
+        0.6
+       ],
+       [
+        "QA",
+        0.58
+       ],
+       [
+        "BD",
+        0.56
        ],
        [
         "SA",
         0.54
        ],
        [
-        "MZ",
+        "CN",
         0.48
        ]
       ]
@@ -1406,7 +1406,7 @@
       "top": [
        [
         "SZ",
-        7.68
+        7.67
        ],
        [
         "KR",
@@ -1418,51 +1418,51 @@
        ],
        [
         "GH",
-        1.59
+        1.56
        ],
        [
         "NA",
-        1.51
+        1.52
        ],
        [
         "ET",
-        1.44
+        1.45
        ],
        [
         "IR",
         1.31
        ],
        [
-        "SR",
-        1.21
+        "GQ",
+        1.28
        ],
        [
-        "GQ",
-        1.21
+        "SR",
+        1.22
        ],
        [
         "TN",
-        1.17
+        1.18
        ],
        [
         "QA",
-        1.07
-       ],
-       [
-        "JO",
-        1.07
+        1.08
        ],
        [
         "HK",
+        1.06
+       ],
+       [
+        "JO",
         1.05
        ],
        [
         "OM",
-        1.0
+        0.98
        ],
        [
-        "SA",
-        0.92
+        "MC",
+        0.94
        ]
       ]
      }
@@ -1472,7 +1472,7 @@
       "top": [
        [
         "UY",
-        0.4
+        0.43
        ],
        [
         "YE",
@@ -1483,12 +1483,12 @@
         0.19
        ],
        [
-        "AF",
+        "TM",
         0.17
        ],
        [
-        "TM",
-        0.16
+        "AF",
+        0.17
        ],
        [
         "KR",
@@ -1496,10 +1496,6 @@
        ],
        [
         "IR",
-        0.14
-       ],
-       [
-        "PK",
         0.13
        ],
        [
@@ -1507,12 +1503,16 @@
         0.13
        ],
        [
+        "PK",
+        0.12
+       ],
+       [
         "MK",
-        0.11
+        0.12
        ],
        [
         "SG",
-        0.1
+        0.11
        ],
        [
         "RS",
@@ -1523,12 +1523,12 @@
         0.1
        ],
        [
-        "UZ",
-        0.09
+        "BH",
+        0.1
        ],
        [
-        "TJ",
-        0.08
+        "BA",
+        0.09
        ]
       ]
      },
@@ -1536,31 +1536,31 @@
       "top": [
        [
         "UY",
-        0.84
+        0.86
        ],
        [
         "YE",
         0.73
        ],
        [
-        "AF",
-        0.67
+        "TM",
+        0.66
        ],
        [
-        "TM",
+        "AF",
         0.65
        ],
        [
         "CN",
-        0.62
+        0.63
        ],
        [
         "IR",
-        0.49
+        0.48
        ],
        [
         "KR",
-        0.43
+        0.45
        ],
        [
         "SG",
@@ -1568,7 +1568,7 @@
        ],
        [
         "PK",
-        0.33
+        0.34
        ],
        [
         "MC",
@@ -1591,7 +1591,7 @@
         0.27
        ],
        [
-        "CM",
+        "MK",
         0.25
        ]
       ]
@@ -1613,11 +1613,11 @@
      "data": "2026-12-23T19:10:53+00:00"
     },
     {
-     "titulo": "Incêndio destrói centenas de casas em assentamento na Cidade do Cabo, na África do Sul",
-     "resumo": "Um incêndio de grandes proporções devastou um assentamento informal na Cidade do Cabo, África do Sul, na noite de quarta-feira (23), destruindo centenas de casas e deixando dezenas de famílias desabrigadas às vésperas…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/incendio-destroi-centenas-de-casas-em-assentamento-da-cidade-do-cabo-na-africa-do-sul.ghtml",
+     "titulo": "Atentado a bomba deixa ao menos 13 mortos no Paquistão, diz polícia",
+     "resumo": "Pelo menos 13 pessoas morreram em um suposto atentado suicida no noroeste do Paquistão nesta quinta-feira (24), informou a polícia.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/atentado-a-bomba-no-paquistao.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-24T07:09:47+00:00"
+     "data": "2026-12-24T08:02:38+00:00"
     },
     {
      "titulo": "Como a inteligência artificial impulsionou as fake news em 2026",
@@ -1634,11 +1634,11 @@
      "data": "2026-12-23T20:08:04+00:00"
     },
     {
-     "titulo": "As empresas chinesas que estão contratando jovens africanos para jogar videogames",
-     "resumo": "",
-     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/as-empresas-chinesas-que-estao-contratando-jovens-africanos-para-jogar-videogames.ghtml",
+     "titulo": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+     "resumo": "Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia.",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-24T07:00:01+00:00"
+     "data": "2026-12-24T08:00:00+00:00"
     },
     {
      "titulo": "Finlândia abate objeto voador proveniente da Rússia",
@@ -1655,11 +1655,11 @@
      "data": "2026-12-23T19:35:46+00:00"
     },
     {
-     "titulo": "Trabalhadores presos em mina inundada são resgatados na Bolívia",
-     "resumo": "El Niño provoca extremos climáticos na América do Sul Militares resgataram nesta quarta-feira (23) 25 trabalhadores que estavam presos desde a véspera em uma mina de ouro na Bolívia devido a uma enxurrada causada por…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/trabalhadores-presos-em-mina-inundada-sao-resgatados-na-bolivia.ghtml",
+     "titulo": "Incêndio destrói centenas de casas em assentamento na Cidade do Cabo, na África do Sul",
+     "resumo": "Um incêndio de grandes proporções devastou um assentamento informal na Cidade do Cabo, África do Sul, na noite de quarta-feira (23), destruindo centenas de casas e deixando dezenas de famílias desabrigadas às vésperas…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/incendio-destroi-centenas-de-casas-em-assentamento-da-cidade-do-cabo-na-africa-do-sul.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-24T03:31:29+00:00"
+     "data": "2026-12-24T07:09:47+00:00"
     }
    ]
   },
@@ -1675,18 +1675,18 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Governo oficializa prorrogação de imposto sobre exportação de petróleo",
-     "resumo": "Cobrança foi estendida por 2 meses; tributo foi criado para conter efeitos da alta do petróleo com a guerra no Irã",
-     "link": "https://www.poder360.com.br/poder-governo/governo-oficializa-prorrogacao-de-imposto-sobre-exportacao-de-petroleo/",
+     "titulo": "Lula regulamenta licença-paternidade de 10 dias a partir de 2027",
+     "resumo": "Decreto amplia o afastamento remunerado para 15 dias em 2028 e 20 dias em 2029; medida regulamenta o pagamento do salário-paternidade",
+     "link": "https://www.poder360.com.br/poder-governo/lula-regulamenta-licenca-paternidade-de-10-dias-a-partir-de-2027/",
      "fonte": "Poder360",
-     "data": "2026-12-24T07:46:02+00:00"
+     "data": "2026-12-24T02:03:13+00:00"
     },
     {
-     "titulo": "Petista propõe fim das notas de R$ 50, R$ 100 e R$ 200",
-     "resumo": "Texto de Paulo Teixeira (PT-SP) pode tornar cédula de R$ 20 a maior do país; notas somam R$ 364,2 bilhões",
-     "link": "https://www.poder360.com.br/poder-congresso/petista-propoe-fim-das-notas-de-r-50-r-100-e-r-200/",
+     "titulo": "Grupo suspeito de planejar ataques em Brasília tinha “banco de talentos”",
+     "resumo": "Mensagens interceptadas pela polícia indicam que, além de atacar prédios públicos, os investigados mencionavam o desejo de matar autoridades, especialmente do Poder Judiciário",
+     "link": "https://www.poder360.com.br/poder-seguranca-publica/grupo-suspeito-de-planejar-ataques-em-brasilia-tinha-banco-de-talentos/",
      "fonte": "Poder360",
-     "data": "2026-12-24T03:20:08+00:00"
+     "data": "2026-12-24T00:22:02+00:00"
     },
     {
      "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
@@ -1696,11 +1696,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "PT divulga vídeo de fim de ano e convoca para posse de Lula",
-     "resumo": "Peça digital reúne nomes ligados à trajetória do presidente; cerimônia será em 5 de janeiro",
-     "link": "https://www.poder360.com.br/poder-partidos-politicos/pt-divulga-video-de-fim-de-ano-e-convoca-para-posse-de-lula/",
+     "titulo": "Robinho deixa a prisão pela 1ª vez para saída de fim de ano",
+     "resumo": "Ex-jogador condenado a 9 anos por estupro na Itália cumpre benefício até 3 de janeiro e deve seguir regras da Justiça",
+     "link": "https://www.poder360.com.br/poder-gente/robinho-deixa-a-prisao-pela-1a-vez-para-saida-de-fim-de-ano/",
      "fonte": "Poder360",
-     "data": "2026-12-24T03:04:39+00:00"
+     "data": "2026-12-24T00:03:03+00:00"
     },
     {
      "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
@@ -1710,11 +1710,11 @@
      "data": "2026-12-23T23:08:47+00:00"
     },
     {
-     "titulo": "Calor extremo: Inmet põe 16 Estados e DF em alerta vermelho",
-     "resumo": "Temperaturas devem superar em mais de 5 °C a média histórica para o período em algumas localidades",
-     "link": "https://www.poder360.com.br/poder-brasil/calor-extremo-inmet-poe-16-estados-e-df-em-alerta-vermelho/",
+     "titulo": "Congresso promulga norma que dificulta aborto a vítimas de estupro",
+     "resumo": "Decreto foi originado do PDL (Projeto de Decreto Legislativo) 3 de 2025, de autoria da deputada Chris Tonietto (PL-RJ)",
+     "link": "https://www.poder360.com.br/poder-congresso/congresso-promulga-norma-que-dificulta-aborto-a-vitimas-de-estupro/",
      "fonte": "Poder360",
-     "data": "2026-12-24T02:58:02+00:00"
+     "data": "2026-12-23T23:54:35+00:00"
     }
    ]
   },
@@ -1742,13 +1742,6 @@
      "link": "https://minutodaseguranca.blog.br/retencao-exclusao-dados-pessoais-lgpd-prazos/",
      "fonte": "Minuto da Segurança",
      "data": "2026-12-24T06:00:00+00:00"
-    },
-    {
-     "titulo": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-     "resumo": "Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia.",
-     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
-     "fonte": "g1 Tecnologia",
-     "data": "2026-12-24T08:00:00+00:00"
     },
     {
      "titulo": "Correio americano confirma ataque cibernético",
@@ -1791,6 +1784,13 @@
      "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
      "fonte": "Tecnoblog",
      "data": "2026-12-23T18:36:35+00:00"
+    },
+    {
+     "titulo": "W3C redefine senhas após invasão a sistemas internos por falha em validador HTML",
+     "resumo": "O invasor entrou por um serviço de validação de HTML, acessou sistemas internos e copiou o diretório de credenciais de contas; o consórcio diz que os padrões publicados não foram alterados.",
+     "link": "https://minutodaseguranca.blog.br/w3c-invasao-validador-html-senhas/",
+     "fonte": "Minuto da Segurança",
+     "data": "2026-12-23T18:01:34+00:00"
     }
    ]
   },
@@ -1806,18 +1806,18 @@
      "data": "2026-12-23T21:38:28+00:00"
     },
     {
-     "titulo": "Ações de terras raras caem na Ásia após trégua comercial EUA-China",
+     "titulo": "Ações britânicas sobem na véspera de Natal pelo 6º pregão consecutivo",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-de-terras-raras-caem-com-tregua-comercial-euachina-aliviando-temores-de-oferta-2161009",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-britanicas-sobem-na-vespera-de-natal-pelo-6o-pregao-consecutivo-2161022",
      "fonte": "Investing.com",
-     "data": "2026-12-24T07:26:54+00:00"
+     "data": "2026-12-24T08:20:37+00:00"
     },
     {
-     "titulo": "Buscas no Google por “não consigo pagar pela comida” dobraram sob Biden e Trump",
-     "resumo": "Buscas na plataforma por informações sobre preços da comida vêm aumentando há anos, com um pico durante cada um dos governos de Joe Biden e Donald Trump The post Buscas no Google por “não consigo pagar pela comida”…",
-     "link": "https://www.infomoney.com.br/business/global/buscas-no-google-por-nao-consigo-pagar-pela-comida-dobraram-sob-biden-e-trump/",
+     "titulo": "Mapa da mina: quem controla os minerais do mundo?",
+     "resumo": "Banco de dados mapeia 7.104 instalações em 128 países e revela a concentração de ferro, ouro, cobre e outros minerais estratégicos The post Mapa da mina: quem controla os minerais do mundo? appeared first on InfoMoney .",
+     "link": "https://www.infomoney.com.br/mercados/mapa-da-mina-quem-controla-os-minerais-do-mundo/",
      "fonte": "InfoMoney",
-     "data": "2026-12-24T08:00:00+00:00"
+     "data": "2026-12-24T09:00:00+00:00"
     },
     {
      "titulo": "Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito",
@@ -1827,11 +1827,11 @@
      "data": "2026-12-23T21:34:36+00:00"
     },
     {
-     "titulo": "Japão - Ações fecharam o pregão em alta e o Índice Nikkei 225 avançou 0,77%",
+     "titulo": "Ações europeias se aproximam de máximas de 1 mês com trégua EUA-China",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/japao--acoes-fecharam-o-pregao-em-alta-e-o-indice-nikkei-225-avancou-077-2161008",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-europeias-avancam-rumo-a-maximas-de-1-mes-com-tregua-euachina-2161020",
      "fonte": "Investing.com",
-     "data": "2026-12-24T07:00:26+00:00"
+     "data": "2026-12-24T08:14:34+00:00"
     },
     {
      "titulo": "Fachin diz que extremistas planejavam provocar guerra civil, incendiar STF e matar ministros",
@@ -1841,18 +1841,18 @@
      "data": "2026-12-23T21:21:07+00:00"
     },
     {
-     "titulo": "Veja como os Estados Unidos estão – na prática – governando a Venezuela",
-     "resumo": "Delcy Rodríguez foi mantida como líder interina do país, mas o secretário de Estado dos EUA, Marco Rubio, supervisiona as principais decisões do governo; receita do petróleo passa por conta do Tesouro americano The post…",
-     "link": "https://www.infomoney.com.br/business/global/veja-como-os-estados-unidos-estao-na-pratica-governando-a-venezuela/",
+     "titulo": "Buscas no Google por “não consigo pagar pela comida” dobraram sob Biden e Trump",
+     "resumo": "Buscas na plataforma por informações sobre preços da comida vêm aumentando há anos, com um pico durante cada um dos governos de Joe Biden e Donald Trump The post Buscas no Google por “não consigo pagar pela comida”…",
+     "link": "https://www.infomoney.com.br/business/global/buscas-no-google-por-nao-consigo-pagar-pela-comida-dobraram-sob-biden-e-trump/",
      "fonte": "InfoMoney",
      "data": "2026-12-24T08:00:00+00:00"
     },
     {
-     "titulo": "UBS vê potencial de alta mediano de 38% em 33 ações europeias de transição energética",
+     "titulo": "Ações da Imperial Brands sobem 5% após quinta oferta da Altria e Japan Tobacco",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/ubs-ve-potencial-de-alta-mediano-de-38-em-33-acoes-europeias-de-transicao-energetica-2161006",
+     "link": "https://br.investing.com/news/stock-market-news/conselho-da-imperial-brands-inclinase-a-recomendar-quinta-oferta-da-altria-e-japan-tobacco-2161019",
      "fonte": "Investing.com",
-     "data": "2026-12-24T06:42:13+00:00"
+     "data": "2026-12-24T08:10:01+00:00"
     },
     {
      "titulo": "Quem entra, quem sai e quem fica: veja como está o time de ministros de Lula para 2027",
@@ -1862,9 +1862,9 @@
      "data": "2026-12-23T20:15:23+00:00"
     },
     {
-     "titulo": "Governo Espriella deixa de financiar espaço de memória do conflito com FARC",
-     "resumo": "\"Contramonumento\" com piso de metal feito com armas das FARC entregues parou de receber recursos do governo, que tem retórica contrária à assinatura do acordo de paz The post Governo Espriella deixa de financiar espaço…",
-     "link": "https://www.infomoney.com.br/business/global/governo-espriella-deixa-de-financiar-espaco-de-memoria-do-conflito-com-farc/",
+     "titulo": "Veja como os Estados Unidos estão – na prática – governando a Venezuela",
+     "resumo": "Delcy Rodríguez foi mantida como líder interina do país, mas o secretário de Estado dos EUA, Marco Rubio, supervisiona as principais decisões do governo; receita do petróleo passa por conta do Tesouro americano The post…",
+     "link": "https://www.infomoney.com.br/business/global/veja-como-os-estados-unidos-estao-na-pratica-governando-a-venezuela/",
      "fonte": "InfoMoney",
      "data": "2026-12-24T08:00:00+00:00"
     }
@@ -1951,11 +1951,11 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Contas de Balneário Camboriú são aprovadas pela Câmara de Vereadores",
+     "titulo": "Fã colombiana já tinha ingresso para ver Shakira pela primeira vez em Balneário Camboriú, mas cancelamento mudou seus planos: ‘Segue sendo meu sonho’",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU9XQnJ2Ql9jaV9OdGlnbDBWdU5JYVA2VTRWVmQyRXBzUkpITDVXQXVfYk5YRE1NNmkxU2VnVDVMbmRuSk51dEFKcEd0M2dFMFVScjFlZTFJRGZQMWdscUcxNTFlXzVaRVBJWXdHMDhvRHRiSHo5X3duOThGcllKQUdHa0RyVHQwdHF3QkJiSG80QjFDLUE3LXZURlJOOVg2aGZZ0gH3AkFVX3lxTE4zcnhFSnBYN1gxS3N6QUtlRUJpTXlxR0R5VlprNmEtSDJHRTczdF9ROFJGNDZJRkFVYWxINTlDSDVJUXhKS0dab2FRYUtjUzJLdWdkQlRQbVVkRk5mcmtJbEhSbjlRal9CNlFXcmp3T0dhWHNOdy1pQktzQmdiWVc3WnEzb0Jnd1JBa2o3QXlsSGNBZG5ITVJDQU9vRURIOHJWdHFxcjlNbThxZUc5Q2RjMDIwZU00QjY1M0lURFVkeXMySkcxZ05KN0F1Q0ViNjU0SUJwZk5pbEtDN0hIQUxVQ3hEeHZGOWhoTTF1alZMX0UySm80aVpXSUFOMGVYOEtORGx4dUFaaUVDQlRpekM3UXBTcnZvMmd5M2tQYWtQX09NVnlxbGQzc0RqT1RsMmRJclJhZjFhX2NGZUxwS2FZd0kzUTJWTzFyQll5NWNjVGtiQ1QyeUdjeTBfWDRpR21ndzJXNUdqR2VDQl9YazFzcmIyNmtxdw?oc=5",
-     "fonte": "Blog do Prisco",
-     "data": "2026-12-24T07:38:19+00:00"
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNR0pqSVl1c1lac0pnTHdVMmJLYkcyNlJ4eVVnaU50c0ZQandwQjNUd1ZMZU1zX3pFdGJUOFNQS3RMYjVhUmhQYXRfTVMzbC1heF9UNG8tbVFGQXN0TExZYmJKNFlDcm5Vam1QeXhaRTQ3Z2p4Y3luQVVHeDB4TzY3dmZGQmJHN0ZMTGxVR3dWc05WX1hDNFh3REExRnFwcDVTdUtNZjN1bmFnakpScEJKSWdXaFNGbmwwUkFneW5jYXlNdllPQlRTOE84VnFUejVzQVpLSjlvRmZMNlhLT00tLW1TOWd2UUx2T1ZxNmJzRE1FaEZWdk9ibkVSNzN6bDlVeWI3eTZn?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-24T08:20:18+00:00"
     },
     {
      "titulo": "Homem é preso por furto em creche de Balneário Camboriú",
@@ -1972,11 +1972,11 @@
      "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "VÍDEO: Papai e Mamãe Noel dão 'ceia de Natal' a tubarões em aquário de Balneário Camboriú",
+     "titulo": "Show de Shakira em Balneário Camboriú é cancelado por ‘atrasos operacionais’",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRlRaRG9kQ0hiV3owY2VqR3V6LUIzVTlHcE1fMzVVUXFiQXVaUnp5cEpqLVFCcmEyamxmbTJWZkFJbUlsWW8yMGhFT2s0cTJYTk9TYzhDUDQ5Z1NqRHJNX1p2VnMxUzJ3TGREaFJub0VMc1prbzRQWV82cDIwUVNnTzAyclZlbkEySlVwZDdwbmx3eGZsVXZySEdsTWZoalVkRTVXRTVXMWZ6NWEwdDdyR0cybEJhbFREaXBuMHNQSTF4NmdKbkRBN1d1ZVV2bmdVcVVBQ1dqc3dkbXY1cWFKUU1ha3fSAfMBQVVfeXFMTi1OQ1A2MkNabEFTYk43SjhaZmR5MzVHWHZUWVE5cWlwUHVUbzl0dGdCQnVNZ2duY2FHeURyMEJQMkRQUkpsWEV0OGtzVE5QNGdsRzl4ZGNEVkVUQnl5djVqRUxKckl3YnphQVZUa1NrcENNeVp6RnJ4d2tlb3FXTEwtdUl1allRN0FnQlBXSmNLd1hNWjBXYVV5aHBIYk9SQ1dHWnRobG5waDdybElLSHdjR19IcnJ5MkRqa055MWhpeC1GWEFmVUk1OUY1N2NKZ240TGFZZXA5RDZiRC14eF9jUzhnc3ZjaW52VHZrbHFFeFhj?oc=5",
-     "fonte": "G1",
-     "data": "2026-12-24T07:00:01+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORWJjOEFsYjJzRXBoOFRJVGJNX2dqd2NJSXBEU0hYZzZtdW1EejBONGE0RzZMYkRfajZYSVlfUjMxZkQyMldVWWJ4WEprS202UFJyMElOSVdEeEpQY1dlbS1qLVBFOWlpQkJKN28wcXJfVkJ3T09RcWdCMmlnOEo3WjlZV0VDTWJwQUV1dnhSX2gwSjFpVU00LW1DamNRWjlMaTBmRXVGdndkTi03T1RzV3dva0NtYmc3Sk96RExkUDA0RXZiZ2M1OVlnNA?oc=5",
+     "fonte": "Estadão",
+     "data": "2026-12-24T07:53:54+00:00"
     },
     {
      "titulo": "Navio com quase 4 mil passageiros chega a BC na véspera de Natal",
@@ -1993,18 +1993,18 @@
      "data": "2026-12-24T02:45:59+00:00"
     },
     {
+     "titulo": "Contas de Balneário Camboriú são aprovadas pela Câmara de Vereadores",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQU9XQnJ2Ql9jaV9OdGlnbDBWdU5JYVA2VTRWVmQyRXBzUkpITDVXQXVfYk5YRE1NNmkxU2VnVDVMbmRuSk51dEFKcEd0M2dFMFVScjFlZTFJRGZQMWdscUcxNTFlXzVaRVBJWXdHMDhvRHRiSHo5X3duOThGcllKQUdHa0RyVHQwdHF3QkJiSG80QjFDLUE3LXZURlJOOVg2aGZZ0gH3AkFVX3lxTE4zcnhFSnBYN1gxS3N6QUtlRUJpTXlxR0R5VlprNmEtSDJHRTczdF9ROFJGNDZJRkFVYWxINTlDSDVJUXhKS0dab2FRYUtjUzJLdWdkQlRQbVVkRk5mcmtJbEhSbjlRal9CNlFXcmp3T0dhWHNOdy1pQktzQmdiWVc3WnEzb0Jnd1JBa2o3QXlsSGNBZG5ITVJDQU9vRURIOHJWdHFxcjlNbThxZUc5Q2RjMDIwZU00QjY1M0lURFVkeXMySkcxZ05KN0F1Q0ViNjU0SUJwZk5pbEtDN0hIQUxVQ3hEeHZGOWhoTTF1alZMX0UySm80aVpXSUFOMGVYOEtORGx4dUFaaUVDQlRpekM3UXBTcnZvMmd5M2tQYWtQX09NVnlxbGQzc0RqT1RsMmRJclJhZjFhX2NGZUxwS2FZd0kzUTJWTzFyQll5NWNjVGtiQ1QyeUdjeTBfWDRpR21ndzJXNUdqR2VDQl9YazFzcmIyNmtxdw?oc=5",
+     "fonte": "Blog do Prisco",
+     "data": "2026-12-24T07:38:19+00:00"
+    },
+    {
      "titulo": "PM apreende 260 frascos de lança-perfume e prende mulher em Camboriú",
      "resumo": "A Polícia Militar prendeu uma mulher e apreendeu 260 frascos de lança-perfume na noite de terça-feira (22), no bairro Monte Alegre, em Camboriú.",
      "link": "https://www.bcnoticias.com.br/pm-apreende-260-frascos-lanca-perfume-camboriu/",
      "fonte": "BC Notícias",
      "data": "2026-12-23T19:32:04+00:00"
-    },
-    {
-     "titulo": "Advogado transmite audiência sob segredo de Justiça ao vivo no Instagram e tem multa aumentada em SC",
-     "resumo": "Live durou mais de uma hora e divulgou até o depoimento de uma testemunha; Justiça manteve a condenação e aumentou as penalidades financeiras Leia no Camboriú News",
-     "link": "https://camboriu.news/advogado-transmite-audiencia-sob-segredo-de-justica-ao-vivo-no-instagram-e-tem-multa-aumentada-em-sc/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-24T02:23:14+00:00"
     }
    ]
   }

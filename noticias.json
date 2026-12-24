@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T10:20:11.893188+00:00",
+ "atualizado": "2026-12-24T11:24:28.766251+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -169,14 +169,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.73,
-  "leitura": "2026-12-24 06:00",
+  "nivel": 1.45,
+  "leitura": "2026-12-24 08:00",
   "estagio": "Normalidade",
-  "tendencia": "subindo",
-  "variacao3h": 0.17,
+  "tendencia": "descendo",
+  "variacao3h": -0.37,
   "historico": [
-   1.75,
-   1.66,
    1.57,
    1.51,
    1.47,
@@ -198,11 +196,27 @@
    1.56,
    1.78,
    1.82,
-   1.73
+   1.73,
+   1.61,
+   1.45
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
+  {
+   "titulo": "Agentes de IA contra 130 fornecedores de defesa",
+   "resumo": "A empresa de monitoramento Hunt.io descobriu quatro diretórios expostos de operadores onde agentes de IA conduziram a maior parte do ciclo de ataque contra alvos de defesa, aeroespacial e pesquisa nacional nos Estados…",
+   "link": "https://www.cisoadvisor.com.br/hunt-io-agentes-ia-130-fornecedores-defesa-aeroespaciais/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:29:38+00:00"
+  },
+  {
+   "titulo": "Correio americano confirma ataque cibernético",
+   "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
+   "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:18:09+00:00"
+  },
   {
    "titulo": "Galaxy A27 e A34 recebem patch de segurança de dezembro",
    "resumo": "Os Galaxy A27 e A34 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
@@ -218,11 +232,11 @@
    "data": "2026-12-23T00:19:27+00:00"
   },
   {
-   "titulo": "Samsung atualiza Galaxy S24 FE com patch de segurança de dezembro",
-   "resumo": "A Samsung liberou o patch de dezembro para o Galaxy S24 FE, que traz correções para quase 100 vulnerabilidades e aumenta a segurança do aparelho.",
-   "link": "https://www.oficinadanet.com.br/samsung/75043-samsung-atualiza-galaxy-s24-fe-patch-seguranca-dezembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-21T11:56:43+00:00"
+   "titulo": "Banco belga tira site do ar após ataque cibernético",
+   "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
+   "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-22T13:00:27+00:00"
   }
  ],
  "ataques": {
@@ -1599,6 +1613,27 @@
      "data": "2026-12-24T09:49:03+00:00"
     },
     {
+     "titulo": "Quem são os cristãos que não comemoram o Natal?",
+     "resumo": "Se é praticamente consenso que Jesus existiu enquanto figura histórica, da mesma forma se entende que a data de seu nascimento é incerta. Não há nenhum documento ou texto antigo no qual conste seu aniversário.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/quem-sao-os-cristaos-que-nao-comemoram-o-natal.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-12-24T10:31:36+00:00"
+    },
+    {
+     "titulo": "Steinmeier: \"Democracia alemã é mais forte do que muitos pensam\"",
+     "resumo": "Em seu último discurso de Natal, presidente da Alemanha destaca papel da solidariedade e do engajamento dos cidadãos na defesa da democracia, em meio a preocupações com a segurança europeia e o avanço da ultradireita.",
+     "link": "https://www.dw.com/pt-br/steinmeier-democracia-alemã-é-mais-forte-do-que-muitos-pensam/a-80291884?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-12-24T11:02:00+00:00"
+    },
+    {
+     "titulo": "De monstros a caixões: as tradições de Natal e Ano Novo que vão te surpreender",
+     "resumo": "Natal é muito mais que apenas o Papai Noel! A BBC mostra como pessoas de todo o mundo comemoram as festas de final de ano.",
+     "link": "https://www.bbc.com/portuguese/articles/cmlyy6dwxlxlo?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-12-24T11:18:31+00:00"
+    },
+    {
      "titulo": "Como é o Natal no Japão, onde a noite de 24 de dezembro parece o Dia dos Namorados",
      "resumo": "Basta passear no mês de dezembro por qualquer um dos concorridos bairros da capital japonesa, Tóquio, para perceber que o Natal está chegando.",
      "link": "https://g1.globo.com/mundo/noticia/2026/12/24/como-e-o-natal-no-japao-onde-a-noite-de-24-de-dezembro-parece-o-dia-dos-namorados.ghtml",
@@ -1613,39 +1648,18 @@
      "data": "2026-12-23T21:06:00+00:00"
     },
     {
-     "titulo": "Quem são os cristãos que não comemoram o Natal?",
-     "resumo": "Pode ser consenso que Jesus existiu enquanto figura histórica, mas a data de seu nascimento é totalmente incerta, o que gera conflito entre religiões distintas.",
-     "link": "https://www.bbc.com/portuguese/articles/cqj99jkgr8ego?at_medium=RSS&at_campaign=rss",
+     "titulo": "Última e maior superlua desde 2019 ilumina o céu ao redor do mundo",
+     "resumo": "A superlua de dezembro, conhecida como Lua Fria, pôde ser vista de vários países, tanto do Hemisfério Norte quanto do Hemisfério Sul.",
+     "link": "https://www.bbc.com/portuguese/articles/c61mmlp1kevxo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-24T10:15:19+00:00"
+     "data": "2026-12-24T10:44:45+00:00"
     },
     {
-     "titulo": "Atentado a bomba deixa ao menos 13 mortos no Paquistão, diz polícia",
-     "resumo": "Pelo menos 13 pessoas morreram em um suposto atentado suicida no noroeste do Paquistão nesta quinta-feira (24), informou a polícia.",
+     "titulo": "Atentado a bomba deixa ao menos 27 mortos no Paquistão",
+     "resumo": "Pelo menos 27 pessoas morreram e 37 ficaram feridas em um suposto atentado suicida no noroeste do Paquistão nesta quinta-feira (24), segundo as autoridades locais.",
      "link": "https://g1.globo.com/mundo/noticia/2026/12/24/atentado-a-bomba-no-paquistao.ghtml",
      "fonte": "g1 Mundo",
      "data": "2026-12-24T08:02:38+00:00"
-    },
-    {
-     "titulo": "Finlândia abate objeto voador proveniente da Rússia",
-     "resumo": "Artefato foi neutralizado a mais de 200 quilômetros da fronteira. Autoridades não detalharam se era drone ou míssil, nem se carregava explosivos. Tensão no espaço aéreo tornou-se comum por causa da guerra na Ucrânia.",
-     "link": "https://www.dw.com/pt-br/finlândia-abate-objeto-voador-proveniente-da-rússia/a-80289957?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-12-23T21:03:00+00:00"
-    },
-    {
-     "titulo": "Lula anuncia leva de ministros petistas: quem são os nomes confirmados para novo mandato do presidente",
-     "resumo": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência…",
-     "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-12-23T19:10:53+00:00"
-    },
-    {
-     "titulo": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-     "resumo": "Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia.",
-     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-12-24T08:00:00+00:00"
     }
    ]
   },
@@ -1661,18 +1675,25 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Lula regulamenta licença-paternidade de 10 dias a partir de 2027",
-     "resumo": "Decreto amplia o afastamento remunerado para 15 dias em 2028 e 20 dias em 2029; medida regulamenta o pagamento do salário-paternidade",
-     "link": "https://www.poder360.com.br/poder-governo/lula-regulamenta-licenca-paternidade-de-10-dias-a-partir-de-2027/",
+     "titulo": "EUA e China prorrogam acordo comercial de Busan por 6 meses",
+     "resumo": "Trégua tarifária será mantida até julho de 2027, apesar das tensões no setor de tecnologia",
+     "link": "https://www.poder360.com.br/poder-economia/eua-e-china-prorrogam-acordo-comercial-de-busan-por-6-meses/",
      "fonte": "Poder360",
-     "data": "2026-12-24T02:03:13+00:00"
+     "data": "2026-12-24T11:11:56+00:00"
     },
     {
-     "titulo": "Grupo suspeito de planejar ataques em Brasília tinha “banco de talentos”",
-     "resumo": "Mensagens interceptadas pela polícia indicam que, além de atacar prédios públicos, os investigados mencionavam o desejo de matar autoridades, especialmente do Poder Judiciário",
-     "link": "https://www.poder360.com.br/poder-seguranca-publica/grupo-suspeito-de-planejar-ataques-em-brasilia-tinha-banco-de-talentos/",
+     "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
+     "resumo": "Agora no g1 A 12 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) já anunciou 18 nomes que vão compor o primeiro escalão do governo federal no próximo mandato, a partir de 5 de janeiro.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/24/lula-ja-anunciou-18-ministros-do-proximo-governo-veja-nomes-confirmados-pelo-presidente.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-12-24T03:00:00+00:00"
+    },
+    {
+     "titulo": "Sobe para 3 o número de mortos em desabamento em Franco da Rocha",
+     "resumo": "Corpo de Reginaldo de Oliveira Silva, de 45 anos, foi localizado na madrugada desta 5ª feira (24.dez)",
+     "link": "https://www.poder360.com.br/poder-brasil/sobe-para-3-o-numero-de-mortos-em-desabamento-em-franco-da-rocha/",
      "fonte": "Poder360",
-     "data": "2026-12-24T00:22:02+00:00"
+     "data": "2026-12-24T10:57:49+00:00"
     },
     {
      "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
@@ -1682,11 +1703,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Robinho deixa a prisão pela 1ª vez para saída de fim de ano",
-     "resumo": "Ex-jogador condenado a 9 anos por estupro na Itália cumpre benefício até 3 de janeiro e deve seguir regras da Justiça",
-     "link": "https://www.poder360.com.br/poder-gente/robinho-deixa-a-prisao-pela-1a-vez-para-saida-de-fim-de-ano/",
+     "titulo": "Fazenda na China usa LEDs para antecipar colheita de uvas",
+     "resumo": "Projeto de 20 hectares no sul do país recorre a luzes vermelha e azul para compensar dias curtos e colher a fruta em abril de 2027",
+     "link": "https://www.poder360.com.br/poder-china/fazenda-na-china-usa-leds-para-antecipar-colheita-de-uvas/",
      "fonte": "Poder360",
-     "data": "2026-12-24T00:03:03+00:00"
+     "data": "2026-12-24T09:00:51+00:00"
     },
     {
      "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
@@ -1696,11 +1717,11 @@
      "data": "2026-12-23T23:08:47+00:00"
     },
     {
-     "titulo": "Congresso promulga norma que dificulta aborto a vítimas de estupro",
-     "resumo": "Decreto foi originado do PDL (Projeto de Decreto Legislativo) 3 de 2025, de autoria da deputada Chris Tonietto (PL-RJ)",
-     "link": "https://www.poder360.com.br/poder-congresso/congresso-promulga-norma-que-dificulta-aborto-a-vitimas-de-estupro/",
+     "titulo": "Vai viajar? Mapa mostra trechos mais mortais das rodovias federais",
+     "resumo": "Levantamento do Poder360 mapeou mais de 212 mil acidentes em 3 anos; consulte os registros por rodovia e Estado",
+     "link": "https://www.poder360.com.br/poder-brasil/vai-viajar-mapa-mostra-trechos-mais-mortais-das-rodovias-federais/",
      "fonte": "Poder360",
-     "data": "2026-12-23T23:54:35+00:00"
+     "data": "2026-12-24T09:00:37+00:00"
     }
    ]
   },
@@ -1728,6 +1749,13 @@
      "link": "https://minutodaseguranca.blog.br/retencao-exclusao-dados-pessoais-lgpd-prazos/",
      "fonte": "Minuto da Segurança",
      "data": "2026-12-24T06:00:00+00:00"
+    },
+    {
+     "titulo": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+     "resumo": "Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia.",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+     "fonte": "g1 Tecnologia",
+     "data": "2026-12-24T08:00:00+00:00"
     },
     {
      "titulo": "Correio americano confirma ataque cibernético",
@@ -1770,13 +1798,6 @@
      "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
      "fonte": "Tecnoblog",
      "data": "2026-12-23T18:36:35+00:00"
-    },
-    {
-     "titulo": "W3C redefine senhas após invasão a sistemas internos por falha em validador HTML",
-     "resumo": "O invasor entrou por um serviço de validação de HTML, acessou sistemas internos e copiou o diretório de credenciais de contas; o consórcio diz que os padrões publicados não foram alterados.",
-     "link": "https://minutodaseguranca.blog.br/w3c-invasao-validador-html-senhas/",
-     "fonte": "Minuto da Segurança",
-     "data": "2026-12-23T18:01:34+00:00"
     }
    ]
   },
@@ -1785,11 +1806,11 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Prio (PRIO3) pagará R$ 1,15 bilhão em dividendos e vai recomprar até 10% das ações; veja quem tem direito",
-     "resumo": "A Prio (PRIO3) preparou um verdadeiro combo de fim de ano para os investidores. A petroleira anunciou nesta quarta-feira (23) a distribuição de R$ 1,15 bilhão em dividendos, além de um novo programa de recompra de ações…",
-     "link": "https://www.moneytimes.com.br/prio-prio3-pagara-r-115-bilhao-em-dividendos-e-vai-recomprar-ate-10-das-acoes-veja-quem-tem-direito/",
+     "titulo": "CSN (CSNA3) vende ações da Stahlwerk Thüringen à Megasa por 550 milhões de euros",
+     "resumo": "A CSN (CSNA3) informou nesta quarta-feira, 23, que assinou um contrato para a venda da totalidade das ações da Stahlwerk Thüringen GmbH (SWT).",
+     "link": "https://www.moneytimes.com.br/csn-vende-acoes-da-stahlwerk-thuringen-a-megasa-por-550-milhoes-de-euros/",
      "fonte": "Money Times",
-     "data": "2026-12-23T21:38:28+00:00"
+     "data": "2026-12-24T11:18:16+00:00"
     },
     {
      "titulo": "Por que as ações da Abivax estão subindo hoje?",
@@ -1799,18 +1820,25 @@
      "data": "2026-12-24T09:19:12+00:00"
     },
     {
-     "titulo": "Da pejotização às emendas: os julgamentos que o STF deixou para 2027",
-     "resumo": "Supremo encerrou o ano sem concluir processos que podem alterar as relações de trabalho, a execução dos Orçamentos estaduais e regras de saúde pública The post Da pejotização às emendas: os julgamentos que o STF deixou…",
-     "link": "https://www.infomoney.com.br/politica/da-pejotizacao-as-emendas-os-julgamentos-que-o-stf-deixou-para-2027/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-24T10:00:00+00:00"
+     "titulo": "Vai à praia neste verão? Entenda o que significa a Bandeira Azul, que já está em 63 pontos do país",
+     "resumo": "Número é recorde no Brasil, e a lista ainda inclui 12 marinas; veja o que a bandeira exige, até onde ela vale e onde encontrá-la nesta temporada The post Vai à praia neste verão? Entenda o que significa a Bandeira Azul…",
+     "link": "https://www.seudinheiro.com/2026/lifestyle/vai-a-praia-neste-verao-entenda-o-que-significa-a-bandeira-azul-que-ja-esta-em-63-praias-do-pais-edvl/",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-24T11:16:00+00:00"
     },
     {
-     "titulo": "Cury (CURY3) anuncia R$ 120 milhões em dividendos; veja quem tem direito",
-     "resumo": "A Cury (CURY3) anunciou nesta quarta-feira (23) a distribuição de R$ 120 milhões em dividendos intercalares, conforme decisão aprovada pelo conselho de administração da companhia.",
-     "link": "https://www.moneytimes.com.br/cury-cury3-anuncia-r-120-milhoes-em-dividendos-veja-quem-tem-direito/",
+     "titulo": "Itamaraty repudia possibilidade de ação militar dos EUA em Cuba",
+     "resumo": "Na segunda, 21, a presidente do México, Claudia Sheinbaum, já havia se manifestado de forma contrária a uma intervenção militar The post Itamaraty repudia possibilidade de ação militar dos EUA em Cuba appeared first on…",
+     "link": "https://www.infomoney.com.br/mundo/itamaraty-repudia-possibilidade-de-acao-militar-dos-eua-em-cuba/",
+     "fonte": "InfoMoney",
+     "data": "2026-12-24T11:22:40+00:00"
+    },
+    {
+     "titulo": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+     "resumo": "A Agência Nacional de Energia Elétrica (Aneel) anunciou nesta quarta-feira, 23, a manutenção da bandeira tarifária verde para a conta de energia em janeiro de 2027.",
+     "link": "https://www.moneytimes.com.br/janeiro-tera-bandeira-tarifaria-verde-sem-custo-extra-na-conta-de-luz/",
      "fonte": "Money Times",
-     "data": "2026-12-23T21:34:36+00:00"
+     "data": "2026-12-24T11:14:01+00:00"
     },
     {
      "titulo": "Ações da Andrada Mining disparam 40% após proposta de aquisição",
@@ -1820,18 +1848,25 @@
      "data": "2026-12-24T09:17:04+00:00"
     },
     {
-     "titulo": "Fachin diz que extremistas planejavam provocar guerra civil, incendiar STF e matar ministros",
-     "resumo": "O presidente do STF elencou cinco ações que o grupo supostamente pretendia colocar em execução já a partir do período próximo à posse do presidente Lula, no dia 5 de janeiro The post Fachin diz que extremistas…",
-     "link": "https://www.seudinheiro.com/2026/politica/fachin-diz-que-extremistas-planejavam-provocar-guerra-civil-incendiar-stf-e-matar-ministros-julw/",
+     "titulo": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa",
+     "resumo": "Levantamento da Quantum mostra as 10 maiores pagadoras do índice, mas quem lidera em bilhões não é quem deu o maior retorno ao acionista.",
+     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/empresa-que-mais-pagou-dividendos-em-2026-distribuiu-cinco-vezes-o-valor-da-segunda-colocada-veja-o-ranking-do-ibovespa-mazv/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-23T21:21:07+00:00"
+     "data": "2026-12-24T11:00:00+00:00"
     },
     {
-     "titulo": "O que ficou para 2027? Veja os projetos que o Congresso deixou pelo caminho",
-     "resumo": "Propostas sobre IA, criminalizar a misoginia, redução da maioridade penal estão entre os temas que aguardam deliberação de deputados e senadores após mudanças na pauta de 2026 The post O que ficou para 2027? Veja os…",
-     "link": "https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/",
+     "titulo": "Congresso cria comissão para monitorar proteção de dados, IA e segurança cibernética",
+     "resumo": "A Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER) terá 22 integrantes The post Congresso cria comissão para monitorar proteção de dados, IA e segurança…",
+     "link": "https://www.infomoney.com.br/politica/congresso-cria-comissao-para-monitorar-protecao-de-dados-ia-e-seguranca-cibernetica/",
      "fonte": "InfoMoney",
-     "data": "2026-12-24T10:00:00+00:00"
+     "data": "2026-12-24T11:19:16+00:00"
+    },
+    {
+     "titulo": "O ano em que tudo deu certo para Petrobras (PETR4): o que explica o salto de 40% das ações em 2026?",
+     "resumo": "Tudo que poderia dar certo, deu. Assim pode ser resumido o ano de 2026 da Petrobras (PETR4). Foram recordes de todo lado: tanto na produção própria, quanto nos preços internacionais do petróleo — já que a cotação do…",
+     "link": "https://www.moneytimes.com.br/o-ano-em-que-tudo-deu-certo-para-petrobras-petr4-por-que-as-acoes-da-petroleira-saltaram-cerca-de-40-em-2026-bdap/",
+     "fonte": "Money Times",
+     "data": "2026-12-24T11:00:00+00:00"
     },
     {
      "titulo": "Abivax sobe após submeter pedido de aprovação do obefazimod ao FDA",
@@ -1839,20 +1874,6 @@
      "link": "https://br.investing.com/news/stock-market-news/abivax-sobe-apos-submeter-pedido-de-aprovacao-do-obefazimod-ao-fda-2161029",
      "fonte": "Investing.com",
      "data": "2026-12-24T08:58:02+00:00"
-    },
-    {
-     "titulo": "Quem entra, quem sai e quem fica: veja como está o time de ministros de Lula para 2027",
-     "resumo": "Presidente já anunciou 18 nomes para seu quarto mandato, incluindo Luiz Carlos Trabuco na Fazenda, Camilo Santana na Casa Civil e Rui Costa em Minas e Energia The post Quem entra, quem sai e quem fica: veja como está o…",
-     "link": "https://www.seudinheiro.com/2026/politica/quem-entra-quem-sai-e-quem-fica-veja-como-esta-o-time-de-ministros-de-lula-para-2027/",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-23T20:15:23+00:00"
-    },
-    {
-     "titulo": "Mapa da mina: quem controla os minerais do mundo?",
-     "resumo": "Banco de dados mapeia 7.104 instalações em 128 países e revela a concentração de ferro, ouro, cobre e outros minerais estratégicos The post Mapa da mina: quem controla os minerais do mundo? appeared first on InfoMoney .",
-     "link": "https://www.infomoney.com.br/mercados/mapa-da-mina-quem-controla-os-minerais-do-mundo/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-24T09:00:00+00:00"
     }
    ]
   },
@@ -1860,6 +1881,20 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Lotofácil premia nove apostas com mais de R$ 412 mil cada; Blumenau está entre as cidades ganhadoras",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX05JZWU2NzBKcEZKUXlfUVVRamczWUZ1T3oxemRnOUxwRV9iUE1GRjlJM0cybVQyN3pZRDRvNUlxMlpsU3E2TUgtb2RoQVVwMndTZXZCZVFLWHZjTXZiTG9iSDd3S3BDQWdtSXJqc2JFV29pWEw2Nkc3RndkUVgwYnEta1VXRVpEV1hmQzFZZkJRcmdtSVl5bFAwUll5YTZtQ3hERGZZTExDeGQ4NlJOQTVXNlR5YlMwY3lMOTNPRk1JSzRLTEYwckJVai1yOVFEc3pF?oc=5",
+     "fonte": "Jornal do Comércio",
+     "data": "2026-12-24T11:00:22+00:00"
+    },
+    {
+     "titulo": "Coleta especial em Blumenau muda e, a partir de agora, será feita mediante agendamento.",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWlptN1d0S29nSUc4cjBjZlFVTnozcklrM093ZEtWcE9ZLVJGVnZ5eWRFZU5SbklWcmFiSy16Ql85QmFMQUN2SnZYWmJMOVktZndDd1ZMY3dyRUtrcF9KOVFLTE9DN2pYUFVCcExqLVdLWnI1b3habVpqdXF1Ym5UNE43amItQmp1MEFhU01ycExUQThsZldTMW5zaHNRbUdsUjJrUkdFcVRKbDdpa01ZMm1QRnU?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-12-24T10:30:00+00:00"
+    },
     {
      "titulo": "Previsão do tempo hoje para Blumenau (SC): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
      "resumo": "",
@@ -1901,20 +1936,6 @@
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTEpsQThoUXRHV2VVdmlBX0F1OUxfZFdaNEs5X3lpRW9MOHZvdjhSUGJHSTYzVTg1M053UURyd2Z0cGVRYVMyd1JBcmswaUgtdkQwVnEza2xlZW1VRHJQbEZNbWFLcHd6cGVXcVo0QTl6ZDIzRUY4VWhMRklvU29rNHhJcElhMlU?oc=5",
      "fonte": "CLICSC",
      "data": "2026-12-23T23:17:50+00:00"
-    },
-    {
-     "titulo": "Atualização do abastecimento de água em Blumenau nesta quarta-feira, dia 23 - SAMAE",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPano5VFNUeU9GQ0lSbTVCQVNqc3F6WndyTW9neGpjTVlsNzFhLUxzMFhzeDUwdHNGQUpoSGozTVFYZTZHVEpjR21namJhbjNpaFhYS3djSFZYRWR0Rk1meklpNVBXM09FaVhHVV9XY1F0cDJOZnpUdTB0bnppYWtqSWdXQ09HX2UydzBKU3ZRQjJBNzh1RHF5amRjT3JkNmxrdElYak5lWVQwOVJ1?oc=5",
-     "fonte": "Blumenau",
-     "data": "2026-12-23T23:14:45+00:00"
-    },
-    {
-     "titulo": "Jovino Cardoso | 2026: um balanço do meu trabalho por Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRWw3bVBOMUxoMUEtU1hZaU1LaUNhT09nRVppNTVpb1pWWlRGX1pNbXdCZDVacm9YTXZJMm5tZ1BjcVJ6QXE0cy0tM01ZR1NXeFhOOHlncHF0Wnl5Q2pFR1Bvd2JIUmhCOTJRYzZ4WGU0NnkyRlQ0REFTNGp1cmhuNWtUcjVCYWxwV0RYYjlUWUc5djBTbzU3Wmk2cw?oc=5",
-     "fonte": "Informe Blumenau",
-     "data": "2026-12-23T22:39:09+00:00"
     }
    ]
   },
@@ -1937,11 +1958,11 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Os melhores e piores horários para pegar a BR-101 no Natal e Ano Novo",
+     "titulo": "Balneário Camboriú: GPS que mostra onde está o Papai Noel tem 72 mil visualizações nos desfiles",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMS1ZLVZ0Y1otcE1JUGtmQ0dBR2M5MWI2Ukd0V1dyM1czVWY1dXhNaUNRUURUVklLZDZsM0VlZ3FCZHZ1amZTdGRtWVpIRlVZMkhKYVRBREw0aTlsLWNLaGNnOXhEVzd1WVVPUlRKZ0p5TU1ZOUJLbWRXbzRTajAzVTRJdHFfY2lBdmR3TDU5NTFrWVhkcklVSl9ZTldJVjMzTC03aXJRNkVnQQ?oc=5",
-     "fonte": "NSC Total",
-     "data": "2026-12-24T10:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQemZ1QUdVNnJpRmM1S2lYSGgxNHBOM2drSHpraFZtVjRQeGZBQkdDZHRaUFFZNGhtczRoREpUWjhTOUt2eUNYbjlWTk02NmlITktGMm43Q1dCb2VHWFlkWjQ1LW5kS3M1MTZ4U2Q0eWFONzdTc0VRbVA2RHl2Vjdscml3ZDhOZ2RyTjNFRnZWRVNQSkt2THc?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-24T10:24:44+00:00"
     },
     {
      "titulo": "Homem é preso por furto em creche de Balneário Camboriú",
@@ -1958,11 +1979,11 @@
      "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "Balneário Camboriú prepara espaço para receber até 280 indígenas durante a temporada de verão",
+     "titulo": "Shakira vende apenas 5,5 mil ingressos e Réveillon vira fiasco",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdHRNVUo5aWN6cmNSN3I2Nmt1WENSQ2o0d2pSQ3lTem5VREJtRGtoSEQwQV95aVFxNHhQZm02V3p4djhwQ0pqOFFud0Q2WHpENkVlLXBBcWpPbTFSSDJGSFhLRXNHVDl6OTJLeTd3UkQ0LWUwcU4wLTlKdXBDYl9KT0VuOGNTM1RLcS1rUjNrT0pKemd3MUVXZEEtZXFWUU42N3Y1RmtvOUwxUFFEZkEyN1JRQlhBb1RmR1UwUHgzX0cwbnpaZ05QdkpfODJBUlBUMUpraTUwRlM4M2dJZmc?oc=5",
-     "fonte": "Santa Catarina em Pauta",
-     "data": "2026-12-24T09:30:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORXdrblFjLVlERFo1UWdmNTVmLUpCbGFqR2ZPRDZvcXpDMHNUc0xaOFBuZkNxcXpVNFBqejJ3RzRqMFVUcWlFN3VOekFpRV8xTXlIVjNwSkdheHlLN2IxdTZmbkdzRWp2TnJVQUphZjNJUU90ZEMtZWl6bldEem1QVGNaazBRUmpUbEhOaTQ5WmpSR1pMMUFhMVU1cmZ6VktTS1RfN096c1prTjVaS2dHOTZKdUNGUVdFdWFtdEFQQklOdEnSAcgBQVVfeXFMUFRVY2JHOXJ2Z1l6NWg2WHZtOEVMVk9nX1kxdThPS1ZqSVdPRzlNQXhxanVGdklkdm45LS1WcEVwR2luY3ZoUzU1QklEdS0zNDM0S2lDTnU0ajRjQWx4cThEa2l0VEhyVGFRSVBDaUdnaU5PbDBIc1NFa3lIYmVJSGhYMXRBd3VPdkRfX3dudmZzVUprQTRudkpJS21tc1drdjh1OFgzYWVRblhsRUU0dUQ3WFg4OHZlWmF5cy10cFZDUHVrOW9zdGM?oc=5",
+     "fonte": "O Dia",
+     "data": "2026-12-24T10:00:00+00:00"
     },
     {
      "titulo": "Navio com quase 4 mil passageiros chega a BC na véspera de Natal",
@@ -1979,11 +2000,11 @@
      "data": "2026-12-24T02:45:59+00:00"
     },
     {
-     "titulo": "Adolescente é apreendido com 55 pedras de crack e dinheiro no bairro dos Municípios, em BC",
+     "titulo": "Os melhores e piores horários para pegar a BR-101 no Natal e Ano Novo",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZlJuUTBaS0pyTnhSMU5KTDFxdGxyQi1NdGdMZURpWEViVEpxd2NDTGFYaUh1U251LW9wUEtKZUNKdlkwWnI1YVhBaDNSWDlkajVyUkl4M1dfUTl6RmxVa3J1QXI5eU1rcW04OXkzd3JNSEcydnpRQnBuclFtNjQ3MHF2Zkhub0d0NGk1d044TFdzLTRCYms4bGN3QlNVTWs1Wk5acXpGUmhwNVF0RE9pc3ZyOVU5T3dUSXNUcVR0Qm1PTEtwQkZreFhB?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-24T09:01:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMS1ZLVZ0Y1otcE1JUGtmQ0dBR2M5MWI2Ukd0V1dyM1czVWY1dXhNaUNRUURUVklLZDZsM0VlZ3FCZHZ1amZTdGRtWVpIRlVZMkhKYVRBREw0aTlsLWNLaGNnOXhEVzd1WVVPUlRKZ0p5TU1ZOUJLbWRXbzRTajAzVTRJdHFfY2lBdmR3TDU5NTFrWVhkcklVSl9ZTldJVjMzTC03aXJRNkVnQQ?oc=5",
+     "fonte": "NSC Total",
+     "data": "2026-12-24T10:00:00+00:00"
     },
     {
      "titulo": "PM apreende 260 frascos de lança-perfume e prende mulher em Camboriú",

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T03:59:31.994375+00:00",
+ "atualizado": "2026-12-24T05:04:50.425911+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -63,7 +63,7 @@
    "grupo": "indices",
    "simbolo": "^GSPC",
    "preco": 7378.44,
-   "variacao": 0.82
+   "variacao": 0.4
   },
   {
    "id": "nasdaq",
@@ -79,15 +79,15 @@
    "grupo": "indices",
    "simbolo": "^DJI",
    "preco": 50106.46,
-   "variacao": 0.65
+   "variacao": 0.62
   },
   {
    "id": "nikkei",
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 60597.84,
-   "variacao": 0.67
+   "preco": 60550.49,
+   "variacao": 0.59
   },
   {
    "id": "dax",
@@ -95,7 +95,7 @@
    "grupo": "indices",
    "simbolo": "^GDAXI",
    "preco": 26305.62,
-   "variacao": 1.41
+   "variacao": 2.01
   },
   {
    "id": "itub",
@@ -169,13 +169,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.3,
-  "leitura": "2026-12-24 00:00",
+  "nivel": 1.34,
+  "leitura": "2026-12-24 01:00",
   "estagio": "Normalidade",
   "tendencia": "subindo",
-  "variacao3h": 0.18,
+  "variacao3h": 0.23,
   "historico": [
-   1.74,
    1.84,
    1.94,
    2.0,
@@ -198,11 +197,26 @@
    1.12,
    1.11,
    1.2,
-   1.3
+   1.3,
+   1.34
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
+  {
+   "titulo": "Agentes de IA contra 130 fornecedores de defesa",
+   "resumo": "A empresa de monitoramento Hunt.io descobriu quatro diretórios expostos de operadores onde agentes de IA conduziram a maior parte do ciclo de ataque contra alvos de defesa, aeroespacial e pesquisa nacional nos Estados…",
+   "link": "https://www.cisoadvisor.com.br/hunt-io-agentes-ia-130-fornecedores-defesa-aeroespaciais/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:29:38+00:00"
+  },
+  {
+   "titulo": "Correio americano confirma ataque cibernético",
+   "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
+   "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:18:09+00:00"
+  },
   {
    "titulo": "Galaxy A27 e A34 recebem patch de segurança de dezembro",
    "resumo": "Os Galaxy A27 e A34 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
@@ -218,11 +232,11 @@
    "data": "2026-12-23T00:19:27+00:00"
   },
   {
-   "titulo": "Samsung atualiza Galaxy S24 FE com patch de segurança de dezembro",
-   "resumo": "A Samsung liberou o patch de dezembro para o Galaxy S24 FE, que traz correções para quase 100 vulnerabilidades e aumenta a segurança do aparelho.",
-   "link": "https://www.oficinadanet.com.br/samsung/75043-samsung-atualiza-galaxy-s24-fe-patch-seguranca-dezembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-21T11:56:43+00:00"
+   "titulo": "Banco belga tira site do ar após ataque cibernético",
+   "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
+   "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-22T13:00:27+00:00"
   }
  ],
  "ataques": {
@@ -1792,11 +1806,11 @@
      "data": "2026-12-23T21:38:28+00:00"
     },
     {
-     "titulo": "OpenAI retoma uso experimental de IA com restrições mais rígidas",
+     "titulo": "Sam Altman pede regulador de IA nos EUA e diz que OpenAI reduziu desenvolvimento",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/openai-retoma-uso-experimental-de-ia-com-restricoes-mais-rigidas-2160987",
+     "link": "https://br.investing.com/news/stock-market-news/sam-altman-pede-regulador-de-ia-nos-eua-e-diz-que-openai-reduziu-desenvolvimento-2160991",
      "fonte": "Investing.com",
-     "data": "2026-12-24T03:41:20+00:00"
+     "data": "2026-12-24T04:19:26+00:00"
     },
     {
      "titulo": "+Milionária hoje, concurso 418: confira o resultado sorteado nesta 4º feira (23)",
@@ -1813,11 +1827,11 @@
      "data": "2026-12-23T21:34:36+00:00"
     },
     {
-     "titulo": "Bolsas asiáticas sobem com extensão da trégua comercial EUA-China",
+     "titulo": "Ações da Fortescue disparam após acordo com comprador chinês de minério",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/bolsas-asiaticas-sobem-com-extensao-da-tregua-comercial-euachina-2160982",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-da-fortescue-disparam-apos-acordo-com-comprador-chines-de-minerio-93CH-2160988",
      "fonte": "Investing.com",
-     "data": "2026-12-24T03:02:55+00:00"
+     "data": "2026-12-24T03:46:31+00:00"
     },
     {
      "titulo": "Fachin diz que extremistas planejavam provocar guerra civil, incendiar STF e matar ministros",
@@ -1834,11 +1848,11 @@
      "data": "2026-12-23T23:20:50+00:00"
     },
     {
-     "titulo": "Futuros americanos estáveis após ganhos com extensão da trégua comercial",
+     "titulo": "OpenAI retoma uso experimental de IA com restrições mais rígidas",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/futuros-americanos-estaveis-apos-ganhos-com-extensao-da-tregua-comercial-2160959",
+     "link": "https://br.investing.com/news/stock-market-news/openai-retoma-uso-experimental-de-ia-com-restricoes-mais-rigidas-2160987",
      "fonte": "Investing.com",
-     "data": "2026-12-24T01:13:56+00:00"
+     "data": "2026-12-24T03:41:20+00:00"
     },
     {
      "titulo": "Quem entra, quem sai e quem fica: veja como está o time de ministros de Lula para 2027",
@@ -1860,6 +1874,13 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Lotofácil 3862: aposta de Blumenau acerta e leva R$ 413 mil",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51QnJxS0lhemhsQktmamdlX1YtdDZmQnRtMFVhaXRkMUpMcnc2UlVJWXZVR3gzNy1xeEQwTjVqTm9ja0Rmc2VObXlURlR2SjJDWm5uRDFwWkY2Njg?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-24T04:24:08+00:00"
+    },
     {
      "titulo": "Trilha atrás de shopping e refúgios naturais para fugir do calor: veja o que fazer em Blumenau no verão e conheça cinco parques de entrada gratuita",
      "resumo": "",
@@ -1908,13 +1929,6 @@
      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOXNlQ2pqc2Z1VUp1R1FuQ202MUxJbzctMUZ1eGFvZ0hQbThRUUttZ0R3Q0JLcGt0LVJuZXB2WDJZTnNwN2lJVVFoM01mcXk4VUN6YXVzMm9kMlRyR2Zod0E1bUYyZlpUVk53czJUU2xrdHA1dll4QzE0VG1sV3gwOW90eWZwVnBZVkFFdzNhdnFvMUdjOHRna3pIck9BNThXVW5KUk1RTGZVbmR0ZTdDVzB6NV9WbjB3QnJEX0lHaw?oc=5",
      "fonte": "O Auditório",
      "data": "2026-12-23T20:56:23+00:00"
-    },
-    {
-     "titulo": "Ponte de Ferro de Blumenau vai fechar na noite de segunda-feira (28) para manutenção",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenZqYmVlbXY0SWVpRm1kZnRBZ1lLSVZvRkkzMzNDei15VjRiQmNnYVRBS2E5UE1WWElzZm4way12bXdLdERNYkhad1Q3MjNRblJxMHczZFBvUGFpQmowX2NLWm84eWY5VU5sYzAwT2c2T2xEd2p1eVNaTWZLazhQeFE2cFlYVTg4?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-23T20:27:09+00:00"
     }
    ]
   },

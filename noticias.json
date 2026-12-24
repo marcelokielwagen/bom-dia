@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T15:59:52.638373+00:00",
+ "atualizado": "2026-12-24T16:58:02.613662+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -62,24 +62,24 @@
    "nome": "S&P 500",
    "grupo": "indices",
    "simbolo": "^GSPC",
-   "preco": 7431.39,
-   "variacao": 0.72
+   "preco": 7429.09,
+   "variacao": 0.69
   },
   {
    "id": "nasdaq",
    "nome": "Nasdaq",
    "grupo": "indices",
    "simbolo": "^IXIC",
-   "preco": 25229.53,
-   "variacao": 0.8
+   "preco": 25220.77,
+   "variacao": 0.77
   },
   {
    "id": "dow",
    "nome": "Dow Jones",
    "grupo": "indices",
    "simbolo": "^DJI",
-   "preco": 50510.3,
-   "variacao": 0.81
+   "preco": 50495.08,
+   "variacao": 0.78
   },
   {
    "id": "nikkei",
@@ -149,13 +149,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.19,
-  "leitura": "2026-12-24 12:00",
+  "nivel": 1.17,
+  "leitura": "2026-12-24 13:00",
   "estagio": "Normalidade",
   "tendencia": "descendo",
-  "variacao3h": -0.17,
+  "variacao3h": -0.14,
   "historico": [
-   1.4,
    1.41,
    1.51,
    1.56,
@@ -178,7 +177,8 @@
    1.36,
    1.31,
    1.25,
-   1.19
+   1.19,
+   1.17
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
@@ -1593,6 +1593,27 @@
      "data": "2026-12-24T09:49:03+00:00"
     },
     {
+     "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+     "resumo": "Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base de glifosato, o…",
+     "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-12-24T16:45:19+00:00"
+    },
+    {
+     "titulo": "Um Natal de muitas línguas e tradições em Berlim",
+     "resumo": "De refugiados sírios a estudantes coreanos e fiéis vietnamitas, cristãos de diferentes origens encontram nas igrejas da capital alemã um espaço para celebrar o Natal, preservar suas tradições e construir novos laços.",
+     "link": "https://www.dw.com/pt-br/um-natal-de-muitas-línguas-e-tradições-em-berlim/a-80292880?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-12-24T16:06:00+00:00"
+    },
+    {
+     "titulo": "'Não vamos refazer os filmes', diz ator da nova série de 'Harry Potter'",
+     "resumo": "Nick Frost, que interpreta o personagem Hagrid, diz que a prioridade da HBO é adaptar os livros de J. K. Rowling, não os filmes da franquia.",
+     "link": "https://www.bbc.com/portuguese/watch/cw800l3zv52yo?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-12-24T16:55:06+00:00"
+    },
+    {
      "titulo": "Simone Mendes barrada nos EUA: governo Trump cita 'indícios de informações falsas' ao comentar o caso",
      "resumo": "O governo Trump não confirmou o motivo específico que levou a cantora Simone Mendes e sua família a terem a entrada negada nos Estados Unidos esta semana, mas citou \"indícios de informações falsas\" ao responder o g1…",
      "link": "https://g1.globo.com/mundo/noticia/2026/12/24/simone-mendes-barrada-nos-eua-governo-trump-cita-indicios-de-informacoes-falsas-ao-comentar-o-caso.ghtml",
@@ -1600,18 +1621,18 @@
      "data": "2026-12-24T15:54:33+00:00"
     },
     {
-     "titulo": "Holanda proíbe venda de óculos inteligentes da Meta",
-     "resumo": "Justiça do país europeu entendeu que uso de dispositivos pode provocar violação de privacidade. Organizações que moveram ação pela proibição celebram decisão. Outros países discutem banir equipamento.",
-     "link": "https://www.dw.com/pt-br/holanda-proíbe-venda-de-óculos-inteligentes-da-meta/a-80292901?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Como são as ceias de Natal pelo Brasil",
+     "resumo": "Peru se consolidou nos últimos anos como um prato tradicional no Natal brasileiro. No entanto, as tradições são variadas pelo país, indo do tambaqui assado à farofa de cuscuz.",
+     "link": "https://www.dw.com/pt-br/como-são-as-ceias-de-natal-pelo-brasil/a-71070187?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-24T15:13:00+00:00"
+     "data": "2026-12-24T15:58:00+00:00"
     },
     {
-     "titulo": "Gruta onde Jesus teria nascido passa por primeira reforma em 600 anos",
-     "resumo": "A previsão é que os trabalhos de restauração em um dos locais mais sagrados do cristianismo sejam concluídos em meados de 2027.",
-     "link": "https://www.bbc.com/portuguese/articles/cv2ddln03y80o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Natal sem apetite: como canetas emagrecedoras mudaram as ceias de fim de ano",
+     "resumo": "Sem a vontade constante de comer, muitas pessoas que usam medicamentos para emagrecer dizem que conseguem se concentrar mais na família. Outras, porém, admitem que passar o Natal sem excessos pode ser estranho.",
+     "link": "https://www.bbc.com/portuguese/articles/cqrkk4m4dnr2o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-24T15:44:23+00:00"
+     "data": "2026-12-24T16:38:29+00:00"
     },
     {
      "titulo": "França reforça segurança no Natal e Ano-Novo diante de ameaça terrorista",
@@ -1619,27 +1640,6 @@
      "link": "https://g1.globo.com/mundo/noticia/2026/12/24/franca-reforca-seguranca-no-natal-e-ano-novo-diante-de-ameaca-terrorista.ghtml",
      "fonte": "g1 Mundo",
      "data": "2026-12-24T15:18:38+00:00"
-    },
-    {
-     "titulo": "Zelenski quer prolongar trégua de Natal, mas Rússia resiste",
-     "resumo": "Após início da pausa, presidente ucraniano propõe duas semanas sem combates e recebe apoio de líderes europeus. Moscou nega acordo para prorrogação. Rússia e Ucrânia trocam acusações de violações do cessar-fogo.",
-     "link": "https://www.dw.com/pt-br/zelenski-quer-prolongar-trégua-de-natal-mas-rússia-resiste/a-80292540?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-12-24T13:33:00+00:00"
-    },
-    {
-     "titulo": "O que pode ter sido a 'estrela de Natal' e o que a ciência diz a respeito",
-     "resumo": "Cometa, conjunção de planetas ou sinal divino? Teólogos e astrônomos analisam o mito da estrela de Belém.",
-     "link": "https://www.bbc.com/portuguese/articles/cqy4j38w2rljo?at_medium=RSS&at_campaign=rss",
-     "fonte": "BBC Brasil",
-     "data": "2026-12-24T15:25:04+00:00"
-    },
-    {
-     "titulo": "Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo",
-     "resumo": "Começa a trégua de Natal entre Rússia e Ucrânia A Ucrânia denunciou que a Rússia cometeu mais de 100 violações do cessar-fogo, que entrou em vigor no início desta quinta-feira (24) e vai até sábado (26), nessas…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/ucrania-denuncia-violacoes-russia-cessar-fogo.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-12-24T13:41:28+00:00"
     }
    ]
   },
@@ -1648,6 +1648,20 @@
    "nome": "Política",
    "noticias": [
     {
+     "titulo": "Gonet pede que Fachin reassuma todos os processos do caso Master no STF",
+     "resumo": "O procurador-geral da República, Paulo Gonet, pediu que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reassuma a relatoria e a supervisão de todos os processos relacionados ao caso Master na…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-12-24T16:16:50+00:00"
+    },
+    {
+     "titulo": "Governo concentra Bolsa Família em 4 dias úteis em 2027",
+     "resumo": "Novo modelo substitui prazo de 10 dias; transição vale em janeiro e fevereiro, e regra definitiva começa em março",
+     "link": "https://www.poder360.com.br/poder-brasil/governo-concentra-bolsa-familia-em-4-dias-uteis-em-2027/",
+     "fonte": "Poder360",
+     "data": "2026-12-24T16:54:35+00:00"
+    },
+    {
      "titulo": "Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes",
      "resumo": "Lula anuncia Audo Faleiro para o Itamaraty; outros ministros seguem no cargo O futuro ministro das Relações Exteriores, Audo Faleiro, tem afirmado reservadamente a interlocutores que pretende reformular a comunicação do…",
      "link": "https://g1.globo.com/politica/noticia/2026/12/24/futuro-ministro-quer-reformular-comunicacao-do-itamaraty-e-dar-declaracoes-periodicas-sobre-temas-relevantes.ghtml",
@@ -1655,11 +1669,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Filho de Maduro diz que houve “traição” na captura do pai pelos EUA",
-     "resumo": "Deputado venezuelano Nicolás Maduro Guerra também admite divergências com Delcy Rodríguez, mas defende a unidade do chavismo",
-     "link": "https://www.poder360.com.br/poder-internacional/filho-de-maduro-diz-que-houve-traicao-na-captura-do-pai-pelos-eua/",
+     "titulo": "Celina diz ter pedido a Mendonça audiência sobre ativos do BRB",
+     "resumo": "Governadora do DF defende que o banco público tenha prioridade no ressarcimento de credores do Master por ter sofrido fraude",
+     "link": "https://www.poder360.com.br/poder-economia/celina-diz-ter-pedido-a-mendonca-audiencia-sobre-ativos-do-brb/",
      "fonte": "Poder360",
-     "data": "2026-12-24T15:36:02+00:00"
+     "data": "2026-12-24T16:46:37+00:00"
     },
     {
      "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
@@ -1669,11 +1683,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Altineu critica isolamento do PL e diverge de Flávio na Câmara",
-     "resumo": "Presidente do partido no Rio diz que decisão de ficar fora do bloco de Motta fará legenda perder espaço em comissões",
-     "link": "https://www.poder360.com.br/poder-congresso/altineu-critica-isolamento-do-pl-e-diverge-de-flavio-na-camara/",
+     "titulo": "Santos, Grêmio e mais 3 clubes têm 10 dias para evitar transfer ban",
+     "resumo": "Julgamento da Agência Nacional de Regulação e Sustentabilidade do Futebol atinge também Goiás, Vitória e Fortaleza",
+     "link": "https://www.poder360.com.br/poder-sportsmkt/santos-gremio-e-mais-3-clubes-tem-10-dias-para-evitar-transfer-ban/",
      "fonte": "Poder360",
-     "data": "2026-12-24T15:21:42+00:00"
+     "data": "2026-12-24T16:38:29+00:00"
     },
     {
      "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
@@ -1683,25 +1697,11 @@
      "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Zé Felipe critica pedido do MP para excluir fotos dos filhos das redes",
-     "resumo": "“Não vou apagar nada”, afirma o cantor, que nega explorar comercialmente a imagem das crianças e defende o compartilhamento de registros familiares",
-     "link": "https://www.poder360.com.br/poder-justica/ze-felipe-critica-pedido-do-mp-para-excluir-fotos-dos-filhos-das-redes/",
+     "titulo": "Bolsonaro pede a Moraes autorização para visita de Silas Malafaia",
+     "resumo": "O ministro, que é relator do processo, deve definir dia e hora para as visitas, mas ele ainda não se manifestou sobre a solicitação",
+     "link": "https://www.poder360.com.br/poder-justica/bolsonaro-pede-a-moraes-autorizacao-para-visita-de-silas-malafaia/",
      "fonte": "Poder360",
-     "data": "2026-12-24T15:16:17+00:00"
-    },
-    {
-     "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
-     "resumo": "EUA fazem exercícios militares perto de Cuba O governo brasileiro afirmou nesta quarta-feira (23) que os exercícios militares realizados pelos Estados Unidos perto de Cuba é \"ameaça à paz e à segurança na América Latina…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/23/brasil-diz-que-exercicios-militares-dos-eua-perto-de-cuba-e-ameaca-a-paz-e-que-acao-militar-agravaria-tragedia-humanitaria.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-23T23:08:47+00:00"
-    },
-    {
-     "titulo": "Governo publica decreto que fixa o salário mínimo em R$ 1.743",
-     "resumo": "O valor de 2027 representa um aumento de R$ 122, ou 7,5%, em relação ao salário mínimo atual, de R$ 1.621",
-     "link": "https://www.poder360.com.br/poder-economia/governo-publica-decreto-que-fixa-o-salario-minimo-em-r-1-743/",
-     "fonte": "Poder360",
-     "data": "2026-12-24T15:08:03+00:00"
+     "data": "2026-12-24T16:24:05+00:00"
     }
    ]
   },
@@ -1759,6 +1759,13 @@
      "data": "2026-12-23T18:08:20+00:00"
     },
     {
+     "titulo": "Justiça da Holanda manda Meta suspender vendas de óculos inteligentes por risco à privacidade",
+     "resumo": "A Justiça da Holanda determinou nesta quinta-feira (24) que a Meta suspenda imediatamente as vendas de seus óculos inteligentes no país.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/24/justica-da-holanda-manda-meta-suspender-vendas-de-oculos-inteligentes-por-risco-a-privacidade.ghtml",
+     "fonte": "g1 Tecnologia",
+     "data": "2026-12-24T13:03:03+00:00"
+    },
+    {
      "titulo": "Banco belga tira site do ar após ataque cibernético",
      "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
      "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
@@ -1771,13 +1778,6 @@
      "link": "https://tecnoblog.net/guias/melhor-monitor-240-hz/",
      "fonte": "Tecnoblog",
      "data": "2026-12-24T14:33:12+00:00"
-    },
-    {
-     "titulo": "W3C redefine senhas após invasão a sistemas internos por falha em validador HTML",
-     "resumo": "O invasor entrou por um serviço de validação de HTML, acessou sistemas internos e copiou o diretório de credenciais de contas; o consórcio diz que os padrões publicados não foram alterados.",
-     "link": "https://minutodaseguranca.blog.br/w3c-invasao-validador-html-senhas/",
-     "fonte": "Minuto da Segurança",
-     "data": "2026-12-23T18:01:34+00:00"
     }
    ]
   },
@@ -1793,11 +1793,11 @@
      "data": "2026-12-24T14:54:46+00:00"
     },
     {
-     "titulo": "Justiça holandesa manda suspender vendas de óculos inteligentes da Meta",
+     "titulo": "Ações da Anthropic superam US$ 2 trilhões com agentes de IA trabalhando entre si",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/justica-holandesa-manda-suspender-vendas-de-oculos-inteligentes-da-meta-2161165",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-da-anthropic-superam-us-2-trilhoes-com-agentes-de-ia-trabalhando-entre-si-2161184",
      "fonte": "Investing.com",
-     "data": "2026-12-24T15:35:04+00:00"
+     "data": "2026-12-24T16:32:59+00:00"
     },
     {
      "titulo": "Eneva (ENEV3) emitirá R$ 3 bilhões em debêntures, mas apenas poucos poderão investir",
@@ -1807,11 +1807,11 @@
      "data": "2026-12-24T14:45:00+00:00"
     },
     {
-     "titulo": "Concurso da Receita Federal: inscrições estão abertas e salários chegam a R$ 22,9 mil",
-     "resumo": "Seleção oferece oportunidades para profissionais com ensino superior; candidatos podem se inscrever até 4 de fevereiro The post Concurso da Receita Federal: inscrições estão abertas e salários chegam a R$ 22,9 mil…",
-     "link": "https://www.infomoney.com.br/brasil/receita-federal-concurso-inscricoes-abertas-salarios-22-mil/",
+     "titulo": "Sensação térmica no Rio pode chegar a 44°C e SP deve registrar novo recorde de calor",
+     "resumo": "Na quarta, o Instituto Nacional de Meteorologia (Inmet) emitiu um aviso de grande perigo por conta do calor extremo que atinge diversas regiões do Brasil The post Sensação térmica no Rio pode chegar a 44°C e SP deve…",
+     "link": "https://www.infomoney.com.br/brasil/sensacao-termica-no-rio-pode-chegar-a-44c-e-sp-deve-registrar-novo-recorde-de-calor/",
      "fonte": "InfoMoney",
-     "data": "2026-12-24T15:45:00+00:00"
+     "data": "2026-12-24T16:17:26+00:00"
     },
     {
      "titulo": "Quem é Jack Rocha, futura ministra da Igualdade Racial?",
@@ -1821,11 +1821,11 @@
      "data": "2026-12-24T14:50:00+00:00"
     },
     {
-     "titulo": "Turquia - Ações fecharam o pregão em alta e o Índice BIST 100 avançou 1,32%",
+     "titulo": "Mizuho reafirma Marriott Vacations como destaque no setor de lazer",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/turquia--acoes-fecharam-o-pregao-em-alta-e-o-indice-bist-100-avancou-132-2161164",
+     "link": "https://br.investing.com/news/stock-market-news/mizuho-reafirma-marriott-vacations-como-destaque-no-setor-de-lazer-2161182",
      "fonte": "Investing.com",
-     "data": "2026-12-24T15:30:20+00:00"
+     "data": "2026-12-24T16:27:20+00:00"
     },
     {
      "titulo": "Governo confirma valor do salário mínimo em 2027; veja quanto ficou",
@@ -1835,13 +1835,6 @@
      "data": "2026-12-24T13:52:57+00:00"
     },
     {
-     "titulo": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro",
-     "resumo": "Nelson Souza explicou que o atraso na prestação de contas de 2025 ocorreu pelo cumprimento das exigências de resolução do Banco Central The post Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim…",
-     "link": "https://www.infomoney.com.br/mercados/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-24T15:41:52+00:00"
-    },
-    {
      "titulo": "Governo oficializa prorrogação por mais 60 dias do imposto de 12% sobre exportações de petróleo",
      "resumo": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex) prorrogou por mais 60 dias a cobrança de Imposto de Exportação de 12% sobre as vendas externas de petróleo bruto.",
      "link": "https://www.moneytimes.com.br/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/",
@@ -1849,11 +1842,18 @@
      "data": "2026-12-24T14:30:00+00:00"
     },
     {
-     "titulo": "Ações da Agility Robotics disparam mais de 20% — entenda os motivos",
+     "titulo": "Ações da WhiteFiber caem 10% após alerta sobre perspectivas de serviços em nuvem",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-agility-robotics-disparam-mais-de-20--entenda-os-motivos-93CH-2161160",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-da-whitefiber-caem-10-apos-alerta-sobre-perspectivas-de-servicos-em-nuvem-2161178",
      "fonte": "Investing.com",
-     "data": "2026-12-24T15:15:42+00:00"
+     "data": "2026-12-24T16:12:25+00:00"
+    },
+    {
+     "titulo": "CSN (CSNA3) vende ações em siderúrgica alemã avaliada em R$ 3,3 bilhões",
+     "resumo": "Transação representa mais um passo importante no programa de desinvestimentos e no ajuste da estrutura de capital da siderúrgica brasileira The post CSN (CSNA3) vende ações em siderúrgica alemã avaliada em R$ 3,3…",
+     "link": "https://www.seudinheiro.com/2026/empresas/csn-csna3-vende-acoes-em-siderurgica-alema-avaliada-em-r-33-bilhoes-julw/",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-24T12:31:29+00:00"
     }
    ]
   },
@@ -1862,6 +1862,27 @@
    "nome": "Blumenau",
    "noticias": [
     {
+     "titulo": "Papai Noel passa mal por causa do calor durante evento de Natal em SC; VÍDEO",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlJvWTMwOW9vN1hyUGV4cmZ5SE9mMy1kcERZM1FYd1FQSW1lampVc1Z4eUlwRUl6WDNLem1OSkJrcmhpUTJhMzJzUDVuWDFiSFdmRXNLd2NVSk43a1lJQTk5c1VZZ3ZvMmFyVm90WjhsRjlIaWY5emo5YnI1cWhVNUJ5YnVBc2NlMXFMRjB3VnJvV3ZUbUhnVjBsWmNONG9TMlNFTWhBQkxGYnZNZFloT2twbGs?oc=5",
+     "fonte": "HC Notícias",
+     "data": "2026-12-24T16:35:00+00:00"
+    },
+    {
+     "titulo": "Parque Vila Germânica tem programação especial de Natal em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRHJTQWVsWFRLMUJGRG55UWZvZHVXcVVVS1dWMXM3YkxyQUxHTFQySWtkNzRLT1g3R1VPQU4weTUzT3R1TndrZU9ydmJWN0hrWWkxMVQxelhGV0ViNzN6bm4wdW5aZ2prMUhJMmxTYk5QSk1iZTVYS2lsaEdzUWlwczZ5aXV3THVMSzdlVE9McUY5UmFaalNsWTE2cXc?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-24T16:01:25+00:00"
+    },
+    {
+     "titulo": "HORÁRIO DOS BANCOS EM BLUMENAU NESTE NATAL E ANO NOVO.",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWnlIdWMwTGZWQlhXZGFyeTBYWWZzb1pXWUNlRXdZSWJYYTlCX21WWjNDU2xBVWtZY2pYcEZyOWpINTQ1bldDQWMwUjNuTnNINWR0UGpUV3QtSy15UTYtT2ZrMzBrY2xHaUQtQTBRZFlPZ1dGSXNpSDBXZWVWYlo4c2pUa1cxeWJaSk5J?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-12-24T16:00:00+00:00"
+    },
+    {
      "titulo": "Nem o Papai Noel escapou! Calor de 41°C faz Bom Velhinho passar mal em SC",
      "resumo": "",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk5sckcxSThCMTdzS0s4b0RBOTlESElLc0xIN1J1RlRqTHktWHBrUjVNanV4WXdpYVVLWG5DQ3B5aW9Lb2tHUDlKTklhdVZLZ19YRWZRNFB3VmNCcTZjeUpucm1BWFctUklkUXRycnc5a052ZGlsaGZ1T2xKTW9NUUlNUm5JOG9MWHpkLVJGVlNKekpLMFk3M0NLcFhFOU9UOTVF?oc=5",
@@ -1869,32 +1890,18 @@
      "data": "2026-12-24T15:47:35+00:00"
     },
     {
+     "titulo": "Casa iluminada de Blumenau encanta com 949 mil lâmpadas no Natal",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWGFlN01oSm5zc3FTUlpmaHRzdy04X1BGc2FKNmwtTEprdENaN3NTdk1zZU5hQ05JcDRzd1lmR1BvYzdqanVuZXc1dk0yaFJOQzBQWGdXQnFkZlR1S2RkSlozYWhnWUZwc2Q4S3JkaG94a1RKaS1xOXRjWWZoenRyTFZ6LVNfS1NqaVhvcUN1NlRNU0VrOVMtTg?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-24T15:38:00+00:00"
+    },
+    {
      "titulo": "Mercado de Natal reúne 23 expositores até 10 de janeiro na Vila Germânica.",
      "resumo": "",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTGhLOXZfUWJKTTdYamRkWmJKNmdKckJPbndCRWxhd0puSy1Gdy1CRGdNanlvczNoQjRxelpuY0NvVHZJVHdlZTVuZldaNV9vdFc1YnE1VFo0Sm9KTklic2JSdE1rVmtxczc5dzNxZTBSdHF4MnBLdG1hNnQ0V0I5RGlnQ2lRamZmVDdTTlBCZnNkbjZfNTNvczZLVkM0UnR3S2IyWF93?oc=5",
      "fonte": "Blog do Jaime",
      "data": "2026-12-24T15:15:00+00:00"
-    },
-    {
-     "titulo": "Rodoviária de Blumenau se prepara para fluxo intenso na véspera de Natal",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ2ZDMjY5T0N4N3hEdHUzLWhic3lhaFprYXZsbUxrVmFDZmVob3BLNjFaX0lCdUpWQWdjX1NfMXlUYXU5VTVYWGdiR1F6NFIzMXNxR09PUE9Uck1LdC0tRUpLcUMybzBpdHppclM5MHhUeFVHN3lJdHZWc2NoMThvRHFiOXhyczFMd3BsYWltdVkxVGI0cGgtMy1iTWVISXJXcmVv?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-24T15:01:22+00:00"
-    },
-    {
-     "titulo": "Natal iluminado em Blumenau tem quase 950 mil lâmpadas e entrada grátis",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONTAzMkJnYWEyYk9RMm15TG9LekFBaUdVcS1nX3U3NTRrVC1pTzQ5aldHd01ZeVhkaEpWWGxxM0FvVXMwNHZXSi0tME10SWNhU1ExdFBNVzZxYzdwa1RrYUpFN3BuenhRQWFtUFpyVTNWZVBzT1ZSdUl3RExOTWR5VUFrQWNyUjg3THhEQkZZc3JhTEU1Ui1CUENURWhPVDNwMWc?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-24T15:01:19+00:00"
-    },
-    {
-     "titulo": "Veja a Programação das Missas neste Natal e Fim de Ano no Santuário Nossa Senhora Aparecida no bairro Itoupava Norte em Blumenau.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN3ZTYmh1R2FyRmFRcHlfN2VwcGVkM0hxeWlDa1JlWVBXd3R6MFlRV3pUak91ME01dUlVZ0dIZGFGTVRNNm45YWNNS1VnZmZjUkxmWG9ncFRxZ2oyMnh5eC1lVXVpMGtvd2k2OEtyVnVCMTg5VkN5OExJYzlyV3ZDaEI5cE5qSEk5ZmFrV1BZQXNZNVEwWDNXcVZRbFJXVVpQVDg1V096ck1nczNENnRPXzJSWWtOaTljWHQtUVNJUmdDdldRSDdKRVRIVFlNV3VHaXFsNndsbHFZeHNyZGwwYUVQaklYdnBCdV85bw?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-24T15:00:00+00:00"
     },
     {
      "titulo": "Abastecimento de água segue irregular em 12 bairros de Blumenau na véspera de Natal",
@@ -1909,13 +1916,6 @@
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYWdmTm5HNy01UUVmeTNtYVNqRnhmWExRc2Q4X1UzRVlKS3VRU0p4TWF5QVpSWkRxeURKYTcyRXl1cy1TOWRvR3VLVHlLdmZ0ZW9mZDBJRXplZ3FqM0tvZHhKbVYwYkRCcFZoeVNXU3B1RTVkQlAzR0ZpTTk1TmtEWFF3R0pNbFJLT211ZUVhNEttTWs5cUpXeTc3Rk9jRU1wa1RheHIwX25RS0J4OG1KNDlZMWhYdDdtSVFGREhtWUQ4Yko5Y3JmcS1saVlnRDU0X09QdDFCQnZhV0xuVmZuU0xn?oc=5",
      "fonte": "AJ Notícias",
      "data": "2026-12-24T14:04:34+00:00"
-    },
-    {
-     "titulo": "Dupla invade casa, amarra moradores e acaba presa após cerco policial entre Blumenau e Indaial",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRC1RR2pkV3ExWU1IYm1MLUhFd2RlamotR3NjN1hCVXowbkxfUlNVU3kxdU1jOGFzaHJ6eUl4eGVSVWRrSUNXZG95cFQtMnUyc3dHRmliWEF6VXhJZElwOVQ0NjBleEY3RDU1OHFaX1k3M3FNT3pmZ2pDOVh2bm1aSW9ZbnY5ZlB5ZUVGb3R0a0tKVkJLbmNpN28xSFJzTDRta1Y1YXhlWkxFWXBYU1o0cXJwNGdkZTZiVDd2NnRRUWNaOVlkOXRieHlWZFVpRzdYVEdQNGo1a1FsMC1y?oc=5",
-     "fonte": "O Auditório",
-     "data": "2026-12-24T14:01:03+00:00"
     }
    ]
   },
@@ -1924,11 +1924,11 @@
    "nome": "Balneário Camboriú",
    "noticias": [
     {
-     "titulo": "Homem é preso suspeito de agredir duas adolescentes em loja de BC",
-     "resumo": "A Guarda Municipal de Balneário Camboriú prendeu um homem de 20 anos suspeito de agredir duas adolescentes de 17 anos em uma loja na Avenida do Estado.",
-     "link": "https://www.bcnoticias.com.br/prisao-agressao-adolescentes-loja-bc/",
+     "titulo": "Fiscalização remove quatro autopropelidos em uma hora no Calçadão de BC",
+     "resumo": "Agentes de trânsito removeram quatro equipamentos autopropelidos durante uma hora de fiscalização no Calçadão da Avenida Central, em Balneário Camboriú. A operação ocorreu das 15h às 16h de quarta-feira (23).",
+     "link": "https://www.bcnoticias.com.br/quatro-autopropelidos-calcadao-bc/",
      "fonte": "BC Notícias",
-     "data": "2026-12-24T15:32:35+00:00"
+     "data": "2026-12-24T16:21:48+00:00"
     },
     {
      "titulo": "Mulher cai no Rio Marambaia e é resgatada tão desorientada que não sabia informar o próprio nome",
@@ -1938,18 +1938,11 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Empresa do Paraná oferece alternativa de transporte para fugir da BR-376 lotada",
+     "titulo": "Réveillon de BC terá 20 minutos de fogos, com queima nos molhes e no topo de quatro arranha-céus",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORDZPSmxRQ3I4YmdtN1NkUVBfVjl3QkNPRHFwdU9sb0VCSG5IMVBRMHhpYW9EdnV5Y2VZci1CWFEyVXY0N051cENHVFQ3dXpsLWc2NWtUMkdrZ1RHSldUajJDTnp6bUJMRDNtTTVXOGdzSDYwaHRtaXBielF4SkExbU5FQTZUTHpDZFVsUkh6UlFOZHBlS2xLYzEzSnRfalNyb2RheWozT1hlSUpCLTJUdWdEb2ZLVUZMTHRxV2FReFBUYnPSAcgBQVVfeXFMTnVXNWNEUzNLN1ZzQko1UXBQdHFEVThVcEhaS19hMWVMc09GOS1SUlFzMGFBcVJZVjJxVWw3Uk45SEVXZlNXbWVqNHdxQllnUFpUbmJkcl9EaHhWUG1hUFM3VGhpSEJqM0kxWG51clZWV0dWdVhNZWJVWHpQUUc1T1dSbEc3Z2VON0J2dWhWcmdiWDFfU0swTmtRR1RPcExMcHo0N1gydWhZNjAyV05QYjBVUGJTQy1TR2piZTdQOXFxQjhXenVDbVQ?oc=5",
-     "fonte": "Tribuna do Paraná",
-     "data": "2026-12-24T15:43:00+00:00"
-    },
-    {
-     "titulo": "Motorista abandona carro após bater em poste na Avenida Atlântica em BC",
-     "resumo": "Um motorista deixou o carro na Avenida Atlântica, em Balneário Camboriú, após bater em um poste de iluminação pública perto da Rua 2400. A colisão ocorreu na madrugada desta quinta-feira (24), véspera de Natal.",
-     "link": "https://www.bcnoticias.com.br/carro-poste-avenida-atlantica-bc/",
-     "fonte": "BC Notícias",
-     "data": "2026-12-24T15:07:16+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOemhsUVFFbXdOZEZCdzNzbGJINkp2cDVBM1BaRWxMWEktVzR3WkUyUnV2TzhETF9vYVBhb1ZlVnRBQjJzX2k1YUxrQ3ZSY3JqRUVXdXJ1UTVnVUQ2V19hbVhRdEhCdE1tUkQyQ0hlWDRCdVdTLVlHWVlHcVRqQ2o1Nnk0a0p0eGtKNkdVZjRTTl9ZZ2FfODNSZThuX2VyTXZ1YmphM0EzZVRiWG8yV3gwOUNQTTJEZUxfbVpRb2ZrVURjeGU1T2FRNjZQTmQ?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-12-24T16:53:00+00:00"
     },
     {
      "titulo": "Torcedor desafia policial para briga durante jogo entre Criciúma e Vasco e acaba proibido de frequentar estádios",
@@ -1959,18 +1952,18 @@
      "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "Esqueça as renas: Papai Noel mergulha entre tubarões e aquário tem promoção em Balneário Camboriú",
+     "titulo": "Fogos da virada em Balneário Camboriú vão durar 20 minutos e sair também dos molhes",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGVhZDViOUpZbTdGSm81bnp6OVhaclZ2OG1Ed2xWNTNIZFZRVTdrSm44NG9uby1Pd1F4ZFl6d2hYZEtVSm5JcnNKME9FTmFQOG54akZTQnI0RHRNanZEVE9MMHI0ZFVXQzBwU09PWDh6RkJrVEoxX3AwRFRTNmxzcEZZYVBTLXp4RE5JSHVNWkZROURoZzdOSEFtZEZrMEZXYUtPRnIyejdCeWtSYlpTQ0tmTFpEQTRjQ1NnMWg0R2VtSWs?oc=5",
-     "fonte": "Portal Menina",
-     "data": "2026-12-24T15:33:29+00:00"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHZnSTg0bkhXUFZOYndRdGhuUXk5YXowUURsTktBNjBwR1VXam1EWWdvcm5ScGFrZm4zUjhtbm5Qb2d3TTNpSndWWXJMeGhXd3NoNDY4R05faFJIazhNLWdZQUtzaWpUYWZTalhIS1NwbmNuTnRMdUV1X1BFRjFZbE16NjZ0UWpmUndlMzk5U2kyNmtLaXZ6TG1YMUk2dw?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-24T16:29:41+00:00"
     },
     {
-     "titulo": "BC chega a 34 internações involuntárias em pouco mais de um ano",
-     "resumo": "Balneário Camboriú registrou na terça-feira (22) a 34ª internação involuntária pelo programa Resgate a Vida BC. Segundo a prefeitura, 26 homens e oito mulheres passaram pela intervenção desde que o município iniciou…",
-     "link": "https://www.bcnoticias.com.br/34-internacoes-involuntarias-bc/",
+     "titulo": "Homem é preso suspeito de agredir duas adolescentes em loja de BC",
+     "resumo": "A Guarda Municipal de Balneário Camboriú prendeu um homem de 20 anos suspeito de agredir duas adolescentes de 17 anos em uma loja na Avenida do Estado.",
+     "link": "https://www.bcnoticias.com.br/prisao-agressao-adolescentes-loja-bc/",
      "fonte": "BC Notícias",
-     "data": "2026-12-24T14:36:46+00:00"
+     "data": "2026-12-24T15:32:35+00:00"
     },
     {
      "titulo": "Adolescentes pedem corrida por aplicativo, ferem motorista com faca, exigem Pix de R$ 200 e roubam carro em SC",
@@ -1980,18 +1973,25 @@
      "data": "2026-12-24T02:45:59+00:00"
     },
     {
-     "titulo": "Balneário Camboriú entra no top 5 do Brasil em cruzeiros e já recebeu 37 mil turistas",
+     "titulo": "Festa de Réveillon de Balneário Camboriú terá reforço que virá do alto de seus arranha-céus",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ01VdFF6eEtOSjI2NDh3aHIyVDYzemxBVEMxNGozYmRGSmVpbFNmMEduYkdPb0luYVlnSUdKaHhmMkoyZjl5VUxSQ3c2WTRyYkhhUFRQQ3Ffb0VpUlkyc2Z6Mjh0VWJKb0gtSEdoR1FxZURSYTROWjNSbWsxbWJ3OGhZVnN6NUFfQlVWQTlkbWV4RkZHT3BvYkVLbTQ4VkhZWWR3OV9va01WczYwcWJHNlR3WFk?oc=5",
-     "fonte": "Portal Menina",
-     "data": "2026-12-24T15:13:47+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWElGXzdfMUt3SUNSdHVPd2hvUzV0c0lwSnItWGRXWC1mSXRORjFKTlZTbjBnQUFJSWJmbE1RTGlETHM3SGRPSmRoOVRLMl9KUDVlUE0zb3lGZmpHbDh3Nm5jQ3JvX2NQeUVISnFPMmtzZW4yLWd1b1JFZUZaSVNzYXgzelNNWkVOcmdQbXZfUHkta3JXLXFuSjdrR3JsX19sdzYwSFpnUVVIZWdhWEpUMVRZNHVOYjNHSUlDOHQ1MjA0SkVxSWtCX0NNWHJVTkE?oc=5",
+     "fonte": "NSC Total",
+     "data": "2026-12-24T16:22:12+00:00"
     },
     {
-     "titulo": "BC entrega espaço para acolher cerca de 280 indígenas durante o verão",
-     "resumo": "A antiga Casa de Passagem do Migrante, em Balneário Camboriú, vai receber famílias indígenas que vêm à cidade vender artesanato na temporada de verão 2026/2027.",
-     "link": "https://www.bcnoticias.com.br/acolhimento-indigenas-verao-bc/",
+     "titulo": "Motorista abandona carro após bater em poste na Avenida Atlântica em BC",
+     "resumo": "Um motorista deixou o carro na Avenida Atlântica, em Balneário Camboriú, após bater em um poste de iluminação pública perto da Rua 2400. A colisão ocorreu na madrugada desta quinta-feira (24), véspera de Natal.",
+     "link": "https://www.bcnoticias.com.br/carro-poste-avenida-atlantica-bc/",
      "fonte": "BC Notícias",
-     "data": "2026-12-24T14:27:43+00:00"
+     "data": "2026-12-24T15:07:16+00:00"
+    },
+    {
+     "titulo": "Advogado transmite audiência sob segredo de Justiça ao vivo no Instagram e tem multa aumentada em SC",
+     "resumo": "Live durou mais de uma hora e divulgou até o depoimento de uma testemunha; Justiça manteve a condenação e aumentou as penalidades financeiras Leia no Camboriú News",
+     "link": "https://camboriu.news/advogado-transmite-audiencia-sob-segredo-de-justica-ao-vivo-no-instagram-e-tem-multa-aumentada-em-sc/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-24T02:23:14+00:00"
     }
    ]
   }

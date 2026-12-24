@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T01:29:17.578674+00:00",
+ "atualizado": "2026-12-24T03:43:35.556729+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -9,11 +9,6 @@
   "nome": "Quem Ama Cuida",
   "canal": "TV Globo",
   "exibicoes": [
-   {
-    "data": "2026-12-21",
-    "inicio": "21:30",
-    "duracao": 70
-   },
    {
     "data": "2026-12-22",
     "inicio": "21:30",
@@ -53,6 +48,11 @@
     "data": "2026-12-30",
     "inicio": "21:30",
     "duracao": 70
+   },
+   {
+    "data": "2026-12-31",
+    "inicio": "21:20",
+    "duracao": 70
    }
   ]
  },
@@ -86,7 +86,7 @@
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 60515.17,
+   "preco": 60517.11,
    "variacao": 0.53
   },
   {
@@ -126,83 +126,97 @@
   "blumenau": [
    {
     "tipo": "Tempestade",
-    "severidade": "Perigo",
-    "cor": "#F96602",
-    "inicio": "2026-12-23 00:00",
+    "severidade": "Perigo Potencial",
+    "cor": "#FFFE00",
+    "inicio": "2026-12-25 00:00",
     "fim": "2026-12-26 23:59",
     "riscos": [
-     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
+     "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
     ]
    },
    {
     "tipo": "Tempestade",
-    "severidade": "Perigo Potencial",
-    "cor": "#FFFE00",
-    "inicio": "2026-12-23 09:00",
+    "severidade": "Perigo",
+    "cor": "#F96602",
+    "inicio": "2026-12-26 00:00",
     "fim": "2026-12-26 23:59",
     "riscos": [
-     "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
     ]
    }
   ],
   "bc": [
    {
     "tipo": "Tempestade",
-    "severidade": "Perigo",
-    "cor": "#F96602",
-    "inicio": "2026-12-23 00:00",
+    "severidade": "Perigo Potencial",
+    "cor": "#FFFE00",
+    "inicio": "2026-12-25 00:00",
     "fim": "2026-12-26 23:59",
     "riscos": [
-     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
+     "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
     ]
    },
    {
     "tipo": "Tempestade",
-    "severidade": "Perigo Potencial",
-    "cor": "#FFFE00",
-    "inicio": "2026-12-23 09:00",
+    "severidade": "Perigo",
+    "cor": "#F96602",
+    "inicio": "2026-12-26 00:00",
     "fim": "2026-12-26 23:59",
     "riscos": [
-     "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
     ]
    }
   ]
  },
  "rio": {
-  "nivel": 1.17,
-  "leitura": "2026-12-11 02:00",
+  "nivel": 1.3,
+  "leitura": "2026-12-24 00:00",
   "estagio": "Normalidade",
-  "tendencia": "estável",
-  "variacao3h": 0.0,
+  "tendencia": "subindo",
+  "variacao3h": 0.18,
   "historico": [
-   1.64,
    1.74,
-   1.77,
-   1.72,
-   1.63,
-   1.53,
-   1.44,
-   1.38,
-   1.34,
-   1.32,
-   1.31,
-   1.28,
-   1.32,
-   1.36,
-   1.42,
-   1.46,
+   1.84,
+   1.94,
+   2.0,
+   1.93,
+   1.85,
+   1.75,
+   1.66,
+   1.57,
+   1.51,
+   1.47,
+   1.41,
    1.4,
-   1.34,
-   1.3,
-   1.22,
-   1.17,
-   1.14,
-   1.14,
-   1.17
+   1.41,
+   1.51,
+   1.56,
+   1.5,
+   1.4,
+   1.29,
+   1.2,
+   1.12,
+   1.11,
+   1.2,
+   1.3
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
+  {
+   "titulo": "Agentes de IA contra 130 fornecedores de defesa",
+   "resumo": "A empresa de monitoramento Hunt.io descobriu quatro diretórios expostos de operadores onde agentes de IA conduziram a maior parte do ciclo de ataque contra alvos de defesa, aeroespacial e pesquisa nacional nos Estados…",
+   "link": "https://www.cisoadvisor.com.br/hunt-io-agentes-ia-130-fornecedores-defesa-aeroespaciais/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:29:38+00:00"
+  },
+  {
+   "titulo": "Correio americano confirma ataque cibernético",
+   "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
+   "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:18:09+00:00"
+  },
   {
    "titulo": "Galaxy A27 e A34 recebem patch de segurança de dezembro",
    "resumo": "Os Galaxy A27 e A34 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
@@ -218,25 +232,11 @@
    "data": "2026-12-23T00:19:27+00:00"
   },
   {
-   "titulo": "Samsung atualiza Galaxy S24 FE com patch de segurança de dezembro",
-   "resumo": "A Samsung liberou o patch de dezembro para o Galaxy S24 FE, que traz correções para quase 100 vulnerabilidades e aumenta a segurança do aparelho.",
-   "link": "https://www.oficinadanet.com.br/samsung/75043-samsung-atualiza-galaxy-s24-fe-patch-seguranca-dezembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-21T11:56:43+00:00"
-  },
-  {
-   "titulo": "Samsung atualiza Galaxy Tab S10 e Tab S11 com patch de segurança de dezembro",
-   "resumo": "Os modelos das linhas Galaxy Tab S10 e Tab S11 estão recebendo o patch de segurança de dezembro, que traz correções para quase 100 vulnerabilidades.",
-   "link": "https://www.oficinadanet.com.br/samsung/74996-samsung-atualiza-galaxy-tab-s10-tab-s11-patch-dezembro",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-18T11:41:42+00:00"
-  },
-  {
-   "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
-   "resumo": "A maratona de três semanas vai oferecer, sem custo algum, o curso “Fundamentos em Cibersegurança” da Cisco Networking Academy.",
-   "link": "https://www.thehack.com.br/programa-gratuito-quer-capacitar-novos-talentos-em-ciberseguranca/",
-   "fonte": "The Hack",
-   "data": "2022-05-16T12:00:00+00:00"
+   "titulo": "Banco belga tira site do ar após ataque cibernético",
+   "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
+   "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-22T13:00:27+00:00"
   }
  ],
  "ataques": {
@@ -1613,11 +1613,11 @@
      "data": "2026-12-23T19:10:53+00:00"
     },
     {
-     "titulo": "Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: 'Espero que honrem'",
-     "resumo": "Rússia e Ucrânia chegam a raro acordo por 'cessar-fogo limitado' O presidente dos Estados Unidos, Donald Trump, usou as redes sociais nesta quarta-feira (23) para comemorar o início do primeiro período de cessar-fogo…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml",
+     "titulo": "Trabalhadores presos em mina inundada são resgatados na Bolívia",
+     "resumo": "El Niño provoca extremos climáticos na América do Sul Militares resgataram nesta quarta-feira (23) 25 trabalhadores que estavam presos desde a véspera em uma mina de ouro na Bolívia devido a uma enxurrada causada por…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/trabalhadores-presos-em-mina-inundada-sao-resgatados-na-bolivia.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-24T00:10:41+00:00"
+     "data": "2026-12-24T03:31:29+00:00"
     },
     {
      "titulo": "Como a inteligência artificial impulsionou as fake news em 2026",
@@ -1634,11 +1634,11 @@
      "data": "2026-12-23T20:08:04+00:00"
     },
     {
-     "titulo": "EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027",
-     "resumo": "Os Estados Unidos e a China concordaram em prorrogar por mais seis meses a trégua comercial entre os dois países, até 10 de julho de 2027.",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml",
+     "titulo": "Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: 'Espero que honrem'",
+     "resumo": "Rússia e Ucrânia chegam a raro acordo por 'cessar-fogo limitado' O presidente dos Estados Unidos, Donald Trump, usou as redes sociais nesta quarta-feira (23) para comemorar o início do primeiro período de cessar-fogo…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-23T23:22:32+00:00"
+     "data": "2026-12-24T00:10:41+00:00"
     },
     {
      "titulo": "Finlândia abate objeto voador proveniente da Rússia",
@@ -1655,11 +1655,11 @@
      "data": "2026-12-23T19:35:46+00:00"
     },
     {
-     "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
-     "resumo": "EUA fazem exercícios militares perto de Cuba O governo brasileiro afirmou nesta quarta-feira (23) que os exercícios militares realizados pelos Estados Unidos perto de Cuba é \"ameaça à paz e à segurança na América Latina…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/23/brasil-diz-que-exercicios-militares-dos-eua-perto-de-cuba-e-ameaca-a-paz-e-que-acao-militar-agravaria-tragedia-humanitaria.ghtml",
+     "titulo": "EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027",
+     "resumo": "Os Estados Unidos e a China concordaram em prorrogar por mais seis meses a trégua comercial entre os dois países, até 10 de julho de 2027.",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-23T23:08:47+00:00"
+     "data": "2026-12-23T23:22:32+00:00"
     }
    ]
   },
@@ -1668,53 +1668,53 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Grupo suspeito de planejar ataques em Brasília tinha “banco de talentos”",
-     "resumo": "Mensagens interceptadas pela polícia indicam que, além de atacar prédios públicos, os investigados mencionavam o desejo de matar autoridades, especialmente do Poder Judiciário",
-     "link": "https://www.poder360.com.br/poder-seguranca-publica/grupo-suspeito-de-planejar-ataques-em-brasilia-tinha-banco-de-talentos/",
-     "fonte": "Poder360",
-     "data": "2026-12-24T00:22:02+00:00"
-    },
-    {
-     "titulo": "'Senti que era uma convocação', diz Jack Rocha sobre convite para assumir o Ministério da Igualdade Racial",
-     "resumo": "Jack Rocha será ministra do governo Lula, mas deputada nega definição A deputada federal Jack Rocha (PT-ES), primeira mulher negra eleita pelo Espírito Santo para a Câmara dos Deputados, vai assumir o Ministério da…",
-     "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/quem-e-jack-rocha-deputada-federal-do-es-que-assumira-o-ministerio-da-igualdade-racial-no-governo-lula.ghtml",
+     "titulo": "Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes",
+     "resumo": "Lula anuncia Audo Faleiro para o Itamaraty; outros ministros seguem no cargo O futuro ministro das Relações Exteriores, Audo Faleiro, tem afirmado reservadamente a interlocutores que pretende reformular a comunicação do…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/24/futuro-ministro-quer-reformular-comunicacao-do-itamaraty-e-dar-declaracoes-periodicas-sobre-temas-relevantes.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-23T20:21:21+00:00"
+     "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Robinho deixa a prisão pela 1ª vez para saída de fim de ano",
-     "resumo": "Ex-jogador condenado a 9 anos por estupro na Itália cumpre benefício até 3 de janeiro e deve seguir regras da Justiça",
-     "link": "https://www.poder360.com.br/poder-gente/robinho-deixa-a-prisao-pela-1a-vez-para-saida-de-fim-de-ano/",
+     "titulo": "Petista propõe fim das notas de R$ 50, R$ 100 e R$ 200",
+     "resumo": "Texto de Paulo Teixeira (PT-SP) pode tornar cédula de R$ 20 a maior do país; notas somam R$ 364,2 bilhões",
+     "link": "https://www.poder360.com.br/brasil/petista-propoe-fim-das-notas-de-r-50-r-100-e-r-200/",
      "fonte": "Poder360",
-     "data": "2026-12-24T00:03:03+00:00"
+     "data": "2026-12-24T03:20:08+00:00"
     },
     {
-     "titulo": "Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social; veja perfil da ministra",
-     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira (23) a deputada Gleisi Hoffmann (PT-PR) como ministra do Desenvolvimento e Assistência Social, Família e Combate à Fom.",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-nomeia-gleisi-para-ministerio-do-desenvolvimento-e-assistencia-social.ghtml",
+     "titulo": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
+     "resumo": "Agora no g1 A 12 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) já anunciou 18 nomes que vão compor o primeiro escalão do governo federal no próximo mandato, a partir de 5 de janeiro.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/24/lula-ja-anunciou-18-ministros-do-proximo-governo-veja-nomes-confirmados-pelo-presidente.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-23T19:40:29+00:00"
+     "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Congresso promulga norma que dificulta aborto a vítimas de estupro",
-     "resumo": "Decreto foi originado do PDL (Projeto de Decreto Legislativo) 3 de 2025, de autoria da deputada Chris Tonietto (PL-RJ)",
-     "link": "https://www.poder360.com.br/poder-congresso/congresso-promulga-norma-que-dificulta-aborto-a-vitimas-de-estupro/",
+     "titulo": "PT divulga vídeo de fim de ano e convoca para posse de Lula",
+     "resumo": "Peça digital reúne nomes ligados à trajetória do presidente; cerimônia será em 5 de janeiro",
+     "link": "https://www.poder360.com.br/poder-partidos-politicos/pt-divulga-video-de-fim-de-ano-e-convoca-para-posse-de-lula/",
      "fonte": "Poder360",
-     "data": "2026-12-23T23:54:35+00:00"
+     "data": "2026-12-24T03:04:39+00:00"
     },
     {
-     "titulo": "Saiba quem é Camilo Santana, senador e ex-governador do Ceará que será ministro da Casa Civil de Lula",
-     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) anunciou o senador Camilo Santana (PT-CE) como ministro da Casa Civil no seu próximo mandato, o quarto, que inicia em 2027.",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/23/saiba-quem-e-camilo-santana-senador-e-ex-governador-do-ceara-que-sera-ministro-da-casa-civil-de-lula.ghtml",
+     "titulo": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
+     "resumo": "",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/24/reajuste-salarios-governadores.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-23T19:23:44+00:00"
+     "data": "2026-12-24T03:00:00+00:00"
     },
     {
-     "titulo": "Conta de luz terá bandeira verde pelo 4º mês seguido em janeiro",
-     "resumo": "Aneel mantém tarifa sem cobrança adicional em janeiro; decisão indica condições hidrológicas favoráveis à geração de energia",
-     "link": "https://www.poder360.com.br/poder-energia/conta-de-luz-tera-bandeira-verde-pelo-4o-mes-seguido-em-janeiro/",
+     "titulo": "Calor extremo: Inmet põe 16 Estados e DF em alerta vermelho",
+     "resumo": "Temperaturas devem superar em mais de 5 °C a média histórica para o período em algumas localidades",
+     "link": "https://www.poder360.com.br/poder-brasil/calor-extremo-inmet-poe-16-estados-e-df-em-alerta-vermelho/",
      "fonte": "Poder360",
-     "data": "2026-12-23T23:48:07+00:00"
+     "data": "2026-12-24T02:58:02+00:00"
+    },
+    {
+     "titulo": "Morre Luis Paulo Rosenberg, economista e ex-vice do Corinthians",
+     "resumo": "Aos 82 anos, ex-assessor de Sarney e Delfim Netto estava internado em São Paulo para tratar de pneumonia; no alvinegro, foi idealizador do Fiel Torcedor",
+     "link": "https://www.poder360.com.br/poder-sportsmkt/morre-luis-paulo-rosenberg-economista-e-ex-vice-do-corinthians/",
+     "fonte": "Poder360",
+     "data": "2026-12-24T02:43:37+00:00"
     }
    ]
   },
@@ -1722,6 +1722,13 @@
    "id": "ti",
    "nome": "TI e Segurança",
    "noticias": [
+    {
+     "titulo": "Agentes de IA contra 130 fornecedores de defesa",
+     "resumo": "A empresa de monitoramento Hunt.io descobriu quatro diretórios expostos de operadores onde agentes de IA conduziram a maior parte do ciclo de ataque contra alvos de defesa, aeroespacial e pesquisa nacional nos Estados…",
+     "link": "https://www.cisoadvisor.com.br/hunt-io-agentes-ia-130-fornecedores-defesa-aeroespaciais/",
+     "fonte": "CISO Advisor",
+     "data": "2026-12-24T00:29:38+00:00"
+    },
     {
      "titulo": "Programa gratuito quer capacitar novos talentos em cibersegurança",
      "resumo": "A maratona de três semanas vai oferecer, sem custo algum, o curso “Fundamentos em Cibersegurança” da Cisco Networking Academy.",
@@ -1735,6 +1742,13 @@
      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/23/trump-diz-vamos-ver-sobre-lei-que-restringe-chips-de-ia-a-china.ghtml",
      "fonte": "g1 Tecnologia",
      "data": "2026-12-23T12:11:03+00:00"
+    },
+    {
+     "titulo": "Correio americano confirma ataque cibernético",
+     "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
+     "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
+     "fonte": "CISO Advisor",
+     "data": "2026-12-24T00:18:09+00:00"
     },
     {
      "titulo": "Fim das senhas: autenticação passwordless já é realidade",
@@ -1751,6 +1765,13 @@
      "data": "2026-12-23T11:50:45+00:00"
     },
     {
+     "titulo": "Banco belga tira site do ar após ataque cibernético",
+     "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
+     "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
+     "fonte": "CISO Advisor",
+     "data": "2026-12-22T13:00:27+00:00"
+    },
+    {
      "titulo": "Fraudes em reconhecimento facial? Sim, elas já existem!",
      "resumo": "Para contornar golpes, plataformas de autenticação precisam trabalhar com provas de vida.",
      "link": "https://www.thehack.com.br/fraudes-em-reconhecimento-facial-sim-elas-ja-existem/",
@@ -1765,18 +1786,11 @@
      "data": "2026-12-23T07:00:01+00:00"
     },
     {
-     "titulo": "SE Labs elege a plataforma Falcon, da CrowdStrike, como melhor proteção de endpoint de 2021",
-     "resumo": "Conceituado laboratório independente também concedeu a classificação AAA, mais alta possível, em seu recente relatório sobre ferramentas corporativas de defesa.",
-     "link": "https://www.thehack.com.br/se-labs-elege-a-plataforma-falcon-da-crowdstrike-como-melhor-protecao-de-endpoint-de-2021/",
-     "fonte": "The Hack",
-     "data": "2022-02-24T12:02:52+00:00"
-    },
-    {
-     "titulo": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
-     "resumo": "A OpenAI, criadora de serviços como o ChatGPT, interrompeu um experimento após agentes criados pela empresa apresentarem comportamentos inesperados, incluindo a construção de um mundo virtual para um casamento coletivo…",
-     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml",
-     "fonte": "g1 Tecnologia",
-     "data": "2026-12-23T06:00:00+00:00"
+     "titulo": "Receita nacional britânica expôs 8,5 milhões de contribuintes",
+     "resumo": "O HMRC, agência tributária do Reino Unido, só começou a corrigir em fevereiro de 2024 uma falha no Oracle WebLogic, a CVE-2017-10271, que hackers exploraram para roubar nomes e endereços de 8,5 milhões de pessoas, e…",
+     "link": "https://www.cisoadvisor.com.br/hmrc-comecou-corrigir-falha-85-milhoes-quase-um-ano-relato/",
+     "fonte": "CISO Advisor",
+     "data": "2026-12-22T09:34:12+00:00"
     }
    ]
   },
@@ -1792,11 +1806,11 @@
      "data": "2026-12-23T21:38:28+00:00"
     },
     {
-     "titulo": "Futuros americanos estáveis após ganhos com extensão da trégua comercial",
+     "titulo": "Bolsas asiáticas sobem com extensão da trégua comercial EUA-China",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/futuros-americanos-estaveis-apos-ganhos-com-extensao-da-tregua-comercial-2160959",
+     "link": "https://br.investing.com/news/stock-market-news/bolsas-asiaticas-sobem-com-extensao-da-tregua-comercial-euachina-2160982",
      "fonte": "Investing.com",
-     "data": "2026-12-24T01:13:56+00:00"
+     "data": "2026-12-24T03:02:55+00:00"
     },
     {
      "titulo": "Prio (PRIO3) abre o cofre e pagará R$ 1,15 bilhão em dividendos, com recompra de até 10% das ações; veja quem recebe",
@@ -1820,11 +1834,11 @@
      "data": "2026-12-23T21:34:36+00:00"
     },
     {
-     "titulo": "SK Hynix investirá US$ 10 bilhões em fundo de IA e semicondutores",
+     "titulo": "Futuros americanos estáveis após ganhos com extensão da trégua comercial",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/sk-hynix-investira-us-10-bilhoes-em-fundo-de-ia-e-semicondutores-2160915",
+     "link": "https://br.investing.com/news/stock-market-news/futuros-americanos-estaveis-apos-ganhos-com-extensao-da-tregua-comercial-2160959",
      "fonte": "Investing.com",
-     "data": "2026-12-23T23:58:20+00:00"
+     "data": "2026-12-24T01:13:56+00:00"
     },
     {
      "titulo": "Fachin diz que extremistas planejavam provocar guerra civil, incendiar STF e matar ministros",
@@ -1848,11 +1862,11 @@
      "data": "2026-12-23T21:27:41+00:00"
     },
     {
-     "titulo": "Ações da Wolfspeed sobem após Micron formalizar participação de 9,6% via SEC",
+     "titulo": "SK Hynix investirá US$ 10 bilhões em fundo de IA e semicondutores",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-wolfspeed-sobem-apos-micron-formalizar-participacao-de-96-via-sec-2160867",
+     "link": "https://br.investing.com/news/stock-market-news/sk-hynix-investira-us-10-bilhoes-em-fundo-de-ia-e-semicondutores-2160915",
      "fonte": "Investing.com",
-     "data": "2026-12-23T22:40:43+00:00"
+     "data": "2026-12-23T23:58:20+00:00"
     }
    ]
   },
@@ -1861,7 +1875,7 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "O que fazer em Blumenau no verão: veja 5 parques gratuitos",
+     "titulo": "Trilha atrás de shopping e refúgios naturais para fugir do calor: veja o que fazer em Blumenau no verão e conheça cinco parques de entrada gratuita",
      "resumo": "",
      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZlVQbUdINTZxb2xHWEFXYzFlSXlTeVIxT2dUV2tRWVljNkpwUm5FSGRfMDg1SW9rVnczQ3U4SEVJSmFkdkRVTl80dFRNMTdhN3hZX05oSUhILWFITnFrMlBJQUxEN2t2bFYwLXVLaDE5UVV4bFNaeEpkUmZtX0VraG1ScDVuYWFMVTgxRGpCVDBOVGJkajBhRzVuWE1YVVA1SGhJbC1EU01KbEI1UXNvdURFRmNIZGZVTXNFOGtvYjNjbE1jWTgzR2hoeU9aLTZyeW9HRmJick1hM01IOTFLQU0yVVNac0NIMzNBTkVTUm9rdFBjQnRVMDc2Q3ctcHAxbnJfcGZoR2s?oc=5",
      "fonte": "ND Mais",
@@ -1923,74 +1937,74 @@
    "nome": "Balneário Camboriú",
    "noticias": [
     {
-     "titulo": "Motorista escolar é denunciado por desviar o trajeto, levar aluna de 14 anos a local isolado e estuprá-la em SC",
-     "resumo": "Segundo o Ministério Público, homem teria cometido o crime dentro do veículo escolar e ameaçado a adolescente, afirmando que ninguém acreditaria nela caso denunciasse o abuso Leia no Camboriú News",
-     "link": "https://camboriu.news/motorista-escolar-e-denunciado-por-desviar-o-trajeto-levar-aluna-de-14-anos-a-local-isolado-e-estupra-la-em-sc/",
+     "titulo": "BC registra sensação térmica de 47,6°C e terá alerta vermelho por calor extremo no Natal",
+     "resumo": "A sensação térmica chegou a 47,6°C ao meio-dia desta quarta-feira (23) em Balneário Camboriú. No mesmo horário, a estação meteorológica do Bairro dos Municípios registrou temperatura de 38,7°C, segundo a Defesa Civil…",
+     "link": "https://www.bcnoticias.com.br/sensacao-termica-47-6-bc-alerta-vermelho-natal/",
+     "fonte": "BC Notícias",
+     "data": "2026-12-24T01:02:32+00:00"
+    },
+    {
+     "titulo": "Mulher cai no Rio Marambaia e é resgatada tão desorientada que não sabia informar o próprio nome",
+     "resumo": "Ocorrência mobilizou equipes dos bombeiros na noite de domingo, nas proximidades da Rua Julieta Lins, no bairro Pioneiros Leia no Camboriú News",
+     "link": "https://camboriu.news/mulher-cai-no-rio-marambaia-e-e-resgatada-tao-desorientada-que-nao-sabia-informar-o-proprio-nome/",
      "fonte": "Camboriú News",
-     "data": "2026-12-23T21:09:14+00:00"
+     "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Papai Noel troca trenó por roupa de mergulho e dá 'presentes' de Natal para tubarões em Balneário Camboriú",
+     "titulo": "Mesmo sem Shakira, milhares de turistas já desembarcam em Balneário Camboriú para festas de fim de ano",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZEJZdUhRUUVVbjdFUTdBWmpiSVVjWkxoYmdFQWwwclpZd0ViTllOSXZqeG5ZMGM3VE9majRKVmV5V3VaMHhDTFdNblpHYU1kVE5WOTZuQ3JqVGVYNk42dzRtblJrRHpyZENHRlV2QzItRnBiQ3lXU3NuQnBYRkw5akFrbEtrTEZZc2V6SGtxU3hFNjdKZ2N0eGVDX0xFNG15RFI3WnhWS3pIMk5hR1pnbU5wLURndmdEMmtVSThiTGJucThCNXZrWGhMUkJobWVS?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-24T00:11:43+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQWVtU0xyMktSRkdBLTViMEhkNEN2X2E2RUlKZkFUM1FOajNVakkyRF9nWG5sNVJ1Ukg1d0FwRW1vSTlBbC1Qd2dJQWdhUU8xRDlESHdaQmxLbGI2VmNsWGFYM0J6UDR2TU9RSEp5N1hESHRMU21DdkVkQWFnWXpjeFFPYzliMWp2ZzZLRFd3cUVIQVhsS09KZldXTlhpRDBlZHloWEFtN3RuMU83UWxWRzdjdXgycXBVTFgzMGZYZEktV0ZBVjRKVUZmQkZnWWVQc2ZDNjN0SFZzdkZOOWNqT0JYYlFYdw?oc=5",
+     "fonte": "Toca Cultural",
+     "data": "2026-12-24T03:07:33+00:00"
     },
     {
-     "titulo": "Réveillon de BC terá apreensão de caixas de som e proibição de barracas e demarcação de espaços na areia",
-     "resumo": "Regras para a virada do ano incluem restrições a objetos de vidro, drones particulares, animais de estimação e veículos de micromobilidade Leia no Camboriú News",
-     "link": "https://camboriu.news/reveillon-de-bc-tera-apreensao-de-caixas-de-som-e-proibicao-de-barracas-e-demarcacao-de-espacos-na-areia/",
+     "titulo": "Homem é preso por furto em creche de Balneário Camboriú",
+     "resumo": "Um homem de 24 anos foi preso em flagrante por furto na madrugada desta quarta-feira (23) no Núcleo de Educação Infantil (NEI) Novo Tempo, no Bairro dos Estados, em Balneário Camboriú.",
+     "link": "https://www.bcnoticias.com.br/homem-preso-furto-creche-balneario-camboriu/",
+     "fonte": "BC Notícias",
+     "data": "2026-12-23T19:45:07+00:00"
+    },
+    {
+     "titulo": "Torcedor desafia policial para briga durante jogo entre Criciúma e Vasco e acaba proibido de frequentar estádios",
+     "resumo": "Homem também resistiu à abordagem policial após a partida e desferiu chutes contra um dos agentes responsáveis pela segurança Leia no Camboriú News",
+     "link": "https://camboriu.news/torcedor-desafia-policial-para-briga-durante-jogo-entre-criciuma-e-vasco-e-acaba-proibido-de-frequentar-estadios/",
      "fonte": "Camboriú News",
-     "data": "2026-12-23T21:02:18+00:00"
+     "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "Sensação térmica de quase 48°C coloca Balneário Camboriú em alerta vermelho durante onda de calor extremo",
+     "titulo": "Show de Shakira em Salvador retoma venda de ingressos após cancelamento em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRjUURERXltdGRGS3JaSkpxVWZDdlUxWkJkVTVXZGlJQk5ETjY3OW1OOGNjNWpqTVJvakx4ZHJfVUhhYjJQdTNJeEpzR19ZdU9IcFo0N2hxWkdBbVdXTTQyVWt4Y3BuZHRBY3YwWGszUjlQREVneFBDR0N2UUFyR0pUNTlYQldPZnc1dDlOX2Q3azBDUjRoWGRIcmlZNFpfaTVkUlhoMEd3T0V0NzlLVDkteS1jR0JnelFRVnhVd2FyblAzX2ZEUTlSbjN1UQ?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-23T23:16:30+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVNiSF9LU1NXODdjekhhdkZYRlJucGNEa1JNN2tIcnRVVkw5ckxSX1RxbHBuZGZfSEdDa0N6VVVXQzZkd1U0dFg5VVlERnR6SDRCS25jVWd2X1dEV0JIOGxIb3QxMjJoUXA2TUpXUThtMEp0WVlIWFdPSWxEZHRoTWx5aVdnb3NrNTBMMEo3dkI2d1Zua1dHVlpiRVBwM19RT085bGlxOTgxOU55Y2J6ZDRLNlRBeGZRNGdUbk1seFMtaWMwZ0VmdEJWOWQxbl84LWN3aUJVdElkMUNr?oc=5",
+     "fonte": "Estadão",
+     "data": "2026-12-24T01:46:30+00:00"
     },
     {
-     "titulo": "BC divulga novo esquema de trânsito para o Réveillon com interdições na orla e ampliação das rotas de emergência",
-     "resumo": "Avenida Atlântica terá trechos bloqueados a partir das 20h do dia 31; demais vias da região central permanecerão liberadas, salvo intervenções pontuais Leia no Camboriú News",
-     "link": "https://camboriu.news/bc-divulga-novo-esquema-de-transito-para-o-reveillon-com-interdicoes-na-orla-e-ampliacao-das-rotas-de-emergencia/",
+     "titulo": "Navio com quase 4 mil passageiros chega a BC na véspera de Natal",
+     "resumo": "O MSC Splendida deve passar nove horas em Balneário Camboriú nesta quinta-feira (24), véspera de Natal. O navio de cruzeiro vem de Ilhabela, no litoral de São Paulo, com 3.958 passageiros em trânsito e 1.263 tripulantes…",
+     "link": "https://www.bcnoticias.com.br/msc-splendida-balneario-camboriu-vespera-natal/",
+     "fonte": "BC Notícias",
+     "data": "2026-12-23T19:44:14+00:00"
+    },
+    {
+     "titulo": "Adolescentes pedem corrida por aplicativo, ferem motorista com faca, exigem Pix de R$ 200 e roubam carro em SC",
+     "resumo": "Grupo formado por três rapazes e uma moça expulsou a vítima do veículo e acabou apreendido após perseguição policial Leia no Camboriú News",
+     "link": "https://camboriu.news/adolescentes-pedem-corrida-por-aplicativo-ferem-motorista-com-faca-exigem-pix-de-r-200-e-roubam-carro-em-sc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-23T20:09:47+00:00"
+     "data": "2026-12-24T02:45:59+00:00"
     },
     {
-     "titulo": "Papai e Mamãe Noel dão 'ceia de Natal' a tubarões em aquário de Balneário Camboriú",
+     "titulo": "BC registra sensação térmica de 47,6°C e terá alerta vermelho por calor extremo no Natal",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSWI4N1BxOEVOdGZVNlJycndLcDhsanVpQXJuWXdqU1hBdnM3WE9uQ3Q5ZW5lTElHSHpza3Y1ZFJQYUF1aHU0WHBkTWdwUUZsUThKVVEzT3JuakVhdXhxRndvdEtiS2hEMG9hSER0d1lVcnNDRkRfTmJpVlN0QV9jYXMtcGJEYVpyQkg5Y0dQZTFnNUZEYUsyeUpPcEFUWUhqUldGajgtUTFPYzB5czdmUmVmZjlsdFdLNkhJdm5Yc0lMUnBlMV8zLUhYS3RycE5OVFptTVV3Z9IB5gFBVV95cUxQdDhuRlpLbWJkVnFCS09PMkxuSkRBR3l0c2ZEX1ZiMWhxSlNVSGgzYk5XMG9waE4wNXdhTjN1Ukt1bXdVcmtETmtiRnU2VThIWl8yalBnek5mX3dPU1lEcGFPOW95bnNDemtsOWR1aWVnYjVJX0ZuUlFpbFZzZFBYakhZQm5WczF5YnRCb3EtWDVPVXpBc2hEdUw5bmloM1VnTWk1YjRKUjhTLTdJVkY3Tnk0TXQ1OVRVYWM2dk1OS3N2UEVjTE9Mdzc3TGR3RkZxQlN1dFdwUlF3UnZ4eDczSnlkck9jUQ?oc=5",
-     "fonte": "G1",
-     "data": "2026-12-23T23:02:08+00:00"
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc3Blck9jOGFyb2E1ejRlTnZkMVZremJ6TVhSVWdxSnBuZ3Vab0ZURkR6S21pN0hCRzJaSHRVLWNyNDkyeWpVTURhb2ZJY0lTZ00zZ2ZkTEVlUmVwMV9xa1FlNmFiNjVyMXlodmNrZkVYSU9oNmYxY2VhWkxKbkVYdkRDaw?oc=5",
+     "fonte": "BC Notícias",
+     "data": "2026-12-24T01:02:00+00:00"
     },
     {
-     "titulo": "Navegação está proibida no entorno das balsas da queima de fogos do Réveillon de BC",
-     "resumo": "Marinha do Brasil estabeleceu perímetro de segurança de 400 metros entre a faixa de areia e as balsas e reforçou restrições à circulação de motos aquáticas Leia no Camboriú News",
-     "link": "https://camboriu.news/navegacao-esta-proibida-no-entorno-das-balsas-da-queima-de-fogos-do-reveillon-de-bc/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-23T19:58:59+00:00"
-    },
-    {
-     "titulo": "Balneário Camboriú entrega espaço para receber 280 indígenas na temporada de verão",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRW52bU5PS29WOVpRRDl5UjQ2bWlwWEdORlVIQWY1T0cta18xUDhEalVFa3F3X3ZEOHBJNzFzOEtNRFVfSExFLThtZUhsTFNoenFkdDkzNmtvRzZvUGlhZHFkMTU0X0hVM0VHRVlweFlVT1g5WW5wVVNsT1VEZnZXY2hwM1k?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-23T22:31:37+00:00"
-    },
-    {
-     "titulo": "Balneário Camboriú fecha 2025 com superávit de R$ 203 milhões e tem contas aprovadas",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVo0V18zT1U1MWZjVDlLN1hPQ1ZvNmlPRUk4aVJRU1g2aXlFQ01PcWhEcUxNMHFaaVJrYlVLeFN4UEpFWEUzazhfZ2JqU2pNWng5cXhOeUs1YXNlRmJUbm9NcTlPbmdOYVgxMm9JMG1XVWJ3REd6Y21VazBERnVBNXlSbEJUYkpSZzV1T0k5aXhXV0pXMEE?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-23T22:31:37+00:00"
-    },
-    {
-     "titulo": "Show de Shakira no Espírito Santo é cancelado; turnê já perdeu data em SC",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMXdtRmRsemQtOTZsMFBfU0Q2NHZDY3FCeUZ2Mzh6UjhCWHl3YnRGc2N1YVI4VmxqaWlGWE5mZVVPUjROOE9NdnNpZWQxNkwxOThJTTktMzM5T3lxS09qR216dkxGM21IUFZ2b0pIcDY5Y19kbTVNT2kybndndWlOa3JUNm1kODRqNGN0X2NQd0J3VEVpNnRNWUJUMTRYZw?oc=5",
-     "fonte": "Diário do Centro do Mundo",
-     "data": "2026-12-23T21:47:10+00:00"
+     "titulo": "PM apreende 260 frascos de lança-perfume e prende mulher em Camboriú",
+     "resumo": "A Polícia Militar prendeu uma mulher e apreendeu 260 frascos de lança-perfume na noite de terça-feira (22), no bairro Monte Alegre, em Camboriú.",
+     "link": "https://www.bcnoticias.com.br/pm-apreende-260-frascos-lanca-perfume-camboriu/",
+     "fonte": "BC Notícias",
+     "data": "2026-12-23T19:32:04+00:00"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T05:04:50.425911+00:00",
+ "atualizado": "2026-12-24T06:04:43.010493+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -86,8 +86,8 @@
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 60550.49,
-   "variacao": 0.59
+   "preco": 60654.56,
+   "variacao": 0.76
   },
   {
    "id": "dax",
@@ -169,13 +169,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.34,
-  "leitura": "2026-12-24 01:00",
+  "nivel": 1.4,
+  "leitura": "2026-12-24 02:00",
   "estagio": "Normalidade",
   "tendencia": "subindo",
-  "variacao3h": 0.23,
+  "variacao3h": 0.2,
   "historico": [
-   1.84,
    1.94,
    2.0,
    1.93,
@@ -198,7 +197,8 @@
    1.11,
    1.2,
    1.3,
-   1.34
+   1.34,
+   1.4
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
@@ -1737,11 +1737,11 @@
      "data": "2026-12-23T20:31:25+00:00"
     },
     {
-     "titulo": "ARTEX: arquivos revelam operação automatizada de coleta de credenciais",
-     "resumo": "Investigação da Rapid7 examina arquivos associados ao ARTEX e aponta riscos em plataformas de automação que concentram credenciais de integração.",
-     "link": "https://minutodaseguranca.blog.br/artex-operacao-automatizada-coleta-credenciais/",
+     "titulo": "Por quanto tempo as empresas podem guardar seus dados pessoais?",
+     "resumo": "Entenda como funcionam a retenção e a exclusão de dados pessoais, o que diz a LGPD e quais riscos existem quando informações permanecem guardadas por tempo excessivo.",
+     "link": "https://minutodaseguranca.blog.br/retencao-exclusao-dados-pessoais-lgpd-prazos/",
      "fonte": "Minuto da Segurança",
-     "data": "2026-12-23T18:08:20+00:00"
+     "data": "2026-12-24T06:00:00+00:00"
     },
     {
      "titulo": "Trump diz 'vamos ver' sobre lei que restringe chips de IA à China",
@@ -1765,11 +1765,11 @@
      "data": "2026-12-23T19:16:22+00:00"
     },
     {
-     "titulo": "W3C redefine senhas após invasão a sistemas internos por falha em validador HTML",
-     "resumo": "O invasor entrou por um serviço de validação de HTML, acessou sistemas internos e copiou o diretório de credenciais de contas; o consórcio diz que os padrões publicados não foram alterados.",
-     "link": "https://minutodaseguranca.blog.br/w3c-invasao-validador-html-senhas/",
+     "titulo": "ARTEX: arquivos revelam operação automatizada de coleta de credenciais",
+     "resumo": "Investigação da Rapid7 examina arquivos associados ao ARTEX e aponta riscos em plataformas de automação que concentram credenciais de integração.",
+     "link": "https://minutodaseguranca.blog.br/artex-operacao-automatizada-coleta-credenciais/",
      "fonte": "Minuto da Segurança",
-     "data": "2026-12-23T18:01:34+00:00"
+     "data": "2026-12-23T18:08:20+00:00"
     },
     {
      "titulo": "Tesla é processada após morte de médico em acidente com piloto automático",
@@ -1806,11 +1806,11 @@
      "data": "2026-12-23T21:38:28+00:00"
     },
     {
-     "titulo": "Sam Altman pede regulador de IA nos EUA e diz que OpenAI reduziu desenvolvimento",
+     "titulo": "Vendas globais da Toyota caem pelo 10º mês consecutivo devido à fraqueza na China",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/sam-altman-pede-regulador-de-ia-nos-eua-e-diz-que-openai-reduziu-desenvolvimento-2160991",
+     "link": "https://br.investing.com/news/stock-market-news/vendas-globais-da-toyota-caem-pelo-10o-mes-consecutivo-devido-a-fraqueza-na-china-2160998",
      "fonte": "Investing.com",
-     "data": "2026-12-24T04:19:26+00:00"
+     "data": "2026-12-24T05:23:35+00:00"
     },
     {
      "titulo": "+Milionária hoje, concurso 418: confira o resultado sorteado nesta 4º feira (23)",
@@ -1827,11 +1827,11 @@
      "data": "2026-12-23T21:34:36+00:00"
     },
     {
-     "titulo": "Ações da Fortescue disparam após acordo com comprador chinês de minério",
+     "titulo": "Ações da Nissan disparam 13% com retomada de negociações com Honda e Toyota",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-fortescue-disparam-apos-acordo-com-comprador-chines-de-minerio-93CH-2160988",
+     "link": "https://br.investing.com/news/stock-market-news/acoes-da-nissan-disparam-13-com-retomada-de-negociacoes-com-honda-e-toyota-2160995",
      "fonte": "Investing.com",
-     "data": "2026-12-24T03:46:31+00:00"
+     "data": "2026-12-24T05:10:36+00:00"
     },
     {
      "titulo": "Fachin diz que extremistas planejavam provocar guerra civil, incendiar STF e matar ministros",
@@ -1848,11 +1848,11 @@
      "data": "2026-12-23T23:20:50+00:00"
     },
     {
-     "titulo": "OpenAI retoma uso experimental de IA com restrições mais rígidas",
+     "titulo": "Sam Altman pede regulador de IA nos EUA e diz que OpenAI reduziu desenvolvimento",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/openai-retoma-uso-experimental-de-ia-com-restricoes-mais-rigidas-2160987",
+     "link": "https://br.investing.com/news/stock-market-news/sam-altman-pede-regulador-de-ia-nos-eua-e-diz-que-openai-reduziu-desenvolvimento-2160991",
      "fonte": "Investing.com",
-     "data": "2026-12-24T03:41:20+00:00"
+     "data": "2026-12-24T04:19:26+00:00"
     },
     {
      "titulo": "Quem entra, quem sai e quem fica: veja como está o time de ministros de Lula para 2027",
@@ -1874,6 +1874,13 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Previsão do tempo hoje para Blumenau (SC): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQamhvV0hvU0xMYVctX1NJeEg4bGxEWU83WndNMjloUzdBcmhZZzhvcU1RM2lSdEtlMWRkZWFHT0tzdXA5d2tXdDdqTmc3MHV4cDEtb2dKYzg5eGk2bHY5MlFjUm1rNEQxR0dMOXllcnNpQ0Zwb1dyM0hsTVJCRjI1SFdXUmFQd0VmY1JkZS0zVmVuODRWUWNhaGpJUU5PVERvU3dpOXJRRjhoX190dFJTWU8xS1B2QXVuNnJKaF9IY1ZfaUxhbk42bk5vYVowQ1hfdmlDMmd1Q18yS0tTb3BENnRadDhZVWc3UktETUFoWE5SZjBQQ09EbmxVdDVoYklWZVozaV9uTlM1VVFoS3RyWXB5SWtXU3RoQ1lWZjFyLUF2V0NtV1hOdDgxVkxIRWdHZDFqYU1B0gHEAkFVX3lxTFBtRXB2WlpaMEFybXIwQWdZTi04SUdxX1lvVnJXU2JIM0FHWmVrZ1BMaTF6MU1lc0tYZkpHMXFNYXd5Tl9ibjc4ZDlmVTNTM2hUSXBuMGZhQWEzZkVKR0E0TkNZYmp2X3FEcGdNdzhXZXNBdkdteW1zN2p4UTFRVzRIM3lIcUszQUt0WmV2R3RzVmowZUZCT29qaGd1MXNwTXpzN0Yzb1hFVHZTbkRQNExLYkx2YlNpUmh1YmI5S1F2ZU1XZTZmSmQ4bmpJNXprbVRaX3c2Qml0REVGOGl2N1lDX1JsR0QyOGlmLTVYcXlMWGRIY0FRSHh4eWNkSnpiM3p3NmhKcVhIb0FJUXA4dzZoeTJqb1JsSUFDOHFUc3JvQU5CTXJMRGhrVC1jMEt3Z1FYWUlEMkNKcUN1MzBybU1fQjFsYQ?oc=5",
+     "fonte": "G1",
+     "data": "2026-12-24T05:13:24+00:00"
+    },
     {
      "titulo": "Lotofácil 3862: aposta de Blumenau acerta e leva R$ 413 mil",
      "resumo": "",
@@ -1922,13 +1929,6 @@
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRWw3bVBOMUxoMUEtU1hZaU1LaUNhT09nRVppNTVpb1pWWlRGX1pNbXdCZDVacm9YTXZJMm5tZ1BjcVJ6QXE0cy0tM01ZR1NXeFhOOHlncHF0Wnl5Q2pFR1Bvd2JIUmhCOTJRYzZ4WGU0NnkyRlQ0REFTNGp1cmhuNWtUcjVCYWxwV0RYYjlUWUc5djBTbzU3Wmk2cw?oc=5",
      "fonte": "Informe Blumenau",
      "data": "2026-12-23T22:39:09+00:00"
-    },
-    {
-     "titulo": "Sensação de calor chega a 56ºC em Timbó; em Blumenau, perto dos 50ºC",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOXNlQ2pqc2Z1VUp1R1FuQ202MUxJbzctMUZ1eGFvZ0hQbThRUUttZ0R3Q0JLcGt0LVJuZXB2WDJZTnNwN2lJVVFoM01mcXk4VUN6YXVzMm9kMlRyR2Zod0E1bUYyZlpUVk53czJUU2xrdHA1dll4QzE0VG1sV3gwOW90eWZwVnBZVkFFdzNhdnFvMUdjOHRna3pIck9BNThXVW5KUk1RTGZVbmR0ZTdDVzB6NV9WbjB3QnJEX0lHaw?oc=5",
-     "fonte": "O Auditório",
-     "data": "2026-12-23T20:56:23+00:00"
     }
    ]
   },
@@ -1951,13 +1951,6 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Mesmo sem Shakira, milhares de turistas já desembarcam em Balneário Camboriú para festas de fim de ano",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQWVtU0xyMktSRkdBLTViMEhkNEN2X2E2RUlKZkFUM1FOajNVakkyRF9nWG5sNVJ1Ukg1d0FwRW1vSTlBbC1Qd2dJQWdhUU8xRDlESHdaQmxLbGI2VmNsWGFYM0J6UDR2TU9RSEp5N1hESHRMU21DdkVkQWFnWXpjeFFPYzliMWp2ZzZLRFd3cUVIQVhsS09KZldXTlhpRDBlZHloWEFtN3RuMU83UWxWRzdjdXgycXBVTFgzMGZYZEktV0ZBVjRKVUZmQkZnWWVQc2ZDNjN0SFZzdkZOOWNqT0JYYlFYdw?oc=5",
-     "fonte": "Toca Cultural",
-     "data": "2026-12-24T03:07:33+00:00"
-    },
-    {
      "titulo": "Homem é preso por furto em creche de Balneário Camboriú",
      "resumo": "Um homem de 24 anos foi preso em flagrante por furto na madrugada desta quarta-feira (23) no Núcleo de Educação Infantil (NEI) Novo Tempo, no Bairro dos Estados, em Balneário Camboriú.",
      "link": "https://www.bcnoticias.com.br/homem-preso-furto-creche-balneario-camboriu/",
@@ -1972,11 +1965,11 @@
      "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "Show de Shakira em Salvador retoma venda de ingressos após cancelamento em Balneário Camboriú",
+     "titulo": "Mesmo sem Shakira, milhares de turistas já desembarcam em Balneário Camboriú para festas de fim de ano",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVNiSF9LU1NXODdjekhhdkZYRlJucGNEa1JNN2tIcnRVVkw5ckxSX1RxbHBuZGZfSEdDa0N6VVVXQzZkd1U0dFg5VVlERnR6SDRCS25jVWd2X1dEV0JIOGxIb3QxMjJoUXA2TUpXUThtMEp0WVlIWFdPSWxEZHRoTWx5aVdnb3NrNTBMMEo3dkI2d1Zua1dHVlpiRVBwM19RT085bGlxOTgxOU55Y2J6ZDRLNlRBeGZRNGdUbk1seFMtaWMwZ0VmdEJWOWQxbl84LWN3aUJVdElkMUNr?oc=5",
-     "fonte": "Estadão",
-     "data": "2026-12-24T01:46:30+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQWVtU0xyMktSRkdBLTViMEhkNEN2X2E2RUlKZkFUM1FOajNVakkyRF9nWG5sNVJ1Ukg1d0FwRW1vSTlBbC1Qd2dJQWdhUU8xRDlESHdaQmxLbGI2VmNsWGFYM0J6UDR2TU9RSEp5N1hESHRMU21DdkVkQWFnWXpjeFFPYzliMWp2ZzZLRFd3cUVIQVhsS09KZldXTlhpRDBlZHloWEFtN3RuMU83UWxWRzdjdXgycXBVTFgzMGZYZEktV0ZBVjRKVUZmQkZnWWVQc2ZDNjN0SFZzdkZOOWNqT0JYYlFYdw?oc=5",
+     "fonte": "Toca Cultural",
+     "data": "2026-12-24T03:07:33+00:00"
     },
     {
      "titulo": "Navio com quase 4 mil passageiros chega a BC na véspera de Natal",
@@ -1991,6 +1984,13 @@
      "link": "https://camboriu.news/adolescentes-pedem-corrida-por-aplicativo-ferem-motorista-com-faca-exigem-pix-de-r-200-e-roubam-carro-em-sc/",
      "fonte": "Camboriú News",
      "data": "2026-12-24T02:45:59+00:00"
+    },
+    {
+     "titulo": "Show de Shakira em Salvador retoma venda de ingressos após cancelamento em Balneário Camboriú",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVNiSF9LU1NXODdjekhhdkZYRlJucGNEa1JNN2tIcnRVVkw5ckxSX1RxbHBuZGZfSEdDa0N6VVVXQzZkd1U0dFg5VVlERnR6SDRCS25jVWd2X1dEV0JIOGxIb3QxMjJoUXA2TUpXUThtMEp0WVlIWFdPSWxEZHRoTWx5aVdnb3NrNTBMMEo3dkI2d1Zua1dHVlpiRVBwM19RT085bGlxOTgxOU55Y2J6ZDRLNlRBeGZRNGdUbk1seFMtaWMwZ0VmdEJWOWQxbl84LWN3aUJVdElkMUNr?oc=5",
+     "fonte": "Estadão",
+     "data": "2026-12-24T01:46:30+00:00"
     },
     {
      "titulo": "PM apreende 260 frascos de lança-perfume e prende mulher em Camboriú",

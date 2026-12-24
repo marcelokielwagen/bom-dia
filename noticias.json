@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T06:04:43.010493+00:00",
+ "atualizado": "2026-12-24T07:04:35.354657+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -86,8 +86,8 @@
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 60654.56,
-   "variacao": 0.76
+   "preco": 60615.39,
+   "variacao": 0.7
   },
   {
    "id": "dax",
@@ -169,13 +169,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.4,
-  "leitura": "2026-12-24 02:00",
+  "nivel": 1.56,
+  "leitura": "2026-12-24 03:00",
   "estagio": "Normalidade",
   "tendencia": "subindo",
-  "variacao3h": 0.2,
+  "variacao3h": 0.26,
   "historico": [
-   1.94,
    2.0,
    1.93,
    1.85,
@@ -198,7 +197,8 @@
    1.2,
    1.3,
    1.34,
-   1.4
+   1.4,
+   1.56
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
@@ -1806,11 +1806,11 @@
      "data": "2026-12-23T21:38:28+00:00"
     },
     {
-     "titulo": "Vendas globais da Toyota caem pelo 10º mês consecutivo devido à fraqueza na China",
+     "titulo": "Taiwan - Ações fecharam o pregão em alta e o Índice Taiwan Weighted avançou 2,17%",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/vendas-globais-da-toyota-caem-pelo-10o-mes-consecutivo-devido-a-fraqueza-na-china-2160998",
+     "link": "https://br.investing.com/news/stock-market-news/taiwan--acoes-fecharam-o-pregao-em-alta-e-o-indice-taiwan-weighted-avancou-217-2161003",
      "fonte": "Investing.com",
-     "data": "2026-12-24T05:23:35+00:00"
+     "data": "2026-12-24T06:00:22+00:00"
     },
     {
      "titulo": "+Milionária hoje, concurso 418: confira o resultado sorteado nesta 4º feira (23)",
@@ -1827,11 +1827,11 @@
      "data": "2026-12-23T21:34:36+00:00"
     },
     {
-     "titulo": "Ações da Nissan disparam 13% com retomada de negociações com Honda e Toyota",
+     "titulo": "UBS aponta as melhores ações de farma e biotech de grande capitalização para 2027",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-nissan-disparam-13-com-retomada-de-negociacoes-com-honda-e-toyota-2160995",
+     "link": "https://br.investing.com/news/stock-market-news/ubs-aponta-as-melhores-acoes-de-farma-e-biotech-de-grande-capitalizacao-para-2027-2161002",
      "fonte": "Investing.com",
-     "data": "2026-12-24T05:10:36+00:00"
+     "data": "2026-12-24T05:57:16+00:00"
     },
     {
      "titulo": "Fachin diz que extremistas planejavam provocar guerra civil, incendiar STF e matar ministros",
@@ -1848,11 +1848,11 @@
      "data": "2026-12-23T23:20:50+00:00"
     },
     {
-     "titulo": "Sam Altman pede regulador de IA nos EUA e diz que OpenAI reduziu desenvolvimento",
+     "titulo": "Vendas globais da Toyota caem pelo 10º mês consecutivo devido à fraqueza na China",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/sam-altman-pede-regulador-de-ia-nos-eua-e-diz-que-openai-reduziu-desenvolvimento-2160991",
+     "link": "https://br.investing.com/news/stock-market-news/vendas-globais-da-toyota-caem-pelo-10o-mes-consecutivo-devido-a-fraqueza-na-china-2160998",
      "fonte": "Investing.com",
-     "data": "2026-12-24T04:19:26+00:00"
+     "data": "2026-12-24T05:23:35+00:00"
     },
     {
      "titulo": "Quem entra, quem sai e quem fica: veja como está o time de ministros de Lula para 2027",

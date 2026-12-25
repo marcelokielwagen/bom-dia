@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T10:29:45.576281+00:00",
+ "atualizado": "2026-12-25T15:42:07.105084+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -123,8 +123,8 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-26 00:00",
-    "fim": "2026-12-28 23:59",
+    "inicio": "2026-12-25 09:07",
+    "fim": "2026-12-29 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
     ]
@@ -135,8 +135,8 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-26 00:00",
-    "fim": "2026-12-28 23:59",
+    "inicio": "2026-12-25 09:07",
+    "fim": "2026-12-29 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
     ]
@@ -144,40 +144,54 @@
   ]
  },
  "rio": {
-  "nivel": 1.43,
-  "leitura": "2026-12-24 16:00",
+  "nivel": 1.17,
+  "leitura": "2026-12-25 12:00",
   "estagio": "Normalidade",
-  "tendencia": "subindo",
-  "variacao3h": 0.26,
+  "tendencia": "descendo",
+  "variacao3h": -0.23,
   "historico": [
-   1.5,
-   1.4,
-   1.29,
-   1.2,
-   1.12,
-   1.11,
-   1.2,
-   1.3,
-   1.34,
-   1.4,
-   1.56,
-   1.78,
-   1.82,
-   1.73,
-   1.61,
-   1.45,
-   1.36,
-   1.31,
-   1.25,
-   1.19,
    1.17,
    1.16,
    1.28,
-   1.43
+   1.43,
+   1.38,
+   1.29,
+   1.16,
+   1.04,
+   0.98,
+   1.0,
+   1.01,
+   1.03,
+   1.09,
+   1.19,
+   1.37,
+   1.56,
+   1.83,
+   1.81,
+   1.69,
+   1.55,
+   1.4,
+   1.3,
+   1.23,
+   1.17
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
+  {
+   "titulo": "Agentes de IA contra 130 fornecedores de defesa",
+   "resumo": "A empresa de monitoramento Hunt.io descobriu quatro diretórios expostos de operadores onde agentes de IA conduziram a maior parte do ciclo de ataque contra alvos de defesa, aeroespacial e pesquisa nacional nos Estados…",
+   "link": "https://www.cisoadvisor.com.br/hunt-io-agentes-ia-130-fornecedores-defesa-aeroespaciais/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:29:38+00:00"
+  },
+  {
+   "titulo": "Correio americano confirma ataque cibernético",
+   "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
+   "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:18:09+00:00"
+  },
   {
    "titulo": "Galaxy A27 e A34 recebem patch de segurança de dezembro",
    "resumo": "Os Galaxy A27 e A34 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
@@ -1560,60 +1574,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "Por que as tensões entre EUA e Cuba estão crescendo agora?",
-     "resumo": "Especulações sobre uma possível intervenção militar dos EUA em Cuba ganharam força nas últimas semanas, após relatos de que militares americanos estavam realizando exercícios nas proximidades das águas cubanas.",
-     "link": "https://www.bbc.com/portuguese/articles/cwdrrjvp5j4xo?at_medium=RSS&at_campaign=rss",
+     "titulo": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
+     "resumo": "Diante do custo de adquirir um imóvel e da busca por compromissos de confiança, mulheres têm recorrido a um arranjo não tradicional para construir seu patrimônio.",
+     "link": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-24T18:21:11+00:00"
+     "data": "2026-12-25T10:37:42+00:00"
     },
     {
-     "titulo": "China diz que EUA devem 'cessar ameaças de uso da força' contra Cuba",
-     "resumo": "A China afirmou na sexta-feira (25) que Washington deveria cessar todas as ameaças de uso da força contra Cuba, depois que o presidente dos EUA, Donald Trump, disse que decidiria nas \"próximas semanas\" se seria…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba.ghtml",
+     "titulo": "Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal",
+     "resumo": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/tumulto-mortes-nigeria.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-25T07:42:28+00:00"
+     "data": "2026-12-25T14:52:52+00:00"
     },
     {
-     "titulo": "O que prova que Jesus existiu?",
-     "resumo": "Entre historiadores é praticamente consenso que Jesus foi um personagem real. Sem evidências arqueológicas, sua existência pode ser comprovada em antigos relatos não ligados ao cristianismo.",
-     "link": "https://www.dw.com/pt-br/o-que-prova-que-jesus-existiu/a-71078239?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Finlândia: objeto voador abatido era \"provavelmente\" míssil russo",
+     "resumo": "Governo finlandês diz que objeto que invadiu seu espaço aéreo vindo da Rússia era \"muito provavelmente\" um míssil de cruzeiro Kh-101 com ogiva explosiva. Derrubada ocorreu a quilômetros de depósito de munições.",
+     "link": "https://www.dw.com/pt-br/finlândia-objeto-voador-abatido-era-provavelmente-míssil-russo/a-80296205?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-25T10:02:00+00:00"
+     "data": "2026-12-25T15:32:00+00:00"
     },
     {
-     "titulo": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
-     "resumo": "Formação tem, de um lado, a economista Laura Carvalho, da FEA-USP e que trabalhou em campanha de Guilherme Boulos à prefeitura de São Paulo e, de outro, Samuel Pessôa, mais alinhado às demandas do mercado financeiro.",
-     "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros — mas ainda frustrar alguns fãs",
+     "resumo": "Enquanto J. K. Rowling teve pouco mais de 250 páginas para contar a história, os diretores da produção da HBO dispõem de cerca de oito horas.",
+     "link": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-24T09:49:03+00:00"
+     "data": "2026-12-25T11:01:03+00:00"
     },
     {
-     "titulo": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-     "resumo": "A agência alfandegária da Coreia do Sul informou nesta sexta-feira (25) que um ataque cibernético, supostamente realizado por inteligência artificial, comprometeu seu sistema de declaração online para viajantes, expondo…",
-     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml",
+     "titulo": "Europeus encaram banho gelado em mergulho tradicional de Natal; veja FOTOS e VÍDEO",
+     "resumo": "Europeus mantiveram nesta sexta-feira (25) a tradição de mergulhar em águas geladas no dia do Natal. Em cidades como Berlim, na Alemanha, Barcelona, na Espanha e Brighton, na Inglaterra, moradores encararam banhos em…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/europeus-encaram-banho-gelado-em-mergulho-tradicional-de-natal-veja.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-25T06:30:41+00:00"
+     "data": "2026-12-25T13:56:29+00:00"
     },
     {
-     "titulo": "O que fazer em caso de insolação e golpe de calor",
-     "resumo": "Altas temperaturas atingem grande parte do Brasil e acendem alerta para riscos à saúde. Saiba reconhecer os sintomas, como agir e quais cuidados ajudam a prevenir problemas.",
-     "link": "https://www.dw.com/pt-br/o-que-fazer-em-caso-de-insolação-e-golpe-de-calor/a-66868084?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Papa alerta para a \"escuridão\" do mundo em bênção de Natal",
+     "resumo": "Da sacada da Basílica de São Pedro, Leão 14 denuncia sofrimento causado pelas guerras na Ucrânia, em Gaza e no Sudão durante tradicional bênção \"Urbi et Orbi\".",
+     "link": "https://www.dw.com/pt-br/papa-alerta-para-a-escuridão-do-mundo-em-bênção-de-natal/a-80295981?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-25T09:42:00+00:00"
+     "data": "2026-12-25T14:06:00+00:00"
     },
     {
-     "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-     "resumo": "A decisão judicial põe fim à batalha legal de nove anos entre o presidente do Grupo SK e sua ex-mulher.",
-     "link": "https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&at_campaign=rss",
+     "titulo": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
+     "resumo": "As estrelas, que lembram enfeites coloridos e cintilantes, foram detectadas brilhando através de uma nuvem de gás e poeira pelo Observatório Chandra. Imagem foi divulgada pela Nasa para celebrar o Natal.",
+     "link": "https://www.bbc.com/portuguese/articles/cmvggpl1yd73o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-24T17:05:54+00:00"
+     "data": "2026-12-25T12:15:53+00:00"
     },
     {
-     "titulo": "Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
-     "resumo": "Nova York atrai mais de oito milhões de visitantes na temporada de festas de fim de ano Nos Estados Unidos, mais de 8 milhões de pessoas visitaram ou vão visitar Nova York na temporada de festas de fim de ano.",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/24/natal-em-nova-york-atrai-8-milhoes-de-turistas-com-luzes-atracoes-e-tradicoes.ghtml",
+     "titulo": "Rei Charles, William e Kate participam de missa de Natal; Camilla se recupera de gripe",
+     "resumo": "O rei Charles, do Reino Unido, liderou a família real britânica durante a tradicional missa de Natal, nesta sexta-feira (25), acompanhado do filho, príncipe William, da nora, princesa Kate, e dos três netos, mas sem a…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/rei-charles-missa-natal.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-25T00:27:10+00:00"
+     "data": "2026-12-25T12:09:53+00:00"
     }
    ]
   },
@@ -1622,18 +1636,32 @@
    "nome": "Política",
    "noticias": [
     {
+     "titulo": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
+     "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou nesta sexta-feira (25) que analisará o pedido do procurador-geral da República, Paulo Gonet, para que reassuma relatoria e a supervisão de…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-12-25T15:29:44+00:00"
+    },
+    {
+     "titulo": "Polícia em SP joga bombas de gás para dispersar bailes funk",
+     "resumo": "Policiais também realizaram ações para fechar bares e tabacarias durante a operação de combate à perturbação do sossego",
+     "link": "https://www.poder360.com.br/poder-seguranca-publica/policia-em-sp-joga-bombas-de-gas-para-dispersar-bailes-funk/",
+     "fonte": "Poder360",
+     "data": "2026-12-25T15:35:29+00:00"
+    },
+    {
      "titulo": "Criação de bancada cristã na Câmara pode mudar propósito de instrumento criado para ampliar representação de minorias",
-     "resumo": "A criação de uma bancada cristã na Câmara dos Deputados, que terá direito a voz e voto no Colégio de Líderes, espaço em que são discutidas as propostas que serão votadas, é questionada por especialistas ouvidos pelo g1…",
+     "resumo": "",
      "link": "https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml",
      "fonte": "g1 Política",
      "data": "2026-12-25T05:00:01+00:00"
     },
     {
-     "titulo": "Saiba quem chefia os postos diplomáticos do Brasil no exterior",
-     "resumo": "Itamaraty mantém 136 embaixadas, comandadas por embaixadores ou encarregados de negócios",
-     "link": "https://www.poder360.com.br/poder-internacional/saiba-quem-chefia-os-postos-diplomaticos-do-brasil-no-exterior/",
+     "titulo": "Sóstenes critica possível ida de advogado de Lulinha para a Justiça",
+     "resumo": "Líder do PL na Câmara afirma que possível escolha de Marco Aurélio de Carvalho como ministro da Justiça cria \"conflito de interesses\"",
+     "link": "https://www.poder360.com.br/poder-governo/sostenes-critica-possivel-ida-de-advogado-de-lulinha-para-a-justica/",
      "fonte": "Poder360",
-     "data": "2026-12-25T09:00:57+00:00"
+     "data": "2026-12-25T15:14:55+00:00"
     },
     {
      "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
@@ -1643,39 +1671,25 @@
      "data": "2026-12-24T23:30:56+00:00"
     },
     {
-     "titulo": "Saiba como ficou o Congresso dos EUA depois das midterms",
-     "resumo": "Democratas conquistaram maioria na Câmara e no Senado; nova legislatura começa em 3 de janeiro de 2027",
-     "link": "https://www.poder360.com.br/poder-internacional/veja-como-ficou-o-congresso-dos-eua-apos-as-midterms/",
+     "titulo": "Brasil tem 30 municípios sob risco extremo de calor, diz governo",
+     "resumo": "Santa Catarina concentra 24 das cidades em situação de maior risco; Ministério da Saúde estima que o número de municípios em risco extremo chegue a 70 ao longo do dia",
+     "link": "https://www.poder360.com.br/poder-saude/30-municipios-estao-em-risco-extremo-de-calor-diz-ministerio-da-saude/",
      "fonte": "Poder360",
-     "data": "2026-12-25T09:00:49+00:00"
+     "data": "2026-12-25T14:58:26+00:00"
     },
     {
-     "titulo": "Gonet pede que Fachin reassuma caso Master no STF ou faça novo sorteio para tirar Mendonça da relatoria",
+     "titulo": "Gonet pede para Fachin reassumir caso Master no STF ou fazer novo sorteio de relator excluindo André Mendonça",
      "resumo": "O procurador-geral da República, Paulo Gonet, pediu que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reassuma a relatoria e a supervisão de todos os processos relacionados ao Banco Master na…",
      "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
      "fonte": "g1 Política",
      "data": "2026-12-24T16:16:50+00:00"
     },
     {
-     "titulo": "Poder360 divulga os selecionados para a 3ª turma de trainees",
-     "resumo": "15 jovens profissionais participarão de treinamento em Brasília, por 3 meses, a partir de 11 de janeiro; objetivo do programa é formar uma geração de jornalistas especializada nas técnicas do meio digital",
-     "link": "https://www.poder360.com.br/poder360/poder360-divulga-os-selecionados-para-a-3a-turma-de-trainees/",
+     "titulo": "Brasil não pode vender minerais críticos a preço de banana, diz Lula",
+     "resumo": "Em discurso de Natal, presidente defende industrialização de minérios estratégicos, tema que deve ser prioridade no próximo governo",
+     "link": "https://www.poder360.com.br/poder-economia/brasil-nao-pode-vender-minerais-criticos-a-preco-de-banana-diz-lula/",
      "fonte": "Poder360",
-     "data": "2026-12-25T09:00:10+00:00"
-    },
-    {
-     "titulo": "Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes",
-     "resumo": "Lula anuncia Audo Faleiro para o Itamaraty; outros ministros seguem no cargo O futuro ministro das Relações Exteriores, Audo Faleiro, tem afirmado reservadamente a interlocutores que pretende reformular a comunicação do…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/24/futuro-ministro-quer-reformular-comunicacao-do-itamaraty-e-dar-declaracoes-periodicas-sobre-temas-relevantes.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-24T03:00:00+00:00"
-    },
-    {
-     "titulo": "Saiba quando os Três Poderes retomam os trabalhos em 2027",
-     "resumo": "Diferentemente dos poderes Legislativo e Judiciário, o Executivo não suspende oficialmente suas atividades",
-     "link": "https://www.poder360.com.br/poder-brasil/saiba-quando-os-tres-poderes-retomam-os-trabalhos-em-2027/",
-     "fonte": "Poder360",
-     "data": "2026-12-25T08:58:21+00:00"
+     "data": "2026-12-25T14:45:48+00:00"
     }
    ]
   },
@@ -1691,11 +1705,11 @@
      "data": "2026-12-24T00:29:38+00:00"
     },
     {
-     "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
-     "resumo": "Midea e Samsung prometem até 30% de economia de energia com a tecnologia. Entenda o que ela faz e o que significam os botões do controle. Ar-condicionado com IA já é mais buscado que modelo com Alexa",
-     "link": "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa/",
+     "titulo": "Estudo encontra outros estudos com dados gerados “aleatoriamente”",
+     "resumo": "Investigação identificou centenas de trabalhos com números gerados por computador. Estudo encontra outros estudos com dados gerados “aleatoriamente”",
+     "link": "https://tecnoblog.net/noticias/estudo-encontra-outros-estudos-com-dados-gerados-aleatoriamente/",
      "fonte": "Tecnoblog",
-     "data": "2026-12-24T14:50:31+00:00"
+     "data": "2026-12-25T13:26:00+00:00"
     },
     {
      "titulo": "Por quanto tempo as empresas podem guardar seus dados pessoais?",
@@ -1705,6 +1719,13 @@
      "data": "2026-12-24T06:00:00+00:00"
     },
     {
+     "titulo": "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
+     "resumo": "Papa Leão XIV pede que mundo \"desperte\" para riscos da inteligência artificial O papa Leão XIV exortou o mundo, em uma fervorosa mensagem de Natal nesta sexta-feira, a \"despertar\" para os riscos da inteligência…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/papa-leao-faz-alerta-de-natal-sobre-ia-e-guerras-globais.ghtml",
+     "fonte": "g1 Tecnologia",
+     "data": "2026-12-25T12:01:53+00:00"
+    },
+    {
      "titulo": "Correio americano confirma ataque cibernético",
      "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
      "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
@@ -1712,11 +1733,11 @@
      "data": "2026-12-24T00:18:09+00:00"
     },
     {
-     "titulo": "Para gamers: Acer Nitro V15 com GPU dedicada cai de preço na Amazon",
-     "resumo": "Acer Nitro V15 tem chip Intel Core i5 e GPU Nvidia RTX 4060; notebook gamer ideal também para estudantes recebe desconto de 14% no Pix Para gamers: Acer Nitro V15 com GPU dedicada cai de preço na Amazon",
-     "link": "https://tecnoblog.net/achados/para-gamers-acer-nitro-v15-com-gpu-dedicada-cai-de-preco-na-amazon/",
+     "titulo": "Países Baixos proíbem venda de óculos inteligentes da Meta",
+     "resumo": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA. Países Baixos proíbem venda de óculos inteligentes da Meta",
+     "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
      "fonte": "Tecnoblog",
-     "data": "2026-12-24T14:39:07+00:00"
+     "data": "2026-12-25T13:09:00+00:00"
     },
     {
      "titulo": "ARTEX: arquivos revelam operação automatizada de coleta de credenciais",
@@ -1726,25 +1747,18 @@
      "data": "2026-12-23T18:08:20+00:00"
     },
     {
-     "titulo": "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-     "resumo": "Congresso americano restringe exportações de chips O presidente dos Estados Unidos, Donald Trump, disse nesta quinta-feira (24) que assinará o projeto de lei que endurece as restrições ao acesso da China a chips de IA…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml",
+     "titulo": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
+     "resumo": "A agência alfandegária da Coreia do Sul informou nesta sexta-feira (25) que um ataque cibernético, supostamente realizado por inteligência artificial, comprometeu seu sistema de declaração online para viajantes, expondo…",
+     "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml",
      "fonte": "g1 Tecnologia",
-     "data": "2026-12-24T18:51:47+00:00"
+     "data": "2026-12-25T06:30:41+00:00"
     },
     {
-     "titulo": "Banco belga tira site do ar após ataque cibernético",
-     "resumo": "O banco belga Argenta tirou seu site público do ar por precaução após um ataque cibernético, segundo o portal De Morgen.",
-     "link": "https://www.cisoadvisor.com.br/argenta-site-fora-do-ar-ataque-cibernetico/",
-     "fonte": "CISO Advisor",
-     "data": "2026-12-22T13:00:27+00:00"
-    },
-    {
-     "titulo": "Melhor monitor 240 Hz: 10 opções para seu setup em 2027",
-     "resumo": "Descubra qual é o melhor monitor de 240 Hz para o seu dia a dia; modelos com alta taxa de atualização são ideais para jogos competitivos e ajudam na fluidez gráfica Melhor monitor 240 Hz: 10 opções para seu setup em 2027",
-     "link": "https://tecnoblog.net/guias/melhor-monitor-240-hz/",
+     "titulo": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+     "resumo": "Desenvolvedor compara o uso da tecnologia às canetinhas emagrecedoras usadas ‘no sigilo’ por famosos de Hollywood. IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+     "link": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
      "fonte": "Tecnoblog",
-     "data": "2026-12-24T14:33:12+00:00"
+     "data": "2026-12-25T12:51:48+00:00"
     },
     {
      "titulo": "W3C redefine senhas após invasão a sistemas internos por falha em validador HTML",
@@ -1760,74 +1774,74 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Conselho da Equatorial (EQTL3) aprova investimento de R$ 3,2 bi do Itaú em subsidiária de distribuição",
-     "resumo": "O conselho de administração da Equatorial (EQTL3) aprovou acordo que prevê investimento de R$ 3,2 bilhões do Itaú Unibanco na Equatorial Distribuição, conforme a ata da reunião realizada na quarta-feira.",
-     "link": "https://www.moneytimes.com.br/conselho-da-equatorial-aprova-investimento-de-r32-bi-do-itau-em-subsidiaria-de-distribuicao/",
+     "titulo": "Ações caem no Japão e na China no pregão de Natal",
+     "resumo": "As ações caíram nesta sexta-feira (25) no pregão de Natal em Tóquio e Xangai, depois de as ações dos Estados Unidos encerrarem a segunda semana consecutiva de ganhos.",
+     "link": "https://www.moneytimes.com.br/acoes-caem-no-japao-e-na-china-no-pregao-de-natal-lmrs/",
      "fonte": "Money Times",
-     "data": "2026-12-24T14:54:46+00:00"
+     "data": "2026-12-25T14:31:52+00:00"
     },
     {
-     "titulo": "Japão - Ações fecharam o pregão em queda e o Índice Nikkei 225 recuou 0,59%",
+     "titulo": "Turquia - Ações fecharam o pregão em queda e o Índice BIST 100 recuou 0,19%",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/japao--acoes-fecharam-o-pregao-em-queda-e-o-indice-nikkei-225-recuou-059-2161253",
+     "link": "https://br.investing.com/news/stock-market-news/turquia--acoes-fecharam-o-pregao-em-queda-e-o-indice-bist-100-recuou-019-2161289",
      "fonte": "Investing.com",
-     "data": "2026-12-25T07:05:26+00:00"
+     "data": "2026-12-25T15:30:21+00:00"
     },
     {
-     "titulo": "Prio (PRIO3) deve distribuir até 25% do seu valor de mercado aos acionistas, e dividendo bilionário foi pouco, diz BTG",
-     "resumo": "Petroleira anunciou pagamento de R$ 1,15 bilhão em dividendos na última quarta (23), mas analistas veem espaço para mais The post Prio (PRIO3) deve distribuir até 25% do seu valor de mercado aos acionistas, e dividendo…",
-     "link": "https://www.seudinheiro.com/2026/empresas/prio-prio3-deve-distribuir-ate-25-do-seu-valor-de-mercado-aos-acionistas-e-dividendo-bilionario-foi-pouco-diz-btg-julw/",
+     "titulo": "Bolsa Família terá novo calendário em 2027; veja como ficam as datas de pagamento",
+     "resumo": "O benefício será pago em quatro dias úteis ao longo do mês, mas mudança terá fase de transição em janeiro e fevereiro; entenda as regras The post Bolsa Família terá novo calendário em 2027; veja como ficam as datas de…",
+     "link": "https://www.seudinheiro.com/2026/economia/bolsa-familia-tera-pagamentos-em-apenas-quatro-dias-uteis-por-mes-a-partir-de-marco-giov/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-24T21:01:00+00:00"
+     "data": "2026-12-25T15:30:00+00:00"
     },
     {
-     "titulo": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
-     "resumo": "Juros elevados, fuga de investidores locais e migração de recursos para o exterior aumentam o peso dos fluxos internacionais no Ibovespa, que pode enfrentar maior volatilidade The post Bolsa brasileira deve depender…",
-     "link": "https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/",
+     "titulo": "Só 1 em cada 5 projetos de IA dá retorno positivo; o que pode mudar em 2027?",
+     "resumo": "Da contratação de serviços às compras feitas por agentes virtuais, cinco tendências podem mudar a forma como as empresas utilizam a inteligência artificial The post Só 1 em cada 5 projetos de IA dá retorno positivo; o…",
+     "link": "https://www.infomoney.com.br/business/inteligencia-artificial-2027-retorno-investimentos/",
      "fonte": "InfoMoney",
-     "data": "2026-12-25T10:00:00+00:00"
+     "data": "2026-12-25T15:27:00+00:00"
     },
     {
-     "titulo": "Quem é Jack Rocha, futura ministra da Igualdade Racial?",
-     "resumo": "Anunciada como Ministra da Igualdade Racial para o quarto mandato do presidente Luís Inácio Lula da Silva, Jackeline Rocha (PT-ES), de 43 anos de idade, foi a deputada federal mais votada pelo Espírito Santo e teve…",
-     "link": "https://www.moneytimes.com.br/quem-e-jack-rocha-futura-ministra-da-igualdade-racial/",
+     "titulo": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
+     "resumo": "Em pronunciamento em rede nacional de rádio e televisão na noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após…",
+     "link": "https://www.moneytimes.com.br/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-lmrs/",
      "fonte": "Money Times",
-     "data": "2026-12-24T14:50:00+00:00"
+     "data": "2026-12-25T13:43:11+00:00"
     },
     {
-     "titulo": "China planeja aumentar gastos fiscais em 2027 para impulsionar crescimento",
+     "titulo": "Trégua na Ucrânia faz Davyd, de 6 anos, se maravilhar com 1ª grande árvore de Natal",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/china-planeja-aumentar-gastos-fiscais-em-2027-para-impulsionar-crescimento-93CH-2161252",
+     "link": "https://br.investing.com/news/stock-market-news/tregua-na-ucrania-faz-davyd-de-6-anos-se-maravilhar-com-1a-grande-arvore-de-natal-2161288",
      "fonte": "Investing.com",
-     "data": "2026-12-25T06:19:31+00:00"
+     "data": "2026-12-25T15:21:24+00:00"
     },
     {
-     "titulo": "Forte onda de calor deve elevar consumo de energia em 8%, mas bandeira tarifária continuará verde",
-     "resumo": "Instituto Nacional de Meteorologia emitiu alerta de grande perigo para uma onda de calor, mas nível dos reservatórios permite manutenção da bandeira verde em janeiro The post Forte onda de calor deve elevar consumo de…",
-     "link": "https://www.seudinheiro.com/2026/economia/forte-onda-de-calor-deve-elevar-consumo-de-energia-em-8-mas-bandeira-tarifaria-continuara-verde-julw/",
+     "titulo": "O que ninguém conta sobre comprar arte: pagamento, transporte, seguro e o pós-venda",
+     "resumo": "O que acontece depois que o colecionador passa o cartão? Do pagamento à entrega, conheça os bastidores de uma compra de arte e os cuidados que vêm depois da aquisição.",
+     "link": "https://www.seudinheiro.com/2026/lifestyle/o-que-ninguem-conta-sobre-comprar-arte-pagamento-transporte-seguro-e-o-pos-venda/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-24T19:00:00+00:00"
+     "data": "2026-12-25T13:16:00+00:00"
     },
     {
-     "titulo": "Lula terá um Congresso mais à direita: quais os riscos para 2027?",
-     "resumo": "Quarto mandato do presidente poderá ser marcado por embates com a oposição e dificuldade em aprovar propostas legislativas de interesse do governo The post Lula terá um Congresso mais à direita: quais os riscos para…",
-     "link": "https://www.infomoney.com.br/politica/lula-tera-um-congresso-mais-a-direita-quais-os-riscos-para-2027/",
+     "titulo": "Após caos na véspera, Guarulhos opera sem cancelamentos na manhã de Natal",
+     "resumo": "Gol, Latam e Azul informaram não ter cancelamentos nesta sexta-feira; mau tempo provocou atrasos, mudanças de rotas e perda de conexões nos últimos dias The post Após caos na véspera, Guarulhos opera sem cancelamentos…",
+     "link": "https://www.infomoney.com.br/brasil/aeroporto-guarulhos-sem-cancelamentos-natal/",
      "fonte": "InfoMoney",
-     "data": "2026-12-25T10:00:00+00:00"
+     "data": "2026-12-25T15:05:05+00:00"
     },
     {
-     "titulo": "Governo oficializa prorrogação por mais 60 dias do imposto de 12% sobre exportações de petróleo",
-     "resumo": "O Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Gecex) prorrogou por mais 60 dias a cobrança de Imposto de Exportação de 12% sobre as vendas externas de petróleo bruto.",
-     "link": "https://www.moneytimes.com.br/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-sobre-exportacoes-de-petroleo/",
+     "titulo": "Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para contramedidas",
+     "resumo": "O presidente dos Estados Unidos, Donald Trump, afirmou na quinta-feira (24) que sancionará uma legislação que endurece as restrições ao acesso da China a chips avançados de inteligência artificial norte-americanos, o…",
+     "link": "https://www.moneytimes.com.br/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-contramedidas-lmrs/",
      "fonte": "Money Times",
-     "data": "2026-12-24T14:30:00+00:00"
+     "data": "2026-12-25T12:56:55+00:00"
     },
     {
-     "titulo": "Ações da Japan Tobacco sobem após Imperial Brands sinalizar apoio à oferta conjunta com Altria",
+     "titulo": "Japão aceita pagar recorde de US$10 bi para hospedar tropas dos EUA",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/acoes-da-japan-tobacco-sobem-apos-imperial-brands-sinalizar-apoio-a-oferta-conjunta-com-altria-2161250",
+     "link": "https://br.investing.com/news/stock-market-news/japao-aceita-pagar-recorde-de-us10-bi-para-hospedar-tropas-dos-eua-2161287",
      "fonte": "Investing.com",
-     "data": "2026-12-25T05:38:58+00:00"
+     "data": "2026-12-25T15:14:22+00:00"
     }
    ]
   },
@@ -1836,46 +1850,46 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "Carnavalesco do Rio de Janeiro ajudou a transformar o Natal de Blumenau há mais de 50 anos; veja fotos",
+     "titulo": "Blumenau e mais 1 cidade de SC em alerta amarelo de tempestade: granizo e ventos de 60 km/h, diz Inmet",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTEs2MVlwZ1lDVktTaHJoR1VELVkxa3A3elk5SGd4SExHaU53NEVvQkYwb1pnSGpSVHBtb2xvYnlYT0ZwMEplNHpTVUZOUUV5LUVEODU5Q29zdFFDMk1GdXBkejdmSVU5RFVDTTdVZE0zN0JzUXZMbTZOMVVNVEE2bFVjRUxOLUhXc29zRUtONldsWHUtRW1ZWEpyY2hGek1YLVpBZGdlQVRRWkZoS3FtZDJLUGRQcHJZOTZYaVl2V0p2TVRTWkVJNGE3cVM?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTlNuQVF6c2x6c0l3TWJ2MzdPNWFFSTZuN1ZNQ1VIR3FUVlE5TnVaN1J4RWltbmxRc2VVa1FCT0ZKeDZWeXNhTmZvUGk0SHRkWklybDJzbzhZZUFVOWJtdEoxOXBDcFJVOE52WEx3WnBaZEZwczYzQklXVFYtLVllZVdrNVR3bjZTS2VyVFBhbDBCXzNvdy14QkU5bkZMWXpQM0dPMkpRNHd6TmpwamI4VjJMZ2Jjcm91NHpKelRWaXJxekt1X0MzX1NySk85VFVQX3hzcnAwQ3VVX1E?oc=5",
+     "fonte": "O Tempo",
+     "data": "2026-12-25T15:27:03+00:00"
+    },
+    {
+     "titulo": "Papai Noel passa mal durante evento de Natal em Blumenau após calor intenso; veja as imagens",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkFtaWk5WEpqSXpJdjhTNC02M2REaGRrR1NGcW9CMF93aDdmSzlvaS1ZOHpaN1V4NkpaWkswTExRZmhlQmo0Z1Q3N1EzOWtWeXl2TmhSMmJhb3FvcF9qS1hTWTY3QjdIbFVlM2k4NkVrcEcycloxZldQVFZYTWp4WU5EVFBYTElBRkhFRlZwQ0RmZllHZ0piNG5XaEJSZ0JiQXJPUTdaNDBsbDI2b2ZDalBZMTlqaXc1ZDJr?oc=5",
+     "fonte": "Impactto News",
+     "data": "2026-12-25T14:45:18+00:00"
+    },
+    {
+     "titulo": "Fotos antigas mostram como o morador de Blumenau curtia o verão na cidade no século passado",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnNWWDlGT0pSLU9rQkdBaF9zanE4eVFycWRkbUwyb2hyMEpsWndRQ1dSaEJqNVo0aXFkU2NveFk4WHVjNnJoNXJJWU0xYUZ2LXVVcXF5RWhpejlqdjYtWHk1TTVNVkgtUVpGVzNCWTZCVG8zR3gyM04zU2pabk1RZUMwS1VVdEN4Xzl1SDNFYw?oc=5",
+     "fonte": "NSC Total",
+     "data": "2026-12-25T14:34:02+00:00"
+    },
+    {
+     "titulo": "Após falta de água às vésperas do Natal, MP dá prazo para Samae explicar quais serviços essenciais foram afetados em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMG5vRFhYNEJqeUdYU1E5QmlSek5rdUhfQURONEhIOWo5ejJORzlURU9vUUNBV05WNlVMOGpSQ2Y1a2NxaE1ZcHp1MkF2VGFzR21uUktnNERYMXFBcWVjc2M1Tk1nR0liSW4wdjdiQUhVaU00RmRyUnl6YjNweGxnTmk3UVVJbXlVaHdRd1hxNXl3NF8zeFJKeFdIZnlHTWpsSjBrSlMwZVo1cUVyZ1dFTE9ZM2g4Ull4NjZDMmoxSHhJNEl5OUJ6cFBrcG8zYUNXNnVnQjZES1AzbFNZamluNFZvWDlyVlYyVkVjOVJyUkhfVWxZ?oc=5",
      "fonte": "ND Mais",
-     "data": "2026-12-25T08:15:33+00:00"
+     "data": "2026-12-25T14:28:33+00:00"
     },
     {
-     "titulo": "Previsão do tempo hoje para Blumenau (SC): Muitas nuvens o dia todo, com aberturas de sol",
+     "titulo": "ETA V em Blumenau: MPSC nega pedido da SAMAE para operar sem tratamento de lodo",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVmNQSm9qOVFpTXFMdzk1OGx4MndFSFZTMXpzS3JPdVFWSTI4Tm9YQTVxYkxJNGRYTEc1MTJhbWtoZGUyVkdlZXBuT0lETTB2YmJ0N0MyX3RaN1J6UE1HbzJ4ZjFJdnNPTng1VFgzMzdjV1JFLWlqYXNtbG05Y3FEc01YeHhERVNscmdZYWFOMFJZSDQ4b0tPVURKMWw3dVdGZmpDWWV6WUxxbDR0SVNld05VSFoxZTNDUWF0aGFLbzMyaWM4VGNLdWVncE9WNm9VT25YbF9hSGVpV2lZYV9hMllLMHl3QWlPZkE1M1RDYlkwdkc3WkxWQldCa9IBigJBVV95cUxQS3VqRS0yR2lzSVBianpSOFU4bmc4aHlwNDhmY254WFFoYUlja3NnR0lIbGt4a2pVWUFKWUlJQjdXTWc3T29MVl9fOWo4ODNMbEdkUUlNdTh4eG9FcVhSMXFWZFJYQjNqVGZXTHExdGNfbGJlSWhPQ2RzLWRsMHVoTWNtdE8yNzl4cEd6VEhhUEl1WDN4UUh6cldMYWF6Y2hBRG90Yjh2X3plNk5aOU5XNklSalhzUkhIYVc2eF8zWmY5NHlSU0JpSkh6c29EbGR6bDE3YWFFcEZDdENfQzdCXzVWeUJLaU9Zbm0tekNDU2RJWXNQQ3ZGVzFjR0s5WEF3bF9QNDZoNm1YQQ?oc=5",
-     "fonte": "G1",
-     "data": "2026-12-25T05:13:53+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tdWd1TWlKVUtRSG9PZmNMcFR3aXBySExDd2NBWnFvMjBhaU81NlZSejFKMnF2WXVFV04wTXZPUUxKVFp6Z2tsZUgtN2IyUlBkcDMtM0Vla3RwemQ0RWFxUXJwTFpJSlE?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-25T14:22:30+00:00"
     },
     {
-     "titulo": "Papai Noel passa mal durante evento de Natal em Blumenau",
+     "titulo": "ETA V de Blumenau não pode funcionar sem tratar o lodo, decide o MPSC",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMk5OVF9wQ0diR18wcU5VX1B4UnJ5bTZ1ZVU0OUwzekZVTWlVLVVvMlBtUjNKS1RFd2o5RWRfS24zM0NTcER5OEV0a0hSVE1qV3FUa3NMLTJoRFBUdE1QdnVVaFZvTjNVOVBDTVZiZGZ2OWpPTzJDaG02YW9YNXlvV3dScjl3aXRTTkY5TzVyTGl3OEY2Uy0tVjYtTmtPal8wOG81QVlTc3VkMHc4OUNQbzJ2Qm01MW8?oc=5",
-     "fonte": "Tribuna do Sertão",
-     "data": "2026-12-25T00:03:00+00:00"
-    },
-    {
-     "titulo": "Blumenau realiza último acendimento das luzes da casa de Natal",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPazJOdmN4Q0t2MFJpNV9hdVhibHVKOGE4cjdhbEpaVHRFQm9YY1IzeEFFWXk1Q21oNk11QmFleDFzRFNjZUh0eXlkeGxlQXp5Y2JJLTVJR1o3MS1QVEFWbkk3a04xRERyUDEyb0FhRjhxU0FJUGU3cDUyRF9IUDgwUmc1bk9aOUV6V2VNMUhFOGRub1Eta0E?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-24T22:32:00+00:00"
-    },
-    {
-     "titulo": "Criança sofre importunação sexual de homem no Badenfurt, em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGNPWWZTcXZDQ1pXN1NXZl9QUGNpWEdPcVFicVQ1N1Rhd21vRllfd1JFNFVlU2ZYNm1fV1NrSTQxSEl4MDFSVTkwWWhQSjR0V0tJMDlHQnVWSTZINlJrVFlUVnpRaWswcUZuSnVIUVFLb2UwTzJTelFfOXE3aHZ4bG1GSGMyc3pPS25xc0ZtNXdXLUgzWHRYRjYteEpmZl8xTlgyNmQ3dkZYb2FSbkJaT3g0Wkx2ZzhuWHc?oc=5",
-     "fonte": "O Auditório",
-     "data": "2026-12-24T20:17:59+00:00"
-    },
-    {
-     "titulo": "Em meio a reclamações por falta de água, Samae recorre ao Ministério Público para antecipar funcionamento da ETA 5 em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOS0FMdmJfZEVud2tyQkZjYzlRZHl4cGFSUmVBWS1ZWXFVM2NPNHUxYmJfelZQV2J0cVRSc29PZDNjLUlVOWFLS0lGT3lVZndMZ0RZT0dQTVFiUV92SV9nRjNQa3JLNHlUV081TnBlTVltODdBcFhOMlF5T1gwTkY5V3VfNkVXZnRvZk4yZEpKWHN6ZXdSX2IyZHRNVzgxMFJxaHlPekZhMGsxWnJOR0xkcmtGc0ZDbWZMWFJuY2tMMlBySnNBdkpmc013WERZUEZBcWFrV04zaFpDdWY4MDV0QUYtWEtsVFJJ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbUhSQWxYTHNOc0dpdkhEU1BRcE9TMUVVczhLZFZ5TVVYWmFtYTFlZzVLUFlLczRfU19yNGN0T1E0VmViS1VQcU1Pa1RETW02NElQb2RiQ3U0OHpVSEJKSmJNejRraGNGbm5FT0h2QktpNEgxUDhRSHNUVkZYWkcydTZJa0ZjSWd0ZER0aUdmUkw3Wjc4OXhPMUVXZHpCRWlubWtfVWFYeWh2ZGg5SWpBd1U1cW53QVh2WmdHOE5JTDNkVFBmbzhXckxtYWtmdGM?oc=5",
      "fonte": "AJ Notícias",
-     "data": "2026-12-24T20:00:40+00:00"
+     "data": "2026-12-25T14:01:10+00:00"
     }
    ]
   },
@@ -1898,11 +1912,11 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Agentes de Trânsito removem autopropelido que transportava criança e circulava sobre a calçada",
+     "titulo": "Balneário Camboriú tem alerta de temporal com rajadas e chuva forte até sábado; calor extremo continua",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVmFySWpja1NhYkRJSEUtYVItTWRMQ0p6M0lMVTFYS0duSjZkekZmcXVaRFRBMW1FakdsMXZSRS14ZmN0RDZBLVZhUlVoeTNtU2p2ckRrbm44WHpwWXYzN2tmV3NCNzY4Tm9lSTN0aFdiWkJWei1tTFU5cG9yS2xDbEh3WFFya2UxR21laHpPbExTWFdhUGJjU0gyUlI4MHFRckViWUFCX3dpa0Q5U2pFVmh1UXZqZG1MYnhkYVNFMUFOOFN4Vi1r?oc=5",
-     "fonte": "Notícia Já",
-     "data": "2026-12-25T09:49:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFFTTHc0SGtweHJMeEx2dU9NVUdVckY0MnQ1YTQ5WlA5ZGdrc1lvMHAyR09sbmtsaFU1OGRBY012UmdJYkV6eFBvQll0dG5JZHlPSWU5d2Y0WmZ3RXVGdE5YZGV2MW1RZnVDQzRYQ0JPZV8wR0Znc1VOOFNJVnNKcDNDMG4wQjVfcFZDWkl1ZDdsVmJ6?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-25T15:14:01+00:00"
     },
     {
      "titulo": "Fiscalização remove quatro autopropelidos em uma hora no Calçadão de BC",
@@ -1919,11 +1933,11 @@
      "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "Fogo começa na churrasqueira, atinge telhado e restaurante é evacuado em Balneário Camboriú",
+     "titulo": "Vereador Zanatta pede padronização e adequação das calçadas de toda a Avenida Brasil, em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMndHSG5JclVNU0dVYk9vY0lDTFIzdk1HUlgxZWxHdDlkb0twTGk0Rm1UelR6Wk00alRwOTRKLU9KMEsxMzM0c2Jka2cwQ1ZiUU5FTjRNb3FMN1N3eGg5MlpXU0xRRjA3bWNYQTJvTUR6b0ZOTW5oM1E2dVRUbWpGcWpBSnMzN1BvbTJpN2Nfa29KSjl5dHZQUU5TazlvdHdtSTdQOWJsOW9ZZVd4cFplenlNdEp0Z2xGNERYNzlEa3lVX3VDaGt5c2Jn?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-25T09:43:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWE9nYnFBLWZnZnI1b0ZhemxxblhSTndTczlaLWtvMnJrYmpRNWVJWDFlZWEtUzdGREFWWWpKbFJ0cks4eU5DRVZhVHNkVmdoYVFodDE3aHVIbmJrN3VhcF9UWnNSaFEzelAyN1YtTHVUU243T3ZIV01FbzdMSmJDeDV4M1BSb3hiY2lIWEJJMlF5c09YdG9fLXVuXzVmQ1M3Q3lnYjk4eWVyOHU2VkJ2QzQyWDg3ZmFFLUo5UW5DdlhVNE1jS1RPelptbmpfeVhPdkE?oc=5",
+     "fonte": "Página 3",
+     "data": "2026-12-25T15:01:10+00:00"
     },
     {
      "titulo": "BC amplia queima de fogos de 15 para 20 minutos no Réveillon",
@@ -1940,18 +1954,18 @@
      "data": "2026-12-24T02:45:59+00:00"
     },
     {
-     "titulo": "Balneário Camboriú terá cinco rotas de emergência e bloqueios no trânsito durante o Réveillon",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQk01S0pER0NYem1BTzhLelNramJsRG1WV2ZvUHZVcFkxQ3R6dUV2MmR6VTN1N215QnBCVHoxeGlqdXBwUEd5aXZYOFRUTnVaTWUtNl82MUUzX0tPUnFYai1NeHpjTkhNa1lrbjBmdjJ0NzZRYkxIWWExX2NEY05OQWVHM1hiM2MzdFU2UXV5cG5UWHZpMFBhbGhiOG9MWUY5VXJrQVp0LV9lWDJvZHZTNEkzNUtMNTgyYURQa3o5WUhDR3JxUExKRVBJVVllRHBuMlplLXl0QU9naXVjRlE?oc=5",
-     "fonte": "Santa Catarina em Pauta",
-     "data": "2026-12-25T09:00:00+00:00"
-    },
-    {
      "titulo": "Homem é preso suspeito de agredir duas adolescentes em loja de BC",
      "resumo": "A Guarda Municipal de Balneário Camboriú prendeu um homem de 20 anos suspeito de agredir duas adolescentes de 17 anos em uma loja na Avenida do Estado.",
      "link": "https://www.bcnoticias.com.br/prisao-agressao-adolescentes-loja-bc/",
      "fonte": "BC Notícias",
      "data": "2026-12-24T15:32:35+00:00"
+    },
+    {
+     "titulo": "Advogado transmite audiência sob segredo de Justiça ao vivo no Instagram e tem multa aumentada em SC",
+     "resumo": "Live durou mais de uma hora e divulgou até o depoimento de uma testemunha; Justiça manteve a condenação e aumentou as penalidades financeiras Leia no Camboriú News",
+     "link": "https://camboriu.news/advogado-transmite-audiencia-sob-segredo-de-justica-ao-vivo-no-instagram-e-tem-multa-aumentada-em-sc/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-24T02:23:14+00:00"
     }
    ]
   }

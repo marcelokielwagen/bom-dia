@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T18:43:31.291930+00:00",
+ "atualizado": "2026-12-25T20:49:36.933018+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -144,15 +144,12 @@
   ]
  },
  "rio": {
-  "nivel": 1.14,
-  "leitura": "2026-12-25 14:00",
+  "nivel": 1.42,
+  "leitura": "2026-12-25 17:00",
   "estagio": "Normalidade",
-  "tendencia": "descendo",
-  "variacao3h": -0.09,
+  "tendencia": "subindo",
+  "variacao3h": 0.28,
   "historico": [
-   1.28,
-   1.43,
-   1.38,
    1.29,
    1.16,
    1.04,
@@ -173,11 +170,28 @@
    1.23,
    1.17,
    1.15,
-   1.14
+   1.14,
+   1.16,
+   1.25,
+   1.42
   ],
   "link": "https://alertablu.blumenau.sc.gov.br/"
  },
  "seguranca": [
+  {
+   "titulo": "Agentes de IA contra 130 fornecedores de defesa",
+   "resumo": "A empresa de monitoramento Hunt.io descobriu quatro diretórios expostos de operadores onde agentes de IA conduziram a maior parte do ciclo de ataque contra alvos de defesa, aeroespacial e pesquisa nacional nos Estados…",
+   "link": "https://www.cisoadvisor.com.br/hunt-io-agentes-ia-130-fornecedores-defesa-aeroespaciais/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:29:38+00:00"
+  },
+  {
+   "titulo": "Correio americano confirma ataque cibernético",
+   "resumo": "O Serviço Postal dos Estados Unidos (USPS) confirmou ter sofrido um ataque cibernético depois que o grupo de extorsão The Cabal listou a agência como uma de suas vítimas.",
+   "link": "https://www.cisoadvisor.com.br/usps-confirma-ataque-cibernetico-the-cabal/",
+   "fonte": "CISO Advisor",
+   "data": "2026-12-24T00:18:09+00:00"
+  },
   {
    "titulo": "Galaxy A27 e A34 recebem patch de segurança de dezembro",
    "resumo": "Os Galaxy A27 e A34 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
@@ -1560,6 +1574,27 @@
    "nome": "Mundo",
    "noticias": [
     {
+     "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
+     "resumo": "Trump reconheceu que a legislação 'provavelmente causaria uma guerra comercial em grande escala e coisas piores'.",
+     "link": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo?at_medium=RSS&at_campaign=rss",
+     "fonte": "BBC Brasil",
+     "data": "2026-12-25T18:57:22+00:00"
+    },
+    {
+     "titulo": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
+     "resumo": "O número de mortos em uma avalanche de lama registrada a sudeste de Lima, associada ao fenômeno climático El Niño voltou a subir, nesta sexta-feira (25), para 73, segundo uma autoridade municipal.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/numero-de-mortos-em-avalanche-de-lama-apos-fortes-chuvas-no-peru.ghtml",
+     "fonte": "g1 Mundo",
+     "data": "2026-12-25T18:50:56+00:00"
+    },
+    {
+     "titulo": "Com população em queda, Rússia investe contra aborto",
+     "resumo": "Com população em queda constante e taxa de natalidade no nível mais baixo dos últimos dois séculos, governo de Vladimir Putin passa a direcionar milhões de rublos para campanhas que desestimulam o aborto.",
+     "link": "https://www.dw.com/pt-br/com-população-em-queda-rússia-investe-contra-aborto/a-80296472?maca=bra-rss-br-all-1030-rdf",
+     "fonte": "DW Brasil",
+     "data": "2026-12-25T20:22:00+00:00"
+    },
+    {
      "titulo": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
      "resumo": "Diante do custo de adquirir um imóvel e da busca por compromissos de confiança, mulheres têm recorrido a um arranjo não tradicional para construir seu patrimônio.",
      "link": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo?at_medium=RSS&at_campaign=rss",
@@ -1593,27 +1628,6 @@
      "link": "https://g1.globo.com/mundo/noticia/2026/12/25/homem-e-preso-apos-vitima-de-abuso-fazer-sinal-para-desconhecida.ghtml",
      "fonte": "g1 Mundo",
      "data": "2026-12-25T18:19:22+00:00"
-    },
-    {
-     "titulo": "Ucrânia e Rússia denunciam violações antes do fim da trégua de Natal",
-     "resumo": "Com prazo para a primeira trégua do período de festas chegando ao fim, ucranianos e russos denunciam violações. Kremlin rejeita prorrogação de pausa.",
-     "link": "https://www.dw.com/pt-br/ucrânia-e-rússia-denunciam-violações-antes-do-fim-da-trégua-de-natal/a-80296296?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-12-25T17:33:00+00:00"
-    },
-    {
-     "titulo": "Nos EUA, tempestades prejudicam viagens, e inverno não dá trégua durante as festas de fim de ano",
-     "resumo": "Tempestades provocaram centenas de atrasos e cancelamentos de voos e prejudicaram os planos de viagem de milhares de pessoas durante as festas de fim de ano nos Estados Unidos.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/tempestades-eua.ghtml",
-     "fonte": "g1 Mundo",
-     "data": "2026-12-25T17:46:19+00:00"
-    },
-    {
-     "titulo": "Ataques de colonos na Cisjordânia atingem maior nível em 20 anos",
-     "resumo": "Território ocupado por Israel foi palco de milhares de ataques de colonos contra palestinos em 2026, segundo dados da ONU, com um aumento de 62% dos casos em relação ao ano anterior.",
-     "link": "https://www.dw.com/pt-br/ataques-de-colonos-na-cisjordânia-atingem-maior-nível-em-20-anos/a-80296222?maca=bra-rss-br-all-1030-rdf",
-     "fonte": "DW Brasil",
-     "data": "2026-12-25T16:58:00+00:00"
     }
    ]
   },
@@ -1629,11 +1643,11 @@
      "data": "2026-12-25T16:51:47+00:00"
     },
     {
-     "titulo": "Tumulto mata 19 na Nigéria por notícia falsa de distribuição de arroz",
-     "resumo": "A polícia investiga quem espalhou as informações falsas; ao menos outras 12 pessoas ficaram feridas",
-     "link": "https://www.poder360.com.br/poder-internacional/tumulto-mata-19-na-nigeria-por-noticia-falsa-de-distribuicao-de-arroz/",
+     "titulo": "São Paulo registra 36,6°C e bate recorde de calor para o Natal",
+     "resumo": "Temperatura foi registrada na estação do Mirante de Santana, na zona norte; máxima pode chegar a 37 °C no sábado (26.dez)",
+     "link": "https://www.poder360.com.br/poder-brasil/sao-paulo-registra-366c-e-bate-recorde-de-calor-para-o-natal/",
      "fonte": "Poder360",
-     "data": "2026-12-25T18:39:00+00:00"
+     "data": "2026-12-25T20:36:15+00:00"
     },
     {
      "titulo": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
@@ -1643,11 +1657,11 @@
      "data": "2026-12-25T15:29:44+00:00"
     },
     {
-     "titulo": "DoorDash, o “iFood dos EUA”, amplia entregas com robôs",
-     "resumo": "Empresa já utiliza veículos autônomos em 7 cidades norte-americanas; equipamentos elétricos podem atingir 32 km/h",
-     "link": "https://www.poder360.com.br/poder-tech/doordash-o-ifood-dos-eua-amplia-entregas-com-robos/",
+     "titulo": "Chuvas em MS deixam 2 mortos; 63 das 79 cidades foram afetadas",
+     "resumo": "Ambas mortes foram na cidade de Fátima do Sul; até 4ª feira (23.dez), 31 pontos de rodovias estavam obstruídos",
+     "link": "https://www.poder360.com.br/poder-brasil/chuvas-em-ms-deixam-2-mortos-63-das-79-cidades-foram-afetadas/",
      "fonte": "Poder360",
-     "data": "2026-12-25T18:14:31+00:00"
+     "data": "2026-12-25T20:32:37+00:00"
     },
     {
      "titulo": "Criação de bancada cristã na Câmara pode mudar propósito de instrumento criado para ampliar representação de minorias",
@@ -1657,11 +1671,11 @@
      "data": "2026-12-25T05:00:01+00:00"
     },
     {
-     "titulo": "Tarcísio destina R$ 1 bi a mais a PPPs do que a obras públicas",
-     "resumo": "Aumento é de 33% frente a 2026; entre as obras com maior investimento estão a linha 6-Laranja e trem São Paulo-Campinas",
-     "link": "https://www.poder360.com.br/brasil/tarcisio-destina-r-1-bi-a-mais-a-ppps-do-que-a-obras-publicas/",
+     "titulo": "Aeroportos terão alertas sobre Mpox neste fim de ano e no Carnaval",
+     "resumo": "Ministério também fará campanha no Grindr; Anvisa prepara orientações para saunas e hotéis",
+     "link": "https://www.poder360.com.br/poder-saude/aeroportos-terao-alertas-sobre-mpox-neste-fim-de-ano-e-no-carnaval/",
      "fonte": "Poder360",
-     "data": "2026-12-25T18:01:59+00:00"
+     "data": "2026-12-25T20:14:55+00:00"
     },
     {
      "titulo": "Em pronunciamento de Natal, Lula fala em enfrentar facções, fila de espera do SUS e 'custo de vida ainda alto'",
@@ -1671,11 +1685,11 @@
      "data": "2026-12-24T23:30:56+00:00"
     },
     {
-     "titulo": "Rei Charles 3º fala em riscos da IA em discurso de Natal",
-     "resumo": "Monarca britânico defendeu que avanço tecnológico não se sobreponha à \"humanidade, compaixão e altruísmo\"",
-     "link": "https://www.poder360.com.br/poder-internacional/rei-charles-3o-fala-em-riscos-da-ia-em-discurso-de-natal/",
+     "titulo": "Tumulto mata 19 na Nigéria por notícia falsa de distribuição de arroz",
+     "resumo": "A polícia investiga quem espalhou as informações falsas; ao menos outras 12 pessoas ficaram feridas",
+     "link": "https://www.poder360.com.br/poder-internacional/tumulto-mata-19-na-nigeria-por-noticia-falsa-de-distribuicao-de-arroz/",
      "fonte": "Poder360",
-     "data": "2026-12-25T17:39:16+00:00"
+     "data": "2026-12-25T18:39:00+00:00"
     }
    ]
   },
@@ -1767,18 +1781,25 @@
      "data": "2026-12-25T17:00:00+00:00"
     },
     {
-     "titulo": "Distrito Federal sanciona lei que cria empresa estatal para socorrer BRB; entenda o que muda",
-     "resumo": "Empresa pública ficará responsável por administrar dívidas e ativos do BRB em meio à crise envolvendo o Banco Master The post Distrito Federal sanciona lei que cria empresa estatal para socorrer BRB; entenda o que muda…",
-     "link": "https://www.seudinheiro.com/2026/empresas/distrito-federal-sanciona-lei-que-cria-empresa-estatal-para-socorrer-o-brb-entenda-o-que-muda-giov/",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-25T17:40:00+00:00"
+     "titulo": "Navio é alvo de ataque aéreo no Iêmen, dizem fontes militares iemenitas",
+     "resumo": "",
+     "link": "https://br.investing.com/news/stock-market-news/navio-e-alvo-de-ataque-aereo-no-iemen-dizem-fontes-militares-iemenitas-2161303",
+     "fonte": "Investing.com",
+     "data": "2026-12-25T20:28:03+00:00"
     },
     {
-     "titulo": "Condenada à morte, ex-premiê de Bangladesh planeja voltar ao país na segunda",
-     "resumo": "Sheikh Hasina pretende retornar na segunda-feira (28), segundo seu partido; governo exige extradição, e possibilidade de retorno aumenta a tensão política no país The post Condenada à morte, ex-premiê de Bangladesh…",
-     "link": "https://www.infomoney.com.br/mundo/sheikh-hasina-ex-premie-bangladesh-retorno-pena-de-morte/",
+     "titulo": "Após adiamento da reforma tributária para março, Receita Federal esclarece dúvidas para as empresas",
+     "resumo": "Receita Federal explica as novas regras de notas fiscais, créditos tributários e Simples Nacional com o adiamento da reforma para março The post Após adiamento da reforma tributária para março, Receita Federal esclarece…",
+     "link": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov/",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-25T20:03:00+00:00"
+    },
+    {
+     "titulo": "Da energia limpa às emissões: 5 boas notícias para o clima em 2026",
+     "resumo": "Apesar dos impasses nas negociações climáticas globais, o ano deve registrar queda nas emissões de carbono, avanço da transição energética e crescimento dos investimentos sustentáveis The post Da energia limpa às…",
+     "link": "https://www.infomoney.com.br/mundo/cinco-boas-noticias-clima-2026-energia-limpa-emissoes/",
      "fonte": "InfoMoney",
-     "data": "2026-12-25T18:30:09+00:00"
+     "data": "2026-12-25T20:47:00+00:00"
     },
     {
      "titulo": "Ações caem no Japão e na China no pregão de Natal",
@@ -1788,25 +1809,25 @@
      "data": "2026-12-25T14:31:52+00:00"
     },
     {
-     "titulo": "Ataques com drones contra Kuwait foram lançados a partir do Iraque, diz Kuwait",
+     "titulo": "Favorito à presidência da Sérvia afirma que é cedo culpar Rússia por explosão",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/ataques-com-drones-contra-kuwait-foram-lancados-a-partir-do-iraque-diz-kuwait-2161298",
+     "link": "https://br.investing.com/news/stock-market-news/favorito-a-presidencia-da-servia-afirma-que-e-cedo-culpar-russia-por-explosao-2161301",
      "fonte": "Investing.com",
-     "data": "2026-12-25T17:21:03+00:00"
+     "data": "2026-12-25T19:21:25+00:00"
     },
     {
-     "titulo": "Bolsa Família terá novo calendário em 2027; veja como ficam as datas de pagamento",
-     "resumo": "O benefício será pago em quatro dias úteis ao longo do mês, mas mudança terá fase de transição em janeiro e fevereiro; entenda as regras The post Bolsa Família terá novo calendário em 2027; veja como ficam as datas de…",
-     "link": "https://www.seudinheiro.com/2026/economia/bolsa-familia-tera-pagamentos-em-apenas-quatro-dias-uteis-por-mes-a-partir-de-marco-giov/",
+     "titulo": "Distrito Federal sanciona lei que cria empresa estatal para socorrer BRB; entenda o que muda",
+     "resumo": "Empresa pública ficará responsável por administrar dívidas e ativos do BRB em meio à crise envolvendo o Banco Master The post Distrito Federal sanciona lei que cria empresa estatal para socorrer BRB; entenda o que muda…",
+     "link": "https://www.seudinheiro.com/2026/empresas/distrito-federal-sanciona-lei-que-cria-empresa-estatal-para-socorrer-o-brb-entenda-o-que-muda-giov/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-25T15:30:00+00:00"
+     "data": "2026-12-25T17:40:00+00:00"
     },
     {
-     "titulo": "Novo tarifaço de Trump mira a cadeia produtiva do aço; entenda a medida",
-     "resumo": "Medida sobre o carvão antracitoso entra em vigor em janeiro de 2027, atinge Peru e China e prevê tratamento diferenciado para outros parceiros comerciais The post Novo tarifaço de Trump mira a cadeia produtiva do aço…",
-     "link": "https://www.infomoney.com.br/mundo/trump-tarifa-100-carvao-antracito-importacao-eua/",
+     "titulo": "Natal mais quente em 83 anos: por que São Paulo vem batendo recordes de calor?",
+     "resumo": "Capital paulista registra 36,6°C neste feriado; bloqueio atmosférico e El Niño ajudam a explicar a persistência das altas temperaturas The post Natal mais quente em 83 anos: por que São Paulo vem batendo recordes de…",
+     "link": "https://www.infomoney.com.br/brasil/natal-mais-quente-sao-paulo-recordes-calor/",
      "fonte": "InfoMoney",
-     "data": "2026-12-25T18:10:00+00:00"
+     "data": "2026-12-25T20:25:38+00:00"
     },
     {
      "titulo": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
@@ -1816,18 +1837,11 @@
      "data": "2026-12-25T13:43:11+00:00"
     },
     {
-     "titulo": "Sudão repele ataque transfronteiriço da RSF vindo da Etiópia, diz exército",
-     "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/sudao-repele-ataque-transfronteirico-da-rsf-vindo-da-etiopia-diz-exercito-2161297",
-     "fonte": "Investing.com",
-     "data": "2026-12-25T17:14:03+00:00"
-    },
-    {
-     "titulo": "O que ninguém conta sobre comprar arte: pagamento, transporte, seguro e o pós-venda",
-     "resumo": "O que acontece depois que o colecionador passa o cartão? Do pagamento à entrega, conheça os bastidores de uma compra de arte e os cuidados que vêm depois da aquisição.",
-     "link": "https://www.seudinheiro.com/2026/lifestyle/o-que-ninguem-conta-sobre-comprar-arte-pagamento-transporte-seguro-e-o-pos-venda/",
+     "titulo": "Bolsa Família terá novo calendário em 2027; veja como ficam as datas de pagamento",
+     "resumo": "O benefício será pago em quatro dias úteis ao longo do mês, mas mudança terá fase de transição em janeiro e fevereiro; entenda as regras The post Bolsa Família terá novo calendário em 2027; veja como ficam as datas de…",
+     "link": "https://www.seudinheiro.com/2026/economia/bolsa-familia-tera-pagamentos-em-apenas-quatro-dias-uteis-por-mes-a-partir-de-marco-giov/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-25T13:16:00+00:00"
+     "data": "2026-12-25T15:30:00+00:00"
     }
    ]
   },
@@ -1835,6 +1849,27 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Água volta a Badenfurt, Testo Salto e Salto do Norte em Blumenau; Velha Grande segue com falta",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWY3bUExUDVyQi15MzVJRzl5cDdQVktCWGNNM183Z2NsNGpQaHFPeTJEcUo3c1FPeGNaeWNoMUVwbzJNcUpUNDBsX1dXOEIwYTM1UmtFX2cwOVUzQU9Wa0JMZFU4aW02Nnc4VmhLUkF2QlJyRWVTdXZySjJwZ2lraWszak91UXEtRTdQMzl0cGlMcmlRSFE?oc=5",
+     "fonte": "CLICSC",
+     "data": "2026-12-25T20:45:54+00:00"
+    },
+    {
+     "titulo": "Situação do abastecimento de água em Blumenau nesta sexta-feira, dia 25 - SAMAE",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdm1WTEtmbG1BZFVBd2hqS3Yxdm9JMDV4U1IycE9GU1RrcWZtUk5xYl9OZ3ZIelY0M0xXUG1wN1VHekVDZkg4QWtsREJ0Y0tRN0E5TjZDRWtJaVJPLWVqTjBWQjhhY0oyNTBLaTdJalJkLXhBTXM5ZHl0S1I2aEpCNVZ3elRMNDhnWXFTR3V0WV9BbEhRaWtrSDJkUGl3SVZWQzdaWUdycmtidkF4?oc=5",
+     "fonte": "Blumenau",
+     "data": "2026-12-25T20:13:49+00:00"
+    },
+    {
+     "titulo": "Uma má notícia para o morador de Blumenau que já sofre com a falta de água neste verão",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2lPZ3pSVS1aaEh2YlR4YjVSRGdwQnNLQW1maE4zOHFjMzlCMDRQcndxamlaTmJYaXh1d3lDcjh3Vlk2UV9oMWFzdk5TRnRoRlVaNGFWUEcyS1J6ZlR3OFZmU1djV1JvRkpjWm1VMzFUZ193VmdiY3ZXMEM3RGd0NU01Y3pIcWJELXQ0VDMzckZPR3hhWTZqZzU4T2M0UFRnQ0c5T3ZXX3ZwRi1TNVdRQllVNk1mRXJE?oc=5",
+     "fonte": "Portal Making Of",
+     "data": "2026-12-25T19:48:31+00:00"
+    },
     {
      "titulo": "MPSC mantém exigência ambiental e impede funcionamento antecipado da ETA 5 em Blumenau",
      "resumo": "",
@@ -1850,39 +1885,18 @@
      "data": "2026-12-25T18:30:00+00:00"
     },
     {
-     "titulo": "AO VIVO: Ver Mais Blumenau | 25/12/2026 | NDTV RECORD",
+     "titulo": "Professores de Blumenau ficam sem abono que era pago desde 2019",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQkFfMU42UjlHbjAwN0gxaWM3ZlNiTHVUZjd2dmNlR2pITnhiMUpEVFdEdzR1MTg4UnJydXVfWWFVQ0lTN0xrRUNpVF9ySWkxQmdlSnZqV0NPX0ZMRUtzOHB3WXM3TjB0TmpNS3BVSUI5OUVvS25SR1F0R3ZLaGhXWk9JRQ?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-25T16:20:04+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZlVBUHVOdGhOTlVZVjM0UkNONUs0TXFVUDFtNzlwNFI3aUdodTRmRkZia3pWOVZieEFDQjRla1dsOWpwNWxTZWtUYVNpcGI3Vi02Y3FXbnp3TV96MTY3MW1uYkxrc255VDZkVzg3eDBMVHM1UGRFbWJCSEw2dVBBUzN1NUhIY1pOUzZDaE1kYlNmdkdwN0czMzlGYUdWZllRVy1pTUtqbFFCS20xeWZIajBvazFMVzhrOFNkNWZwYWNSbVBSU01qYjNMelJWNkpSMDBVT1BLcXVSNkszb0xPS9IB7wFBVV95cUxPM1hKWHZQTURMbnlabHJ5MjFOUlcwSGZ3UEE1dExQcVhEVFpzT0xZbHV0X3hzQ2RJZFQwai1famVTSlNvRFVEUk1acm1neU5yRFdHVHktNmVPVlBaUGlSaHYydnZ4aXVnUEFaVlVmcUZVMVB2aWpiV3F0UzBWOEY4UzRKMTdYb2puWWphUW9hZzFuNk1IU2VLWHVmOXgzckZBbHphMnVJZjQ2UUZJQVo1SnFFdUg1ZzlFTzFhNktfZzJtZDBoVWctRnE4RmNXSU5IeWkzajg3Qkw5bzlZTmRJTlljU2FaMHVrOFBXV0w4TQ?oc=5",
+     "fonte": "G1",
+     "data": "2026-12-25T16:52:41+00:00"
     },
     {
-     "titulo": "Blumenau e mais 1 cidade de SC em alerta amarelo de tempestade com ventos de até 60 km/h e granizo, diz Inmet",
+     "titulo": "Imóveis em regiões altas seguem sem água ou com baixa pressão em Blumenau",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWjVfeW5QdTlpUExjRWl1MGJYSVhfVVUwQ081Y1Z4V2FTbGxMQmpITW9EQVg2d3lxaTlIZ3Q2N0pGdVF2dWYxYnZrODhUbWpSU0c0RWRPd3lIU1FSei11aHktc1hZT1lobG1HTklWQlcyeFVUQ0hqd29xekpiQzdlaGRlZDZGVTBKVDlGaGR5R1JpVWtxM1g2Vnd0UldGTXVMV0hEOEJJbnBHdFdUZnNiRHp4VzhxSGZITlozN3R5VFVyNXJqZnREOWloTTM5d1lLRUFfdGxBV3hBc2docDI3MGhkTmg2dw?oc=5",
-     "fonte": "O Tempo",
-     "data": "2026-12-25T15:33:51+00:00"
-    },
-    {
-     "titulo": "Papai Noel passa mal durante evento de Natal em Blumenau após calor intenso; veja as imagens",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkFtaWk5WEpqSXpJdjhTNC02M2REaGRrR1NGcW9CMF93aDdmSzlvaS1ZOHpaN1V4NkpaWkswTExRZmhlQmo0Z1Q3N1EzOWtWeXl2TmhSMmJhb3FvcF9qS1hTWTY3QjdIbFVlM2k4NkVrcEcycloxZldQVFZYTWp4WU5EVFBYTElBRkhFRlZwQ0RmZllHZ0piNG5XaEJSZ0JiQXJPUTdaNDBsbDI2b2ZDalBZMTlqaXc1ZDJr?oc=5",
-     "fonte": "Impactto News",
-     "data": "2026-12-25T14:45:18+00:00"
-    },
-    {
-     "titulo": "Fotos antigas mostram como o morador de Blumenau curtia o verão na cidade no século passado",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnNWWDlGT0pSLU9rQkdBaF9zanE4eVFycWRkbUwyb2hyMEpsWndRQ1dSaEJqNVo0aXFkU2NveFk4WHVjNnJoNXJJWU0xYUZ2LXVVcXF5RWhpejlqdjYtWHk1TTVNVkgtUVpGVzNCWTZCVG8zR3gyM04zU2pabk1RZUMwS1VVdEN4Xzl1SDNFYw?oc=5",
-     "fonte": "NSC Total",
-     "data": "2026-12-25T14:34:02+00:00"
-    },
-    {
-     "titulo": "Após falta de água às vésperas do Natal, MP dá prazo para Samae explicar quais serviços essenciais foram afetados em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMG5vRFhYNEJqeUdYU1E5QmlSek5rdUhfQURONEhIOWo5ejJORzlURU9vUUNBV05WNlVMOGpSQ2Y1a2NxaE1ZcHp1MkF2VGFzR21uUktnNERYMXFBcWVjc2M1Tk1nR0liSW4wdjdiQUhVaU00RmRyUnl6YjNweGxnTmk3UVVJbXlVaHdRd1hxNXl3NF8zeFJKeFdIZnlHTWpsSjBrSlMwZVo1cUVyZ1dFTE9ZM2g4Ull4NjZDMmoxSHhJNEl5OUJ6cFBrcG8zYUNXNnVnQjZES1AzbFNZamluNFZvWDlyVlYyVkVjOVJyUkhfVWxZ?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-25T14:28:33+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMUpNX090c09wRm9TUXZ0VXNVOVdGcWVYd2FzQWlkMHZOUC0yYlpUU2NVcGluTFJZcHNHSkgyejNIZkFmcW9KMTQ4bVlFZkEtUW9vbVMtZm5nc294amNZdHFadXFuSEZKT0E3Ny1lVG9jRVk3MFhzWG5fZDRTc3dCRmhJUjRnSzVTaDdwZmZFb0xHTlU2TnNYNnB4RS11VDhiR1dNTUl0M3ZLNnNMMU12OWQyWGtFNUdwY3JjaERSNkNhazc1RVhWa0hDaFUyTGhGWEdGcVNfcjRDUzNtbXN6cGJnbEZQTWg3OVlQZm9n0gH8AUFVX3lxTE9qWmFIdXFrQzJ3cnNMb0NNMTkwZVkxeDhxRVpIYTZhSWh4QUVrT0V5bEZET20wbVlwbW9Hb19HQjlYN2RvcDFnbl9TSnIxdEM0bnpSMzBtZU0tY2dKU21vblRzWU8tYk9TeC0zbXVkdjVHbndoZHpnMDc0VS0wem1UUWxHUGVuUjJvTGNRNDFMODkyOXlQbmtDa2xVdkk1bS12Vk11MTVTLWJqcWpfUUhCNk02WTRwNS1XVk0wSmxTVW9HUUlfSDJXMmJvdXB2VjBIOEJRWldCMVlHVnR3YXh0dXpOZUQtX0Uxb0luX0J3ZEllZVZBVXhDVGF1OA?oc=5",
+     "fonte": "G1",
+     "data": "2026-12-25T16:47:33+00:00"
     }
    ]
   },
@@ -1905,11 +1919,11 @@
      "data": "2026-12-24T03:32:10+00:00"
     },
     {
-     "titulo": "Mais de 37 mil turistas já passaram por BC na temporada de cruzeiros",
+     "titulo": "‘Dá gosto de pagar imposto’: policiais encaram calor de quase 40 °C em praia considerada ‘destino mais seguro do Brasil’, em SC",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0QyY3Vabk1oNHF1TV9OTEpDMlVsSjU3eU9ld2ZpTUF6NVJWUVJacFFxWGJTclNpMjBWT2h1azM1ZlBJSF8ydmRSbFN4dXNyVlR4c2hzZDNiS0RSNURBZGxtRy1HXzVLT3l0TzlRQUM0RFR5Qlk4cGJILUdyMHUtWGhoQ1hHbFVBRjZnV01yTUpaYnpnXzdhLTZPMEVRQQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX2hQN1FTdlRnRXVrOGdwNkpUaUVvSU9DZ2JLRjFtb0hYOEczakx1Q0pXT3ZLdHVuWDFEZTh6Vk5BU0JTNHJNQmc1U3VFZUF4Y3IyYjV1V0VSMG1kZUhadktrY3BoOWllX0VIanVnZ3dsbmpXZFNHY0h1Ymh2WUlkZEZ6eVF5Zw?oc=5",
      "fonte": "ND Mais",
-     "data": "2026-12-25T18:00:59+00:00"
+     "data": "2026-12-25T20:39:36+00:00"
     },
     {
      "titulo": "Fiscalização remove quatro autopropelidos em uma hora no Calçadão de BC",
@@ -1926,11 +1940,11 @@
      "data": "2026-12-24T02:57:26+00:00"
     },
     {
-     "titulo": "Mostra de Videoarte Stop Motion de Balneário Camboriú recebe inscrições até domingo",
+     "titulo": "Arranha-céu de Balneário Camboriú que terá fogos no Réveillon mede mais que seis Cristos Redentores",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlZTZGhheUliZ1VsYUZKR0N3NmllMWZmV3dVRVJvVGJja0trQk5nQlJFdlRBUVoyRnVyTkRPQVhEUXJKUTlJbVlSSmhNdy0zTzVxR1gwYXlaX2VQUU04a2dUVXVWLWtZSHRRTEFRR1U3RWR2Z3hXUnJVQTdVX2hISHZYeEgwMGhOelNWaHZhQmpIUnJaWmlRdlhRSGZIdnM1MU1SNVk4SVRwVUNuUlZhc00tUG02QQ?oc=5",
-     "fonte": "Página 3",
-     "data": "2026-12-25T18:00:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTFVyMS1mdEk0NXI2U2FyeGk3MFBSNjJKSjdnYnJHenFEM1psRDZ1WUgzd2RHVXF1R2tKazlYNkNqUnNkb2JlWkhzXzZEOFN1d2tOWThiM3pRV3B1YjFEZ3YxQXFGSFg1U1FMcnpWMXJtMWdWUFVmakVVaUoxQnhmMUJ4aTNhQ0hCNVB4TlplNjlOaTdCenFLa1lCbThySXNJLVlBcEJCWF9FbGpubW1tZFlYdVA4Nk42VklkSDdWUEdJbXJ0Z0xkWm5WbHVGTWdwNmRaYzlCOVFoQQ?oc=5",
+     "fonte": "NSC Total",
+     "data": "2026-12-25T20:27:38+00:00"
     },
     {
      "titulo": "BC amplia queima de fogos de 15 para 20 minutos no Réveillon",
@@ -1947,11 +1961,11 @@
      "data": "2026-12-24T02:45:59+00:00"
     },
     {
-     "titulo": "Turistas aproveitam o feriado de Natal na Praia Central de BC",
+     "titulo": "Alalunga V: famílias soltam balões em Navegantes na véspera de Natal e pedem os corpos dos 15 pescadores",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSTlJeG92eTB4Tmd1UVN3UGs5NjB0QjBORE5odmxXZDlNZlFlUkFDV2taWU9XNmM5RDloSExNZVJSUUFTTWRpV2s2RkFRZndrYkVUYlVhUXYtdUF3N3hVdVE0cUtVVjlYam92S3lRVjRKWjlQN19FLWtscFctSF9ydHhaOGFscjdqVkRmQzVxTjVPblZv?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-25T17:30:32+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT1lUMmF5VVFmTzdheXVRZVlSLTNuVDQxMVVGWlpmRDFIRVAzU2stM2lwaEVHdmlHdEJ2Ul9idlcybW56WUNWaFEwT2lqQ0ZIVkpPbDlRbC0zYnNWWmJXNlFqV3BwaW0zNjROa3gyOGJOLTdMZDJSUlN2b2xsdWJRbEpJXzI2d2NoVU1Kb3hkZkxFQmdqNDBVaVplX25Od05mbU1HZDlNTjhIWmRQZ281NGZhazg2YW9xQWJhSzhzUXdiX1NmMGhESEJZWWhPZ181VW1xWHdZaw?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-12-25T20:12:00+00:00"
     },
     {
      "titulo": "Homem é preso suspeito de agredir duas adolescentes em loja de BC",

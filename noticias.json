@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T09:56:46.776712+00:00",
+ "atualizado": "2026-12-26T17:40:39.098584+00:00",
  "ibovespa": {
   "pontos": 166987,
   "variacao": 0.63,
@@ -118,10 +118,20 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-26 00:00",
+    "inicio": "2026-12-26 08:15",
     "fim": "2026-12-29 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+    ]
+   },
+   {
+    "tipo": "Tempestade",
+    "severidade": "Perigo",
+    "cor": "#F96602",
+    "inicio": "2026-12-27 11:00",
+    "fim": "2026-12-27 23:59",
+    "riscos": [
+     "Chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos (60-100 km/h), e queda de granizo. Risco de corte de energia elétrica, estragos em plantações, queda de árvores e de alagamentos."
     ]
    }
   ],
@@ -130,7 +140,7 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-26 00:00",
+    "inicio": "2026-12-26 08:15",
     "fim": "2026-12-29 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
@@ -1555,53 +1565,53 @@
      "data": "2026-12-26T09:34:24+00:00"
     },
     {
-     "titulo": "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem",
-     "resumo": "Um ataque do grupo extremista Boko Haram matou 56 soldados do Chade e deixou outros 145 feridos, informou um porta-voz do Exército em comunicado transmitido na noite de sexta-feira (25).",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-boko-haram-no-chade.ghtml",
+     "titulo": "Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança",
+     "resumo": "Ataques de Israel à Faixa de Gaza neste sábado (26) mataram oito palestinos, incluindo uma criançasegundo a Defesa Civil Palestina em Gaza.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/26/israel-volta-a-bombardear-gaza-e-ataques-matam-8-incluindo-uma-crianca.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-26T09:49:07+00:00"
+     "data": "2026-12-26T15:43:01+00:00"
     },
     {
-     "titulo": "Incêndio em lar de idosos deixa mortos no litoral de Santa Catarina",
-     "resumo": "Ao menos 14 pessoas morreram e oito foram resgatadas das chamas em casa de repouso em Porto Belo. Autoridades investigam as causas da tragédia.",
-     "link": "https://www.dw.com/pt-br/incêndio-em-lar-de-idosos-deixa-mortos-no-litoral-de-santa-catarina/a-80297622?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Japão vive momento decisivo na luta pelo casamento gay",
+     "resumo": "Com apoio de cerca de 70% da população, ativistas esperam que decisão da Suprema Corte em 2027 abra caminho para legalizar uniões entre pessoas do mesmo sexo.",
+     "link": "https://www.dw.com/pt-br/japão-vive-momento-decisivo-na-luta-pelo-casamento-gay/a-80298515?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-26T09:35:00+00:00"
+     "data": "2026-12-26T16:47:00+00:00"
     },
     {
-     "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
-     "resumo": "Trump reconheceu que a legislação 'provavelmente causaria uma guerra comercial em grande escala e coisas piores'.",
-     "link": "https://www.bbc.com/portuguese/articles/c6n0081ekplpo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Incêndio em lar de idosos em Santa Catarina: o que se sabe sobre a tragédia que deixou 14 mortos",
+     "resumo": "Vítimas eram pacientes de casa de repouso em Porto Belo, no litoral norte do Estado; sete pessoas foram resgatadas, e causa do fogo ainda não foi divulgada",
+     "link": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-25T18:57:22+00:00"
+     "data": "2026-12-26T10:42:02+00:00"
     },
     {
-     "titulo": "Rússia ataca Kiev com mísseis após fim de trégua de Natal e deixa 1 morto e 13 feridos",
-     "resumo": "A Rússia atacou a capital ucraniana com mísseis pouco depois do fim de um cessar-fogo de Natal, deixando uma pessoa morta, mais de uma dezena de feridos e interrompendo o abastecimento de água em grande parte da cidade…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/26/russia-ataca-kiev-com-misseis-apos-fim-de-tregua-de-natal.ghtml",
+     "titulo": "Kim Jong-un inaugura estação de esqui turística na Coreia do Norte ao lado da filha",
+     "resumo": "O líder norte-coreano Kim Jong-un inaugurou nesta quinta-feira (24) uma estação de esqui turística no Monte Pukpho-tae, na Coreia do Norte, perto da fronteira com a China, segundo a imprensa estatal.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/26/kim-jong-un-inaugura-estacao-de-esqui-turistica-na-coreia-do-norte-ao-lado-da-filha.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-26T08:47:32+00:00"
+     "data": "2026-12-26T15:13:31+00:00"
     },
     {
-     "titulo": "Como o fim das bets impactou a vida de apostadores",
-     "resumo": "Proibição de sites de aposta levou muitos jogadores a migrarem para sites clandestinos. Fiscalização foi intensificada nos últimos meses.",
-     "link": "https://www.dw.com/pt-br/como-o-fim-das-bets-impactou-a-vida-de-apostadores/a-80188208?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Coreia do Norte quer atrair turistas com novo resort de esqui",
+     "resumo": "Público-alvo seriam chineses e russos. Regime de Kim Jong-un precisa de moeda estrangeira para compensar as sanções internacionais.",
+     "link": "https://www.dw.com/pt-br/coreia-do-norte-quer-atrair-turistas-com-novo-resort-de-esqui/a-80298513?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-26T09:10:00+00:00"
+     "data": "2026-12-26T16:23:00+00:00"
     },
     {
-     "titulo": "A menina que conseguiu que um jornal dos EUA afirmasse que o Papai Noel existe",
-     "resumo": "Em 1897, um jornal de Nova York recebeu uma carta com uma pergunta comprometedora. A resposta que publicou foi muito além de alimentar um mito: apresentou razões para continuar acreditando.",
-     "link": "https://www.bbc.com/portuguese/articles/c6vggpn481gpo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Lula anuncia Kassab no Ministério das Cidades: quem são os nomes que vão compor novo mandato do presidente",
+     "resumo": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência…",
+     "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-25T22:09:48+00:00"
+     "data": "2026-12-26T16:29:37+00:00"
     },
     {
-     "titulo": "EUA e China conseguirão manter sua frágil trégua em 2027?",
-     "resumo": "À medida que 2026 chega ao fim, as declarações de Donald Trump sobre a China soam muito mais moderadas e ponderadas do que seu estilo combativo anterior, que provocou uma guerra comercial entre as duas superpotências em…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/26/eua-e-china-conseguirao-manter-sua-fragil-tregua-em-2027.ghtml",
+     "titulo": "20 mulheres morrem em segundo tumulto durante distribuição de alimentos de Natal na Nigéria",
+     "resumo": "Pelo menos 20 mulheres morreram em um novo tumulto com pisoteamento no estado de Bauchi, no nordeste da Nigéria, informaram neste sábado (26) o governador do estado e a polícia.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-nigeria-mortes.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-26T05:00:01+00:00"
+     "data": "2026-12-26T15:00:59+00:00"
     }
    ]
   },
@@ -1610,60 +1620,46 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Novas escolhas de Lula podem ampliar espaço do PT no primeiro escalão após queda de participação no último governo",
-     "resumo": "As escolhas do presidente Lula para seu quarto mandato, que começa em janeiro, indicam que o PT pode recuperar parte do espaço perdido no primeiro escalão do governo federal ao longo das últimas duas décadas.",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/26/novas-escolhas-de-lula-podem-ampliar-espaco-do-pt-no-primeiro-escalao-apos-queda-de-participacao-no-ultimo-governo.ghtml",
+     "titulo": "Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres",
+     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) a governadora Fátima Bezerra (PT) para o Ministério das Mulheres.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-26T03:00:00+00:00"
+     "data": "2026-12-26T16:11:07+00:00"
     },
     {
-     "titulo": "Funai usará tecnologia para comprovar presença ancestral indígena",
-     "resumo": "Ideia é auxiliar processos de demarcação em que há pouca documentação",
-     "link": "https://www.poder360.com.br/poder-brasil/funai-usara-tecnologia-para-comprovar-presenca-ancestral-indigena/",
+     "titulo": "Biossensor ultrassensível pode detectar vírus da mpox",
+     "resumo": "Tecnologia reúne 45 sensores em um único chip e explora a capacitância quântica para detectar o vírus de forma rápida",
+     "link": "https://www.poder360.com.br/poder-saude/biossensor-ultrassensivel-pode-detectar-virus-da-mpox/",
      "fonte": "Poder360",
-     "data": "2026-12-26T09:40:28+00:00"
+     "data": "2026-12-26T17:11:52+00:00"
     },
     {
-     "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
-     "resumo": "Quase um terço dos brasileiros (32%) consideram o trabalho do Congresso Nacional ruim ou péssimo, mostra pesquisa Datafolha divulgada nesta sexta-feira (25). A avaliação positiva (ótimo ou bom) soma 20% e regular, 40%.",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml",
+     "titulo": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
+     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-25T16:51:47+00:00"
+     "data": "2026-12-26T15:50:31+00:00"
     },
     {
-     "titulo": "Pão-de-índio preservado por quase 800 anos na Amazônia desafia mitos",
-     "resumo": "Análise de vestígios arqueológicos mostra que povos amazônicos dominavam técnicas de fermentação e estocagem sob o solo no século 13",
-     "link": "https://www.poder360.com.br/poder-brasil/pao-de-indio-preservado-por-quase-800-anos-na-amazonia-desafia-mitos/",
-     "fonte": "Poder360",
-     "data": "2026-12-26T09:30:00+00:00"
-    },
-    {
-     "titulo": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
-     "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou nesta sexta-feira (25) que analisará o pedido do procurador-geral da República, Paulo Gonet, para que reassuma relatoria e a supervisão de…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-25T15:29:44+00:00"
-    },
-    {
-     "titulo": "Governo e Justiça reconhecem erro na prisão de chineses na ditadura",
-     "resumo": "Em 1964, nove estrangeiros foram presos e depois expulsos do Brasil",
-     "link": "https://www.poder360.com.br/poder-justica/governo-e-justica-reconhecem-erro-na-prisao-de-chineses-na-ditadura/",
-     "fonte": "Poder360",
-     "data": "2026-12-26T09:10:54+00:00"
-    },
-    {
-     "titulo": "Criação de bancada cristã na Câmara pode mudar propósito de instrumento criado para ampliar representação de minorias",
+     "titulo": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
      "resumo": "",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-25T05:00:01+00:00"
+     "data": "2026-12-26T14:27:49+00:00"
     },
     {
-     "titulo": "Estudo indica que artrópodes gigantes surgiram por falta de predadores",
-     "resumo": "Com base na análise de 1.176 registros fósseis, estudo da UFSCar contesta a hipótese mais aceita até então para o gigantismo de invertebrados",
-     "link": "https://www.poder360.com.br/poder-brasil/estudo-indica-que-artropodes-gigantes-surgiram-por-falta-de-predadores/",
+     "titulo": "Lula brinca que tem clones para substituí-lo em viagens",
+     "resumo": "Presidente disse que teria 5 versões de si mesmo, incluindo uma reserva, para assumir seus compromissos",
+     "link": "https://www.poder360.com.br/poder-governo/lula-brinca-que-tem-clones-para-substitui-lo-em-viagens/",
      "fonte": "Poder360",
-     "data": "2026-12-26T09:10:30+00:00"
+     "data": "2026-12-26T16:25:02+00:00"
+    },
+    {
+     "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
+     "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu ouvir o ministro André Mendonça, atual relator do caso Master, antes de analisar o pedido da Procuradoria-Geral da República (PGR) para que…",
+     "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
+     "fonte": "g1 Política",
+     "data": "2026-12-26T14:06:27+00:00"
     }
    ]
   },
@@ -1748,11 +1744,39 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Sem depender da sorte na Mega da Virada: Estratégia permite buscar mais dinheiro com ações em 2027",
-     "resumo": "A possibilidade de ganhar até R$ 1 bilhão deve movimentar as apostas dos brasileiros na chegada de 2027. Esse é o valor estimado para a Mega da Virada, concurso especial da Mega-Sena, cujo sorteio está previsto para as…",
-     "link": "https://www.moneytimes.com.br/sem-depender-da-sorte-na-mega-da-virada-estrategia-permite-buscar-mais-dinheiro-com-acoes-em-2027-lbrdbb124/",
+     "titulo": "Luiz Barsi abre estratégia para 2027 e cita uma empresa que voltou a investir",
+     "resumo": "Pouco afeito a entrevistas nos últimos anos, Luiz Barsi, o maior investidor pessoa física da Bolsa brasileira, abriu o jogo sobre suas apostas para 2027.",
+     "link": "https://www.moneytimes.com.br/luiz-barsi-abre-estrategia-para-2027-e-cita-uma-empresa-que-voltou-a-investir/",
      "fonte": "Money Times",
-     "data": "2026-12-25T17:00:00+00:00"
+     "data": "2026-12-26T17:37:22+00:00"
+    },
+    {
+     "titulo": "Renault alerta donos do Alpine A390 para pararem de dirigir o veículo",
+     "resumo": "",
+     "link": "https://br.investing.com/news/stock-market-news/renault-alerta-donos-do-alpine-a390-para-pararem-de-dirigir-o-veiculo-2161338",
+     "fonte": "Investing.com",
+     "data": "2026-12-26T15:46:22+00:00"
+    },
+    {
+     "titulo": "Reta final da montagem do governo: Lula confirma mais três ministros e promete fechar equipe até 31 de dezembro",
+     "resumo": "Lula também detalhou a criação de uma secretaria com status de ministério e prometeu concluir a formação do governo até 31 de dezembro; veja quem já foi confirmado para 2027 The post Reta final da montagem do governo…",
+     "link": "https://www.seudinheiro.com/2026/economia/reta-final-da-montagem-do-governo-lula-confirma-mais-tres-ministros-e-promete-fechar-equipe-ate-31-de-dezembro-bdap/",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-26T17:31:12+00:00"
+    },
+    {
+     "titulo": "Da guerra de preços à inovação: os bastidores da transformação da Seara",
+     "resumo": "Diretora de marketing revela como a companhia buscou reconquistar a confiança dos consumidores após a aquisição pela JBS, em 2013 The post Da guerra de preços à inovação: os bastidores da transformação da Seara appeared…",
+     "link": "https://www.infomoney.com.br/business/seara-jbs-transformacao-estrategia-inovacao/",
+     "fonte": "InfoMoney",
+     "data": "2026-12-26T16:22:05+00:00"
+    },
+    {
+     "titulo": "Lula confirma Kassab e Fátima Bezerra e promete anunciar todos os ministros até dia 31; veja como ficou a equipe",
+     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) confirmou neste sábado (26) mais três nomes para a Esplanada dos Ministérios de seu quarto governo, que terá início em janeiro de 2027.",
+     "link": "https://www.moneytimes.com.br/lula-confirma-kassab-domingos-neto-e-fatima-bezerra-e-promete-anunciar-todos-os-ministros-ate-dia-31-veja-como-ficou-a-equipe/",
+     "fonte": "Money Times",
+     "data": "2026-12-26T16:17:03+00:00"
     },
     {
      "titulo": "Japan Airlines e ANA cancelam 117 voos devido a nevasca no Japão",
@@ -1762,25 +1786,25 @@
      "data": "2026-12-26T08:14:01+00:00"
     },
     {
-     "titulo": "Após adiamento da reforma tributária para março, Receita Federal esclarece dúvidas para as empresas",
-     "resumo": "Receita Federal explica as novas regras de notas fiscais, créditos tributários e Simples Nacional com o adiamento da reforma para março The post Após adiamento da reforma tributária para março, Receita Federal esclarece…",
-     "link": "https://www.seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov/",
+     "titulo": "Imagem do STF melhora levemente, mas 40% ainda avaliam trabalho dos ministros como ruim ou péssimo, diz Datafolha",
+     "resumo": "A imagem dos ministros do Supremo Tribunal Federal (STF) junto aos brasileiros melhorou, mas continua amplamente negativa, segundo o Datafolha.",
+     "link": "https://www.seudinheiro.com/2026/economia/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-25T20:03:00+00:00"
+     "data": "2026-12-26T14:29:39+00:00"
     },
     {
-     "titulo": "Reese Witherspoon diz que sua carreira “não seria possível” na era da IA",
-     "resumo": "Atriz, que tem um patrimônio estimado em US$ 440 mi, diz ter sido recompensada por sua \"ansiedade\" e perfeccionismo, mas que hoje todos precisam ser seus produtores e fazer seu próprio marketing The post Reese…",
-     "link": "https://www.infomoney.com.br/business/global/reese-witherspoon-diz-que-sua-carreira-nao-seria-possivel-na-era-da-ia/",
+     "titulo": "Cetesb aponta que 30,8% das praias do litoral paulista estão impróprias para o banho",
+     "resumo": "Segundo a Cetesb, 54 de 175 praias monitoras estão em condições impróprias para o banho; todos os locais na Praia Grande estão impróprios The post Cetesb aponta que 30,8% das praias do litoral paulista estão impróprias…",
+     "link": "https://www.infomoney.com.br/brasil/cetesb-aponta-que-308-das-praias-do-litoral-paulista-estao-improprias-para-o-banho/",
      "fonte": "InfoMoney",
-     "data": "2026-12-26T08:00:00+00:00"
+     "data": "2026-12-26T16:16:58+00:00"
     },
     {
-     "titulo": "Ações caem no Japão e na China no pregão de Natal",
-     "resumo": "As ações caíram nesta sexta-feira (25) no pregão de Natal em Tóquio e Xangai, depois de as ações dos Estados Unidos encerrarem a segunda semana consecutiva de ganhos.",
-     "link": "https://www.moneytimes.com.br/acoes-caem-no-japao-e-na-china-no-pregao-de-natal-lmrs/",
+     "titulo": "Lula confirma retorno ao Fórum de Davos após 20 anos: ‘estou voltando ao fórum dos grã-finos’",
+     "resumo": "O presidente Luiz Inácio Lula da Silva confirmou neste sábado (26) que voltará ao Fórum Econômico Mundial, em Davos, na Suíça, após 20 anos.",
+     "link": "https://www.moneytimes.com.br/lula-confirma-retorno-ao-forum-de-davos-apos-20-anos-estou-voltando-ao-forum-dos-gra-finos/",
      "fonte": "Money Times",
-     "data": "2026-12-25T14:31:52+00:00"
+     "data": "2026-12-26T15:41:22+00:00"
     },
     {
      "titulo": "Rússia - Ações fecharam o pregão em alta e o Índice MOEX Russia Index avançou 1,08%",
@@ -1788,34 +1812,6 @@
      "link": "https://br.investing.com/news/stock-market-news/russia--acoes-fecharam-o-pregao-em-alta-e-o-indice-moex-russia-index-avancou-108-2161308",
      "fonte": "Investing.com",
      "data": "2026-12-25T21:20:20+00:00"
-    },
-    {
-     "titulo": "Distrito Federal sanciona lei que cria empresa estatal para socorrer BRB; entenda o que muda",
-     "resumo": "Empresa pública ficará responsável por administrar dívidas e ativos do BRB em meio à crise envolvendo o Banco Master The post Distrito Federal sanciona lei que cria empresa estatal para socorrer BRB; entenda o que muda…",
-     "link": "https://www.seudinheiro.com/2026/empresas/distrito-federal-sanciona-lei-que-cria-empresa-estatal-para-socorrer-o-brb-entenda-o-que-muda-giov/",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-25T17:40:00+00:00"
-    },
-    {
-     "titulo": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força",
-     "resumo": "Juro alto garante retorno de 11% líquido em um ano; analistas dizem quando faz sentido trocar por um banco médio ou aceitar menos que o CDI The post CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha…",
-     "link": "https://www.infomoney.com.br/onde-investir/cdb-de-100-do-cdi-vale-a-pena-em-2027-com-ir-nas-letras-papel-ganha-forca/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-26T08:00:00+00:00"
-    },
-    {
-     "titulo": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
-     "resumo": "Em pronunciamento em rede nacional de rádio e televisão na noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após…",
-     "link": "https://www.moneytimes.com.br/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-lmrs/",
-     "fonte": "Money Times",
-     "data": "2026-12-25T13:43:11+00:00"
-    },
-    {
-     "titulo": "Finlândia diz que aeronave militar russa é suspeita de ter violado espaço aéreo",
-     "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/finlandia-diz-que-aeronave-militar-russa-e-suspeita-de-ter-violado-espaco-aereo-2161305",
-     "fonte": "Investing.com",
-     "data": "2026-12-25T20:49:03+00:00"
     }
    ]
   },
@@ -1824,11 +1820,32 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "Blumenau pode registrar 42°C e tem risco de chuva intensa neste sábado",
+     "titulo": "Vídeo mostra destruição dentro de lar de idosos após incêndio que deixou 14 mortos em Porto Belo",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa0RwekV5Tk1hcWpyUGNrR2M2ekRVaW5fRktDTHNEXy1ZSFZ1QnVVM2kxeEJZMzRlalNNNWcwb09sdVFVZXROSGNJYWs5Q3A4cjlnNEtyREMtcWdDSU5kcHZuUzZkNEY4RWNhU3ZpWFVac1A3NDRwQnBNenJUdjNTeGUzTm5GY2tUN19DejQyTkI2eExFR2pGSVhrZ1ktVHNub2dkYmtGUjNGX1A1SW40?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbHRUWThsSDZsSzUtZ1dmYi1VY3FDLXVqcVZWWkdCSENpN2lsRGQ2ajJFWWV2QmhPd05qT2x6azV0ZnRJaFk0RjNYMnRPbm5tWFVDaV9NMEJMY1MzYkxaMjNSbFd2QVZrR08zOUN5Z2NoNFZQUFloWU5tdXIwLVd4Yjk4cGVUX1dndk93ZkNvVGg1MGRXX3N6UEExempwbFRadEVvUjNXQnJkYTlUOEV1eHFZY0g5bEt5SnRUMk0xc2VmYnJhbFRhZEhZelo?oc=5",
      "fonte": "AJ Notícias",
-     "data": "2026-12-26T09:41:46+00:00"
+     "data": "2026-12-26T15:47:00+00:00"
+    },
+    {
+     "titulo": "VILA DE NATAL: UMA EXPERIÊNCIA ESPECIAL PARA TODA A FAMÍLIA EM BLUMENAU!",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdTZGelM3RVRibVBlMGw5dGE0S0MyUUJOcDFlQldrcXBaTjhhVC1OcWRSSVJfckhJbjBqcVpzVGlmOUxUY0Z6ZGxObVdQRVVQMTI5VHduQXVmSGNkRVdJRzFlWHpjckotNnNCd2tYWk9kbzl3YzJRR0lsbVRCOHl5dTRXQ3BpTmlYOTZ2SUxEQzdEcDJzWTU2enp2dFFVQ09y?oc=5",
+     "fonte": "ND Mais",
+     "data": "2026-12-26T13:41:55+00:00"
+    },
+    {
+     "titulo": "Sistema de abastecimento melhora em Blumenau, mas moradores ainda podem ficar sem água neste sábado, informa Samae",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbzMyQTA5WGhJaUItNi16ZFZlemtpSXFGUTJIV3NaajVRSlVqZ1NWTGNwUjF6dnVVNWQxdXJ0eU10Q3phWmluQnlwcldIYjA1SkdfNldIU1ZVNE9zS2IxbFNWd2oxV3BRUEdGaFRSOVpfZ3pKRHdvRGtxWGZqMWFXSU5JVnZDQkFad1o4VERrdnkzdDJzMEZIQ3ZoVkx1T3JkNnkwTkNvajk0bzRGeC02cUFuczE2TzNYbl9wdDEtZ19LRVR2NHRyY3I2cGRPUkp0cmdZRGpMRnZzNWkza3I3OTFWRFdVVDg?oc=5",
+     "fonte": "AJ Notícias",
+     "data": "2026-12-26T12:50:12+00:00"
+    },
+    {
+     "titulo": "MPSC barra funcionamento de estação de água em Blumenau e mantém multa de R$ 50 mil",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0hGVVVQeXd6dFJxbzY3cVNqZkhNejRHN3pvdThVU2laVnVORnMyV2lNRGZITzl4d2RQdjVjSGc0MjRNMEwzSmRydjZXUmgtTTdJZlBsWlh6M1d0NDEzWXdtUXZ4VU5qc1R6ZkQ0NFI5UFJlRDJLd1hQMkRXLVpnaGlDdGhnTG03NDZVVUhLY2dPSVJFdTRWQW9OQXBYNTcwdHpxeFQtVVlOWEVMU2c?oc=5",
+     "fonte": "sctododia",
+     "data": "2026-12-26T11:01:01+00:00"
     },
     {
      "titulo": "MPSC nega pedido do Samae para operar ETA V de Blumenau sem tratamento de lodo",
@@ -1843,41 +1860,6 @@
      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNTUVUaUhZRnZGYTIwRUoyYW8yd3BtaXBZOVRkUHRRYVJSU0t2bHZReFhjVTRCcmx0SWprQjlsLVROa2FRUXlFUWV0RWdST1VsVVRvRUNtanYyV3RsdThuUVVhc1dvTDRZLUJPekIwMnJpVURBbjAyZmhIcV93Zi1tSW9hcksxeVFkN3hWSnNmMUsyajBSZHVEck05VUJVWkkwQkdXS0hPUVRuakd3blJXQk9wcGJxb1djVld3R0FpZm5BOEZlaTRFWFZFN3BPZnE0YWZmSlZvTEZNLW9KYUx5TVh0dXRMUG9NWl85aUtzVDZKZG1TSWJpeHdma2RCNllCUzNqTC1WcEZPNzNNRncyNNIBnwJBVV95cUxOdmo1bzBUN3NPZGlBYW5QNnpmcGVSLVdDRU16cTFoZFp0RXhhcUc1S0JPUHlkMDk3QXV3LWp2WmNCLXZXZUhrbTY5bHhpTEt1T3VjZ0I5Snl3dXVxelNfcm1HUWdFdGRZbG5BcGVQTWlkaEQ2cmY2UENKWWdHdDZTZDFrNFJ1UmJDZVhlRFdhMjNka3RzYjloeXBiYmFVRGxYOGc1dzZGYlhjYm9GVFUzSkdwSmkzRTJJY1pDNE1xelR3YU1qc1lEYkNkQVp1UVFzb1l1c3VmMVNkOW9JSFdOTUtDZS1Ua0dHNUY0a2x2dktYckZaUDhzMXRueDdrZXZHUDBnS1U2V29lTW1UeWtDSnFFM21MS3RZZnd3bXNTQQ?oc=5",
      "fonte": "G1",
      "data": "2026-12-26T05:14:08+00:00"
-    },
-    {
-     "titulo": "Uma má notícia para o morador de Blumenau que já sofre com a falta de água neste verão",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2lPZ3pSVS1aaEh2YlR4YjVSRGdwQnNLQW1maE4zOHFjMzlCMDRQcndxamlaTmJYaXh1d3lDcjh3Vlk2UV9oMWFzdk5TRnRoRlVaNGFWUEcyS1J6ZlR3OFZmU1djV1JvRkpjWm1VMzFUZ193VmdiY3ZXMEM3RGd0NU01Y3pIcWJELXQ0VDMzckZPR3hhWTZqZzU4T2M0UFRnQ0c5T3ZXX3ZwRi1TNVdRQllVNk1mRXJE?oc=5",
-     "fonte": "Portal Making Of",
-     "data": "2026-12-25T22:15:58+00:00"
-    },
-    {
-     "titulo": "Água volta a Badenfurt, Testo Salto e Salto do Norte em Blumenau; Velha Grande segue com falta",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWY3bUExUDVyQi15MzVJRzl5cDdQVktCWGNNM183Z2NsNGpQaHFPeTJEcUo3c1FPeGNaeWNoMUVwbzJNcUpUNDBsX1dXOEIwYTM1UmtFX2cwOVUzQU9Wa0JMZFU4aW02Nnc4VmhLUkF2QlJyRWVTdXZySjJwZ2lraWszak91UXEtRTdQMzl0cGlMcmlRSFE?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-25T20:45:54+00:00"
-    },
-    {
-     "titulo": "Situação do abastecimento de água em Blumenau nesta sexta-feira, dia 25 - SAMAE",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVZjY2FkR3RvcHlNeTdUOV92ek5Gek1lSGhUbDVNUktqenZOUEdiMnFMZ3NYWDV3M0g1NWJmXzFOcHVEcVAwUjBPVDhrNk1zN3gyMUdqRkRmUnJicnM3a1p3ZUtYUERCRkU5clJxVUhKOTM4SHBEbkdxU2dlSzdXR281c09LLWxBb3V4RlVzTDVEeEI5TmIyd0VmOFlSM3luOFA0NkJHTQ?oc=5",
-     "fonte": "Blumenau",
-     "data": "2026-12-25T20:13:46+00:00"
-    },
-    {
-     "titulo": "MPSC mantém exigência ambiental e impede funcionamento antecipado da ETA 5 em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWjdfa0JIbjNYelk2ZVlSZlJNQnhsTFhxN0pCZVdmeDRDbHN2dE9ROWhDRVhQel9fN19RUEhKMXNiMnptZ1pZUXQxUHE2Rzc5QlVCSHpfZFRSclBnUTJYN0VMZ21IUlJFaFBYMGxPT1dPUzFVV0ZjeG5tSGlWaS1LRFVBN0prZ1U3Q3NtNVBuY1ktVkh1WXVhRWp0X0w5dVMyM2FLVUo1blVQS2ZlQUlkQXN0RUZzeVJPb01RYk5NTkY?oc=5",
-     "fonte": "Jornal de Pomerode",
-     "data": "2026-12-25T18:46:44+00:00"
-    },
-    {
-     "titulo": "Professores de Blumenau ficam sem o 14º salário pela primeira vez em sete anos",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2RIMHlaVTZDY2Q4VF9KakJtSEpULXoxRWUzMGg0VWpQZEFpU0luOXlrazlZQzM0eTRGdUZuM3FpWm5zeHBVeVBmUkVXT3puQ3NXY21Ja21wWlY1dmF5UTdHNC1hTHo4VGVYUWFpck5LdWQyR2g3Z2xBZjBuS0M0Tk52WEJROEVXT3p6a0hZU2hWelRXVXhTbG9ockRZN2xPNk00ZGdmYnBWdXhDTVhuNWpTNGs?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-25T18:30:00+00:00"
     }
    ]
   },
@@ -1893,11 +1875,18 @@
      "data": "2026-12-24T18:19:45+00:00"
     },
     {
-     "titulo": "Bala atravessa telhado e vai parar sobre mesa da sala com família reunida no Natal, no Monte Alegre",
-     "resumo": "Projétil foi recolhido pela Polícia Militar na tarde desta sexta-feira (25), em Camboriú; origem do disparo ainda não foi informada Leia no Camboriú News",
-     "link": "https://camboriu.news/bala-atravessa-telhado-e-vai-parar-sobre-mesa-da-sala-com-familia-reunida-no-natal-no-monte-alegre/",
+     "titulo": "Incêndio devastador tira a vida de 13 idosos em casa de repouso na noite de Natal em SC",
+     "resumo": "Bombeiros de quatro municípios foram mobilizados para combater as chamas e resgatar vítimas; equipes permanecem no imóvel realizando buscas Leia no Camboriú News",
+     "link": "https://camboriu.news/incendio-devastador-tira-a-vida-de-13-idosos-em-casa-de-repouso-na-noite-de-natal-em-sc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-25T21:53:22+00:00"
+     "data": "2026-12-26T04:21:00+00:00"
+    },
+    {
+     "titulo": "Bairro Ariribá, em Balneário Camboriú, ganha sua primeira praça nesta terça-feira",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNzRfX3FzMURZYkNrdHFHZ1pUZGRTbHV4QWl6Zjk3Qk5iQnRYZGVJMk1rWGFXTDdpYTR6dXBiSlNUOXpCbTJUTEhweHV6VFBGdTlCUlBTalpnU1hsWFZZZUpMSmh4VnFRVEN6akZBLWg5WjJISGluWVJVbHJPUHJMU1Vwd1NERXItT0xCZ0pTRDBYUkhJVXNxT3NKNWFjRERMZkJVdkZ6VkxKb2tMczF5bjJZVXF4MUk?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-12-26T17:29:00+00:00"
     },
     {
      "titulo": "Fiscalização remove quatro autopropelidos em uma hora no Calçadão de BC",
@@ -1907,18 +1896,18 @@
      "data": "2026-12-24T16:21:48+00:00"
     },
     {
-     "titulo": "Moradora chega em casa no Natal, encontra imóvel em chamas e entra para salvar sua cachorra em Camboriú",
-     "resumo": "Incêndio ocorreu no início da tarde desta sexta-feira (25) e foi controlado por populares antes da intervenção dos bombeiros Leia no Camboriú News",
-     "link": "https://camboriu.news/moradora-chega-em-casa-no-natal-encontra-imovel-em-chamas-e-entra-para-salvar-sua-cachorra-em-camboriu/",
+     "titulo": "Presidiário em saída temporária de Natal teria tocado o corpo de mulher sem consentimento em pleno 25 de dezembro em BC",
+     "resumo": "Vítima relatou que o homem tocou seu corpo sem consentimento na tarde desta sexta-feira (25), no bairro São Judas Tadeu Leia no Camboriú News",
+     "link": "https://camboriu.news/presidiario-em-saida-temporaria-de-natal-teria-tocado-o-corpo-de-mulher-sem-consentimento-em-pleno-25-de-dezembro-em-bc/",
      "fonte": "Camboriú News",
-     "data": "2026-12-25T21:39:48+00:00"
+     "data": "2026-12-26T04:14:24+00:00"
     },
     {
-     "titulo": "Incêndio em casa de repouso mata 14 em SC",
+     "titulo": "Guarda Municipal de Balneário Camboriú prende homem procurado da justiça em ocorrência de descumprimento de medida protetiva",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSGQtaUdWaTBydUVjclowRFZCekp3TmVpTzdETE1mUUZIM3YtS3NySmEteXAzcEM1Tms1NExiQnhjelFhNk8wTmx6SzhXWGFlTUhPbmNQYUlYMXdJMV9LOVAzNjdrMWVHZC1oNVNpWE1fSmJGQXNsUUNheVJLYUgzTkkxMWFQNTNZcnpuZFFqMnU1Y24yWUpDY19fWHA3TnBkcXJ6WkFOQkgweTRkRWRPZ29ja2dpMF83YkNIWW50bWxDNjE1a0Zv?oc=5",
-     "fonte": "Terra",
-     "data": "2026-12-26T04:18:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQTV2Q1JOY1BxVGliMHJ2ekZRS3dkQzQyWVg3UURPZHBMOVZlOW1xYzlCNXRPeGg3SDJXOGJIOFk4ZjNNRERzUnRhQXBXT1JNeEdTTzdrMHIxLVJLOWotakllV0ZyeS0zUm04SENFb2JrbVVOZ1E3di1HVEdNNWRHN0thMjJsNzR1b2ptY1BaSWlURDJDLXdYZkVHNmQwOHFXZkV4VUl2M3IxTTliNTZGaUlBUnd1bTMwZHowM1hwU1MyNDlBbndpQmJjR1BjRW5UZTdOYW8wSnhwcGQ5VUZrVFNNMjh0QXhwTkViVE15bw?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2026-12-26T16:54:00+00:00"
     },
     {
      "titulo": "BC amplia queima de fogos de 15 para 20 minutos no Réveillon",
@@ -1928,18 +1917,18 @@
      "data": "2026-12-24T16:11:48+00:00"
     },
     {
-     "titulo": "Churrasqueira de restaurante pega fogo e pessoas são retiradas do local na hora do almoço da véspera de Natal em BC",
-     "resumo": "Chamas se propagaram pelo exaustor e atingiram o telhado do estabelecimento na Avenida do Estado; bombeiros utilizaram cerca de 1,3 mil litros de água Leia no Camboriú News",
-     "link": "https://camboriu.news/churrasqueira-de-restaurante-pega-fogo-e-pessoas-sao-retiradas-do-local-na-hora-do-almoco-da-vespera-de-natal-em-bc/",
+     "titulo": "Bala atravessa telhado e vai parar sobre mesa da sala com família reunida no Natal, no Monte Alegre",
+     "resumo": "Projétil foi recolhido pela Polícia Militar na tarde desta sexta-feira (25), em Camboriú; origem do disparo ainda não foi informada Leia no Camboriú News",
+     "link": "https://camboriu.news/bala-atravessa-telhado-e-vai-parar-sobre-mesa-da-sala-com-familia-reunida-no-natal-no-monte-alegre/",
      "fonte": "Camboriú News",
-     "data": "2026-12-25T21:19:58+00:00"
+     "data": "2026-12-25T21:53:22+00:00"
     },
     {
-     "titulo": "Incêndio deixa 14 mortos e outras vítimas feridas em Porto Belo - Capitão Cardeal atualiza informações da tragédia",
+     "titulo": "Última chance para curtir as férias de verão em Balneário Camboriú com o Joelson Excursões",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPazR3dmZUak5UMTJTQnkzdU5tUHlrdjFIdFlyVVlFM21QWEdBZUFqeVY4Q3RpVHJ5OTB1NWpOSnFCYnBvelFWRWxYTUxCUVQxdE9MX1ExdEZjSGtRdUxVaXp1MjlKVmlUNnNQSmdIRGRpM1Q4cnkyQmMyMWlTcUdsNFpYSkhZTThPWHJMekluWjhZTlhlaTB2eFJJWGhnWlJleUJodllmMFRJWjNmNDNpVU9KMVE5b0Y4YURtMXNmaW5oaTNSN25LTnRvMlprd1JjaUJfZjExWm9jVy1aZDlB?oc=5",
-     "fonte": "Notícia Já",
-     "data": "2026-12-26T04:11:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUDExeVJqZFZtQXdkT2RxcWVhRHpfa2xtdlVLMlhYQy1odUZFMzRwUjFIQ1EtMmt5eFJNZmNSZm1HVVJveURuQ21hM29ldkJvVnNTSHV2LWdZNi1JM202Nl8wVlBtdnl3REdYSzBORXFuSHU5RjBWTzM4djZHX2ZFRHcyaEd1TlptbVFyNTU4bllIOXZYTElqLVN6ekl5d0h4ZlhWR05mNk9IeTl2UEZjenM1alVUeE4wMkhPcHhJTHNZTFYyMWlNWXowZ1JQNkpW?oc=5",
+     "fonte": "TV Paraguaçu",
+     "data": "2026-12-26T16:16:37+00:00"
     },
     {
      "titulo": "Homem é preso suspeito de agredir duas adolescentes em loja de BC",
@@ -1947,13 +1936,6 @@
      "link": "https://www.bcnoticias.com.br/prisao-agressao-adolescentes-loja-bc/",
      "fonte": "BC Notícias",
      "data": "2026-12-24T15:32:35+00:00"
-    },
-    {
-     "titulo": "Polícia Militar reforça policiamento e previne desordem em Camboriú",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclZST1BkUklSUThVUGxMaVdMeG5DRy1ieF9RVXIwRklUUWVyRUw1TmFMUkhKSUdWWTRSZlhJZUxITjQwMzF3UEEzTFB6UHhTdG4xQ0FubVBWbHdGUDFUdERaR01XN1I3eUpoSlZxQ3hVb05sM2duajRQd0hQUEplY0hjTDFHR0JwMVBsTnRpdEp2aG15RkpuZHBqdnVnaENTNFdn?oc=5",
-     "fonte": "Notícia Já",
-     "data": "2026-12-26T01:51:00+00:00"
     }
    ]
   }

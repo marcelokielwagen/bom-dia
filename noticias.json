@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T22:27:06.037326+00:00",
+ "atualizado": "2026-12-29T07:04:59.409377+00:00",
  "ibovespa": {
   "pontos": 166997,
   "variacao": 0.01,
@@ -9,11 +9,6 @@
   "nome": "Quem Ama Cuida",
   "canal": "TV Globo",
   "exibicoes": [
-   {
-    "data": "2026-12-26",
-    "inicio": "21:30",
-    "duracao": 70
-   },
    {
     "data": "2026-12-28",
     "inicio": "21:30",
@@ -71,8 +66,8 @@
    "nome": "Nikkei 225",
    "grupo": "indices",
    "simbolo": "^N225",
-   "preco": 59947.27,
-   "variacao": -0.49
+   "preco": 60755.81,
+   "variacao": 1.35
   },
   {
    "id": "dax",
@@ -108,30 +103,8 @@
   }
  ],
  "alertas": {
-  "blumenau": [
-   {
-    "tipo": "Tempestade",
-    "severidade": "Perigo Potencial",
-    "cor": "#FFFE00",
-    "inicio": "2026-12-28 00:00",
-    "fim": "2026-12-28 23:59",
-    "riscos": [
-     "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
-    ]
-   }
-  ],
-  "bc": [
-   {
-    "tipo": "Tempestade",
-    "severidade": "Perigo Potencial",
-    "cor": "#FFFE00",
-    "inicio": "2026-12-28 00:00",
-    "fim": "2026-12-28 23:59",
-    "riscos": [
-     "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
-    ]
-   }
-  ]
+  "blumenau": [],
+  "bc": []
  },
  "rio": {
   "nivel": 1.31,
@@ -169,11 +142,11 @@
  },
  "seguranca": [
   {
-   "titulo": "Galaxy A27 e A34 recebem patch de segurança de dezembro",
-   "resumo": "Os Galaxy A27 e A34 estão recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
-   "link": "https://www.oficinadanet.com.br/samsung/75117-galaxy-a27-a34-recebem-patch-seguranca-dezembro",
+   "titulo": "Samsung atualiza Galaxy A16 5G com patch de segurança de dezembro",
+   "resumo": "O Galaxy A16 5G está recebendo o patch de segurança de dezembro com correções para quase 100 vulnerabilidades.",
+   "link": "https://www.oficinadanet.com.br/samsung/75209-samsung-atualiza-galaxy-a16-5g-patch-seguranca-dezembro",
    "fonte": "Oficina da Net",
-   "data": "2026-12-23T11:39:37+00:00"
+   "data": "2026-12-28T10:55:01+00:00"
   }
  ],
  "ataques": {
@@ -1543,18 +1516,18 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
-     "resumo": "Nos últimos meses, governo brasileiro avaliava que momento político adverso de Trump poderia levá-lo a fazer incursão sobre Cuba.",
-     "link": "https://www.bbc.com/portuguese/articles/cqj991m8p4elo?at_medium=RSS&at_campaign=rss",
+     "titulo": "O que dizem especialistas sobre a suposta ameaça de drones de Cuba aos EUA — e qual é a capacidade militar da ilha",
+     "resumo": "Estados Unidos afirmam ter destruído um programa de armamento ofensivo cubano, mas especialistas questionam o alcance da ameaça e destacam a deterioração das Forças Armadas da ilha.",
+     "link": "https://www.bbc.com/portuguese/articles/cm700e4z1l14o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-28T20:55:21+00:00"
+     "data": "2026-12-29T00:27:46+00:00"
     },
     {
-     "titulo": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação'",
-     "resumo": "EUA fazem ataque militar contra Cuba O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, afirmou nesta segunda-feira (28) que a invasão dos Estados Unidos ao país foi uma \"violação injustificada\".",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml",
+     "titulo": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
+     "resumo": "Bombardeios russos mataram sete pessoas na Ucrânia e deixaram a capital, Kiev, sem energia elétrica, disseram representantes locais nesta segunda-feira (28).",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/29/ataques-russos-matam-sete-na-ucrania-as-vesperas-da-tregua-de-ano-novo.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-28T21:21:22+00:00"
+     "data": "2026-12-29T06:11:03+00:00"
     },
     {
      "titulo": "Número de palestinos mortos na Faixa de Gaza cruza marca de 75 mil",
@@ -1564,18 +1537,18 @@
      "data": "2026-12-28T21:18:00+00:00"
     },
     {
-     "titulo": "'EUA querem exterminar povo cubano', diz presidente Díaz-Canel",
-     "resumo": "Díaz-Canel critica ameaças dos EUA e afirma que Cuba não abrirá mão do direito de se defender.",
-     "link": "https://www.bbc.com/portuguese/watch/cm0jjgp35gweo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
+     "resumo": "Nos últimos meses, governo brasileiro avaliava que momento político adverso de Trump poderia levá-lo a fazer incursão sobre Cuba.",
+     "link": "https://www.bbc.com/portuguese/articles/cqj991m8p4elo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-28T21:40:18+00:00"
+     "data": "2026-12-28T20:55:21+00:00"
     },
     {
-     "titulo": "Papa Leão XIV quebra protocolo no Vaticano ao adotar um cão",
-     "resumo": "O Papa Leão XIV quebrou o protocolo do Vaticano e adotou um cachorro de estimação, um filhote da raça chow chow que ganhou de presente nas últimas semanas, noticiaram veículos de imprensa italianos.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/28/papa-leao-xiv-quebra-protocolo-no-vaticano-ao-adotar-um-cao.ghtml",
+     "titulo": "Entre protestos e comemorações, ataque dos EUA a Cuba divide opiniões pelo mundo",
+     "resumo": "Na França, manifestantes queimam bandeira dos EUA após ataque a Cuba O ataque dos Estados Unidos contra alvos militares em Cuba provocou protestos nesta segunda-feira (28) em cidades da Europa e da América Latina.",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/29/entre-protestos-e-comemoracoes-ataque-dos-eua-a-cuba-divide-opinioes-pelo-mundo.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-28T21:04:57+00:00"
+     "data": "2026-12-29T06:01:29+00:00"
     },
     {
      "titulo": "Das sanções às bombas: o que Trump busca com seu ataque a Cuba?",
@@ -1585,18 +1558,18 @@
      "data": "2026-12-28T20:50:00+00:00"
     },
     {
-     "titulo": "Por que EUA bombardearam Cuba agora e o que se sabe sobre seus objetivos",
-     "resumo": "Trump diz que os EUA atacaram uma instalação naval em Havana, após dias de especulação sobre uma possível ação militar",
-     "link": "https://www.bbc.com/portuguese/articles/cqvggmlk7mm4o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Trump conseguirá mudar regime de Cuba com bombardeios?",
+     "resumo": "A justificativa do presidente americano para o ataque será colocada à prova nas próximas semanas, escreve Daniel Bush, correspondente da BBC em Washington.",
+     "link": "https://www.bbc.com/portuguese/articles/ckqxx0rjz4z7o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-28T16:56:06+00:00"
+     "data": "2026-12-28T23:19:13+00:00"
     },
     {
-     "titulo": "Brasileiros em Cuba tentam antecipar volta ao país após ataque dos EUA, diz agência de turismo",
-     "resumo": "",
-     "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/brasileiros-em-cuba-tentam-antecipar-volta-ao-pais-apos-ataque-dos-eua-diz-agencia-de-turismo.ghtml",
+     "titulo": "Retrospectiva 2026: FOTOS e IMAGENS do ano",
+     "resumo": "Manifestantes ficaram feridos e tiveram de ser levados a hospitais públicos de Brasília, em 25 de janeiro, após serem atingidos pela descarga elétrica de um raio em concentração de ato pró-Bolsonaro Redes…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/29/retrospectiva-2026-fotos-e-imagens-do-ano.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-28T20:12:48+00:00"
+     "data": "2026-12-29T05:02:03+00:00"
     }
    ]
   },
@@ -1605,53 +1578,53 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "China inaugura trem-bala direto entre Xangai e Pequim",
-     "resumo": "Nova tabela ferroviária estabelece 4 viagens diárias sem paradas entre as duas cidades",
-     "link": "https://www.poder360.com.br/poder-internacional/china-inaugura-trem-bala-direto-entre-xangai-e-pequim/",
-     "fonte": "Poder360",
-     "data": "2026-12-28T22:24:58+00:00"
-    },
-    {
-     "titulo": "Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba, diz Celso Amorim",
-     "resumo": "",
-     "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/lula-carta-conselho-seguranca-onu-ataque-eua-cuba-celso-amorim.ghtml",
+     "titulo": "Em comunicado, Brasil, Canadá e México defendem a soberania e a integridade territorial de Cuba",
+     "resumo": "Os governos do Brasil, Canadá e México divulgaram nesta segunda-feira (28) comunicado conjunto em que expressaram \"profunda preocupação com a situação em Cuba\" após os ataques militares dos Estados Unidos e defenderam o…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/28/em-comunicado-brasil-canada-e-mexico-defendem-a-soberania-e-a-integridade-territorial-de-cuba.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-28T17:24:55+00:00"
+     "data": "2026-12-28T23:08:42+00:00"
     },
     {
-     "titulo": "São Paulo soma 23 mortes por causa das chuvas desde setembro",
-     "resumo": "Homem morreu depois de ser arrastado por enxurrada na zona norte da capital paulista; outras duas pessoas ficaram feridas",
-     "link": "https://www.poder360.com.br/poder-brasil/sp-soma-23-mortes-por-chuvas-desde-setembro/",
+     "titulo": "Assista ao discurso do presidente de Cuba após ataque dos EUA",
+     "resumo": "Miguel Díaz-Canel afirma que ruptura diplomática não representa rompimento com a sociedade norte-americana e convoca cubanos à mobilização",
+     "link": "https://www.poder360.com.br/poder-internacional/assista-ao-discurso-do-presidente-de-cuba-apos-ataque-dos-eua/",
      "fonte": "Poder360",
-     "data": "2026-12-28T22:17:57+00:00"
+     "data": "2026-12-29T02:29:56+00:00"
     },
     {
-     "titulo": "'É patético', diz Guga Chacra sobre justificativa de Trump para atacar Cuba",
-     "resumo": "Guga Chacra: 'Absolutamente ninguém acredita que Cuba oferecesse ameaça aos EUA' O argumento do presidente dos Estados Unidos, Donald Trump, de que Cuba representa uma ameaça militar ao país não se sustenta, avalia o…",
-     "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/patetico-esse-argumento-diz-guga-chacra-sobre-justificativa-de-trump-para-atacar-cuba.ghtml",
+     "titulo": "Em carta ao Conselho de Segurança da ONU, Lula diz que ataques dos EUA contra Cuba são 'inaceitáveis'",
+     "resumo": "Lula divulga carta ao Conselho de Segurança da ONU O presidente Luiz Inácio Lula da Silva (PT) condenou, nesta segunda-feira (28), o ataque dos Estados Unidos contra Cuba.",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-28T16:57:56+00:00"
+     "data": "2026-12-28T22:48:23+00:00"
     },
     {
-     "titulo": "Brasil terá 953 municípios em alerta por calor até o fim do ano",
-     "resumo": "Ministério da Saúde classifica 751 cidades em situação de risco severo ou extremo; São Paulo é o Estado mais afetado",
-     "link": "https://www.poder360.com.br/poder-saude/brasil-tera-953-municipios-em-alerta-por-calor-ate-o-fim-do-ano/",
+     "titulo": "Rubio diz ser “intolerável” Cuba ter armas que ameacem os EUA",
+     "resumo": "Secretário de Estado defende ofensiva militar e afirma que mudança política na ilha exige tempo e paciência",
+     "link": "https://www.poder360.com.br/poder-internacional/rubio-diz-ser-intoleravel-cuba-ter-armas-que-ameacem-os-eua/",
      "fonte": "Poder360",
-     "data": "2026-12-28T22:13:53+00:00"
+     "data": "2026-12-29T02:21:00+00:00"
     },
     {
-     "titulo": "Ataque dos EUA a Cuba: Itamaraty diz que não há registros de brasileiros feridos e que embaixada em Havana funciona normalmente",
-     "resumo": "O Ministério das Relações Exteriores informou nesta segunda-feira (28) que não há registros de cidadãos brasileiros atingidos pelo ataque militar realizado pelos Estados Unidos contra alvos em Havana, capital de Cuba.",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-embaixada-do-brasil-em-havana-diz-nao-haver-registros-de-brasileiros-feridos.ghtml",
+     "titulo": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação'",
+     "resumo": "Cuba acusa EUA de violar direito internacional O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, afirmou nesta segunda-feira (28) que o ataque dos Estados Unidos ao país foi uma \"violação injustificada\".",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-28T16:52:22+00:00"
+     "data": "2026-12-28T21:21:22+00:00"
     },
     {
-     "titulo": "Malafaia rebate críticas após veto de Moraes a visita a Bolsonaro",
-     "resumo": "Pastor reafirma amizade com ex-presidente e promete vídeo sobre impedimento; pedido provocou atrito com Carlos",
-     "link": "https://www.poder360.com.br/poder-gente/malafaia-rebate-criticas-apos-veto-de-moraes-a-visita-a-bolsonaro/",
+     "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil",
+     "resumo": "Cargos exigem ensino médio ou graduação em qualquer área; inscrições vão de 4 de janeiro a 4 de fevereiro de 2027",
+     "link": "https://www.poder360.com.br/poder-brasil/banco-central-abre-concurso-com-150-vagas-e-salarios-de-ate-r-20-mil/",
      "fonte": "Poder360",
-     "data": "2026-12-28T21:58:37+00:00"
+     "data": "2026-12-29T02:17:37+00:00"
+    },
+    {
+     "titulo": "41.774 clientes da Light estão sem luz no Rio de Janeiro",
+     "resumo": "Capital concentra 36.738 unidades sem energia; Copacabana e Ipanema reúnem cerca de 21.000, segundo a concessionária",
+     "link": "https://www.poder360.com.br/poder-energia/41-774-clientes-da-light-estao-sem-luz-no-estado-do-rio/",
+     "fonte": "Poder360",
+     "data": "2026-12-29T01:41:43+00:00"
     }
    ]
   },
@@ -1667,11 +1640,11 @@
      "data": "2026-12-28T19:20:26+00:00"
     },
     {
-     "titulo": "Falha crítica no Apache ActiveMQ Classic permite execução remota de código sem autenticação",
-     "resumo": "A Apache Software Foundation corrigiu uma vulnerabilidade crítica no Apache ActiveMQ Classic que pode permitir a execução remota de código sem credenciais.",
-     "link": "https://minutodaseguranca.blog.br/apache-activemq-classic-cve-2026-149118-websocket/",
+     "titulo": "Cenário da cibersegurança no Brasil em 2026: onde estamos e para onde vamos",
+     "resumo": "O balanço brasileiro de 2026 mostra que um incidente cibernético pode produzir consequências graves mesmo quando não há vazamento de dados.",
+     "link": "https://minutodaseguranca.blog.br/cenario-ciberseguranca-brasil-2026/",
      "fonte": "Minuto da Segurança",
-     "data": "2026-12-28T16:02:36+00:00"
+     "data": "2026-12-29T06:00:00+00:00"
     },
     {
      "titulo": "Como o smartwatch descobre quando você dorme e acorda",
@@ -1688,11 +1661,11 @@
      "data": "2026-12-28T17:45:48+00:00"
     },
     {
-     "titulo": "Kali Linux 2026.4 chega com cinco novas ferramentas, GNOME 51 e atualizações de segurança",
-     "resumo": "O Kali Linux 2026.4, lançado em 24 de dezembro, encerra o ano com cinco novos pacotes de ferramentas, 148 atualizações de software, GNOME 51 e melhorias no NetHunter.",
-     "link": "https://minutodaseguranca.blog.br/kali-linux-2026-4-ferramentas-gnome-51-pentest/",
+     "titulo": "Falha crítica no Apache ActiveMQ Classic permite execução remota de código sem autenticação",
+     "resumo": "A Apache Software Foundation corrigiu uma vulnerabilidade crítica no Apache ActiveMQ Classic que pode permitir a execução remota de código sem credenciais.",
+     "link": "https://minutodaseguranca.blog.br/apache-activemq-classic-cve-2026-149118-websocket/",
      "fonte": "Minuto da Segurança",
-     "data": "2026-12-28T06:15:00+00:00"
+     "data": "2026-12-28T16:02:36+00:00"
     },
     {
      "titulo": "Celular caiu na água: saiba o que fazer para salvar o aparelho",
@@ -1709,11 +1682,11 @@
      "data": "2026-12-28T16:42:26+00:00"
     },
     {
-     "titulo": "As ferramentas de IA que detectam e contêm ataques do e-mail à nuvem",
-     "resumo": "Como a IA na defesa cibernética identifica phishing, abuso de sessões e ransomware. Compare ferramentas, pontos de contenção e resultados de casos reais.",
-     "link": "https://minutodaseguranca.blog.br/ia-na-defesa-cibernetica/",
+     "titulo": "Kali Linux 2026.4 chega com cinco novas ferramentas, GNOME 51 e atualizações de segurança",
+     "resumo": "O Kali Linux 2026.4, lançado em 24 de dezembro, encerra o ano com cinco novos pacotes de ferramentas, 148 atualizações de software, GNOME 51 e melhorias no NetHunter.",
+     "link": "https://minutodaseguranca.blog.br/kali-linux-2026-4-ferramentas-gnome-51-pentest/",
      "fonte": "Minuto da Segurança",
-     "data": "2026-12-28T06:00:00+00:00"
+     "data": "2026-12-28T06:15:00+00:00"
     },
     {
      "titulo": "Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
@@ -1736,18 +1709,67 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Bolsas de Nova York fecham em queda na esteira do ataque dos EUA a Cuba",
-     "resumo": "As bolsas de Nova York fecharam em queda nesta segunda-feira (28), após o ataque dos Estados Unidos contra Cuba ampliar a busca por segurança.",
-     "link": "https://www.moneytimes.com.br/bolsas-de-nova-york-fecham-em-queda-apos-ataque-dos-eua-contra-cuba-davs/",
+     "titulo": "Em carta, Lula chama ataque dos EUA a Cuba de ‘inaceitável’ e critica grandes potências",
+     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) divulgou nesta segunda-feira (28) uma carta aberta aos membros permanentes do Conselho de Segurança da Organização das Nações Unidas (ONU) em que critica o ataque dos Estados…",
+     "link": "https://www.moneytimes.com.br/em-carta-lula-chama-ataque-dos-eua-a-cuba-de-inaceitavel-e-critica-grandes-potencias/",
      "fonte": "Money Times",
-     "data": "2026-12-28T22:03:02+00:00"
+     "data": "2026-12-28T23:15:20+00:00"
     },
     {
-     "titulo": "Negócio arriscado: Amazon pode tomar empréstimo de US$ 80 bi da Nvidia para chips",
+     "titulo": "Por que a ação da Dominion disparou hoje?",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/negocio-arriscado-amazon-pode-tomar-emprestimo-de-us-80-bi-da-nvidia-para-chips-2161920",
+     "link": "https://br.investing.com/news/stock-market-news/por-que-a-acao-da-dominion-disparou-hoje-93CH-2162049",
      "fonte": "Investing.com",
-     "data": "2026-12-28T22:12:32+00:00"
+     "data": "2026-12-29T06:40:41+00:00"
+    },
+    {
+     "titulo": "Reação em duas frentes: as cartas do Brasil e de Lula sobre o ataque dos EUA a Cuba",
+     "resumo": "Em sua primeira manifestação assinada sobre o tema, presidente chama ofensiva de \"inaceitável\"; à ONU, governo apoia reunião de emergência The post Reação em duas frentes: as cartas do Brasil e de Lula sobre o ataque…",
+     "link": "https://www.seudinheiro.com/2026/internacional/reacao-em-duas-frentes-as-cartas-do-brasil-e-de-lula-sobre-o-ataque-dos-eua-a-cuba-ccgg/",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-28T23:21:49+00:00"
+    },
+    {
+     "titulo": "Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu”",
+     "resumo": "Perda caiu 63,6% ante setembro, mas receita recuou 12% e patrimônio líquido negativo chegou a R$ 13,3 bilhões The post Casas Bahia tem prejuízo de R$ 661 milhões em outubro e diz que “operação encolheu” appeared first…",
+     "link": "https://www.infomoney.com.br/mercados/casas-bahia-tem-prejuizo-de-r-661-milhoes-em-outubro-e-diz-que-operacao-encolheu/",
+     "fonte": "InfoMoney",
+     "data": "2026-12-29T02:11:46+00:00"
+    },
+    {
+     "titulo": "Por que as ações da Shaanxi Micot Pharmaceutical Technology disparam hoje?",
+     "resumo": "",
+     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-shaanxi-micot-pharmaceutical-technology-disparam-hoje-93CH-2162048",
+     "fonte": "Investing.com",
+     "data": "2026-12-29T06:40:22+00:00"
+    },
+    {
+     "titulo": "Crédito perde força no Brasil com endividamento das famílias em nível recorde, e Goldman Sachs vê mais obstáculos pela frente",
+     "resumo": "Inadimplência também subiu em novembro, e bancos já emprestam menos para pessoas físicas; veja o que ainda sustenta o crédito no país.",
+     "link": "https://www.seudinheiro.com/2026/economia/credito-perde-forca-no-brasil-com-endividamento-das-familias-em-nivel-recorde-e-goldman-sachs-ve-mais-obstaculos-pela-frente-mazv/",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-28T22:45:00+00:00"
+    },
+    {
+     "titulo": "“Não somos a Venezuela”: cubanos marcham em Havana após ataque dos EUA",
+     "resumo": "Marcha em Havana ocorreu após Díaz-Canel pedir calma e preparo para lutar; Trump diz que bombardeio destruiu drones que ameaçavam os EUA The post “Não somos a Venezuela”: cubanos marcham em Havana após ataque dos EUA…",
+     "link": "https://www.infomoney.com.br/mundo/nao-somos-a-venezuela-cubanos-marcham-em-havana-apos-ataque-dos-eua/",
+     "fonte": "InfoMoney",
+     "data": "2026-12-29T02:06:16+00:00"
+    },
+    {
+     "titulo": "Com ajuda de efeito contábil, Casas Bahia (BHIA3) reduz prejuízo em outubro; confira os números",
+     "resumo": "A Casas Bahia (BHIA3), em recuperação judicial, teve prejuízo de R$ 661,2 milhões em outubro, queda de 64% em relação à perda de R$ 1,82 bilhão de setembro.",
+     "link": "https://www.moneytimes.com.br/com-ajuda-de-efeito-contabil-casas-bahia-bhia3-reduz-prejuizo-em-outubro-entenda-mazv/",
+     "fonte": "Money Times",
+     "data": "2026-12-28T22:37:52+00:00"
+    },
+    {
+     "titulo": "Nordex conquista dois contratos eólicos na Espanha totalizando 165 MW",
+     "resumo": "",
+     "link": "https://br.investing.com/news/stock-market-news/nordex-conquista-dois-contratos-eolicos-na-espanha-totalizando-165-mw-93CH-2162047",
+     "fonte": "Investing.com",
+     "data": "2026-12-29T06:37:52+00:00"
     },
     {
      "titulo": "De queda a salto de 12%: Magazine Luiza (MGLU3) vive montanha-russa na bolsa após entrar na mira de gigante chinesa",
@@ -1755,55 +1777,6 @@
      "link": "https://www.seudinheiro.com/2026/empresas/de-queda-a-salto-de-mais-de-10-magazine-luiza-mglu3-vive-montanha-russa-na-bolsa-apos-entrar-na-mira-de-gigante-chinesa-mlem/",
      "fonte": "Seu Dinheiro",
      "data": "2026-12-28T22:00:00+00:00"
-    },
-    {
-     "titulo": "Preços do petróleo fecham em baixa, ignorando ataque dos EUA a Cuba",
-     "resumo": "Os contratos futuros do Brent fecharam com queda de 0,7%, a US$90,15 por barril, enquanto os contratos futuros do West Texas Intermediate (WTI) dos EUA foram negociados em baixa de 1,3%, a US$79,89 por barril The post…",
-     "link": "https://www.infomoney.com.br/mercados/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-28T22:13:01+00:00"
-    },
-    {
-     "titulo": "Ibovespa supera ataque dos EUA a Cuba e fecha em leve alta com ajuda do Magazine Luiza (MGLU3)",
-     "resumo": "O Ibovespa passou boa parte do pregão desta segunda-feira (28) no vermelho, mas conseguiu reverter o sinal nos últimos minutos, em meio a uma sessão marcada pela forte aversão ao risco nos mercados globais.",
-     "link": "https://www.moneytimes.com.br/ibovespa-ganha-impulso-com-magazine-luiza-mglu3-e-fecha-em-leve-alta-de-001-apesar-do-ataque-dos-eua-a-cuba-davs/",
-     "fonte": "Money Times",
-     "data": "2026-12-28T21:47:55+00:00"
-    },
-    {
-     "titulo": "Por que as ações da Under Armour estão subindo hoje?",
-     "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/por-que-as-acoes-da-under-armour-estao-subindo-hoje-93CH-2161917",
-     "fonte": "Investing.com",
-     "data": "2026-12-28T22:07:00+00:00"
-    },
-    {
-     "titulo": "Como montar uma carteira de ETFs — da renda fixa às ações globais",
-     "resumo": "Como realmente usar os fundos de índice na carteira para diversificar, em vez de acabar concentrando seu portfólio sem querer? The post Como montar uma carteira de ETFs — da renda fixa às ações globais appeared first on…",
-     "link": "https://www.seudinheiro.com/2026/bolsa-dolar/como-montar-uma-carteira-de-etfs-da-renda-fixa-as-acoes-globais/",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-28T21:30:00+00:00"
-    },
-    {
-     "titulo": "Bill Gates cria organização filantrópica e destina US$ 10,2 bilhões à nova entidade",
-     "resumo": "Estruturada para poder atuar mais diretamente na política, Gates Global Philanthropy pretende combater a pobreza, melhorar a saúde e enfrentar as mudanças climáticas The post Bill Gates cria organização filantrópica e…",
-     "link": "https://www.infomoney.com.br/business/bill-gates-cria-organizacao-filantropica-e-destina-us-102-bilhoes-a-nova-entidade/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-28T22:09:40+00:00"
-    },
-    {
-     "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio; confira as cotações",
-     "resumo": "Os contratos futuros do petróleo fecharam em queda nesta segunda-feira (28), deixando em segundo plano o ataque militar dos Estados Unidos contra Cuba e as hostilidades no Oriente Médio.",
-     "link": "https://www.moneytimes.com.br/petroleo-fecha-em-queda-apesar-de-ataque-dos-eua-a-cuba-e-tensao-no-oriente-medio-davs/",
-     "fonte": "Money Times",
-     "data": "2026-12-28T20:52:28+00:00"
-    },
-    {
-     "titulo": "Block avança para acordo de US$ 150 milhões em processo sobre o Cash App",
-     "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/block-avanca-para-acordo-de-us-150-milhoes-em-processo-sobre-o-cash-app-2161909",
-     "fonte": "Investing.com",
-     "data": "2026-12-28T21:45:59+00:00"
     }
    ]
   },
@@ -1811,6 +1784,41 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Solidariedade dos leitores do Mesorregional transforma o Natal de mulheres acolhidas em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOREFXaUJ3VktGbXBHcGNhYXE0OEtaXzJLMnRlcDNXT29xenR6dVdDZ1BhU1k5U1AwRUMtdHB6bkl5eWxnSWRLTDhndDQ1cEt6YWl2aThXTnRTSFlvWkE0R3prYkhoU0FnQlhtVEhJaUZ3cGxVREoxQjZ5MTdRYlhyeld6R25WR2QtM1pLMk9UT3dTYnNKbEVJdktxM1gtOEdDV0MxaktXWUYtT1pVRXBnb2htNlNZdkIySEsxNHhlSEpVQVA0cGNxU1VB?oc=5",
+     "fonte": "Mesorregional",
+     "data": "2026-12-29T00:40:38+00:00"
+    },
+    {
+     "titulo": "Opinião | Os dois Brasis e a erosão da esperança",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVXFVZTc2N3BYbXNGbnRseXJ0YzJqUV9WNy1OWW14cElHRXlQQVZZV05tdDNxZVRuNW9NdkxzVDNZV2JNdTJqVlhNalZ1a2RSUjljdEZWLTF1bjRaRG1BcXlXVUFrZ2FCQ2RXTThrTnpUU0VLRGxKTWMyRGY1cGU5X2ZienloY3dtWXc?oc=5",
+     "fonte": "Informe Blumenau",
+     "data": "2026-12-28T23:56:13+00:00"
+    },
+    {
+     "titulo": "Homem é preso e adolescente apreendido após briga com faca em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZUxzSFNHLVFXY2xFOHVVelpYaFJqT2x0N0pNODY1SzY3N1NfbmxWU3JRcFp1V2VKLUpwR1gxa2d6SVdYNlAwVGN0WHQtSFFFNVFaODRoMFFobG8tOFpFOWY0djRFZFJRSUkwSFZxLUNfWEJrSG85RnNOQVpYTTFXb2hFU3pWQXgycS1ld29nOUkzOVBsdzVvMlpvRS10LVhHRmUtWFJVRkpzY3hUaUZGZTJHeW10OWQydFh5QzlR?oc=5",
+     "fonte": "O Auditório",
+     "data": "2026-12-28T23:50:39+00:00"
+    },
+    {
+     "titulo": "Adolescente, avó e pai são vítimas de agressões em caso de violência doméstica em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWGZ4SnJNMXBxNnVadl95X3ltUVV0Tmg5Tnc1UWN3bnFNeHU3dUlBajdmMjJycFdRM3Zra2VrVnl2VXo0bXhhS19kdjFWSkVJUFZwX3pqN1QwOV9GRDZkWVVsbFNaN1RmamFNWXRfU0V6NlpSOWxlVEIyek1STlVBRTluRWN3MFprMVVHSmFUNUExNzhtUDBub2NNbmlkNHdUcXcyTmxvMDVnSDUwYXBtTDBZLU9TT0hPQ1Vvd0lKYVdfSVpoNW5IbHNzd2gwV25JdTNMNk5ZSQ?oc=5",
+     "fonte": "O Auditório",
+     "data": "2026-12-28T23:49:47+00:00"
+    },
+    {
+     "titulo": "Após 34 dias de internação, vereadora Silmara Miguel recebe alta hospitalar e agradece pelas orações",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYUE3bmpLMG9LaUxReFRVZDdjWUVOTWpweGNsMDNmOGYtQUZxZUxpN2Z0U1RtNkJmU3BoeDRUd2tOR2pXbGpOdWVaMzRVY2xZSnAxa2hDdHBPR1pPVXhQZVpvU1l5RGc3cFhyeHdsMjFwWWZ6cHFiZVY3XzFHZERGQklySFVaaEdGZy1RYldmaFloR0l6QWZjQ3pINlJ6c0lLM20tWnR2MDBKWlN5TDMzM09PQmRQQlVfa1RXbG52amw0YTZGX0FzeXhJdVVnZFZsQXBkMjZB?oc=5",
+     "fonte": "AJ Notícias",
+     "data": "2026-12-28T22:31:10+00:00"
+    },
     {
      "titulo": "Réveillon em Blumenau terá mudanças no trânsito e ônibus extras; veja alterações",
      "resumo": "",
@@ -1824,34 +1832,6 @@
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdkxuVHFhdHBpMVBOamJ4SmJRcWtwclZYOXB4aFl5VWRFQ2hsWEpNa0J3ZXRER054elFoSWh5YXFiQWZCNHdZd3Q1d2VDT2FuY0JKalY0SUlRYlVoUzM4R25ybjZjbVJ2YXhIU1pPR1ZuNlZZVU9jLVg5amRsR2dtdk5mTHd0allGT0ZhbEgyck5SQlU?oc=5",
      "fonte": "ND Mais",
      "data": "2026-12-28T19:28:28+00:00"
-    },
-    {
-     "titulo": "Ponta Aguda: PM apreende arma e drogas em ocorrência de tentativa de homicídio em Blumenau",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc2pITFlvS1hMbm1LWDZRVG1qbThMa3drcnQ3Z1ZMWWd5MExjb25iOUpvU1lUVDl5b0RuWl9KRm1SbzlJQnpqaDFzNHNSTGdJeHBiaHkzV2pOSDQxVFZEOXRCWjB5enNKNGlvRmhaQW0yeXNqZVdGZ3VaVV9BRmpTWlVoQkN3TTdhTmpoOE40MTJ1MVlHR2Z4ZTczYU12eFpjVFRSYUxsME5VZ3E2Sk1jT0R5eUpKTVEtcnc?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-28T19:21:08+00:00"
-    },
-    {
-     "titulo": "Réveillon de Blumenau terá sete minutos de fogos de baixo ruído em três pontos.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTC1VOW5XSzY0Sng5Nl9NRWE4S3V4Z19aSE05OGdrVlpaOUd0MHp0aWhzS2paUjVCZWw0MWhZdlVXTDdINzVfNVdod3UyRndfQU03MUxkSnJ0S1RiVFV1SU02dGpaNzhpNm5HVzg5TmlIRnBVZG1ieG1WVWlzXzNHd3dWVnZwS2Y3Wk5JT0NSck5fTWFzamVuc1BtWUc0aXFRbDBjcWNKY3JLVlVy?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-28T19:15:00+00:00"
-    },
-    {
-     "titulo": "Palco para show no Réveillon 2027 muda trânsito em Blumenau; veja alterações",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUTROek9fZTJmeTBFelg1cENfbE5fNUc3cTR1SzhOTC1ienlGbTd3QXVneFJwTG5MRXVYLVF5VUh4MmptT1ZXVkVyaS10X2hwUjNKOGRmZ0N3elRWbnAxa29MRU9oanpEb3hxcVNuWldIaGhDODBDYjZNWlg1Wmc4VDR1ck1rNDNZU25RbDVvQVFtaTZjLUFEbDFGQm9Qbi1uczhQQUQtaXJsWVpxMlpCLTN3?oc=5",
-     "fonte": "NSC Total",
-     "data": "2026-12-28T18:17:22+00:00"
-    },
-    {
-     "titulo": "Boletim Dengue – 14/12 a 28/12/2026",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zczc0TVlXTkt6OGZHMVltSUNzVldWZ05XU1phUEQxQi1UN0x2am5CTE9JSDJSY09iMjR2Y1hGNjE4djBJTVA2NUNRalR3Y3MzVldZZ1R2XzE2OVNRVy1BR2QxaHhEX2xtMFRRa1ZB?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-28T18:00:00+00:00"
     }
    ]
   },
@@ -1874,39 +1854,11 @@
      "data": "2026-12-28T22:09:40+00:00"
     },
     {
-     "titulo": "As notícias de segunda-feira (28) em Santa Catarina",
+     "titulo": "Investimentos no Paraná",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vRWtKOU5YcWoyRHVrb05OS0d3dTVzejFfd29VcUFtbWdNNExqLTZsdHFyQzJkNV9rUkxCbjd6ZmNRZmhYcEtSUXpVbFJYbGVDSEZrRFN5VnFiZ1FRNUJ1a0NpMExyWFRVbHdn0gFrQVVfeXFMTW9Fa0o5TlhxajJEdWtvTk5LR3d1NXN6MV93b1VxQW1tZ000TGotNmx0cXJDMmQ1X2tSTEJuN3pmY1FmaFhwS1JRelVsUlhsZUNIRmtEU3lWcWJnUVE1QnVrQ2kwTHJYVFVsd2c?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-28T22:01:22+00:00"
-    },
-    {
-     "titulo": "Influenciador do Agro se arrisca ao escalar estrutura dos desfiles de Natal em BC",
-     "resumo": "Luiz dos Tratores foi filmado por amigos durante uma brincadeira na madrugada desta segunda-feira (28), no alto da estrutura metálica instalada na Avenida Atlântica Leia no Camboriú News",
-     "link": "https://camboriu.news/influenciador-do-agro-se-arrisca-ao-escalar-estrutura-dos-desfiles-de-natal-em-bc/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-28T21:46:38+00:00"
-    },
-    {
-     "titulo": "Empresas de Balneário Camboriú têm até 16 de janeiro para pedir ITBI pela metade em imóveis passados ao capital social",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbGJ1MzZLTERHazFKS25Nc3o5T0dfZnctRTFCOEFfVHQ5RjVISGFOUU9Zd3VNNVZBTTNSN0wxNTZ2dURPNUduOENyRkJqVURCc3h5aWVtdVdTSnl1eFJzamZmUzJUWWRuYWgtZ3pwWUI0YmdCQUFLSDZnOGVvSHdsejFsM3U2OFgtN3RyUzk4TjFfdm5k?oc=5",
-     "fonte": "CLICSC",
-     "data": "2026-12-28T21:49:32+00:00"
-    },
-    {
-     "titulo": "‘Isso faz parte da cultura do brasileiro’: autor de “Descer pra BC” critica proibição de caixas de som nas praias da cidade",
-     "resumo": "João Dalzoto ironizou a restrição, destacou o hábito dos brasileiros de ouvir música na praia e convidou seus seguidores a debaterem a medida Leia no Camboriú News",
-     "link": "https://camboriu.news/isso-faz-parte-da-cultura-do-brasileiro-autor-de-descer-pra-bc-critica-proibicao-de-caixas-de-som-nas-praias-da-cidade/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-28T21:12:19+00:00"
-    },
-    {
-     "titulo": "Sequestrada durante assalto milionário a AgroTaigo em BC, mulher relata que foi roubada novamente ao pedir socorro",
-     "resumo": "Após ser abandonada pelos criminosos, mulher afirma que um motoboy se apropriou de R$ 110 mil em espécie que estavam dentro do Audi R8 Leia no Camboriú News",
-     "link": "https://camboriu.news/sequestrada-durante-assalto-milionario-a-agrotaigo-em-bc-mulher-relata-que-foi-roubada-novamente-ao-pedir-socorro/",
-     "fonte": "Camboriú News",
-     "data": "2026-12-28T02:44:46+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbFY2NUh6TlkyMWVidmtBZWd5VnFVY3FXWnhYWFd3d3k3c3VBeGtEaXhzeEoxZ3R6WFZxM1VsRG52ZXNlNXZlcTBONTY0S2FCRlRPa3ppMGh6XzMwVmlRSFlqdnNDa2RhVkNGY0FPVjZGcVpUM2lzb2ZGNjVoOUxYTmt2TE1mNHBqQlR5WHZCblJVaGJp?oc=5",
+     "fonte": "www.correiodamanha.com.br",
+     "data": "2026-12-29T06:01:00+00:00"
     },
     {
      "titulo": "Molhes de BC terão acesso restrito a partir desta terça para os fogos do Réveillon",
@@ -1916,18 +1868,46 @@
      "data": "2026-12-28T21:42:00+00:00"
     },
     {
-     "titulo": "BC oferece 350 abafadores de ruído gratuitos para o Réveillon",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYWNpTWJHQ3JnWVdRc2RYLU1xb05GOWdVY25SWmJPSGZmTFJCcnRqQUZETndaVVhVNEN5WlJvQnRRYnBzY0tJa3NmRFRJN1d0SjdXUTZ4V1E3dHNXdVlnU3VEUDFvYWZXenVSRGhhVXlCazhHdE1oZk9TaDZCLXMwZnJNR1h5YTh3aTM2SUhuQWROa3p1YVZN?oc=5",
-     "fonte": "BC Notícias",
-     "data": "2026-12-28T21:37:00+00:00"
+     "titulo": "Influenciador do Agro se arrisca ao escalar estrutura dos desfiles de Natal em BC",
+     "resumo": "Luiz dos Tratores foi filmado por amigos durante uma brincadeira na madrugada desta segunda-feira (28), no alto da estrutura metálica instalada na Avenida Atlântica Leia no Camboriú News",
+     "link": "https://camboriu.news/influenciador-do-agro-se-arrisca-ao-escalar-estrutura-dos-desfiles-de-natal-em-bc/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-28T21:46:38+00:00"
     },
     {
-     "titulo": "Andrea Bocelli em Florianópolis e Shakira em Balneário Camboriú",
+     "titulo": "BC vai distribuir 350 abafadores de ruído gratuitos para autistas durante o Réveillon",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnBOVUN6TVIwTHJfOW1KRmQ2bEFBX04zLXV3NTMzUHRma2dtVDktWmVzOHRHZ0xScUJTLTVvenhSZENLei1tWDZYUVo5RDEzbHNWaVdVUFRmTUJVT2I5b3lXR2pNLVljNFJsMUFEcnJoVmVfaGZnSlVwYjRtdEVQaVdsbUV0MXZhczhOc2FHbFlRdTNsN1ljbQ?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-28T21:07:58+00:00"
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQkRaNE5JTjVaUnphaUdkeTlpdkIxb0pNa3czQTcwb2hJeWgzMW9zTFZ5UThXdlVydXBsdkE1SmcwMkJnYmFuZEdxVTRpRnJPYjhpcFNJUFljaDJCdzRma1JxcTBnMlJ3YVdVYS1nQmJpZF9ETGxoTUk4VkV3YWtYRWZrSnNfV2ZQYTVtT3h0cHotTXdlOUptcVFfeFQ3UVVud2Foc0VNdlNkaV9H?oc=5",
+     "fonte": "Camboriú News",
+     "data": "2026-12-29T05:13:23+00:00"
+    },
+    {
+     "titulo": "‘Isso faz parte da cultura do brasileiro’: autor de “Descer pra BC” critica proibição de caixas de som nas praias da cidade",
+     "resumo": "João Dalzoto ironizou a restrição, destacou o hábito dos brasileiros de ouvir música na praia e convidou seus seguidores a debaterem a medida Leia no Camboriú News",
+     "link": "https://camboriu.news/isso-faz-parte-da-cultura-do-brasileiro-autor-de-descer-pra-bc-critica-proibicao-de-caixas-de-som-nas-praias-da-cidade/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-28T21:12:19+00:00"
+    },
+    {
+     "titulo": "Carro desgovernado atropela pai que empurrava carrinho de bebê na Avenida Brasil, em BC",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSXpCWTVCV1J4UDJicmlKekZ2SnNWbkZEWVFtZTRIT21HZW5mNUdNei1UcmMzSHZMU3BHV001aHI0ZVVPc1lzWjBZelBwY1BkZUoyNWRqUXl3Q0dKMThyaE9TT2FYd2pwZU1uMmRlc0JsVExXZ1lMczliVHZyR2FiR3JKVVk4MmxBelJsRG5LNTNQR0hnZG9lRXdxTzgwcmdyd3pUMUpKajhCeGhKM21RZHZLSWZaY3ZfQTFXaXI1M2ZCYm1L?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-12-29T03:55:56+00:00"
+    },
+    {
+     "titulo": "Sequestrada durante assalto milionário a AgroTaigo em BC, mulher relata que foi roubada novamente ao pedir socorro",
+     "resumo": "Após ser abandonada pelos criminosos, mulher afirma que um motoboy se apropriou de R$ 110 mil em espécie que estavam dentro do Audi R8 Leia no Camboriú News",
+     "link": "https://camboriu.news/sequestrada-durante-assalto-milionario-a-agrotaigo-em-bc-mulher-relata-que-foi-roubada-novamente-ao-pedir-socorro/",
+     "fonte": "Camboriú News",
+     "data": "2026-12-28T02:44:46+00:00"
+    },
+    {
+     "titulo": "Réveillon de BC terá 350 abafadores de ruído gratuitos para pessoas com autismo e hipersensibilidade auditiva",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbW5lQV9JM1IxN1NRbmNzYWR0SGhaODB1ODBrb3RGMzRlMGxta1ZMNlJUaUZJMjlBRlpTT284Z2w1aGlIcGFpWDZZUzcteXVSdW5CSko4N2RqWHhWcjJJWllNRXlkYzFlYTFLWV9VN3k5OVdONjUwbG10MzNYazVZSUs4NUlwbDB2VWdLRUdkZWF2LVFtS2k5ZHpZZmlsNkRjSHVISmRueFdCWjd4OTZmMmlETzdIMmFjbndNaUNTMk00QTV6VTVGZEdKVVFLOG1RaWdISkNEMGhuMTE0X1RjWlN3RDhFMW5yaTdtSTBDcw?oc=5",
+     "fonte": "TopElegance",
+     "data": "2026-12-29T03:49:21+00:00"
     }
    ]
   }

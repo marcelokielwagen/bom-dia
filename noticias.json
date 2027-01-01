@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T23:36:32.216196+00:00",
+ "atualizado": "2027-01-01T06:52:13.025904+00:00",
  "ibovespa": {
   "pontos": 168104,
   "variacao": -0.07,
@@ -9,11 +9,6 @@
   "nome": "Quem Ama Cuida",
   "canal": "TV Globo",
   "exibicoes": [
-   {
-    "data": "2026-12-29",
-    "inicio": "21:30",
-    "duracao": 70
-   },
    {
     "data": "2026-12-30",
     "inicio": "21:30",
@@ -51,6 +46,11 @@
    },
    {
     "data": "2027-01-07",
+    "inicio": "21:20",
+    "duracao": 65
+   },
+   {
+    "data": "2027-01-08",
     "inicio": "21:20",
     "duracao": 65
    }
@@ -128,7 +128,7 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-31 09:05",
+    "inicio": "2027-01-01 00:00",
     "fim": "2027-01-02 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
@@ -140,7 +140,7 @@
     "tipo": "Tempestade",
     "severidade": "Perigo Potencial",
     "cor": "#FFFE00",
-    "inicio": "2026-12-31 09:05",
+    "inicio": "2027-01-01 00:00",
     "fim": "2027-01-02 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
@@ -1572,11 +1572,11 @@
      "data": "2026-12-31T15:49:07+00:00"
     },
     {
-     "titulo": "Ano Novo 2027: veja a virada pelo mundo",
+     "titulo": "Ano Novo 2027: veja a virada no Brasil e no mundo",
      "resumo": "",
      "link": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-31T23:30:00+00:00"
+     "data": "2027-01-01T05:53:48+00:00"
     },
     {
      "titulo": "Avalanche deixa dezenas de mortos na Caxemira indiana",
@@ -1593,11 +1593,11 @@
      "data": "2026-12-31T12:02:18+00:00"
     },
     {
-     "titulo": "Paquistão diz que 45 militantes e 23 soldados foram mortos em dois confrontos",
-     "resumo": "As Forças Armadas do Paquistão informaram nesta quinta-feira (31) que 45 militantes foram mortos em dois confrontos distintos nas províncias de Baluchistão, no sudoeste do país, e de Khyber Pakhtunkhwa, no noroeste.",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/31/paquistao-diz-que-45-militantes-e-23-soldados-foram-mortos-em-dois-confrontos.ghtml",
+     "titulo": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
+     "resumo": "A China afirmou nesta sexta-feira (1º) que vai retaliar os Estados Unidos após o presidente Donald Trump sancionar uma lei que proíbe a venda de carros chineses no mercado americano pelo menos até 2042.",
+     "link": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-31T21:15:47+00:00"
+     "data": "2027-01-01T04:37:12+00:00"
     },
     {
      "titulo": "Venezuela: um ano de transição sob tutela dos EUA e sem eleições",
@@ -1614,11 +1614,11 @@
      "data": "2026-12-31T15:01:38+00:00"
     },
     {
-     "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
-     "resumo": "Trump defende ataque a Cuba em discurso para aliados no Escudo das Américas O presidente dos Estados Unidos, Donald Trump, disse à NBC News nesta quinta-feira (31) que foi informado, com base na inteligência israelense…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-diz-ter-sido-informado-de-que-drones-de-cuba-poderiam-ter-como-alvo-sua-propriedade-afirma-nbc.ghtml",
+     "titulo": "Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU",
+     "resumo": "Rebecca Droke/Pool via REUTERS",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2026-12-31T20:44:03+00:00"
+     "data": "2027-01-01T02:58:25+00:00"
     }
    ]
   },
@@ -1627,11 +1627,11 @@
    "nome": "Política",
    "noticias": [
     {
-     "titulo": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
-     "resumo": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões…",
-     "link": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
+     "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+     "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou uma proposta de reforma do Regimento Interno da Corte para limitar decisões individuais dos ministros, extinguir as Turmas e estabelecer novas regras…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-31T19:37:09+00:00"
+     "data": "2027-01-01T00:05:37+00:00"
     },
     {
      "titulo": "Site e app da Caixa têm instabilidade nas apostas da Mega da Virada",
@@ -1641,11 +1641,11 @@
      "data": "2026-12-31T23:24:39+00:00"
     },
     {
-     "titulo": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
-     "resumo": "Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério do Meio Ambiente no quarto mandato, o ex-senador Jorge Viana afirmou nesta quinta-feira (31) que \"não haverá retrocessos\" na política…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
+     "titulo": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
+     "resumo": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões…",
+     "link": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-31T18:39:08+00:00"
+     "data": "2026-12-31T19:37:09+00:00"
     },
     {
      "titulo": "Olavo Noleto será secretário-executivo da Secom",
@@ -1655,11 +1655,11 @@
      "data": "2026-12-31T23:00:46+00:00"
     },
     {
-     "titulo": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
-     "resumo": "",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
+     "titulo": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
+     "resumo": "Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério do Meio Ambiente no quarto mandato, o ex-senador Jorge Viana afirmou nesta quinta-feira (31) que \"não haverá retrocessos\" na política…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-31T18:35:35+00:00"
+     "data": "2026-12-31T18:39:08+00:00"
     },
     {
      "titulo": "DF terá transporte gratuito para posse de Lula",
@@ -1669,11 +1669,11 @@
      "data": "2026-12-31T22:58:48+00:00"
     },
     {
-     "titulo": "Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração",
-     "resumo": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou, em uma mensagem de fim de ano, que a confiança da sociedade no Judiciário \"depende da conduta de seus integrantes\" e da \"integridade na…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
+     "titulo": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
+     "resumo": "",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
      "fonte": "g1 Política",
-     "data": "2026-12-31T14:45:45+00:00"
+     "data": "2026-12-31T18:35:35+00:00"
     },
     {
      "titulo": "Em áudio, Lula diz que continuará “cuidando” de Wolney Queiroz",
@@ -1696,11 +1696,11 @@
      "data": "2026-12-31T15:31:54+00:00"
     },
     {
-     "titulo": "CISA adiciona oito vulnerabilidades exploradas ao KEV: Trellix, VMware e PaperCut exigem atenção",
-     "resumo": "CISA KEV inclui oito falhas em Trellix HX, VMware vCenter e PaperCut. Saiba quais produtos corrigir e como investigar a exposição anterior.",
-     "link": "https://minutodaseguranca.blog.br/cisa-kev-oito-vulnerabilidades-exploradas/",
+     "titulo": "IA na cibersegurança: do código-fonte ao chão de fábrica, o que revelam as pesquisas de 2026",
+     "resumo": "Dez pesquisas de 2026 revelam como a inteligência artificial transforma a segurança de aplicações, dados, operações e indústria — e por que a governança precisa acompanhar a autonomia.",
+     "link": "https://minutodaseguranca.blog.br/ia-ciberseguranca-pesquisas-2026/",
      "fonte": "Minuto da Segurança",
-     "data": "2026-12-31T21:18:24+00:00"
+     "data": "2027-01-01T06:00:00+00:00"
     },
     {
      "titulo": "Operadoras terão de enviar alerta de pessoas desaparecidas",
@@ -1710,11 +1710,11 @@
      "data": "2026-12-31T14:42:40+00:00"
     },
     {
-     "titulo": "Zoho confirma cópia de informações de clientes após engenharia social",
-     "resumo": "O comprometimento de duas contas de funcionários permitiu a cópia de registros comerciais internos da Zoho. Embora os dados armazenados nas aplicações dos clientes não tenham sido afetados, segundo a empresa…",
-     "link": "https://minutodaseguranca.blog.br/zoho-engenharia-social-dados-clientes/",
+     "titulo": "CISA adiciona oito vulnerabilidades exploradas ao KEV: Trellix, VMware e PaperCut exigem atenção",
+     "resumo": "CISA KEV inclui oito falhas em Trellix HX, VMware vCenter e PaperCut. Saiba quais produtos corrigir e como investigar a exposição anterior.",
+     "link": "https://minutodaseguranca.blog.br/cisa-kev-oito-vulnerabilidades-exploradas/",
      "fonte": "Minuto da Segurança",
-     "data": "2026-12-31T21:18:11+00:00"
+     "data": "2026-12-31T21:18:24+00:00"
     },
     {
      "titulo": "Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
@@ -1731,11 +1731,11 @@
      "data": "2026-12-31T14:13:36+00:00"
     },
     {
-     "titulo": "NSA alerta sobre fragilidades criptográficas e acelera a migração pós-quântica",
-     "resumo": "Autoridades americanas recomendam medidas imediatas contra determinados algoritmos de chave pública e antecipam a transição da criptografia usada em VPNs, conexões HTTPS, assinaturas digitais e sistemas de autenticação.",
-     "link": "https://minutodaseguranca.blog.br/nsa-criptografia-migracao-pos-quantica-ecc/",
+     "titulo": "Zoho confirma cópia de informações de clientes após engenharia social",
+     "resumo": "O comprometimento de duas contas de funcionários permitiu a cópia de registros comerciais internos da Zoho. Embora os dados armazenados nas aplicações dos clientes não tenham sido afetados, segundo a empresa…",
+     "link": "https://minutodaseguranca.blog.br/zoho-engenharia-social-dados-clientes/",
      "fonte": "Minuto da Segurança",
-     "data": "2026-12-31T21:17:08+00:00"
+     "data": "2026-12-31T21:18:11+00:00"
     },
     {
      "titulo": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
@@ -1752,11 +1752,11 @@
      "data": "2026-12-31T13:56:02+00:00"
     },
     {
-     "titulo": "Recusas de IA na pesquisa científica: quem decide o que bloquear?",
-     "resumo": "Restrições impostas por fornecedores de inteligência artificial à pesquisa em criptografia e ao desenvolvimento de grandes modelos de linguagem reacenderam uma discussão que interessa diretamente à segurança da…",
-     "link": "https://minutodaseguranca.blog.br/recusas-ia-pesquisa-cientifica-governanca/",
+     "titulo": "NSA alerta sobre fragilidades criptográficas e acelera a migração pós-quântica",
+     "resumo": "Autoridades americanas recomendam medidas imediatas contra determinados algoritmos de chave pública e antecipam a transição da criptografia usada em VPNs, conexões HTTPS, assinaturas digitais e sistemas de autenticação.",
+     "link": "https://minutodaseguranca.blog.br/nsa-criptografia-migracao-pos-quantica-ecc/",
      "fonte": "Minuto da Segurança",
-     "data": "2026-12-31T06:10:00+00:00"
+     "data": "2026-12-31T21:17:08+00:00"
     }
    ]
   },
@@ -1772,25 +1772,25 @@
      "data": "2026-12-31T14:21:11+00:00"
     },
     {
-     "titulo": "Rendimentos canadenses disparam com venda de títulos; taxa de 2 anos sobe mais de 70 bps em 2026",
+     "titulo": "NIO registra queda de 26% nas entregas de veículos elétricos em dezembro",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/rendimentos-canadenses-disparam-com-venda-de-titulos-taxa-de-2-anos-sobe-mais-de-70-bps-em-2026-2163544",
+     "link": "https://br.investing.com/news/stock-market-news/nio-registra-queda-de-26-nas-entregas-de-veiculos-eletricos-em-dezembro-93CH-2163605",
      "fonte": "Investing.com",
-     "data": "2026-12-31T22:29:33+00:00"
+     "data": "2027-01-01T04:46:59+00:00"
     },
     {
-     "titulo": "Quem é Luciana Santos, nova ministra do Empreendedorismo no governo Lula",
-     "resumo": "Engenheira eletricista e presidente licenciada do PCdoB, ela deixa o Ministério da Ciência, Tecnologia e Inovação para assumir a pasta responsável por micro e pequenas empresas no quarto mandato do presidente The post…",
-     "link": "https://www.seudinheiro.com/2026/seu-negocio/quem-e-luciana-santos-nova-ministra-do-empreendedorismo-no-governo-lula-cbcb/",
+     "titulo": "Mega da Virada 2026: prazo para apostas individuais termina, mas ainda há um jeito de disputar o prêmio de R$ 1 bilhão",
+     "resumo": "O registro de jogos individuais na Mega da Virada de 2026 foi encerrado às 22h de quinta-feira (31), mas ainda é possível entrar em bolões já registrados nos sistemas da Caixa Econômica Federal The post Mega da Virada…",
+     "link": "https://www.seudinheiro.com/2027/economia/mega-da-virada-2026-prazo-para-apostas-individuais-termina-mas-ainda-ha-um-jeito-de-disputar-premio-rsgp/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-31T19:09:00+00:00"
+     "data": "2027-01-01T03:12:00+00:00"
     },
     {
-     "titulo": "Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC",
-     "resumo": "Governo foi reeleito com mais de 70% dos votos, mas aceitou convite de Lula para integrar ministério The post Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC appeared first on…",
-     "link": "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/",
+     "titulo": "Tragédia em Búzios: veja as 3 frentes de investigação da morte de goleiro do Santos",
+     "resumo": "Além do inquérito policial, que prendeu o piloto, o caso é alvo de apurações da Marinha do Brasil e do Ministério Público do Rio de Janeiro The post Tragédia em Búzios: veja as 3 frentes de investigação da morte de…",
+     "link": "https://www.infomoney.com.br/brasil/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos/",
      "fonte": "InfoMoney",
-     "data": "2026-12-31T23:20:00+00:00"
+     "data": "2027-01-01T00:21:00+00:00"
     },
     {
      "titulo": "Pix do BRB segue fora do ar após ‘ocorrência de segurança’",
@@ -1800,25 +1800,25 @@
      "data": "2026-12-31T12:21:05+00:00"
     },
     {
-     "titulo": "E.U.A. - Ações fecharam o pregão em queda e o Índice Dow Jones Industrial Average recuou 0,88%",
+     "titulo": "Entregas da XPENG disparam 61% em dezembro",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/eua--acoes-fecharam-o-pregao-em-queda-e-o-indice-dow-jones-industrial-average-recuou-088-2163507",
+     "link": "https://br.investing.com/news/stock-market-news/entregas-da-xpeng-disparam-61-em-dezembro-93CH-2163604",
      "fonte": "Investing.com",
-     "data": "2026-12-31T21:31:34+00:00"
+     "data": "2027-01-01T04:46:34+00:00"
     },
     {
-     "titulo": "Novo teto de faturamento do MEI começa a valer nesta sexta-feira (1º)",
-     "resumo": "Além do aumento do limite anual, novas regras permitem a contratação de até dois funcionários por microempreendedor The post Novo teto de faturamento do MEI começa a valer nesta sexta-feira (1º) appeared first on Seu…",
-     "link": "https://www.seudinheiro.com/2026/seu-negocio/novo-teto-de-faturamento-do-mei-comeca-a-valer-nesta-sexta-feira-1o-cbcb/",
+     "titulo": "Quem é Luciana Santos, nova ministra do Empreendedorismo no governo Lula",
+     "resumo": "Engenheira eletricista e presidente licenciada do PCdoB, ela deixa o Ministério da Ciência, Tecnologia e Inovação para assumir a pasta responsável por micro e pequenas empresas no quarto mandato do presidente The post…",
+     "link": "https://www.seudinheiro.com/2026/seu-negocio/quem-e-luciana-santos-nova-ministra-do-empreendedorismo-no-governo-lula-cbcb/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-31T16:04:00+00:00"
+     "data": "2026-12-31T19:09:00+00:00"
     },
     {
-     "titulo": "Santos vai manter contrato de Diógenes ativo até o fim com pagamentos à família",
-     "resumo": "Tanto a legislação trabalhista do Brasil quanto as normas da Fifa indicam que contratos findam em caso de morte de um atleta, mas clube decidiu manter vínculo The post Santos vai manter contrato de Diógenes ativo até o…",
-     "link": "https://www.infomoney.com.br/esportes/santos-vai-manter-contrato-de-diogenes-ativo-ate-o-fim-com-pagamentos-a-familia/",
+     "titulo": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
+     "resumo": "Conflito se transformou em um impasse prolongado e, ​com o fim do ano se aproximando, os portos iranianos continuam bloqueados The post Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques…",
+     "link": "https://www.infomoney.com.br/mundo/ira-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques/",
      "fonte": "InfoMoney",
-     "data": "2026-12-31T22:37:00+00:00"
+     "data": "2026-12-31T23:59:00+00:00"
     },
     {
      "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas altera valor da redução",
@@ -1828,11 +1828,11 @@
      "data": "2026-12-31T11:31:17+00:00"
     },
     {
-     "titulo": "Inteligência dos EUA não constatou que Cuba tenha mísseis citados por Trump",
-     "resumo": "Fontes confiáveis do próprio governo dos EUA apontam para a falta de evidências The post Inteligência dos EUA não constatou que Cuba tenha mísseis citados por Trump appeared first on InfoMoney .",
-     "link": "https://www.infomoney.com.br/mundo/inteligencia-dos-eua-nao-constatou-que-cuba-tenha-misseis-citados-por-trump/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-31T22:09:00+00:00"
+     "titulo": "Entregas da Li Auto caem 6% em dezembro",
+     "resumo": "",
+     "link": "https://br.investing.com/news/stock-market-news/entregas-da-li-auto-caem-6-em-dezembro-93CH-2163603",
+     "fonte": "Investing.com",
+     "data": "2027-01-01T04:46:31+00:00"
     }
    ]
   },
@@ -1840,6 +1840,20 @@
    "id": "blumenau",
    "nome": "Blumenau",
    "noticias": [
+    {
+     "titulo": "Defesa Civil emite alerta severo de vendaval em Blumenau (SC)",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUjRWaFNvR004SjNxdkRPT1FUUFYtYk1SQ0JEN1dTLXN2dWZTS1ZtM1hsUkVTUVdEdHN6UzFiNE5BVS1yQkxNTU5tbTV5LThNR0k4eFk5WHdua09WbkhId2k4OUdlZlRnYmxzZXY3VlZJSmh3RFEyYXljVUViNzI3U0ZJeUUtMWYyVTZhejJVdw?oc=5",
+     "fonte": "Jovem Pan",
+     "data": "2027-01-01T03:02:10+00:00"
+    },
+    {
+     "titulo": "Réveillon de Blumenau terá sete minutos de fogos de baixo ruído em três pontos.",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjlScTB5bnJaQVo0U0dkSDFTUjNwRHM0a2laSWtaOGtfZjNyV2xIQ05lRVhUMHFRZVNIWUd5aFd3LTQ4R3BvVF9tcy1vREZ2bnBDZGhrbFlqZklJNlVkYUtvdzFOT0tLYTlFdXdmTmtvMEpsSS1pRnk3QUhNN2NzVVgybmtLZ0l6aG1odXJ1WWhLeGJnX2Z5OXpxcnN4RUdFVXVfdFRXWEZVc2w2?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2027-01-01T02:16:38+00:00"
+    },
     {
      "titulo": "Marcos da Rosa | 2026: trabalho por Blumenau e por Santa Catarina",
      "resumo": "",
@@ -1862,25 +1876,18 @@
      "data": "2026-12-31T20:41:22+00:00"
     },
     {
-     "titulo": "Réveillon de Blumenau terá sete minutos de fogos de baixo ruído em três pontos.",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjlScTB5bnJaQVo0U0dkSDFTUjNwRHM0a2laSWtaOGtfZjNyV2xIQ05lRVhUMHFRZVNIWUd5aFd3LTQ4R3BvVF9tcy1vREZ2bnBDZGhrbFlqZklJNlVkYUtvdzFOT0tLYTlFdXdmTmtvMEpsSS1pRnk3QUhNN2NzVVgybmtLZ0l6aG1odXJ1WWhLeGJnX2Z5OXpxcnN4RUdFVXVfdFRXWEZVc2w2?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2026-12-31T20:16:30+00:00"
-    },
-    {
-     "titulo": "Defesa Civil emite alerta severo de vendaval em Blumenau (SC)",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUjRWaFNvR004SjNxdkRPT1FUUFYtYk1SQ0JEN1dTLXN2dWZTS1ZtM1hsUkVTUVdEdHN6UzFiNE5BVS1yQkxNTU5tbTV5LThNR0k4eFk5WHdua09WbkhId2k4OUdlZlRnYmxzZXY3VlZJSmh3RFEyYXljVUViNzI3U0ZJeUUtMWYyVTZhejJVdw?oc=5",
-     "fonte": "Jovem Pan",
-     "data": "2026-12-31T19:47:03+00:00"
-    },
-    {
      "titulo": "Roupas para o Verão em Blumenau: 6 Peças indispensáveis para a estação",
      "resumo": "",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNk5uQ1g5TV9Uckc5blhtQVJmZDFJTU9YOUlxV3V4Nk0wUER1dFhEeFl3cDZ5RWdfNThpajk5YTc5QXVHRkZPcy00THI4NXZ6WUQ1QlVSR1doTVRja2g1Q0JGMXlieDZoU1N4d2hIaUp5cEFHdmJhX2pGSTdtS2ZqYkpSWDY?oc=5",
      "fonte": "www.blumenaunorteshopping.com.br",
      "data": "2026-12-31T18:28:42+00:00"
+    },
+    {
+     "titulo": "A virada do ano em Blumenau tem programação, música, encontro com os amigos e, claro, aquele espetáculo de fogos para receber o novo ano!",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPenlET2sxbzBfdk81TTZQTzlVZzZqaUlhMjVEQUtrdU5hMWZXTklWZU5xRmMxMG9HbWF0MndqVDk5anhvQWd1dk5qRVM2QVZHYUR2ZElmLUVoTFpjci1melZkOS1KZE5rOUZtVlc2M0pRVkJUdW4zbTBwMjczaVBMTDd6Z25rRjVyVGdETVUwZjZ5NlAwS1NhLTltdTlLaHdXM0hpaHRReXJnVVdJNHBNWFh0Rm5lUVNJTXJYQ2ROcnN6Rk9QSFRMcEgtM01pT3pINEN1ckVMQUlkcFFQVmR4VENnQzVQNmo2SWFoanVpaGU5My1oVTVsSEc1REFOR1U1S1I5cHVDcFd1eWtiV0cw?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2026-12-31T18:00:00+00:00"
     },
     {
      "titulo": "Festa da virada em Blumenau",
@@ -1910,11 +1917,11 @@
      "data": "2026-12-31T20:01:18+00:00"
     },
     {
-     "titulo": "Mãe organiza excursão há seis anos e leva cerca de 50 pessoas do Paraná para passar o Réveillon em Balneário Camboriú",
+     "titulo": "Réveillon 2027 reúne multidões em Santa Catarina",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaGJXRnVfemFTVGN5WjF6ZFBBRkJVTkYzbVlNWWxKOGd0UEtvTS1KcDRBNEJmT2w0RVRNUU0yczNnWEtqeTZWcWZhWi10X1E4UERaMUFlZ3k1OWhZLTJLLVpFN0JGYmVlUWJzZy1fVGN0ZzlXdHMtOEZqNUlFTDFSeHJSRE1JYndHeWJOcFE5R2p2YWtNQWdBQ0RLVVZ1ZzBBZTQ5Y1JkODJyb05TYVF3UE1CN0RXOFFvTWN0SVJSNUIza3Yxdmk0Si1iNmlPckNIS052bkFsRE55eVVMc1cxeFFn?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-31T23:27:44+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTVXcFhPSjU0RDlJeXhVeTNDNUdOWld4RnFrRXFadEJQcDI2ekhzMl9tMEpiSHA3Z3R3TjNZWDNmNlhKbTN2R0JMaWxIMVpHcHpsbkxERWpudDZmMlJwSGxnRk9sVVhucXhqbkhBRWt0LWM3NUIya1FYRGhXZ3NwV0c3UVpPYnZVWklMa3ViSVI4clc5VWR1SmR4T0JleGxFVVE?oc=5",
+     "fonte": "Santa Catarina em Pauta",
+     "data": "2027-01-01T06:09:00+00:00"
     },
     {
      "titulo": "Avenida Atlântica terá bloqueios a partir das 20h desta quinta em BC",
@@ -1931,11 +1938,11 @@
      "data": "2026-12-31T19:48:10+00:00"
     },
     {
-     "titulo": "Motociclista que morreu na BR-101 em BC é identificado: Leonardo Lopes, de 18 anos, ia passar a virada em Itapema",
+     "titulo": "Réveillon de Balneário Camboriú reúne mais de 1 milhão de pessoas na Praia Central",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeUVPZENreEY5ZXJEazhZQmpERmJHOXBoejJ4Nzh2Rk5LQUpLRmlnLWQ4RlVIdmY0S0h4b1k4V1JBa2hWMjhfQVJzeVA5LWFidXppSTlOV0dUTHFGWDI3Q09zUXdDSGx3RFNPam9Eb3ZoOVVOSDc5empSVkxfNDlyRlNfZ3FCMFdlM2t5SW43dXNzanBJSXRQUVJLenllQ0dxUDBxelZoLTB4VDY3U0VnU050d1Nlc2ZfMk51NkRKdUNrRTVqQXk4N2h5aE9tN1hfNVlXTGlDWmMxUEpadHoyWTBFMDM?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-31T23:26:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFdEQVZpbVctNkhBandlN1Q2S2J1WmJCRldOWjhJZHB1N19OdS1QTlNaM3FXQ1dmUk1uVDRMWkJvaGV4N242MWlUdjRtbWlqbF9kYmZ1ZFdjOTVGcjBfOWlDUlB2NktWci0wUXczXzhOZHRKaEh0MmlXZkZ0NnUxZEU0dU5QNDhTUVdFZA?oc=5",
+     "fonte": "CLICSC",
+     "data": "2027-01-01T05:30:40+00:00"
     },
     {
      "titulo": "Homem discute com outro, retorna ao local e o mata com um tiro no último dia do ano em Camboriú",
@@ -1945,11 +1952,11 @@
      "data": "2026-12-31T18:02:39+00:00"
     },
     {
-     "titulo": "Sem show de Shakira, público transforma área do palco em camarote para a virada em Balneário Camboriú",
+     "titulo": "Sem Shakira, palco vira camarote para queima de fogos prolongada em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3QyUEl5eXNpRDYyd1FVcXdZYXpPelU4R2NPMElVWlp2WFNTNnhWa0V2dzRzQkNTdTJSTFR3TTBIV0FqbVJwNENVVjBrel9EU0JKMDRTS2E1R25Wa0htQjhPVkFvczVCRjRyd1Z0aDduZXRmUG5zMktJSDlXc0F4N1ZvcnBnUUoxSjBtTVhJOXhtVURvMEdUakRBUTZXeGNkR1g2enhEOHllSjZIUldEbVp3TmlUUkJqc3lkTzN3bklOVWxNb1hSb1I3aXBZMmlfbnQyUA?oc=5",
-     "fonte": "NSC Total",
-     "data": "2026-12-31T23:13:57+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcnA3ZlludFhMc0RLUHdVQmNqR01Nd1dwbmpyaXFUckl3cmVXYlN0WDdJdnQxb2xjaGliVk1RRUszUkRGenp3bF9mUUNvaXhjMy1lUkROWk1QNmRScV9UNzlMZ1prNHdfX3gweGRpQmE0YkpvMDFVbmlhT1R0TnZtMGNlc0tNc2xrYTVKRXVpVXZsMnBETmNSR0gxR1ZwTmhTV0Q3c2s1S1BnaEN4Q0F0VVdJaFRCbEtkOGZ4RE9EakhoMDVld3l2TlptdktxSDJVMXlYbUVR?oc=5",
+     "fonte": "Folha de S.Paulo",
+     "data": "2027-01-01T05:09:00+00:00"
     },
     {
      "titulo": "Homem é flagrado soltando fogos de artifício enquanto circula de patinete elétrico em plena avenida de BC",
@@ -1959,11 +1966,11 @@
      "data": "2026-12-31T17:20:50+00:00"
     },
     {
-     "titulo": "Helicóptero da PM pousa em praia lotada para socorrer banhista em Laranjeiras, em BC",
+     "titulo": "Show de fogos marca chegada de 2027 em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV2tTVnpYa2c5YzM0b2lacjJENEFTN2tRVFpDeEhlcGFfYjBPZjB2QWVzaWtQazRQTmhmQmxhRU1jTmhrVExpWm10dUk1YWItSEUxM01vaXQ3MWtwclRmd2pfOUFNaFN5RFowWjlvTHJ3VHRManBlV2hQZzBBMEVVNkh2OWp6Rmk1Zm00eE1GYVRUdC1TVThsYUdpZFl2ckhZV2NHa2Q5VVN3TTZkVzZ2Q1BjLUR3bHZRdkNmR1VqVEM5dw?oc=5",
-     "fonte": "TopElegance",
-     "data": "2026-12-31T23:04:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEVWYUxlMHNldzhFc2RhT1JCWmlFYmtvR2lSOFVvd2dxb01Sdzd5Y2JVNVNzOExsbWtTY2VhaHd2LWFVTXRURHJFOG1DN0c1ekNiRk9sNFkzN0NqUmxSdzFHMDZVY1MyNHhUTXNNNVBPdWQ1VEkyRkhwaTV3UUpuM1MyWjM5b2hjWXBUNGp6SHpwdU5WV2xKTHVoZEtZZ3NVZmtya3F2S2RxTmNuaFhhLWNxak5HNm1x0gHHAUFVX3lxTE5pM1BLWW15UWlFX0xxQ3RDWW1VdV92YWFucXBxbzh0SzZPWjZ1T3VpRFVpQTBsWk8xSmJGTWtFb2szQ2FpZVBDamJaUGdGR0xlLWJMSVh0Rkc5TkYyemltV21kOXJTbThSMGpSenlNMTJZNDVuVFh4VTVFeE4xajRIYlhoNTkzSlNWZ09jbUV1YWJocXVBZ1ZqY25DM0FQYzFhSGFCOFJkMjhMM3c2TEo0WVE4ZkNqbHJzYjU2SkNxZW9oTFhKQ1E?oc=5",
+     "fonte": "G1",
+     "data": "2027-01-01T04:41:28+00:00"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T06:52:13.025904+00:00",
+ "atualizado": "2027-01-01T17:23:54.992949+00:00",
  "ibovespa": {
   "pontos": 168104,
   "variacao": -0.07,
@@ -133,6 +133,16 @@
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
     ]
+   },
+   {
+    "tipo": "Acumulado de Chuva",
+    "severidade": "Perigo",
+    "cor": "#F96602",
+    "inicio": "2027-01-02 00:00",
+    "fim": "2027-01-02 23:59",
+    "riscos": [
+     "Chuva entre 30 a 60 mm/h ou 50 a 100 mm/dia. Risco de alagamentos, deslizamentos de encostas, transbordamentos de rios, em cidades com tais áreas de risco."
+    ]
    }
   ],
   "bc": [
@@ -144,6 +154,16 @@
     "fim": "2027-01-02 23:59",
     "riscos": [
      "Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos."
+    ]
+   },
+   {
+    "tipo": "Acumulado de Chuva",
+    "severidade": "Perigo",
+    "cor": "#F96602",
+    "inicio": "2027-01-02 00:00",
+    "fim": "2027-01-02 23:59",
+    "riscos": [
+     "Chuva entre 30 a 60 mm/h ou 50 a 100 mm/dia. Risco de alagamentos, deslizamentos de encostas, transbordamentos de rios, em cidades com tais áreas de risco."
     ]
    }
   ]
@@ -189,87 +209,80 @@
    "link": "https://www.oficinadanet.com.br/gemini/75307-gemini-hacker-rouba-codigo-modelos-ia-google",
    "fonte": "Oficina da Net",
    "data": "2026-12-30T14:55:22+00:00"
-  },
-  {
-   "titulo": "Galaxy S26 FE recebe patch de segurança de dezembro no Brasil",
-   "resumo": "O Galaxy S26 FE está recebendo o patch de dezembro no Brasil. A atualização corrige quase 100 vulnerabilidades e aumenta a segurança do aparelho.",
-   "link": "https://www.oficinadanet.com.br/samsung/75249-galaxy-s26-fe-recebe-patch-seguranca-dezembro-brasil",
-   "fonte": "Oficina da Net",
-   "data": "2026-12-29T11:07:57+00:00"
   }
  ],
  "ataques": {
   "fonte": "Kaspersky Cyberthreat Map",
-  "data": "2026-12-31",
+  "data": "2027-01-01",
   "tipos": {
    "oas": {
     "w": {
      "top": [
       [
        "TM",
-       8.29
+       7.7
       ],
       [
        "MN",
-       6.26
+       6.01
       ],
       [
        "MM",
-       5.56
-      ],
-      [
-       "BI",
-       4.87
-      ],
-      [
-       "AF",
-       4.8
+       5.53
       ],
       [
        "CN",
-       4.78
+       4.79
+      ],
+      [
+       "BI",
+       4.77
+      ],
+      [
+       "AF",
+       4.76
       ],
       [
        "CM",
-       4.59
-      ],
-      [
-       "UZ",
-       4.53
+       4.58
       ],
       [
        "CG",
-       4.52
+       4.45
+      ],
+      [
+       "UZ",
+       4.33
       ],
       [
        "KZ",
-       4.41
+       4.22
       ],
       [
        "ML",
-       4.24
+       4.14
       ],
       [
        "BJ",
-       4.24
+       4.14
       ],
       [
        "VN",
-       4.03
+       3.98
       ],
       [
        "KG",
-       3.99
+       3.87
       ],
       [
        "YE",
-       3.89
+       3.86
       ]
      ],
      "br": {
-      "pos": 112,
+      "pos": 111,
       "de": 160,
-      "pct": 1.25
+      "pct": 1.24
      }
     },
     "m": {
@@ -280,65 +293,65 @@
       ],
       [
        "BI",
-       13.43
+       13.56
       ],
       [
        "CN",
-       12.67
+       12.85
       ],
       [
        "AF",
-       11.19
+       11.29
       ],
       [
        "TD",
-       11.04
+       11.14
       ],
       [
        "CF",
-       10.92
+       10.99
       ],
       [
        "CG",
-       10.8
+       10.88
       ],
       [
        "MN",
-       10.46
+       10.52
       ],
       [
        "CM",
-       10.4
+       10.47
       ],
       [
        "MM",
-       10.3
+       10.42
       ],
       [
        "ML",
-       10.25
+       10.32
       ],
       [
        "UZ",
-       9.66
+       9.68
       ],
       [
        "DZ",
-       8.97
-      ],
-      [
-       "BJ",
-       8.89
+       9.05
       ],
       [
        "YE",
-       8.88
+       8.96
+      ],
+      [
+       "BJ",
+       8.94
       ]
      ],
      "br": {
       "pos": 114,
       "de": 160,
-      "pct": 3.3
+      "pct": 3.32
      }
     }
    },
@@ -347,138 +360,138 @@
      "top": [
       [
        "AL",
-       4.67
+       4.57
       ],
       [
        "LK",
-       3.51
-      ],
-      [
-       "BD",
-       2.95
+       3.48
       ],
       [
        "HU",
        2.94
       ],
       [
-       "BY",
-       2.86
-      ],
-      [
-       "BE",
-       2.85
-      ],
-      [
-       "SI",
+       "BD",
        2.84
       ],
       [
-       "GR",
-       2.8
+       "SI",
+       2.82
       ],
       [
        "SK",
-       2.76
+       2.8
+      ],
+      [
+       "BE",
+       2.8
+      ],
+      [
+       "BY",
+       2.79
+      ],
+      [
+       "GR",
+       2.74
       ],
       [
        "RS",
-       2.72
+       2.68
       ],
       [
        "RW",
-       2.71
+       2.67
       ],
       [
        "ME",
-       2.6
+       2.56
       ],
       [
        "HR",
-       2.53
+       2.5
       ],
       [
        "DZ",
-       2.49
+       2.46
       ],
       [
-       "NZ",
-       2.48
+       "CA",
+       2.45
       ]
      ],
      "br": {
-      "pos": 105,
+      "pos": 100,
       "de": 160,
-      "pct": 1.47
+      "pct": 1.45
      }
     },
     "m": {
      "top": [
       [
        "AL",
-       12.63
+       12.58
       ],
       [
        "BD",
-       8.34
+       8.44
       ],
       [
        "LK",
-       8.25
-      ],
-      [
-       "HU",
-       7.24
+       8.34
       ],
       [
        "GR",
-       7.24
+       7.29
+      ],
+      [
+       "HU",
+       7.27
       ],
       [
        "IS",
-       7.15
+       7.18
       ],
       [
        "BY",
-       7.1
+       7.16
       ],
       [
        "RW",
-       7.04
+       7.11
       ],
       [
        "SI",
-       6.88
+       6.91
       ],
       [
        "PE",
-       6.85
+       6.91
       ],
       [
        "BZ",
        6.81
       ],
       [
-       "BE",
+       "RS",
        6.78
       ],
       [
-       "RS",
-       6.71
+       "NP",
+       6.77
       ],
       [
-       "NP",
-       6.7
+       "BE",
+       6.77
       ],
       [
        "IN",
-       6.68
+       6.76
       ]
      ],
      "br": {
       "pos": 99,
       "de": 160,
-      "pct": 4.46
+      "pct": 4.49
      }
     }
    },
@@ -486,81 +499,81 @@
     "w": {
      "top": [
       [
-       "RS",
-       1.04
-      ],
-      [
-       "BA",
-       0.93
-      ],
-      [
        "AE",
-       0.79
+       0.8
       ],
       [
-       "MK",
-       0.69
-      ],
-      [
-       "MY",
+       "RS",
        0.68
       ],
       [
-       "MC",
+       "MY",
+       0.66
+      ],
+      [
+       "BA",
        0.64
       ],
       [
+       "MK",
+       0.57
+      ],
+      [
        "QA",
-       0.49
+       0.55
       ],
       [
-       "GR",
-       0.49
-      ],
-      [
-       "ME",
-       0.48
+       "MC",
+       0.53
       ],
       [
        "MX",
-       0.46
-      ],
-      [
-       "TR",
-       0.45
-      ],
-      [
-       "TN",
-       0.45
-      ],
-      [
-       "BH",
-       0.44
+       0.42
       ],
       [
        "HR",
-       0.43
+       0.41
+      ],
+      [
+       "GR",
+       0.41
+      ],
+      [
+       "BH",
+       0.41
+      ],
+      [
+       "TR",
+       0.39
       ],
       [
        "JO",
-       0.39
+       0.37
+      ],
+      [
+       "ES",
+       0.37
+      ],
+      [
+       "ZA",
+       0.36
       ]
      ],
      "br": {
-      "pos": 116,
+      "pos": 125,
       "de": 156,
-      "pct": 0.05
+      "pct": 0.04
      }
     },
     "m": {
      "top": [
       [
        "RS",
-       4.09
+       4.08
       ],
       [
        "BA",
-       3.41
+       3.4
       ],
       [
        "MK",
@@ -568,27 +581,27 @@
       ],
       [
        "GR",
-       2.81
-      ],
-      [
-       "ME",
-       2.72
+       2.8
       ],
       [
        "HR",
-       2.72
+       2.7
+      ],
+      [
+       "ME",
+       2.69
       ],
       [
        "ZA",
-       2.48
+       2.49
       ],
       [
        "SI",
-       2.46
+       2.44
       ],
       [
        "AE",
-       2.07
+       2.1
       ],
       [
        "PT",
@@ -596,11 +609,11 @@
       ],
       [
        "MY",
-       1.92
+       1.93
       ],
       [
        "MX",
-       1.91
+       1.92
       ],
       [
        "TN",
@@ -608,7 +621,7 @@
       ],
       [
        "HU",
-       1.6
+       1.59
       ],
       [
        "UY",
@@ -627,35 +640,31 @@
      "top": [
       [
        "SZ",
-       5.72
+       5.88
       ],
       [
        "KR",
-       2.5
-      ],
-      [
-       "EG",
-       1.27
+       2.42
       ],
       [
        "DO",
-       1.18
+       1.34
       ],
       [
-       "MC",
-       0.81
+       "EG",
+       1.28
       ],
       [
        "IR",
        0.75
       ],
       [
-       "ET",
-       0.71
+       "MC",
+       0.69
       ],
       [
        "QA",
-       0.7
+       0.68
       ],
       [
        "JO",
@@ -663,32 +672,36 @@
       ],
       [
        "BD",
-       0.67
+       0.66
       ],
       [
-       "HK",
-       0.54
-      ],
-      [
-       "CN",
-       0.53
+       "ET",
+       0.57
       ],
       [
        "TN",
        0.52
       ],
       [
+       "HK",
+       0.52
+      ],
+      [
+       "CN",
+       0.52
+      ],
+      [
        "SK",
-       0.43
+       0.42
       ],
       [
        "PK",
-       0.43
+       0.41
       ]
      ],
      "br": {
-      "pos": 77,
-      "de": 159,
+      "pos": 73,
+      "de": 158,
       "pct": 0.15
      }
     },
@@ -696,27 +709,27 @@
      "top": [
       [
        "SZ",
-       7.95
+       8.0
       ],
       [
        "KR",
-       3.56
+       3.52
       ],
       [
        "EG",
-       2.11
-      ],
-      [
-       "GH",
-       1.62
-      ],
-      [
-       "NA",
-       1.56
+       2.08
       ],
       [
        "DO",
-       1.43
+       1.59
+      ],
+      [
+       "GH",
+       1.54
+      ],
+      [
+       "NA",
+       1.52
       ],
       [
        "ET",
@@ -724,7 +737,7 @@
       ],
       [
        "IR",
-       1.33
+       1.31
       ],
       [
        "SR",
@@ -732,33 +745,33 @@
       ],
       [
        "QA",
-       1.16
+       1.12
       ],
       [
        "MC",
-       1.13
+       1.12
       ],
       [
        "HK",
-       1.09
-      ],
-      [
-       "TN",
-       1.05
+       1.06
       ],
       [
        "BD",
-       0.98
+       0.97
       ],
       [
        "JO",
-       0.96
+       0.95
+      ],
+      [
+       "CN",
+       0.95
       ]
      ],
      "br": {
-      "pos": 59,
+      "pos": 60,
       "de": 160,
-      "pct": 0.41
+      "pct": 0.4
      }
     }
    },
@@ -767,47 +780,43 @@
      "top": [
       [
        "UY",
-       0.34
+       0.3
       ],
       [
        "YE",
-       0.3
+       0.29
       ],
       [
        "CN",
        0.25
       ],
       [
-       "TM",
-       0.2
-      ],
-      [
-       "AF",
+       "VN",
        0.18
       ],
       [
-       "VN",
-       0.17
+       "TM",
+       0.18
       ],
       [
        "KR",
-       0.15
+       0.16
       ],
       [
        "IR",
-       0.15
+       0.16
+      ],
+      [
+       "AF",
+       0.16
       ],
       [
        "SG",
        0.13
       ],
       [
-       "PK",
-       0.12
-      ],
-      [
        "MK",
-       0.12
+       0.13
       ],
       [
        "HK",
@@ -822,13 +831,17 @@
        0.11
       ],
       [
-       "ME",
+       "PK",
+       0.11
+      ],
+      [
+       "EC",
        0.11
       ]
      ],
      "br": {
-      "pos": 38,
-      "de": 151,
+      "pos": 40,
+      "de": 152,
       "pct": 0.06
      }
     },
@@ -836,7 +849,7 @@
      "top": [
       [
        "UY",
-       0.91
+       0.92
       ],
       [
        "YE",
@@ -848,31 +861,31 @@
       ],
       [
        "AF",
-       0.69
-      ],
-      [
-       "TM",
        0.68
       ],
       [
+       "TM",
+       0.67
+      ],
+      [
        "IR",
-       0.49
+       0.47
       ],
       [
        "KR",
-       0.45
+       0.44
       ],
       [
        "SG",
-       0.42
+       0.41
       ],
       [
        "PK",
-       0.38
+       0.37
       ],
       [
        "HK",
-       0.36
+       0.35
       ],
       [
        "IQ",
@@ -880,7 +893,7 @@
       ],
       [
        "VN",
-       0.28
+       0.29
       ],
       [
        "EG",
@@ -891,12 +904,12 @@
        0.27
       ],
       [
-       "MC",
+       "MK",
        0.27
       ]
      ],
      "br": {
-      "pos": 33,
+      "pos": 34,
       "de": 159,
       "pct": 0.18
      }
@@ -904,70 +917,70 @@
    }
   },
   "ontem": {
-   "data": "2026-12-30",
+   "data": "2026-12-31",
    "tipos": {
     "oas": {
      "w": {
       "top": [
        [
         "TM",
-        8.47
+        8.29
        ],
        [
         "MN",
-        6.38
+        6.26
        ],
        [
         "MM",
-        5.57
+        5.56
        ],
        [
         "BI",
-        5.01
+        4.87
        ],
        [
         "AF",
-        4.84
+        4.8
        ],
        [
         "CN",
-        4.75
+        4.78
        ],
        [
         "CM",
-        4.6
+        4.59
        ],
        [
         "UZ",
-        4.58
+        4.53
        ],
        [
         "CG",
-        4.51
+        4.52
        ],
        [
         "KZ",
-        4.48
-       ],
-       [
-        "BJ",
-        4.27
+        4.41
        ],
        [
         "ML",
-        4.25
+        4.24
        ],
        [
-        "KG",
-        4.05
+        "BJ",
+        4.24
        ],
        [
         "VN",
-        4.04
+        4.03
+       ],
+       [
+        "KG",
+        3.99
        ],
        [
         "YE",
-        4.0
+        3.89
        ]
       ]
      },
@@ -975,63 +988,63 @@
       "top": [
        [
         "TM",
-        20.41
+        20.32
        ],
        [
         "BI",
-        13.57
+        13.43
        ],
        [
         "CN",
-        12.71
+        12.67
        ],
        [
         "AF",
-        11.18
+        11.19
        ],
        [
         "TD",
-        11.12
-       ],
-       [
-        "CG",
-        10.86
+        11.04
        ],
        [
         "CF",
-        10.79
+        10.92
+       ],
+       [
+        "CG",
+        10.8
        ],
        [
         "MN",
-        10.5
+        10.46
        ],
        [
         "CM",
-        10.49
+        10.4
        ],
        [
         "MM",
-        10.35
+        10.3
        ],
        [
         "ML",
-        10.28
+        10.25
        ],
        [
         "UZ",
-        9.7
+        9.66
        ],
        [
         "DZ",
-        9.02
-       ],
-       [
-        "BJ",
         8.97
        ],
        [
+        "BJ",
+        8.89
+       ],
+       [
         "YE",
-        8.9
+        8.88
        ]
       ]
      }
@@ -1041,38 +1054,42 @@
       "top": [
        [
         "AL",
-        4.73
+        4.67
        ],
        [
         "LK",
-        3.42
+        3.51
        ],
        [
         "BD",
-        3.05
+        2.95
        ],
        [
         "HU",
-        2.93
-       ],
-       [
-        "SI",
-        2.89
+        2.94
        ],
        [
         "BY",
-        2.89
-       ],
-       [
-        "GR",
-        2.88
+        2.86
        ],
        [
         "BE",
-        2.81
+        2.85
+       ],
+       [
+        "SI",
+        2.84
+       ],
+       [
+        "GR",
+        2.8
        ],
        [
         "SK",
+        2.76
+       ],
+       [
+        "RS",
         2.72
        ],
        [
@@ -1080,24 +1097,20 @@
         2.71
        ],
        [
-        "RS",
-        2.7
-       ],
-       [
         "ME",
-        2.59
+        2.6
        ],
        [
         "HR",
-        2.55
-       ],
-       [
-        "NZ",
-        2.52
+        2.53
        ],
        [
         "DZ",
-        2.52
+        2.49
+       ],
+       [
+        "NZ",
+        2.48
        ]
       ]
      },
@@ -1105,63 +1118,63 @@
       "top": [
        [
         "AL",
-        12.59
+        12.63
        ],
        [
         "BD",
-        8.41
+        8.34
        ],
        [
         "LK",
         8.25
        ],
        [
-        "GR",
-        7.28
-       ],
-       [
-        "IS",
+        "HU",
         7.24
        ],
        [
-        "HU",
-        7.21
+        "GR",
+        7.24
+       ],
+       [
+        "IS",
+        7.15
        ],
        [
         "BY",
-        7.13
-       ],
-       [
-        "BZ",
-        7.06
+        7.1
        ],
        [
         "RW",
-        7.02
+        7.04
        ],
        [
         "SI",
-        6.85
+        6.88
        ],
        [
         "PE",
         6.85
        ],
        [
-        "BE",
-        6.77
+        "BZ",
+        6.81
        ],
        [
-        "NP",
-        6.72
+        "BE",
+        6.78
        ],
        [
         "RS",
-        6.69
+        6.71
+       ],
+       [
+        "NP",
+        6.7
        ],
        [
         "IN",
-        6.69
+        6.68
        ]
       ]
      }
@@ -1170,64 +1183,64 @@
      "w": {
       "top": [
        [
-        "MK",
-        1.23
-       ],
-       [
         "RS",
-        1.14
+        1.04
        ],
        [
         "BA",
-        0.94
+        0.93
        ],
        [
         "AE",
-        0.84
+        0.79
        ],
        [
-        "MC",
-        0.75
-       ],
-       [
-        "SI",
-        0.73
-       ],
-       [
-        "GR",
-        0.68
+        "MK",
+        0.69
        ],
        [
         "MY",
-        0.62
+        0.68
        ],
        [
-        "MX",
-        0.62
-       ],
-       [
-        "ME",
-        0.58
-       ],
-       [
-        "TN",
-        0.55
-       ],
-       [
-        "PT",
-        0.54
+        "MC",
+        0.64
        ],
        [
         "QA",
-        0.51
+        0.49
        ],
        [
-        "BH",
+        "GR",
+        0.49
+       ],
+       [
+        "ME",
         0.48
        ],
        [
-        "HR",
+        "MX",
+        0.46
+       ],
+       [
+        "TR",
+        0.45
+       ],
+       [
+        "TN",
+        0.45
+       ],
+       [
+        "BH",
         0.44
+       ],
+       [
+        "HR",
+        0.43
+       ],
+       [
+        "JO",
+        0.39
        ]
       ]
      },
@@ -1235,63 +1248,63 @@
       "top": [
        [
         "RS",
-        4.25
+        4.09
        ],
        [
         "BA",
-        3.49
+        3.41
        ],
        [
         "MK",
-        3.18
-       ],
-       [
-        "HR",
-        2.92
-       ],
-       [
-        "ME",
-        2.86
+        2.96
        ],
        [
         "GR",
-        2.84
+        2.81
+       ],
+       [
+        "ME",
+        2.72
+       ],
+       [
+        "HR",
+        2.72
        ],
        [
         "ZA",
-        2.66
+        2.48
        ],
        [
         "SI",
-        2.47
+        2.46
        ],
        [
         "AE",
-        2.12
-       ],
-       [
-        "MY",
-        1.99
+        2.07
        ],
        [
         "PT",
-        1.97
-       ],
-       [
-        "MX",
         1.94
        ],
        [
-        "TN",
-        1.8
+        "MY",
+        1.92
        ],
        [
-        "UY",
-        1.65
+        "MX",
+        1.91
+       ],
+       [
+        "TN",
+        1.78
        ],
        [
         "HU",
-        1.65
+        1.6
+       ],
+       [
+        "UY",
+        1.58
        ]
       ]
      }
@@ -1301,31 +1314,35 @@
       "top": [
        [
         "SZ",
-        5.68
+        5.72
        ],
        [
         "KR",
-        2.65
+        2.5
        ],
        [
         "EG",
-        1.26
-       ],
-       [
-        "MC",
-        0.8
+        1.27
        ],
        [
         "DO",
-        0.8
+        1.18
+       ],
+       [
+        "MC",
+        0.81
        ],
        [
         "IR",
-        0.74
+        0.75
+       ],
+       [
+        "ET",
+        0.71
        ],
        [
         "QA",
-        0.69
+        0.7
        ],
        [
         "JO",
@@ -1336,27 +1353,23 @@
         0.67
        ],
        [
-        "ET",
-        0.64
-       ],
-       [
         "HK",
-        0.58
-       ],
-       [
-        "TN",
         0.54
        ],
        [
         "CN",
-        0.51
+        0.53
+       ],
+       [
+        "TN",
+        0.52
+       ],
+       [
+        "SK",
+        0.43
        ],
        [
         "PK",
-        0.46
-       ],
-       [
-        "NA",
         0.43
        ]
       ]
@@ -1365,31 +1378,35 @@
       "top": [
        [
         "SZ",
-        7.79
+        7.95
        ],
        [
         "KR",
-        3.48
+        3.56
        ],
        [
         "EG",
-        2.07
+        2.11
        ],
        [
         "GH",
-        1.58
+        1.62
        ],
        [
         "NA",
-        1.55
+        1.56
        ],
        [
-        "IR",
-        1.31
+        "DO",
+        1.43
        ],
        [
         "ET",
-        1.29
+        1.37
+       ],
+       [
+        "IR",
+        1.33
        ],
        [
         "SR",
@@ -1397,30 +1414,26 @@
        ],
        [
         "QA",
-        1.15
+        1.16
        ],
        [
         "MC",
         1.13
        ],
        [
-        "DO",
-        1.12
-       ],
-       [
         "HK",
-        1.07
+        1.09
        ],
        [
         "TN",
-        1.03
-       ],
-       [
-        "JO",
-        0.96
+        1.05
        ],
        [
         "BD",
+        0.98
+       ],
+       [
+        "JO",
         0.96
        ]
       ]
@@ -1431,23 +1444,23 @@
       "top": [
        [
         "UY",
-        0.38
+        0.34
        ],
        [
         "YE",
-        0.31
+        0.3
        ],
        [
         "CN",
-        0.24
+        0.25
        ],
        [
         "TM",
-        0.19
+        0.2
        ],
        [
         "AF",
-        0.19
+        0.18
        ],
        [
         "VN",
@@ -1458,27 +1471,23 @@
         0.15
        ],
        [
+        "IR",
+        0.15
+       ],
+       [
         "SG",
         0.13
        ],
        [
         "PK",
-        0.13
-       ],
-       [
-        "IR",
-        0.13
-       ],
-       [
-        "HK",
-        0.13
+        0.12
        ],
        [
         "MK",
         0.12
        ],
        [
-        "ME",
+        "HK",
         0.12
        ],
        [
@@ -1488,6 +1497,10 @@
        [
         "RS",
         0.11
+       ],
+       [
+        "ME",
+        0.11
        ]
       ]
      },
@@ -1495,62 +1508,62 @@
       "top": [
        [
         "UY",
-        0.89
+        0.91
        ],
        [
         "YE",
-        0.75
+        0.76
        ],
        [
         "CN",
-        0.68
-       ],
-       [
-        "TM",
-        0.66
+        0.71
        ],
        [
         "AF",
-        0.65
+        0.69
+       ],
+       [
+        "TM",
+        0.68
        ],
        [
         "IR",
-        0.47
+        0.49
        ],
        [
         "KR",
-        0.43
+        0.45
        ],
        [
         "SG",
-        0.4
+        0.42
        ],
        [
         "PK",
-        0.37
+        0.38
        ],
        [
         "HK",
-        0.34
+        0.36
        ],
        [
         "IQ",
-        0.3
-       ],
-       [
-        "CU",
-        0.28
+        0.31
        ],
        [
         "VN",
+        0.28
+       ],
+       [
+        "EG",
+        0.28
+       ],
+       [
+        "UZ",
         0.27
        ],
        [
         "MC",
-        0.27
-       ],
-       [
-        "EG",
         0.27
        ]
       ]
@@ -1565,60 +1578,60 @@
    "nome": "Mundo",
    "noticias": [
     {
-     "titulo": "A resposta de Marina a Lula após ser preterida no Meio Ambiente: 'Concordar que estou cansada seria concordar que estou cansada de viver'",
-     "resumo": "Ex-ministra rebateu declaração do presidente de que estaria cansada de ocupar o cargo, agradeceu pelo apoio recebido durante o governo e deixou um alerta sobre o futuro da política ambiental brasileira.",
-     "link": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Como a América Latina volta a se dividir por causa dos EUA e de Cuba",
+     "resumo": "O ataque dos EUA a Cuba, na madrugada da última segunda-feira, reacendeu uma antiga divisão política na América Latina em torno da hostilidade entre os dois países.",
+     "link": "https://www.bbc.com/portuguese/articles/cr1eeg8p91xjo?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-31T15:49:07+00:00"
+     "data": "2027-01-01T10:43:43+00:00"
     },
     {
-     "titulo": "Ano Novo 2027: veja a virada no Brasil e no mundo",
-     "resumo": "",
-     "link": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+     "titulo": "Jogador brasileiro Arthur Sales, do Mamelodi Sundowns, morre após choque de cabeça em treino",
+     "resumo": "Morre jogador Arthur Salles, do Mamelodi Sundowns, aos 24 anos O jogador brasileiro Arthur Sales, do Mamelodi Sundowns, teve a morte anunciada nesta sexta-feira (1º).",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/jogador-brasileiro-arthur-sales-do-mamelodi-sundonws-morre.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2027-01-01T05:53:48+00:00"
+     "data": "2027-01-01T15:48:20+00:00"
     },
     {
-     "titulo": "Avalanche deixa dezenas de mortos na Caxemira indiana",
-     "resumo": "Mais de 65 pessoas morrem e dezenas de casas foram soterradas após fortes nevascas. Mau tempo dificulta resgates em povoado isolado, enquanto moradores protestam contra demora no socorro.",
-     "link": "https://www.dw.com/pt-br/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana/a-80328330?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "União Europeia proíbe importação de gás natural liquefeito da Rússia",
+     "resumo": "Proibição da entrada de GNL russo transportado por navios entrou em vigor nesta sexta. UE tem como próximo alvo importações por gasodutos. Europeus tentam reduzir dependência da Rússia e negar receitas para o Kremlin",
+     "link": "https://www.dw.com/pt-br/união-europeia-proíbe-importação-de-gás-natural-liquefeito-da-rússia/a-80332259?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-31T21:58:00+00:00"
+     "data": "2027-01-01T16:24:00+00:00"
     },
     {
-     "titulo": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
-     "resumo": "Especialista afirma que Trump não conseguiu rachar a elite cubana e o ataque desta segunda não deve mudar esse cenário.",
-     "link": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+     "resumo": "No Reino Unido, qualquer pessoa que completar 18 anos a partir de sexta-feira nunca mais poderá comprar cigarros ou tabaco legalmente.",
+     "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-31T12:02:18+00:00"
+     "data": "2027-01-01T12:15:25+00:00"
     },
     {
-     "titulo": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
-     "resumo": "A China afirmou nesta sexta-feira (1º) que vai retaliar os Estados Unidos após o presidente Donald Trump sancionar uma lei que proíbe a venda de carros chineses no mercado americano pelo menos até 2042.",
-     "link": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml",
+     "titulo": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
+     "resumo": "O ex-presidente cubano Raúl Castro instou seus compatriotas a se unir e superar \"todos os obstáculos\" em uma mensagem de Ano-Novo que marca suas primeiras declarações públicas desde o ataque aéreo americano contra…",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2027-01-01T04:37:12+00:00"
+     "data": "2027-01-01T12:44:41+00:00"
     },
     {
-     "titulo": "Venezuela: um ano de transição sob tutela dos EUA e sem eleições",
-     "resumo": "Um ano após a captura de Maduro, reformas econômicas avançam no país, mas democratização segue sem prazo. Quais são os limites e riscos do modelo imposto pelos EUA?",
-     "link": "https://www.dw.com/pt-br/venezuela-um-ano-de-transição-sob-tutela-dos-eua-e-sem-eleições/a-80327683?maca=bra-rss-br-all-1030-rdf",
+     "titulo": "Ataques israelenses deixam mais de dez mortos em Gaza no 1° dia do ano",
+     "resumo": "Entre as vítimas estão sete integrantes de uma mesma família, incluindo uma criança de 4 anos. Mortes elevam para pelo menos 100 o número de palestinos mortos desde a posse do primeiro-ministro Gadi Eisenkot.",
+     "link": "https://www.dw.com/pt-br/ataques-israelenses-deixam-mais-de-dez-mortos-em-gaza-no-1°-dia-do-ano/a-80331868?maca=bra-rss-br-all-1030-rdf",
      "fonte": "DW Brasil",
-     "data": "2026-12-31T21:08:00+00:00"
+     "data": "2027-01-01T14:49:00+00:00"
     },
     {
-     "titulo": "Por que gostamos tanto de resoluções de Ano Novo (e como fazer as suas passarem de janeiro)",
-     "resumo": "A ciência reconhece que datas como o Ano Novo dão um impulso real para fazer mudanças; mas manter a promessa depende mais do que se faz depois dela.",
-     "link": "https://www.bbc.com/portuguese/articles/c674431nxee3o?at_medium=RSS&at_campaign=rss",
+     "titulo": "O que aprendi ao analisar 26 mil arrependimentos de pessoas ao redor do mundo — e as lições para ter um 2027 melhor",
+     "resumo": "Quando Daniel Pink começou a se perguntar o que fazer com seus próprios arrependimentos, percebeu que precisava investigar essa emoção. Descobriu que ela é 'a mais incompreendida, mas potencialmente a mais valiosa'.",
+     "link": "https://www.bbc.com/portuguese/articles/cqdrrgmjnk82o?at_medium=RSS&at_campaign=rss",
      "fonte": "BBC Brasil",
-     "data": "2026-12-31T15:01:38+00:00"
+     "data": "2027-01-01T11:54:13+00:00"
     },
     {
-     "titulo": "Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU",
-     "resumo": "Rebecca Droke/Pool via REUTERS",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml",
+     "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+     "resumo": "A União Europeia (UE) se prepara para um ano de eleições decisivas, com a França no centro das atenções, que poderão mudar a configuração de poder político no bloco e arriscam até mesmo paralisar seu processo decisório.",
+     "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
      "fonte": "g1 Mundo",
-     "data": "2027-01-01T02:58:25+00:00"
+     "data": "2027-01-01T12:05:13+00:00"
     }
    ]
   },
@@ -1627,6 +1640,20 @@
    "nome": "Política",
    "noticias": [
     {
+     "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+     "resumo": "O presidente Luiz Inácio Lula da Silva (PT) vetou nesta quinta-feira (31) uma regra da Lei de Diretrizes Orçamentárias (LDO) de 2027 que previa que o Executivo arcasse sozinho com contingenciamento de gastos feitos para…",
+     "link": "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml",
+     "fonte": "g1 Política",
+     "data": "2027-01-01T16:07:50+00:00"
+    },
+    {
+     "titulo": "Réveillon em Copacabana tem show com 2.027 drones; assista",
+     "resumo": "Projeções no céu mostraram símbolos do Rio de Janeiro, como uma passista de escola de samba e o Cristo Redentor",
+     "link": "https://www.poder360.com.br/poder-tech/reveillon-em-copacabana-tem-show-com-2-027-drones-assista/",
+     "fonte": "Poder360",
+     "data": "2027-01-01T17:08:53+00:00"
+    },
+    {
      "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
      "resumo": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou uma proposta de reforma do Regimento Interno da Corte para limitar decisões individuais dos ministros, extinguir as Turmas e estabelecer novas regras…",
      "link": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
@@ -1634,11 +1661,11 @@
      "data": "2027-01-01T00:05:37+00:00"
     },
     {
-     "titulo": "Site e app da Caixa têm instabilidade nas apostas da Mega da Virada",
-     "resumo": "Fila virtual indicava espera superior a 54 minutos às 19h30; prêmio é estimado em R$ 1 bilhão",
-     "link": "https://www.poder360.com.br/poder-brasil/site-e-app-da-caixa-tem-instabilidade-nas-apostas-da-mega-da-virada/",
+     "titulo": "STJ e cortes superiores terão 7 novas cadeiras vagas em 2027",
+     "resumo": "Rotatividade é resultado da aposentadoria compulsória dos ministros aos 75 anos; TSE segue rito próprio",
+     "link": "https://www.poder360.com.br/poder-justica/stj-e-cortes-superiores-terao-7-novas-cadeiras-vagas-em-2027/",
      "fonte": "Poder360",
-     "data": "2026-12-31T23:24:39+00:00"
+     "data": "2027-01-01T17:00:56+00:00"
     },
     {
      "titulo": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
@@ -1648,11 +1675,11 @@
      "data": "2026-12-31T19:37:09+00:00"
     },
     {
-     "titulo": "Olavo Noleto será secretário-executivo da Secom",
-     "resumo": "Presidente da ABDI voltará ao cargo que ocupou durante governo da ex-presidente Dilma Rousseff; ministério será comandado por Reginaldo Lopes",
-     "link": "https://www.poder360.com.br/poder-governo/olavo-noleto-sera-secretario-executivo-da-secom/",
+     "titulo": "Moraes assume STF e 5 ministros deixam tribunais em 2027",
+     "resumo": "Trocas de comando atingem Supremo e tribunais superiores; 5 ministros deixam os cargos ao completar 75 anos",
+     "link": "https://www.poder360.com.br/poder-justica/moraes-assume-stf-e-5-ministros-deixam-tribunais-em-2027/",
      "fonte": "Poder360",
-     "data": "2026-12-31T23:00:46+00:00"
+     "data": "2027-01-01T17:00:29+00:00"
     },
     {
      "titulo": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
@@ -1662,25 +1689,11 @@
      "data": "2026-12-31T18:39:08+00:00"
     },
     {
-     "titulo": "DF terá transporte gratuito para posse de Lula",
-     "resumo": "Gratuidade vale para ônibus e metrô no DF; decreto assinado por Celina Leão estende programa Vai de Graça a 5 de janeiro",
-     "link": "https://www.poder360.com.br/poder-brasil/df-tera-transporte-gratuito-para-posse-de-lula/",
+     "titulo": "Investigações sobre Master e desvios no INSS devem avançar em 2027",
+     "resumo": "Desvio de emendas para filme “Dark Horse” e esquema de venda de sentenças no STJ podem ter desdobramentos",
+     "link": "https://www.poder360.com.br/poder-justica/investigacoes-sobre-master-e-desvios-no-inss-devem-avancar-em-2027/",
      "fonte": "Poder360",
-     "data": "2026-12-31T22:58:48+00:00"
-    },
-    {
-     "titulo": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
-     "resumo": "",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
-     "fonte": "g1 Política",
-     "data": "2026-12-31T18:35:35+00:00"
-    },
-    {
-     "titulo": "Em áudio, Lula diz que continuará “cuidando” de Wolney Queiroz",
-     "resumo": "Ministro não será reconduzido à Previdência Social; ministério será assumido por Paulo Pimenta",
-     "link": "https://www.poder360.com.br/poder-governo/em-audio-lula-diz-que-continuara-cuidando-de-wolney-queiroz/",
-     "fonte": "Poder360",
-     "data": "2026-12-31T22:42:27+00:00"
+     "data": "2027-01-01T17:00:14+00:00"
     }
    ]
   },
@@ -1701,6 +1714,13 @@
      "link": "https://minutodaseguranca.blog.br/ia-ciberseguranca-pesquisas-2026/",
      "fonte": "Minuto da Segurança",
      "data": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "titulo": "App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
+     "resumo": "O site e o aplicativo da Caixa apresentam instabilidade nesta quinta-feira (31) e chegam a ficar fora do ar em alguns momentos.",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/31/app-da-caixa-sofre-instabilidade-nesta-quinta-feira.ghtml",
+     "fonte": "g1 Tecnologia",
+     "data": "2026-12-31T16:25:22+00:00"
     },
     {
      "titulo": "Operadoras terão de enviar alerta de pessoas desaparecidas",
@@ -1750,13 +1770,6 @@
      "link": "https://tecnoblog.net/guias/melhor-monitor-dell/",
      "fonte": "Tecnoblog",
      "data": "2026-12-31T13:56:02+00:00"
-    },
-    {
-     "titulo": "NSA alerta sobre fragilidades criptográficas e acelera a migração pós-quântica",
-     "resumo": "Autoridades americanas recomendam medidas imediatas contra determinados algoritmos de chave pública e antecipam a transição da criptografia usada em VPNs, conexões HTTPS, assinaturas digitais e sistemas de autenticação.",
-     "link": "https://minutodaseguranca.blog.br/nsa-criptografia-migracao-pos-quantica-ecc/",
-     "fonte": "Minuto da Segurança",
-     "data": "2026-12-31T21:17:08+00:00"
     }
    ]
   },
@@ -1765,74 +1778,74 @@
    "nome": "Ações e Mercado",
    "noticias": [
     {
-     "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
-     "resumo": "O presidente dos Estados Unidos, Donald Trump, impôs uma tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, em uma tentativa de reduzir a dependência do país do abastecimento estrangeiro e…",
-     "link": "https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/",
+     "titulo": "Uma aposta simples e 6 bolões com quase 300 ganhadores dividem prêmio de R$ 905 milhões da Mega da Virada de 2026",
+     "resumo": "O prêmio de mais de R$ 900 milhões da Mega da Virada de 2026 será dividido entre quase 300 ganhadores. Sete apostas cravaram as dezenas 05, 15, 35, 49, 54 e 59, válidas pelo concurso 3100 da Mega-Sena.",
+     "link": "https://www.moneytimes.com.br/mega-da-virada-2026-rateio-ganhadores-rsgp/",
      "fonte": "Money Times",
-     "data": "2026-12-31T14:21:11+00:00"
+     "data": "2027-01-01T15:36:59+00:00"
     },
     {
-     "titulo": "NIO registra queda de 26% nas entregas de veículos elétricos em dezembro",
+     "titulo": "BYD encerra 2026 como quarta maior montadora do Brasil, quase dobrando participação de mercado",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/nio-registra-queda-de-26-nas-entregas-de-veiculos-eletricos-em-dezembro-93CH-2163605",
+     "link": "https://br.investing.com/news/stock-market-news/byd-encerra-2026-como-quarta-maior-montadora-do-brasil-quase-dobrando-participacao-de-mercado-2163635",
      "fonte": "Investing.com",
-     "data": "2027-01-01T04:46:59+00:00"
+     "data": "2027-01-01T16:42:19+00:00"
     },
     {
-     "titulo": "Mega da Virada 2026: prazo para apostas individuais termina, mas ainda há um jeito de disputar o prêmio de R$ 1 bilhão",
-     "resumo": "O registro de jogos individuais na Mega da Virada de 2026 foi encerrado às 22h de quinta-feira (31), mas ainda é possível entrar em bolões já registrados nos sistemas da Caixa Econômica Federal The post Mega da Virada…",
-     "link": "https://www.seudinheiro.com/2027/economia/mega-da-virada-2026-prazo-para-apostas-individuais-termina-mas-ainda-ha-um-jeito-de-disputar-premio-rsgp/",
+     "titulo": "Desanimado com 2027? Datafolha revela que brasileiros temem o novo ano; entenda o motivo",
+     "resumo": "A expectativa para a vida pessoal, porém, segue mais otimista: 58% acreditam que sua situação será melhor neste ano The post Desanimado com 2027? Datafolha revela que brasileiros temem o novo ano; entenda o motivo…",
+     "link": "https://www.seudinheiro.com/2027/financas-pessoais/datafolha-pessimismo-com-2027-e-o-maior-desde-2020-mas-58-esperam-melhora-na-vida-pessoal-davs/",
      "fonte": "Seu Dinheiro",
-     "data": "2027-01-01T03:12:00+00:00"
+     "data": "2027-01-01T16:42:00+00:00"
     },
     {
-     "titulo": "Tragédia em Búzios: veja as 3 frentes de investigação da morte de goleiro do Santos",
-     "resumo": "Além do inquérito policial, que prendeu o piloto, o caso é alvo de apurações da Marinha do Brasil e do Ministério Público do Rio de Janeiro The post Tragédia em Búzios: veja as 3 frentes de investigação da morte de…",
-     "link": "https://www.infomoney.com.br/brasil/tragedia-em-buzios-veja-as-3-frentes-de-investigacao-da-morte-de-goleiro-do-santos/",
+     "titulo": "Desabamento em festa de réveillon em Salvador deixa uma pessoa morta e outras feridas",
+     "resumo": "Durante a operação, três pessoas foram resgatadas. Uma delas, em parada cardiorrespiratória, acabou morrendo The post Desabamento em festa de réveillon em Salvador deixa uma pessoa morta e outras feridas appeared first…",
+     "link": "https://www.infomoney.com.br/brasil/desabamento-em-festa-de-reveillon-em-salvador-deixa-uma-pessoa-morta-e-outras-feridas/",
      "fonte": "InfoMoney",
-     "data": "2027-01-01T00:21:00+00:00"
+     "data": "2027-01-01T17:18:00+00:00"
     },
     {
-     "titulo": "Pix do BRB segue fora do ar após ‘ocorrência de segurança’",
-     "resumo": "Clientes do BRB relataram nesta quinta-feira (31) nas redes sociais que as transações com Pix no banco continuam fora do ar.",
-     "link": "https://www.moneytimes.com.br/pix-do-brb-fica-fora-do-ar-apos-ocorrencia-de-seguranca-laml/",
+     "titulo": "Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras",
+     "resumo": "O querosene de aviação (QAV) comercializado pela Petrobras começa o novo ano 20,9% mais barato, informou a empresa nessa sexta-feira (1).",
+     "link": "https://www.moneytimes.com.br/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras-mazv/",
      "fonte": "Money Times",
-     "data": "2026-12-31T12:21:05+00:00"
+     "data": "2027-01-01T14:32:31+00:00"
     },
     {
-     "titulo": "Entregas da XPENG disparam 61% em dezembro",
+     "titulo": "Moderna lidera altas do S&P 500 em 2026; Fair Isaac é a maior queda",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/entregas-da-xpeng-disparam-61-em-dezembro-93CH-2163604",
+     "link": "https://br.investing.com/news/stock-market-news/moderna-lidera-ganhos-e-fair-isaac-e-o-pior-do-sp-500-em-2026-2163634",
      "fonte": "Investing.com",
-     "data": "2027-01-01T04:46:34+00:00"
+     "data": "2027-01-01T16:36:14+00:00"
     },
     {
-     "titulo": "Quem é Luciana Santos, nova ministra do Empreendedorismo no governo Lula",
-     "resumo": "Engenheira eletricista e presidente licenciada do PCdoB, ela deixa o Ministério da Ciência, Tecnologia e Inovação para assumir a pasta responsável por micro e pequenas empresas no quarto mandato do presidente The post…",
-     "link": "https://www.seudinheiro.com/2026/seu-negocio/quem-e-luciana-santos-nova-ministra-do-empreendedorismo-no-governo-lula-cbcb/",
+     "titulo": "O que muda com o pacote fiscal? Veja as medidas que começam a valer nesta sexta-feira (1)",
+     "resumo": "As medidas incluem redução de benefícios tributários, limites para o crescimento das despesas públicas e mais The post O que muda com o pacote fiscal? Veja as medidas que começam a valer nesta sexta-feira (1) appeared…",
+     "link": "https://www.seudinheiro.com/2027/economia/o-que-muda-com-o-pacote-fiscal-veja-as-medidas-que-comecam-a-valer-nesta-sexta-feira-1-davs/",
      "fonte": "Seu Dinheiro",
-     "data": "2026-12-31T19:09:00+00:00"
+     "data": "2027-01-01T15:30:00+00:00"
     },
     {
-     "titulo": "Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques",
-     "resumo": "Conflito se transformou em um impasse prolongado e, ​com o fim do ano se aproximando, os portos iranianos continuam bloqueados The post Irã diz estar pronto para nova guerra enquanto Trump avalia retomar ataques…",
-     "link": "https://www.infomoney.com.br/mundo/ira-diz-estar-pronto-para-nova-guerra-enquanto-trump-avalia-retomar-ataques/",
-     "fonte": "InfoMoney",
-     "data": "2026-12-31T23:59:00+00:00"
-    },
-    {
-     "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas altera valor da redução",
-     "resumo": "O Governo Federal prorrogará até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, informou o Ministério da Fazenda nesta quinta-feira (31).",
-     "link": "https://www.moneytimes.com.br/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-mas-altera-valor/",
-     "fonte": "Money Times",
-     "data": "2026-12-31T11:31:17+00:00"
-    },
-    {
-     "titulo": "Entregas da Li Auto caem 6% em dezembro",
+     "titulo": "Israel - Ações fecharam o pregão em queda e o Índice TA 35 recuou 0,09%",
      "resumo": "",
-     "link": "https://br.investing.com/news/stock-market-news/entregas-da-li-auto-caem-6-em-dezembro-93CH-2163603",
+     "link": "https://br.investing.com/news/stock-market-news/israel--acoes-fecharam-o-pregao-em-queda-e-o-indice-ta-35-recuou-009-2163631",
      "fonte": "Investing.com",
-     "data": "2027-01-01T04:46:31+00:00"
+     "data": "2027-01-01T15:55:19+00:00"
+    },
+    {
+     "titulo": "Mega da Virada de 2026 faz 290 milionários de uma vez só",
+     "resumo": "Prêmio de mais de R$ 900 milhões da Mega da Virada de 2026 será dividido entre o dono ou a dona de uma aposta simples e os participantes de seis bolões The post Mega da Virada de 2026 faz 290 milionários de uma vez só…",
+     "link": "https://www.seudinheiro.com/2027/economia/mega-da-virada-2026-faz-290-milionarios-rsgp/",
+     "fonte": "Seu Dinheiro",
+     "data": "2027-01-01T15:25:42+00:00"
+    },
+    {
+     "titulo": "Reino Unido começa a aplicar proibição geracional de venda de tabaco; entenda",
+     "resumo": "A medida não proíbe o ato de fumar em si; alguém nascido ⁠em 31 de dezembro de 2008 pode comprar cigarros legalmente por toda a vida, enquanto alguém nascido um dia depois não pode The post Reino Unido começa a aplicar…",
+     "link": "https://www.infomoney.com.br/mundo/reino-unido-comeca-a-aplicar-proibicao-geracional-de-venda-de-tabaco-entenda/",
+     "fonte": "InfoMoney",
+     "data": "2027-01-01T16:58:46+00:00"
     }
    ]
   },
@@ -1841,60 +1854,53 @@
    "nome": "Blumenau",
    "noticias": [
     {
-     "titulo": "Defesa Civil emite alerta severo de vendaval em Blumenau (SC)",
+     "titulo": "Até 100 mm de chuva por dia podem causar deslizamentos em Blumenau; Inmet emite alerta laranja",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUjRWaFNvR004SjNxdkRPT1FUUFYtYk1SQ0JEN1dTLXN2dWZTS1ZtM1hsUkVTUVdEdHN6UzFiNE5BVS1yQkxNTU5tbTV5LThNR0k4eFk5WHdua09WbkhId2k4OUdlZlRnYmxzZXY3VlZJSmh3RFEyYXljVUViNzI3U0ZJeUUtMWYyVTZhejJVdw?oc=5",
-     "fonte": "Jovem Pan",
-     "data": "2027-01-01T03:02:10+00:00"
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzdYcklVZENORmFRbVo0eXhOVkhHeWZKNUhOamlSbEswUE56c3dMX183S3dJUkZOd2thVEk4ekhxQWtFT2FyOGVaYzU5ZXB3R0pVczF6Yk5HYVk3OVR5RkVXMmEwOW8yN05YVEVuRVRjWHhQbDRnNDZ2TTNtSk1UakN5VE4wbS1MS1AtRUpYSm1aYlRNUHlJaHp5VWJXRGdHYmNVMWtDSTJLa3FZbkt4RENZRTg1TFZFM2ZxMjlPNWxmYllzY3Axd2gtaENYSGc?oc=5",
+     "fonte": "O Tempo",
+     "data": "2027-01-01T15:05:14+00:00"
     },
     {
-     "titulo": "Réveillon de Blumenau terá sete minutos de fogos de baixo ruído em três pontos.",
+     "titulo": "VÍDEO: Com espetáculo de sete minutos nos céus, Blumenau celebra a chegada de 2027; veja a queima de fogos",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjlScTB5bnJaQVo0U0dkSDFTUjNwRHM0a2laSWtaOGtfZjNyV2xIQ05lRVhUMHFRZVNIWUd5aFd3LTQ4R3BvVF9tcy1vREZ2bnBDZGhrbFlqZklJNlVkYUtvdzFOT0tLYTlFdXdmTmtvMEpsSS1pRnk3QUhNN2NzVVgybmtLZ0l6aG1odXJ1WWhLeGJnX2Z5OXpxcnN4RUdFVXVfdFRXWEZVc2w2?oc=5",
-     "fonte": "Blog do Jaime",
-     "data": "2027-01-01T02:16:38+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWWVJNU9iXzVIbE41UGM0VGJSUjl4NFUzcFRTNmhGcXcxTFN6T3piNXc2M3E3QUttNm1jVmptZ21OSDJJMTcyS0Nrd0pyZnk5ZUZsTTZDQXNraWFVNXl6TFliRy1kemFUbFFyRXhjVzFTdDhtTW9YY2hEbGp3QngxMkFzNW1FV0tFU3J6cFhKWEFUZjFmSkNoX1drbGJZNGFsQXhiLVZFUlo2Qi0wakVDaU9uTWhNbXRxbkdSMWt0ZHJrWEdqVFRJNm9tWTZXakFJ?oc=5",
+     "fonte": "SCC10",
+     "data": "2027-01-01T14:45:31+00:00"
     },
     {
-     "titulo": "Marcos da Rosa | 2026: trabalho por Blumenau e por Santa Catarina",
+     "titulo": "O ano da sorte: cidade 'sortuda' de SC teve três apostas que levaram mais de R$ 206 milhões na Mega-Sena em menos de seis meses",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMjFWY3lRQmhCRzJHVDFwbnYzbkZSUGdqQkw3enExQkhPNkYwU3AxS29FWm9VSG1lU3hwS1ZCZjBTd0dmWFpGaFdrWGFzWkNmdU5DLWJjWGxocm9LUmptQlFWeVI4OUR3eEJTalhvc0VRTE1ZOG1pSHUtYVZCOVMteWw5VDV6eDZSbHlPZS1LYWdUcGpvMFVrdmJJU2FKY0k?oc=5",
-     "fonte": "Informe Blumenau",
-     "data": "2026-12-31T23:12:52+00:00"
-    },
-    {
-     "titulo": "Réveillon em Blumenau terá festa na Avenida Beira Rio",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUXROblA2Sl9sc19HcDZ5aUtkV1VzdnA0ZFRHb3dwcmFDSGhkc2hpanpoUGE0Ry1IVXg1MHFVOWdmSXRuTG1UOHAwWGZyaWN5b2JIMnhOMWRreE5YeHYtTGYxbDlRa2RWb3pNVmFXNGVGblRCcDZmcW4wNG4yMjM4RkJNelhKNjVSVmc?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMTd3aTFBWlVSRDc2dmgtR2duTnU5X0FwU19aWnplV0lrSjlDaGx1U0xwNWh2Z0x4Tks4cDhpaWNvcHYzOVYxeTVGc0NFZjhqSlMxTUNWMUpPU01DT1BIcWdJVE9OcEpGMjkteFVqX0VXaTNmNi1IUGpya3pQV2k0TE1JQ0RLNlBIY2VzQWYwck5OR0NsUU9NSW5Fd2w2OXhUeXJNRFFhTTlZZUtIWmwzZVdnYktNN0F2dEp1dGJodS13YzBvWTdkby1OU0NQbWJZRUhzY012VkFNQlMzREFQSWVKcXZLeENJTDdB?oc=5",
      "fonte": "ND Mais",
-     "data": "2026-12-31T22:23:00+00:00"
+     "data": "2027-01-01T14:30:40+00:00"
     },
     {
-     "titulo": "Rodoviária de Blumenau registra movimento intenso na véspera de Ano-Novo",
+     "titulo": "Saiba como vão funcionar os serviços de Saúde durante as férias coletivas em Blumenau.",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLVRCWmtPTlRac0JaVUtnajhaV1BnTmh6SmgwZHVkcHVHUkFlUmxYbFpiMkd3elIzOTNoMEdla1ZZbE5xWGpkQ0pFdjhVYklraE5CMGhrRUwxSFB0c2NHQ0hLWGROdGZ0dndFdEFBSmpRcUctZF9OYmxQaUhBZ19YYzgxVGpLZ3JJZ3pUdElUSmw3YzdBWm9nLW5fSjR5d29WV2k0?oc=5",
-     "fonte": "ND Mais",
-     "data": "2026-12-31T20:41:22+00:00"
-    },
-    {
-     "titulo": "Roupas para o Verão em Blumenau: 6 Peças indispensáveis para a estação",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNk5uQ1g5TV9Uckc5blhtQVJmZDFJTU9YOUlxV3V4Nk0wUER1dFhEeFl3cDZ5RWdfNThpajk5YTc5QXVHRkZPcy00THI4NXZ6WUQ1QlVSR1doTVRja2g1Q0JGMXlieDZoU1N4d2hIaUp5cEFHdmJhX2pGSTdtS2ZqYkpSWDY?oc=5",
-     "fonte": "www.blumenaunorteshopping.com.br",
-     "data": "2026-12-31T18:28:42+00:00"
-    },
-    {
-     "titulo": "A virada do ano em Blumenau tem programação, música, encontro com os amigos e, claro, aquele espetáculo de fogos para receber o novo ano!",
-     "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPenlET2sxbzBfdk81TTZQTzlVZzZqaUlhMjVEQUtrdU5hMWZXTklWZU5xRmMxMG9HbWF0MndqVDk5anhvQWd1dk5qRVM2QVZHYUR2ZElmLUVoTFpjci1melZkOS1KZE5rOUZtVlc2M0pRVkJUdW4zbTBwMjczaVBMTDd6Z25rRjVyVGdETVUwZjZ5NlAwS1NhLTltdTlLaHdXM0hpaHRReXJnVVdJNHBNWFh0Rm5lUVNJTXJYQ2ROcnN6Rk9QSFRMcEgtM01pT3pINEN1ckVMQUlkcFFQVmR4VENnQzVQNmo2SWFoanVpaGU5My1oVTVsSEc1REFOR1U1S1I5cHVDcFd1eWtiV0cw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMWVKUS1TajY3ZjU3V1I4WHZMUnhoeTQydjl5V0E2MHlGZllzSEZRRG15U3lXX0g4YzFkbG80NHJVU1loNEQ3b1RGcHU1YnZ2ZWJTWFM2LXZDalk1Z09FZE8xYUZQNWFrRU4xZGF5b0lwdXpjOE9aRTg2X1V2YlVBQ3JESV9LRS1KZXRYNjlORXByenFBbXNTMUtqM3FheVhDcHRJYkFCZ1JsQmU0VlRQZVdTdXlxT2s?oc=5",
      "fonte": "Blog do Jaime",
-     "data": "2026-12-31T18:00:00+00:00"
+     "data": "2027-01-01T14:17:07+00:00"
     },
     {
-     "titulo": "Festa da virada em Blumenau",
+     "titulo": "Transporte coletivo de Blumenau terá horários ajustados durante as festas de fim de ano.",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWpqZnlmcHVoeUZTTDVGOHF2ZDh4MVowS21wQ3ExRXEtaEh6Y3Rsc1VtNFhUOXROVmlCZXB3RTZMNFZveUR6NE1aRkYwcjZHUEdkQlJtS2xCaTRLNDdncW9JTXpicHN2SnZ6V2lXVm91eF9HYm1oVDNPek81emZRQ1FjckFhcXlONS1WZkJRWU9KbEZQSEROLVd5WDVMQW1RdGs4QWMxUUZaYmNpNWNBY9IBvwFBVV95cUxQeVBzc19GRDdRbzZTbFN2S0VQeHZzcGI2VDVGRDJFdGI3dkNTVGxYc0pxMmhaYXEzQVkxN0NzV3JYd3BGRWg5QlFxYjZpbGxtczgzRTJvallJMjZqZHJrTmdxMHlHb2hXLU9qRW02ZzBQc21mVlA2ejVobHdUbGdBdnlwYVBlSDRyUm1qUTJiVFNEajVySmFDYVlLVnlTdjZ1czhrb2lTMUl3SS1ZVUluQ0hEOVJnNGdnMl9uYk02UQ?oc=5",
-     "fonte": "G1",
-     "data": "2026-12-31T17:45:14+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUS04Z2FIeFNaMGMtS0d2T1luWG9YRE82Um5CSG44U1pTUXdrOHdrc2Jad0Y1VFJVY1FpenZjaFlrWllKS0NNR3N4bkl3MWtUaEt2N29WTlNQODI4UkFZTEpCdEE1TDU5cXZGTExUX2tlSDBjYWpOWXlRd2Qwc1BxUEt5SDdQUHJpdVVVUmY0Uk1KNkdRcWhPSnE5dTNVUDR5X1l5Q0l6dE1MRDR3RW9TcW1BVWt4dDF5TVE?oc=5",
+     "fonte": "Blog do Jaime",
+     "data": "2027-01-01T13:15:00+00:00"
+    },
+    {
+     "titulo": "Primeiro dia de 2027 será de tempo instável e risco de chuva intensa em Blumenau",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUWhaamRySlI4d3VHWFNFbmp2WVN4M3BhenJGdXpnZFA2VVZrd2V6VzJ1RUFUbWxSdHg4enVWQTlEbWlDYmQ0Z3RTYzM0R0RJRHYzREFNbzFlSEhObzI4UlFGa05qQXcxcmR2REYxd1ZwMGk0dVlvaW5yOHMtenZxMkJmUXRLdUVPd1FrMjdzd0R3dUJrTjlxLXlfM1VZUFVxdXBXWUJvS1BjR0EyRFFfS3J1LUZQbmhGTzhzTg?oc=5",
+     "fonte": "AJ Notícias",
+     "data": "2027-01-01T12:22:57+00:00"
+    },
+    {
+     "titulo": "De novas pontes a obras contra enchentes: 63 projetos entram no radar de Blumenau e prometem mudar a infraestrutura da cidade em 2027",
+     "resumo": "",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQY2M4LWp2Z2JzUTM5czFEVmhWdlMwLUJVdnBmbjJHWmNWVEZ4T3RoQ0pxRTNHMTRiSEpIalp5a0FocXZwSHBNTjlvZEI1bmhTV3JwWFlqYndnXzdNM0x1ZFpCYnNmMDBwV09DUERCOGdGUkNkZTFUSzhyd05YU3dzT2hydUxHZGZaZ2V6dmZvSXFncVY4aWstVXZoVDVkOURiSlp6cExBcC16MmZ3eFluYlV1NFMycEFNcGJUQlEzbDAtYTJBamcyWFlpOXB5WUJnOVVGX09CTDlBZEYtSGdNV2dLam1mMVgtM0JRRmVIaW5mOWlzVEhxRXVLMlNkY1k?oc=5",
+     "fonte": "ND Mais",
+     "data": "2027-01-01T08:15:05+00:00"
     }
    ]
   },
@@ -1917,11 +1923,11 @@
      "data": "2026-12-31T20:01:18+00:00"
     },
     {
-     "titulo": "Réveillon 2027 reúne multidões em Santa Catarina",
+     "titulo": "Chuva intensa deve começar às 21h desta sexta em Balneário Camboriú e vai até a tarde de sábado",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTVXcFhPSjU0RDlJeXhVeTNDNUdOWld4RnFrRXFadEJQcDI2ekhzMl9tMEpiSHA3Z3R3TjNZWDNmNlhKbTN2R0JMaWxIMVpHcHpsbkxERWpudDZmMlJwSGxnRk9sVVhucXhqbkhBRWt0LWM3NUIya1FYRGhXZ3NwV0c3UVpPYnZVWklMa3ViSVI4clc5VWR1SmR4T0JleGxFVVE?oc=5",
-     "fonte": "Santa Catarina em Pauta",
-     "data": "2027-01-01T06:09:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3RUQ0ZLV3dwUlFEUGNzQTI2VFhUSWFodzluLW9qbzlkajR6Nl9Pck1xbnBKVm9wWlVpNEQzRHJyb1NKYmVLeEphbU1vby1TRW1MTC0wb1ZRSEw4T2g4NEp5QkNjeGxvY21NYlR5V2tmNDJTcTlSclphcVNLX1IwT1NDQzRhdFJjZWpuRXc2MFpVRWhSTFVRSm1QV2dLdFQ0Zmc?oc=5",
+     "fonte": "CLICSC",
+     "data": "2027-01-01T17:12:41+00:00"
     },
     {
      "titulo": "Avenida Atlântica terá bloqueios a partir das 20h desta quinta em BC",
@@ -1938,11 +1944,11 @@
      "data": "2026-12-31T19:48:10+00:00"
     },
     {
-     "titulo": "Réveillon de Balneário Camboriú reúne mais de 1 milhão de pessoas na Praia Central",
+     "titulo": "Defesa Civil alerta para chuva intensa e temporais isolados entre sexta-feira e sábado em Balneário Camboriú",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWFdEQVZpbVctNkhBandlN1Q2S2J1WmJCRldOWjhJZHB1N19OdS1QTlNaM3FXQ1dmUk1uVDRMWkJvaGV4N242MWlUdjRtbWlqbF9kYmZ1ZFdjOTVGcjBfOWlDUlB2NktWci0wUXczXzhOZHRKaEh0MmlXZkZ0NnUxZEU0dU5QNDhTUVdFZA?oc=5",
-     "fonte": "CLICSC",
-     "data": "2027-01-01T05:30:40+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZkNERFhSWFhfY0p4aDVvWnN5WTNlc1FvckNJYkZNYXNXMlQ1anFNem1yeGJ1d3FmUmpGdVZqd3BWT0wtZDRYSzZSTTFpeWd4NDJfWDRiNVZnUnkzRmNvcTF4TU1ZUFhRcE9ZLV8wTFVQRmdXWUJvSHBnQkM5Z0NIbndHNUFVNjltY0ExTWl3RGU1TEN4am92dUJ0RkwwS2tFS0dLVUt2NE9WdmhQUURPRndIZnI3dE15ZlZCeWJ5RUswOUwtcTY2U0VWVmlZMTZtYk9qdTVhQ21wUQ?oc=5",
+     "fonte": "Notícia Já",
+     "data": "2027-01-01T17:06:00+00:00"
     },
     {
      "titulo": "Homem discute com outro, retorna ao local e o mata com um tiro no último dia do ano em Camboriú",
@@ -1952,11 +1958,11 @@
      "data": "2026-12-31T18:02:39+00:00"
     },
     {
-     "titulo": "Sem Shakira, palco vira camarote para queima de fogos prolongada em Balneário Camboriú",
+     "titulo": "Navegantes reúne mais de 300 mil pessoas no primeiro réveillon com a nova orla do Gravatá",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcnA3ZlludFhMc0RLUHdVQmNqR01Nd1dwbmpyaXFUckl3cmVXYlN0WDdJdnQxb2xjaGliVk1RRUszUkRGenp3bF9mUUNvaXhjMy1lUkROWk1QNmRScV9UNzlMZ1prNHdfX3gweGRpQmE0YkpvMDFVbmlhT1R0TnZtMGNlc0tNc2xrYTVKRXVpVXZsMnBETmNSR0gxR1ZwTmhTV0Q3c2s1S1BnaEN4Q0F0VVdJaFRCbEtkOGZ4RE9EakhoMDVld3l2TlptdktxSDJVMXlYbUVR?oc=5",
-     "fonte": "Folha de S.Paulo",
-     "data": "2027-01-01T05:09:00+00:00"
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb0JTa1l6OGw4dXhEZ3VNRVh4dTAzNy1peVNzVTlfdVgzWmtseE80aE4xZWpJakVXeWplbzBKSFZZWUlSY2xWd2w5MzZLVkRPaGVYTDZORmJkVE1nTkpvaUVGSHFJdzczX2tKR1RQM0tqcjRkWmpiU3RQNzJKcUhZakdzbkFQZzlhOTN3TE03NE9FMm1GdjJLVy1qWmlHa0hvZHZYM1JLdEFlWUJDc3d2MkJDRURyT1V6UEFvbkdZbUc5SXdq?oc=5",
+     "fonte": "TopElegance",
+     "data": "2027-01-01T16:53:00+00:00"
     },
     {
      "titulo": "Homem é flagrado soltando fogos de artifício enquanto circula de patinete elétrico em plena avenida de BC",
@@ -1966,11 +1972,11 @@
      "data": "2026-12-31T17:20:50+00:00"
     },
     {
-     "titulo": "Show de fogos marca chegada de 2027 em Balneário Camboriú",
+     "titulo": "'Maior estrutura da história': Balneário Camboriú faz virada com 10 toneladas de fogos, 9 balsas e investimento de R$ 7 milhões",
      "resumo": "",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEVWYUxlMHNldzhFc2RhT1JCWmlFYmtvR2lSOFVvd2dxb01Sdzd5Y2JVNVNzOExsbWtTY2VhaHd2LWFVTXRURHJFOG1DN0c1ekNiRk9sNFkzN0NqUmxSdzFHMDZVY1MyNHhUTXNNNVBPdWQ1VEkyRkhwaTV3UUpuM1MyWjM5b2hjWXBUNGp6SHpwdU5WV2xKTHVoZEtZZ3NVZmtya3F2S2RxTmNuaFhhLWNxak5HNm1x0gHHAUFVX3lxTE5pM1BLWW15UWlFX0xxQ3RDWW1VdV92YWFucXBxbzh0SzZPWjZ1T3VpRFVpQTBsWk8xSmJGTWtFb2szQ2FpZVBDamJaUGdGR0xlLWJMSVh0Rkc5TkYyemltV21kOXJTbThSMGpSenlNMTJZNDVuVFh4VTVFeE4xajRIYlhoNTkzSlNWZ09jbUV1YWJocXVBZ1ZqY25DM0FQYzFhSGFCOFJkMjhMM3c2TEo0WVE4ZkNqbHJzYjU2SkNxZW9oTFhKQ1E?oc=5",
-     "fonte": "G1",
-     "data": "2027-01-01T04:41:28+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPakhFbS05SHpnTmlFNm1xdG1XUkVhNmwtVVg3aDZOcFprTlhib1hQLTlhelpzSXZSb0dJNTRUWmRMNHlGWWRienctM0tlTkQwbFZkQml5R3p4LWk1VE1lZTZPM1Q4ZE1jV05RUTRfbDB2cnpkTl92SmY0NEwzQkpBOWR5QkxqUWhwdnpudXFKRkZkRlcwNkstR1UweTNXMXIta096enVLMmNLZjE3S29ETlZRNlkySloweDJrLWl3OXJFVjI5ZjZva1hIVWVUcFF5TUFmLVBiMDJabjVwcWVTaFFsc0NkVHlf?oc=5",
+     "fonte": "ND Mais",
+     "data": "2027-01-01T16:30:56+00:00"
     }
    ]
   }
